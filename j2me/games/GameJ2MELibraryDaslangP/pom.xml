@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMDaslang</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMDaslang</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryDaslangM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryDaslangM</module>
+        <!--
+        <module>../../../../working_thirdpartydaslang/security/BouncyCastleDESJavaLibraryDaslangM</module>
+        <module>../../../../working_thirdpartydaslang/communication/XmlRpc/XmlRpcJavaLibraryDaslangM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryDaslangM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryDaslangM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryDaslangM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryDaslangM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryDaslangM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryDaslangM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryDaslangM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryDaslangM</module>
+
+        <module>../../DebugJavaLibraryDaslangM</module>             
+        <module>../../ResourceLibraryDaslangM</module>
+        <module>../../ResourceJ2MEJavaLibraryDaslangM</module>
+        <!--<module>../../AndroidResourceLibraryDaslangM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryDaslangM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryDaslangM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryDaslangM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryDaslangM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryDaslangM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryDaslangM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryDaslangM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryDaslangM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryDaslangM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryDaslangM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryDaslangM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryDaslangM</module>
+
+        <module>../../games/GameInputLibraryDaslangM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryDaslangM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryDaslangM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryDaslangM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryDaslangM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryDaslangM</module>   
+        <module>../../games/GameConfigurationJavaLibraryDaslangM</module>
+
+        <module>../../games/GameIntermissionLibraryDaslangM</module>
+
+        <module>../../GroupLibraryDaslangM</module>
+
+        <module>../../input/NoSensorJavaLibraryDaslangM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryDaslangM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryDaslangM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryDaslangM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryDaslangM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryDaslangM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryDaslangM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryDaslangM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryDaslangM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryDaslangM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryDaslangM</module>
+        <module>../../input/MotionGestureJavaLibraryDaslangM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryDaslangM</module>
+
+        <module>../../games/GameInputPersistanceLibraryDaslangM</module>
+        <module>../../games/GameInputNoPersistanceLibraryDaslangM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryDaslangM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryDaslangM</module>
+        <module>../../input/NoGyroSensorJavaLibraryDaslangM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryDaslangM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryDaslangM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryDaslangM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryDaslangM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryDaslangM</module>
+        <module>../../media/sound/SoundJ2MELibraryDaslangM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryDaslangM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryDaslangM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryDaslangM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryDaslangM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryDaslangM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryDaslangM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryDaslangM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryDaslangM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryDaslangM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryDaslangM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryDaslangM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryDaslangM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryDaslangM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryDaslangM</module>
+        <module>../../games/GameResourceJavaLibraryDaslangM</module>
+        <module>../../games/GameSoundsJavaLibraryDaslangM</module>
+
+        <module>../../input/TouchInputLibraryDaslangP</module>
+
+        <module>../../media/MediaDataDaslangM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryDaslangM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryDaslangM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryDaslangM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryDaslangM</module>
+
+        <module>../../FullScreenNoneJavaLibraryDaslangM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryDaslangM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryDaslangM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryDaslangM</module>
+
+        <module>../../lib/TrigJ2MELibraryDaslangM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryDaslangM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryDaslangM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryDaslangM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryDaslangM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryDaslangM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryDaslangM</module>
+
+        <module>../GameNotificationJavaLibraryDaslangM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryDaslangM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryDaslangM</module>
+        <module>../SWTJavaLibraryDaslangM</module>
+        <module>../GameJ2MELibraryDaslangM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPODaslangM</module>
+        -->
+    
+    </modules>
+
+</project>
+

@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMDaslang</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMDaslang</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryDaslangM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryDaslangM</module>
+
+        <module>../../../physics/MovementJavaLibraryDaslangM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryDaslangM</module>
+        <module>../../games/PickupGameJavaLibraryDaslangM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryDaslangM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryDaslangM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryDaslangM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryDaslangM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryDaslangM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryDaslangM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryDaslangM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryDaslangM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryDaslangM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryDaslangM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryDaslangM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryDaslangM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryDaslangM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryDaslangM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryDaslangM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryDaslangM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryDaslangM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryDaslangM</module>
+        <module>../../games/CollisionLibraryDaslangM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryDaslangM</module>
+
+        <module>../../games/PickupLayerJavaLibraryDaslangM</module>
+
+        <module>../../games/DamageGameJavaLibraryDaslangM</module>
+        <module>../../games/DropJavaLibraryDaslangM</module>
+        <module>../../games/WeaponLayerJavaLibraryDaslangM</module>
+
+        <module>../../games/CombatGameJavaLibraryDaslangM</module>
+        <module>../../games/LifeJavaLibraryDaslangM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryDaslangM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryDaslangM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryDaslangM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryDaslangM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryDaslangM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryDaslangM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryDaslangM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryDaslangM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackDaslangP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workdaslang/j2me/games/strategy/rts/RTSGameJavaLibraryDaslangP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryDaslangP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryDaslangM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryDaslangM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryDaslangM</module>
+
+        <module>../../input/TrackingEventJavaLibraryDaslangM</module>
+        <module>../../../game/behavior/BehaviorLibraryDaslangP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryDaslangP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryDaslangM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryDaslangM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryDaslangM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryDaslangM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

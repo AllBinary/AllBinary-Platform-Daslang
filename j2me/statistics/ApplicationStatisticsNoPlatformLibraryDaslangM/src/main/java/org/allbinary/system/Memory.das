@@ -1,0 +1,39 @@
+// jpackage org.allbinary.system
+// jclass Memory extends Object
+var Memory__sinit : int64 = 0l
+def Memory__clinit() : int64 {
+	if ((Memory__sinit != 0l)) {
+		return 0l
+	}
+	Memory__sinit = 1l
+	Object__clinit()
+	return 0l
+}
+def Memory__initFields(var this : int64) : int64 {
+	return 0l
+}
+def Memory__init_0(var this : int64) : int64 {
+	Object__init_0(this)
+	if ((jexc != 0l)) {
+		return 0l
+	}
+	return Memory__initFields(this)
+}
+def Memory__new_0() : int64 {
+	Memory__clinit()
+	var this : int64 = jnew(jcid_Memory, jsize_Memory)
+	Memory__init_0(this)
+	if ((jexc != 0l)) {
+		return 0l
+	}
+	return this
+}
+def Memory__s_getInfo_0() : int64 {
+	Memory__clinit()
+	jthrow(RuntimeException__new_0())
+	if ((jexc != 0l)) {
+		return 0l
+	}
+	return 0l
+}
+

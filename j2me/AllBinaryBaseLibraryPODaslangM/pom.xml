@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMDaslang</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMDaslang</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryDaslangM</module>
+        <module>../TempBaseJavaLibraryDaslangM</module>
+        
+        <module>../../allbinary_src/LogDaslangM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcDaslangM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryDaslangM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryDaslangM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryDaslangM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryDaslangM</module>
+
+        <module>../ExceptionHTMLJavaLibraryDaslangM</module>
+        <module>../J2MEExceptionLibraryDaslangM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryDaslangM</module>
+        <module>../J2MEUtilJavaLibraryDaslangM</module>
+        <module>../J2MEColorJavaLibraryDaslangM</module>
+        <module>../EventJ2MELibraryDaslangM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryDaslangM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryDaslangM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryDaslangM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryDaslangM</module>-->
+        <module>../logging/LoggingNoneDaslangM</module>
+        <module>../logging/LoggingJ2MEAllDaslangM</module>
+        <module>../logging/LoggingJ2MEExceptionDaslangM</module>
+        <!--<module>../logging/LoggingAndroidAllDaslangM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionDaslangM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryDaslangM</module>
+        
+        <module>../lib/BaseMathLibraryDaslangM</module>
+        <module>../lib/BasicMathLibraryDaslangM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryDaslangM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryDaslangM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryDaslangM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryDaslangM</module>
+        <module>../time/TimeJavaLibraryDaslangM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryDaslangM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryDaslangM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryDaslangM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryDaslangM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryDaslangM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPODaslangM</module>
+
+        <module>../lib/TrigBaseLibraryDaslangM</module>
+
+    </modules>
+
+</project>
+

@@ -1,0 +1,52 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherSoundMediaLibraryPDaslang</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherSoundMediaLibraryPDaslang</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+    </properties>
+
+    <modules>
+        <!--
+        Already in Game POM
+        <module>../../sound/NotDeviceSpecificNoMediaMIDP1LibraryDaslangM</module>
+        
+        <module>../../sound/NullMusicAndroidJavaLibraryDaslangM</module>
+        <module>../../sound/MusicAndroidJavaLibraryDaslangM</module>
+        <module>../../sound/J2SEMediaMIDPJorbisJavaLibraryDaslangM</module>        
+        -->
+
+        <module>../../sound/NotDeviceSpecificMIDP2JavaLibraryDaslangM</module>
+<!--        <module>../../sound/J2SEMediaMIDPMinimalJavaLibraryDaslangM</module>-->
+<!--        <module>../../sound/MediaMIDP2ForHTMLJavaLibraryDaslangM</module>-->
+        <!--<module>../../sound/AndroidMediaMIDPLibraryDaslangM</module>-->
+        
+        <module>../../../games/Resources/sounds/release/GameSoundsWavResourcesJavaLibraryDaslangM</module>
+        <module>../../../games/Resources/sounds/release/GameSoundsOggResourcesJavaLibraryDaslangM</module>
+        
+    </modules>
+
+</project>
+

@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMDaslang</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMDaslang</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryDaslangM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryDaslangM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryDaslangM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryDaslangM</module>
+                <module>../../games/GameScoresLocalLibraryDaslangM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryDaslangM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryDaslangM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryDaslangM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryDaslangM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryDaslangM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryDaslangM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryDaslangM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryDaslangM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryDaslangM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workdaslang/j2me/media/graphics/FormJMEJavaLibraryDaslangM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workdaslang/j2me/media/graphics/FormJSEJavaLibraryDaslangM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryDaslangM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryDaslangM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryDaslangM</module>-->
+
+        <!--
+                <module>../../../../workdaslang/j2me/ScreenCaptureAndroidJavaLibraryDaslangM</module>
+        -->
+    </modules>
+
+</project>
+

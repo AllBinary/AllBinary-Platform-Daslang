@@ -1,0 +1,65 @@
+// jpackage org.allbinary.media
+// jclass AllBinaryVibration extends AllBinaryVibrationME
+var AllBinaryVibration__sinit : int64 = 0l
+var AllBinaryVibration__sv_VIBRATION : int64 = 0l
+def AllBinaryVibration__sget_VIBRATION() : int64 {
+	AllBinaryVibration__clinit()
+	return AllBinaryVibration__sv_VIBRATION
+}
+def AllBinaryVibration__sset_VIBRATION(var v : int64) : int64 {
+	AllBinaryVibration__clinit()
+	AllBinaryVibration__sv_VIBRATION = v
+	return v
+}
+def AllBinaryVibration__clinit() : int64 {
+	if ((AllBinaryVibration__sinit != 0l)) {
+		return 0l
+	}
+	AllBinaryVibration__sinit = 1l
+	AllBinaryVibrationME__clinit()
+	AllBinaryVibration__sv_VIBRATION = AllBinaryNoVibration__sget_NO_VIBRATION()
+	return 0l
+}
+def AllBinaryVibration__initFields(var this : int64) : int64 {
+	return 0l
+}
+def AllBinaryVibration__init_0(var this : int64) : int64 {
+	AllBinaryVibrationME__init_0(this)
+	if ((jexc != 0l)) {
+		return 0l
+	}
+	AllBinaryVibration__initFields(this)
+	return 0l
+}
+def AllBinaryVibration__new_0() : int64 {
+	AllBinaryVibration__clinit()
+	var this : int64 = jnew(jcid_AllBinaryVibration, jsize_AllBinaryVibration)
+	AllBinaryVibration__init_0(this)
+	if ((jexc != 0l)) {
+		return 0l
+	}
+	return this
+}
+def AllBinaryVibration__s_getInstance_0() : int64 {
+	AllBinaryVibration__clinit()
+	return AllBinaryVibration__sget_VIBRATION()
+}
+def AllBinaryVibration__s_init_0() : int64 {
+	AllBinaryVibration__clinit()
+	if (jt(jb((jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) == 0l)))) {
+		AllBinaryVibration__sset_VIBRATION(AllBinaryNoVibration__sget_NO_VIBRATION())
+	} else {
+		AllBinaryVibration__sset_VIBRATION(AllBinaryVibration__new_0())
+		if ((jexc != 0l)) {
+			return 0l
+		}
+	}
+	return 0l
+}
+def AllBinaryVibration__m_vibrate_3__pIII(var this : int64; var p_duration : int64; var p_type : int64; var p_volume : int64) : int64 {
+	var l_duration : int64 = p_duration
+	var l_type : int64 = p_type
+	var l_volume : int64 = p_volume
+	return 0l
+}
+

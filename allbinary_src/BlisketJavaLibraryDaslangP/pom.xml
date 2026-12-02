@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPDaslang</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPDaslang</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryDaslangP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryDaslangM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryDaslangM</module>        
+
+        <module>../data/DataTableInterfacesDaslangM</module>
+        
+        <module>../QueueJavaLibraryDaslangM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryDaslangM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryDaslangM</module>
+
+        <module>../JavaUtilLibraryDaslangM</module>
+        <module>../NullInitInfoJavaLibraryDaslangM</module>        
+        <module>../InitInfoJavaLibraryDaslangM</module>
+        <module>../PreLoaderHttpJavaLibraryDaslangM</module>
+        
+        <module>../TagsBaseJavaLibraryDaslangM</module>
+        <module>../CustomLoaderJavaLibraryDaslangM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryDaslangM</module>
+        <module>../logic/data/file/FileJavaLibraryDaslangM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryDaslangM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryDaslangM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryDaslangM</module>
+
+        <module>../VisualStyleJavaLibraryDaslangM</module>
+
+        <module>../ConfigurationJavaLibraryDaslangM</module>
+
+        <module>../VisualTransformBaseJavaLibraryDaslangM</module>
+
+        <module>../CategoryBaseJavaLibraryDaslangM</module>
+        <module>../CategoryJavaLibraryDaslangM</module>
+
+        <module>../UserJavaLibraryDaslangM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryDaslangM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryDaslangM</module>
+        <module>../PaymentGatewayJavaLibraryDaslangM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryDaslangM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryDaslangM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryDaslangM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryDaslangM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryDaslangM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryDaslangM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryDaslangM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryDaslangM</module>
+        <module>../data/EntityVisualTransformJavaLibraryDaslangM</module>
+        <module>../data/EntityUserJavaLibraryDaslangM</module>
+        <module>../data/EntityWorkflowJavaLibraryDaslangM</module>
+
+        <module>../SMTPConfigurationJavaLibraryDaslangM</module>
+        <module>../SMTPBaseJavaLibraryDaslangM</module>
+
+        <module>../VisualTransformJavaLibraryDaslangM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryDaslangM</module>
+        <module>../GatewayJavaLibraryDaslangM</module>
+        
+        <module>../WorkflowBaseJavaLibraryDaslangM</module>
+        <module>../WorkflowJavaLibraryDaslangM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryDaslangM</module>
+        <module>../BlisketPreVOJavaLibraryDaslangM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryDaslangM</module>
+
+        <module>../UserCommerceJavaLibraryDaslangM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryDaslangM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryDaslangM</module>
+        <module>../BlisketBaseJavaLibraryDaslangM</module>
+
+        <module>../logging/LoggingGAEAllDaslangM</module>
+        <module>../BlisketJavaLibraryDaslangM</module>
+        
+    </modules>
+
+</project>
+

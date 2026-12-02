@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsDaslang</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsDaslang</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibraryDaslangM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibraryDaslangM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibraryDaslangM</module>
+
+        <module>../../graphics/ColorJavaLibraryDaslangM</module>
+        <module>../../graphics/ImageJavaLibraryDaslangM</module>
+        <module>../../graphics/ImageComparisonJavaLibraryDaslangM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibraryDaslangM</module>
+        
+        <module>../InputAutomationModuleJavaLibraryDaslangM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibraryDaslangM</module>
+        <module>../InputAutomationGenericModuleJavaLibraryDaslangM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibraryDaslangM</module>
+
+        <module>../../allbinary_src/HelpJavaLibraryDaslangM</module>
+        <module>../InputAutomationJavaLibraryDaslangM</module>
+
+        <module>../InputAutomationJavaApplicationDaslangM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibraryDaslangM</module>
+        
+        <module>../AllBinaryCoreJavaLibraryDaslangM</module>
+    </modules>
+
+</project>
+
