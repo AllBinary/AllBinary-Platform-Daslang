@@ -92,7 +92,7 @@
         </dependency>
         -->
 
-        <!-- Daslang: AndroidUtil of J2MEForJ2MEJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: AndroidUtil of J2MEForJ2MEJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEForJ2MEJavaLibraryDaslang</artifactId>
@@ -101,7 +101,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: Features of GameConfigurationJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: Features of GameConfigurationJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJavaLibraryDaslang</artifactId>
@@ -110,7 +110,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: HardwareFactory of NoHardwareJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: HardwareFactory of NoHardwareJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoHardwareJavaLibraryDaslang</artifactId>
@@ -119,7 +119,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: LogFormatUtil of LogJ2MEJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: LogFormatUtil of LogJ2MEJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryDaslang</artifactId>
@@ -128,7 +128,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: Memory of ApplicationStatisticsJ2MELibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: Memory of ApplicationStatisticsJ2MELibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ApplicationStatisticsJ2MELibraryDaslang</artifactId>
@@ -137,7 +137,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>OpenGLNoneOtherJavaLibraryDaslang</artifactId>
@@ -146,7 +146,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: OperatingSystemFactory of NoSystemJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: OperatingSystemFactory of NoSystemJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSystemJavaLibraryDaslang</artifactId>
@@ -155,7 +155,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: ThreadObjectUtil of ThreadJ2MELibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: ThreadObjectUtil of ThreadJ2MELibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ThreadJ2MELibraryDaslang</artifactId>
@@ -164,7 +164,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: ABCustomGaugeItem of NullCustomUIPreJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: ABCustomGaugeItem of NullCustomUIPreJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NullCustomUIPreJavaLibraryDaslang</artifactId>
@@ -173,7 +173,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: ImageCache of ImageCacheJ2MEJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: ImageCache of ImageCacheJ2MEJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ImageCacheJ2MEJavaLibraryDaslang</artifactId>
@@ -182,7 +182,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJ2MEJavaLibraryDaslang</artifactId>
@@ -191,7 +191,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: MIDPUtil of J2MEOnlyJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: MIDPUtil of J2MEOnlyJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryDaslang</artifactId>
@@ -200,7 +200,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: MultiPlayerGameFeatureFactory of TempJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: MultiPlayerGameFeatureFactory of TempJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TempJavaLibraryDaslang</artifactId>
@@ -209,7 +209,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: TouchJ2ME of TouchJ2MENoneJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: TouchJ2ME of TouchJ2MENoneJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibraryDaslang</artifactId>
@@ -218,7 +218,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: GDResources of GameResourceNoneJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: GDResources of GameResourceNoneJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary.game</groupId>
             <artifactId>GameResourceNoneJavaLibraryDaslang</artifactId>
@@ -227,7 +227,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: ResourceUtil of PCResourceLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- F*: ResourceUtil of PCResourceLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibraryDaslang</artifactId>

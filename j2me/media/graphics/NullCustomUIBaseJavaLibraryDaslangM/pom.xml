@@ -113,15 +113,6 @@
         </dependency>
         -->
 
-        <!-- Daslang: PlayerGameInputCompositeInterface of GameInputLibraryDaslang is used by FormPlayerGameInputProcessor (getPlayerGameInput is called on it; without the interface the strict program generator reports jm_getPlayerGameInput_0 unresolved) -->
-        <dependency>
-            <groupId>org.allbinary</groupId>
-            <artifactId>GameInputLibraryDaslang</artifactId>
-            <!-- AllBinary Platform Version Start -->
-            <version>1.0.0-SNAPSHOT</version>
-            <!-- AllBinary Platform Version End -->
-            <optional>true</optional>
-        </dependency>
         <!-- Daslang: ABCustomForm of NullCustomUIJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
@@ -239,34 +230,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
-        <dependency>
-            <groupId>org.allbinary</groupId>
-            <artifactId>OpenGLNoneOtherJavaLibraryDaslang</artifactId>
-            <!-- AllBinary Platform Version Start -->
-            <version>1.0.0-SNAPSHOT</version>
-            <!-- AllBinary Platform Version End -->
-            <optional>true</optional>
-        </dependency>
-        <!-- Daslang: ImageCache of ImageCacheJ2MEJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
-        <dependency>
-            <groupId>org.allbinary</groupId>
-            <artifactId>ImageCacheJ2MEJavaLibraryDaslang</artifactId>
-            <!-- AllBinary Platform Version Start -->
-            <version>1.0.0-SNAPSHOT</version>
-            <!-- AllBinary Platform Version End -->
-            <optional>true</optional>
-        </dependency>
-        <!-- Daslang: GDResources of GameResourceNoneJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
-        <dependency>
-            <groupId>org.allbinary.game</groupId>
-            <artifactId>GameResourceNoneJavaLibraryDaslang</artifactId>
-            <!-- AllBinary Platform Version Start -->
-            <version>1.0.0-SNAPSHOT</version>
-            <!-- AllBinary Platform Version End -->
-            <optional>true</optional>
-        </dependency>
-        <!-- Daslang: MIDPUtil of J2MEOnlyJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- Daslang (as GNU Awk): MIDPUtil of J2MEOnlyJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryDaslang</artifactId>
@@ -275,10 +239,46 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Daslang: ResourceUtil of PCResourceLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <!-- Daslang (as GNU Awk): ImageCache of ImageCacheJ2MEJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryDaslang</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Daslang (as GNU Awk): OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneOtherJavaLibraryDaslang</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Daslang (as GNU Awk): PlayerGameInputCompositeInterface of GameInputLibraryDaslang is used by FormPlayerGameInputProcessor (getPlayerGameInput is called on it; without the interface the strict program generator reports jm_getPlayerGameInput_0 unresolved) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputLibraryDaslang</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Daslang (as GNU Awk): ResourceUtil of PCResourceLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibraryDaslang</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Daslang (as GNU Awk): GDResources of GameResourceNoneJavaLibraryDaslang is used by a dependency (an optional dependency of a dependency is not transitive, and the Daslang check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryDaslang</artifactId>
             <!-- AllBinary Platform Version Start -->
             <version>1.0.0-SNAPSHOT</version>
             <!-- AllBinary Platform Version End -->

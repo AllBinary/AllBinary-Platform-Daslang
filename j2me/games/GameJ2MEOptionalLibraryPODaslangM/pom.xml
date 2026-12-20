@@ -63,7 +63,7 @@
         <module>../../../../workdaslang/j2me/media/graphics/FormJSEJavaLibraryDaslangM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryDaslangM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryDaslangM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryDaslangM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryDaslangM</module>-->
 
