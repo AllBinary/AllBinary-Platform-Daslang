@@ -3,121 +3,121 @@
 // jfield PathFindingNodeCostInfo pathFindingNodeCostInfoData costFromStartP costToEndP totalCostP
 var PathFindingNodeCostInfo__sinit : int64 = 0l
 def PathFindingNodeCostInfo__clinit() : int64 {
-	if ((PathFindingNodeCostInfo__sinit != 0l)) {
-		return 0l
-	}
-	PathFindingNodeCostInfo__sinit = 1l
-	Object__clinit()
-	return 0l
+    if ((PathFindingNodeCostInfo__sinit != 0l)) {
+        return 0l
+    }
+    PathFindingNodeCostInfo__sinit = 1l
+    Object__clinit()
+    return 0l
 }
 def PathFindingNodeCostInfo__initFields(var this : int64) : int64 {
-	PathFindingNodeCostInfo__uset_pathFindingNodeCostInfoData(this, PathFindingNodeCostInfoData__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    PathFindingNodeCostInfo__uset_pathFindingNodeCostInfoData(this, PathFindingNodeCostInfoData__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def PathFindingNodeCostInfo__init_2(var this : int64; var p_costFromStart : int64; var p_costToGoal : int64) : int64 {
-	var l_costFromStart : int64 = p_costFromStart
-	var l_costToGoal : int64 = p_costToGoal
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	PathFindingNodeCostInfo__initFields(this)
-	PathFindingNodeCostInfo__uset_costFromStartP(this, l_costFromStart)
-	PathFindingNodeCostInfo__uset_costToEndP(this, l_costToGoal)
-	jm_setCalculatedTotalCost_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_costFromStart : int64 = p_costFromStart
+    var l_costToGoal : int64 = p_costToGoal
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    PathFindingNodeCostInfo__initFields(this)
+        PathFindingNodeCostInfo__uset_costFromStartP(this, l_costFromStart)
+        PathFindingNodeCostInfo__uset_costToEndP(this, l_costToGoal)
+        jm_setCalculatedTotalCost_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def PathFindingNodeCostInfo__new_2(var p_costFromStart : int64; var p_costToGoal : int64) : int64 {
-	PathFindingNodeCostInfo__clinit()
-	var this : int64 = jnew(jcid_PathFindingNodeCostInfo, jsize_PathFindingNodeCostInfo)
-	PathFindingNodeCostInfo__init_2(this, p_costFromStart, p_costToGoal)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    PathFindingNodeCostInfo__clinit()
+    var this : int64 = jnew(jcid_PathFindingNodeCostInfo, jsize_PathFindingNodeCostInfo)
+    PathFindingNodeCostInfo__init_2(this, p_costFromStart, p_costToGoal)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def PathFindingNodeCostInfo__m_setCostToEnd_1__pL(var this : int64; var p_costToEnd : int64) : int64 {
-	var l_costToEnd : int64 = p_costToEnd
-	PathFindingNodeCostInfo__uset_costToEndP(this, l_costToEnd)
-	return 0l
+    var l_costToEnd : int64 = p_costToEnd
+        PathFindingNodeCostInfo__uset_costToEndP(this, l_costToEnd)
+    return 0l
 }
 def PathFindingNodeCostInfo__m_setTotalCost_1__pL(var this : int64; var p_totalCost : int64) : int64 {
-	var l_totalCost : int64 = p_totalCost
-	PathFindingNodeCostInfo__uset_totalCostP(this, l_totalCost)
-	return 0l
+    var l_totalCost : int64 = p_totalCost
+        PathFindingNodeCostInfo__uset_totalCostP(this, l_totalCost)
+    return 0l
 }
 def PathFindingNodeCostInfo__m_setCalculatedTotalCost_0(var this : int64) : int64 {
-	PathFindingNodeCostInfo__uset_totalCostP(this, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this), PathFindingNodeCostInfo__uget_costToEndP(this)))
-	if (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) > jgetf_MAX_NODE_COST(PathFindingNodeCostInfo__uget_pathFindingNodeCostInfoData(this)))))) {
-		jthrow(Exception__new_1(jr_str("Max Cost Exceeded")))
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	return 0l
+        PathFindingNodeCostInfo__uset_totalCostP(this, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this), PathFindingNodeCostInfo__uget_costToEndP(this)))
+        if (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) > jgetf_MAX_NODE_COST(PathFindingNodeCostInfo__uget_pathFindingNodeCostInfoData(this)))))) {
+            jthrow(Exception__new_1(jr_str("Max Cost Exceeded")))
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+    return 0l
 }
 def PathFindingNodeCostInfo__m_setCostFromStart_1__pL(var this : int64; var p_cost : int64) : int64 {
-	var l_cost : int64 = p_cost
-	PathFindingNodeCostInfo__uset_costFromStartP(this, l_cost)
-	return 0l
+    var l_cost : int64 = p_cost
+        PathFindingNodeCostInfo__uset_costFromStartP(this, l_cost)
+    return 0l
 }
 def PathFindingNodeCostInfo__m_addCostFromStart_1__pL(var this : int64; var p_cost : int64) : int64 {
-	var l_cost : int64 = p_cost
-	PathFindingNodeCostInfo__uset_costFromStartP(this, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this), l_cost))
-	return 0l
+    var l_cost : int64 = p_cost
+        PathFindingNodeCostInfo__uset_costFromStartP(this, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this), l_cost))
+    return 0l
 }
 def PathFindingNodeCostInfo__m_compareTo_1__pO(var this : int64; var p_pathFindingNodeCostInfo : int64) : int64 {
-	var l_pathFindingNodeCostInfo : int64 = p_pathFindingNodeCostInfo
-	if (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) < jgetf_totalCostP(l_pathFindingNodeCostInfo))))) {
-		return ((-1l))
-	} elif (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) > jgetf_totalCostP(l_pathFindingNodeCostInfo))))) {
-		return 1l
-	}
-	return 0l
+    var l_pathFindingNodeCostInfo : int64 = p_pathFindingNodeCostInfo
+        if (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) < jgetf_totalCostP(l_pathFindingNodeCostInfo))))) {
+            return ((-1l))
+        } elif (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) > jgetf_totalCostP(l_pathFindingNodeCostInfo))))) {
+            return 1l
+        }
+        return 0l
 }
 def PathFindingNodeCostInfo__m_toString_0(var this : int64) : int64 {
-	var l_stringBuffer : int64 = StringMaker__new_0()
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_str("CostFromStart: "))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_costFromStartP(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_str(" CostToEnd: "))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_costToEndP(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_str(" TotalCost: "))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_totalCostP(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return jm_toString_0(l_stringBuffer)
+        var l_stringBuffer : int64 = StringMaker__new_0()
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_str("CostFromStart: "))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_costFromStartP(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_str(" CostToEnd: "))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_costToEndP(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_str(" TotalCost: "))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_appendlong_1__hL(l_stringBuffer, PathFindingNodeCostInfo__uget_totalCostP(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        return jm_toString_0(l_stringBuffer)
 }
 

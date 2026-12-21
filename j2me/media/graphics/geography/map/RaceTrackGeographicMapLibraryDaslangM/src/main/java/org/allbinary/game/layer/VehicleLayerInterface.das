@@ -14,10 +14,10 @@
 // jabstract VehicleLayerInterface setGeographicMapCellHistoryArray_1
 var VehicleLayerInterface__sinit : int64 = 0l
 def VehicleLayerInterface__clinit() : int64 {
-	if ((VehicleLayerInterface__sinit != 0l)) {
-		return 0l
-	}
-	VehicleLayerInterface__sinit = 1l
-	return 0l
+    if ((VehicleLayerInterface__sinit != 0l)) {
+        return 0l
+    }
+    VehicleLayerInterface__sinit = 1l
+    return 0l
 }
 

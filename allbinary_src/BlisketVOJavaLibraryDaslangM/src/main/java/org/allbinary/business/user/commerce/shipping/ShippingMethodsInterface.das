@@ -5,10 +5,10 @@
 // jabstract ShippingMethodsInterface getDefault_0
 var ShippingMethodsInterface__sinit : int64 = 0l
 def ShippingMethodsInterface__clinit() : int64 {
-	if ((ShippingMethodsInterface__sinit != 0l)) {
-		return 0l
-	}
-	ShippingMethodsInterface__sinit = 1l
-	return 0l
+    if ((ShippingMethodsInterface__sinit != 0l)) {
+        return 0l
+    }
+    ShippingMethodsInterface__sinit = 1l
+    return 0l
 }
 

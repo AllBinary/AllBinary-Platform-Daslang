@@ -3,78 +3,78 @@
 // jfield SoftwareInformation name shortName version
 var SoftwareInformation__sinit : int64 = 0l
 def SoftwareInformation__clinit() : int64 {
-	if ((SoftwareInformation__sinit != 0l)) {
-		return 0l
-	}
-	SoftwareInformation__sinit = 1l
-	Object__clinit()
-	return 0l
+    if ((SoftwareInformation__sinit != 0l)) {
+        return 0l
+    }
+    SoftwareInformation__sinit = 1l
+    Object__clinit()
+    return 0l
 }
 def SoftwareInformation__initFields(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def SoftwareInformation__init_3(var this : int64; var p_name : int64; var p_version : int64; var p_shortName : int64) : int64 {
-	var l_name : int64 = p_name
-	var l_version : int64 = p_version
-	var l_shortName : int64 = p_shortName
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	SoftwareInformation__initFields(this)
-	SoftwareInformation__uset_name(this, l_name)
-	SoftwareInformation__uset_version(this, l_version)
-	SoftwareInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0())))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_name : int64 = p_name
+    var l_version : int64 = p_version
+    var l_shortName : int64 = p_shortName
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    SoftwareInformation__initFields(this)
+        SoftwareInformation__uset_name(this, l_name)
+        SoftwareInformation__uset_version(this, l_version)
+        SoftwareInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0())))
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def SoftwareInformation__new_3(var p_name : int64; var p_version : int64; var p_shortName : int64) : int64 {
-	SoftwareInformation__clinit()
-	var this : int64 = jnew(jcid_SoftwareInformation, jsize_SoftwareInformation)
-	SoftwareInformation__init_3(this, p_name, p_version, p_shortName)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    SoftwareInformation__clinit()
+    var this : int64 = jnew(jcid_SoftwareInformation, jsize_SoftwareInformation)
+    SoftwareInformation__init_3(this, p_name, p_version, p_shortName)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def SoftwareInformation__m_getName_0(var this : int64) : int64 {
-	return SoftwareInformation__uget_name(this)
+        return SoftwareInformation__uget_name(this)
 }
 def SoftwareInformation__m_getVersion_0(var this : int64) : int64 {
-	return SoftwareInformation__uget_version(this)
+        return SoftwareInformation__uget_version(this)
 }
 def SoftwareInformation__m_toShortString_0(var this : int64) : int64 {
-	return SoftwareInformation__uget_shortName(this)
+        return SoftwareInformation__uget_shortName(this)
 }
 def SoftwareInformation__m_toString_0(var this : int64) : int64 {
-	var l_NAME : int64 = jr_str("Name: ")
-	var l_VERSION : int64 = jr_str("Version: ")
-	var l_stringBuffer : int64 = StringMaker__new_0()
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, l_NAME)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jm_getName_0(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, l_VERSION)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return jm_toString_0(l_stringBuffer)
+        var l_NAME : int64 = jr_str("Name: ")
+        var l_VERSION : int64 = jr_str("Version: ")
+        var l_stringBuffer : int64 = StringMaker__new_0()
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, l_NAME)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, l_VERSION)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(this)))
+        if ((jexc != 0l)) {
+return 0l
+}
+        return jm_toString_0(l_stringBuffer)
 }
 

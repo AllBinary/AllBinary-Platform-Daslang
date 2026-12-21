@@ -4,10 +4,10 @@
 // jabstract CountedPickedUpLayerInterfaceFactoryInterface getTotal_0
 var CountedPickedUpLayerInterfaceFactoryInterface__sinit : int64 = 0l
 def CountedPickedUpLayerInterfaceFactoryInterface__clinit() : int64 {
-	if ((CountedPickedUpLayerInterfaceFactoryInterface__sinit != 0l)) {
-		return 0l
-	}
-	CountedPickedUpLayerInterfaceFactoryInterface__sinit = 1l
-	return 0l
+    if ((CountedPickedUpLayerInterfaceFactoryInterface__sinit != 0l)) {
+        return 0l
+    }
+    CountedPickedUpLayerInterfaceFactoryInterface__sinit = 1l
+    return 0l
 }
 

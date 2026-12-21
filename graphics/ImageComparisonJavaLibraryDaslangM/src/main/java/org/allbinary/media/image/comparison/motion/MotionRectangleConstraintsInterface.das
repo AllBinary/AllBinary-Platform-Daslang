@@ -10,10 +10,10 @@
 // jabstract MotionRectangleConstraintsInterface isValid_3
 var MotionRectangleConstraintsInterface__sinit : int64 = 0l
 def MotionRectangleConstraintsInterface__clinit() : int64 {
-	if ((MotionRectangleConstraintsInterface__sinit != 0l)) {
-		return 0l
-	}
-	MotionRectangleConstraintsInterface__sinit = 1l
-	return 0l
+    if ((MotionRectangleConstraintsInterface__sinit != 0l)) {
+        return 0l
+    }
+    MotionRectangleConstraintsInterface__sinit = 1l
+    return 0l
 }
 

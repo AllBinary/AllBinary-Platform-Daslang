@@ -5,10 +5,10 @@
 // jabstract TransformInfoHttpInterface getPropertiesHashMap_0
 var TransformInfoHttpInterface__sinit : int64 = 0l
 def TransformInfoHttpInterface__clinit() : int64 {
-	if ((TransformInfoHttpInterface__sinit != 0l)) {
-		return 0l
-	}
-	TransformInfoHttpInterface__sinit = 1l
-	return 0l
+    if ((TransformInfoHttpInterface__sinit != 0l)) {
+        return 0l
+    }
+    TransformInfoHttpInterface__sinit = 1l
+    return 0l
 }
 

@@ -14,10 +14,10 @@
 // jabstract RTSInterface upgrade_0
 var RTSInterface__sinit : int64 = 0l
 def RTSInterface__clinit() : int64 {
-	if ((RTSInterface__sinit != 0l)) {
-		return 0l
-	}
-	RTSInterface__sinit = 1l
-	return 0l
+    if ((RTSInterface__sinit != 0l)) {
+        return 0l
+    }
+    RTSInterface__sinit = 1l
+    return 0l
 }
 

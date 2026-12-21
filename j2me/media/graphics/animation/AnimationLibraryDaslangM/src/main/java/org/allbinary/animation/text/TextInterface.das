@@ -7,10 +7,10 @@
 // jabstract TextInterface getWidth_0
 var TextInterface__sinit : int64 = 0l
 def TextInterface__clinit() : int64 {
-	if ((TextInterface__sinit != 0l)) {
-		return 0l
-	}
-	TextInterface__sinit = 1l
-	return 0l
+    if ((TextInterface__sinit != 0l)) {
+        return 0l
+    }
+    TextInterface__sinit = 1l
+    return 0l
 }
 

@@ -5,10 +5,10 @@
 // jabstract RotationAnimationInterface previousRotation_0
 var RotationAnimationInterface__sinit : int64 = 0l
 def RotationAnimationInterface__clinit() : int64 {
-	if ((RotationAnimationInterface__sinit != 0l)) {
-		return 0l
-	}
-	RotationAnimationInterface__sinit = 1l
-	return 0l
+    if ((RotationAnimationInterface__sinit != 0l)) {
+        return 0l
+    }
+    RotationAnimationInterface__sinit = 1l
+    return 0l
 }
 

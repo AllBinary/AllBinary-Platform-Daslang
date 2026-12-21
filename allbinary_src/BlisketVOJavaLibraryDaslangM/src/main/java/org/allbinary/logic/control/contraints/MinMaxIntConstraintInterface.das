@@ -6,10 +6,10 @@
 // jabstract MinMaxIntConstraintInterface setMin_1
 var MinMaxIntConstraintInterface__sinit : int64 = 0l
 def MinMaxIntConstraintInterface__clinit() : int64 {
-	if ((MinMaxIntConstraintInterface__sinit != 0l)) {
-		return 0l
-	}
-	MinMaxIntConstraintInterface__sinit = 1l
-	return 0l
+    if ((MinMaxIntConstraintInterface__sinit != 0l)) {
+        return 0l
+    }
+    MinMaxIntConstraintInterface__sinit = 1l
+    return 0l
 }
 

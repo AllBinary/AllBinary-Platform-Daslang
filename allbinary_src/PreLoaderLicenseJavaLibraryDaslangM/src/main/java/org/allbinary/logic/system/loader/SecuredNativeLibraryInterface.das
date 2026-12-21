@@ -7,10 +7,10 @@
 // jabstract SecuredNativeLibraryInterface getName_0
 var SecuredNativeLibraryInterface__sinit : int64 = 0l
 def SecuredNativeLibraryInterface__clinit() : int64 {
-	if ((SecuredNativeLibraryInterface__sinit != 0l)) {
-		return 0l
-	}
-	SecuredNativeLibraryInterface__sinit = 1l
-	return 0l
+    if ((SecuredNativeLibraryInterface__sinit != 0l)) {
+        return 0l
+    }
+    SecuredNativeLibraryInterface__sinit = 1l
+    return 0l
 }
 

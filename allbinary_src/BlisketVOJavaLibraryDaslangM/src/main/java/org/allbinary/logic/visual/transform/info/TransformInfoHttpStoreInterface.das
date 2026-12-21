@@ -4,10 +4,10 @@
 // jabstract TransformInfoHttpStoreInterface getStoreName_0
 var TransformInfoHttpStoreInterface__sinit : int64 = 0l
 def TransformInfoHttpStoreInterface__clinit() : int64 {
-	if ((TransformInfoHttpStoreInterface__sinit != 0l)) {
-		return 0l
-	}
-	TransformInfoHttpStoreInterface__sinit = 1l
-	return 0l
+    if ((TransformInfoHttpStoreInterface__sinit != 0l)) {
+        return 0l
+    }
+    TransformInfoHttpStoreInterface__sinit = 1l
+    return 0l
 }
 

@@ -3,48 +3,48 @@
 var DisplayPointScalar__sinit : int64 = 0l
 var DisplayPointScalar__sv_instance : int64 = 0l
 def DisplayPointScalar__sget_instance() : int64 {
-	DisplayPointScalar__clinit()
-	return DisplayPointScalar__sv_instance
+    DisplayPointScalar__clinit()
+    return DisplayPointScalar__sv_instance
 }
 def DisplayPointScalar__sset_instance(var v : int64) : int64 {
-	DisplayPointScalar__clinit()
-	DisplayPointScalar__sv_instance = v
-	return v
+    DisplayPointScalar__clinit()
+    DisplayPointScalar__sv_instance = v
+    return v
 }
 def DisplayPointScalar__clinit() : int64 {
-	if ((DisplayPointScalar__sinit != 0l)) {
-		return 0l
-	}
-	DisplayPointScalar__sinit = 1l
-	Object__clinit()
-	DisplayPointScalar__sv_instance = DisplayPointScalar__new_0()
-	return 0l
+    if ((DisplayPointScalar__sinit != 0l)) {
+        return 0l
+    }
+    DisplayPointScalar__sinit = 1l
+    Object__clinit()
+    DisplayPointScalar__sv_instance = DisplayPointScalar__new_0()
+    return 0l
 }
 def DisplayPointScalar__initFields(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def DisplayPointScalar__init_0(var this : int64) : int64 {
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return DisplayPointScalar__initFields(this)
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return DisplayPointScalar__initFields(this)
 }
 def DisplayPointScalar__new_0() : int64 {
-	DisplayPointScalar__clinit()
-	var this : int64 = jnew(jcid_DisplayPointScalar, jsize_DisplayPointScalar)
-	DisplayPointScalar__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    DisplayPointScalar__clinit()
+    var this : int64 = jnew(jcid_DisplayPointScalar, jsize_DisplayPointScalar)
+    DisplayPointScalar__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def DisplayPointScalar__s_getInstance_0() : int64 {
-	DisplayPointScalar__clinit()
-	return DisplayPointScalar__sget_instance()
+    DisplayPointScalar__clinit()
+        return DisplayPointScalar__sget_instance()
 }
 def DisplayPointScalar__m_process_1__pO(var this : int64; var p_point : int64) : int64 {
-	var l_point : int64 = p_point
-	return l_point
+    var l_point : int64 = p_point
+        return l_point
 }
 

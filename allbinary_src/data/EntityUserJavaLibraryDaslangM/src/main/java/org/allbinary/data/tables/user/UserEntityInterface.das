@@ -12,10 +12,10 @@
 // jabstract UserEntityInterface update_2
 var UserEntityInterface__sinit : int64 = 0l
 def UserEntityInterface__clinit() : int64 {
-	if ((UserEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	UserEntityInterface__sinit = 1l
-	return 0l
+    if ((UserEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    UserEntityInterface__sinit = 1l
+    return 0l
 }
 

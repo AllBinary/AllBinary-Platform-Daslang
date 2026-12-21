@@ -5,10 +5,10 @@
 // jabstract BasicOptionItemsEntityInterface update_1
 var BasicOptionItemsEntityInterface__sinit : int64 = 0l
 def BasicOptionItemsEntityInterface__clinit() : int64 {
-	if ((BasicOptionItemsEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	BasicOptionItemsEntityInterface__sinit = 1l
-	return 0l
+    if ((BasicOptionItemsEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    BasicOptionItemsEntityInterface__sinit = 1l
+    return 0l
 }
 

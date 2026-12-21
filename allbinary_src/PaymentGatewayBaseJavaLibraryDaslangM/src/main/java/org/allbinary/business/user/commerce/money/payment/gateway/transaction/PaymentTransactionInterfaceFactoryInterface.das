@@ -9,10 +9,10 @@
 // jabstract PaymentTransactionInterfaceFactoryInterface getInquiryTransaction_1
 var PaymentTransactionInterfaceFactoryInterface__sinit : int64 = 0l
 def PaymentTransactionInterfaceFactoryInterface__clinit() : int64 {
-	if ((PaymentTransactionInterfaceFactoryInterface__sinit != 0l)) {
-		return 0l
-	}
-	PaymentTransactionInterfaceFactoryInterface__sinit = 1l
-	return 0l
+    if ((PaymentTransactionInterfaceFactoryInterface__sinit != 0l)) {
+        return 0l
+    }
+    PaymentTransactionInterfaceFactoryInterface__sinit = 1l
+    return 0l
 }
 

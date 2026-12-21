@@ -7,10 +7,10 @@
 // jabstract UserEmailEventConfigurationInterface log_0
 var UserEmailEventConfigurationInterface__sinit : int64 = 0l
 def UserEmailEventConfigurationInterface__clinit() : int64 {
-	if ((UserEmailEventConfigurationInterface__sinit != 0l)) {
-		return 0l
-	}
-	UserEmailEventConfigurationInterface__sinit = 1l
-	return 0l
+    if ((UserEmailEventConfigurationInterface__sinit != 0l)) {
+        return 0l
+    }
+    UserEmailEventConfigurationInterface__sinit = 1l
+    return 0l
 }
 

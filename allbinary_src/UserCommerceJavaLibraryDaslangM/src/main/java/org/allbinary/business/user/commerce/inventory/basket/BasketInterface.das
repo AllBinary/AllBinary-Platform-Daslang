@@ -11,10 +11,10 @@
 // jabstract BasketInterface getSubTotal_0
 var BasketInterface__sinit : int64 = 0l
 def BasketInterface__clinit() : int64 {
-	if ((BasketInterface__sinit != 0l)) {
-		return 0l
-	}
-	BasketInterface__sinit = 1l
-	return 0l
+    if ((BasketInterface__sinit != 0l)) {
+        return 0l
+    }
+    BasketInterface__sinit = 1l
+    return 0l
 }
 

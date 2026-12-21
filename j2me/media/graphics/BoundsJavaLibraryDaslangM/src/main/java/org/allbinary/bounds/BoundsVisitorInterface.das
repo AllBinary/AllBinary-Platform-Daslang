@@ -8,10 +8,10 @@
 // jabstract BoundsVisitorInterface minY_0
 var BoundsVisitorInterface__sinit : int64 = 0l
 def BoundsVisitorInterface__clinit() : int64 {
-	if ((BoundsVisitorInterface__sinit != 0l)) {
-		return 0l
-	}
-	BoundsVisitorInterface__sinit = 1l
-	return 0l
+    if ((BoundsVisitorInterface__sinit != 0l)) {
+        return 0l
+    }
+    BoundsVisitorInterface__sinit = 1l
+    return 0l
 }
 

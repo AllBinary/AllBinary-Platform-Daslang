@@ -33,10 +33,10 @@
 // jabstract GraphicItemInterface duplicate_0
 var GraphicItemInterface__sinit : int64 = 0l
 def GraphicItemInterface__clinit() : int64 {
-	if ((GraphicItemInterface__sinit != 0l)) {
-		return 0l
-	}
-	GraphicItemInterface__sinit = 1l
-	return 0l
+    if ((GraphicItemInterface__sinit != 0l)) {
+        return 0l
+    }
+    GraphicItemInterface__sinit = 1l
+    return 0l
 }
 

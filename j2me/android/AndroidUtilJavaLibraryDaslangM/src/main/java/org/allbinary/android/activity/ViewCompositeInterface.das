@@ -5,10 +5,10 @@
 // jabstract ViewCompositeInterface runOnUiThread_1
 var ViewCompositeInterface__sinit : int64 = 0l
 def ViewCompositeInterface__clinit() : int64 {
-	if ((ViewCompositeInterface__sinit != 0l)) {
-		return 0l
-	}
-	ViewCompositeInterface__sinit = 1l
-	return 0l
+    if ((ViewCompositeInterface__sinit != 0l)) {
+        return 0l
+    }
+    ViewCompositeInterface__sinit = 1l
+    return 0l
 }
 

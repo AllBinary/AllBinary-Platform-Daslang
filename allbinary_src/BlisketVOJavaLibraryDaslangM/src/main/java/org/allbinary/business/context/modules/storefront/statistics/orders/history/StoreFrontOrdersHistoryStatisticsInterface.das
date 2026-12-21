@@ -7,10 +7,10 @@
 // jabstract StoreFrontOrdersHistoryStatisticsInterface getTotal_0
 var StoreFrontOrdersHistoryStatisticsInterface__sinit : int64 = 0l
 def StoreFrontOrdersHistoryStatisticsInterface__clinit() : int64 {
-	if ((StoreFrontOrdersHistoryStatisticsInterface__sinit != 0l)) {
-		return 0l
-	}
-	StoreFrontOrdersHistoryStatisticsInterface__sinit = 1l
-	return 0l
+    if ((StoreFrontOrdersHistoryStatisticsInterface__sinit != 0l)) {
+        return 0l
+    }
+    StoreFrontOrdersHistoryStatisticsInterface__sinit = 1l
+    return 0l
 }
 

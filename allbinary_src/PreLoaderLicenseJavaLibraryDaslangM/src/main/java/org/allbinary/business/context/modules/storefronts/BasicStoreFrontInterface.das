@@ -34,10 +34,10 @@
 // jabstract BasicStoreFrontInterface getLastModified_0
 var BasicStoreFrontInterface__sinit : int64 = 0l
 def BasicStoreFrontInterface__clinit() : int64 {
-	if ((BasicStoreFrontInterface__sinit != 0l)) {
-		return 0l
-	}
-	BasicStoreFrontInterface__sinit = 1l
-	return 0l
+    if ((BasicStoreFrontInterface__sinit != 0l)) {
+        return 0l
+    }
+    BasicStoreFrontInterface__sinit = 1l
+    return 0l
 }
 

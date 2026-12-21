@@ -3,10 +3,10 @@
 // jabstract CustomTreeNodeInterface getJPopupMenu_0
 var CustomTreeNodeInterface__sinit : int64 = 0l
 def CustomTreeNodeInterface__clinit() : int64 {
-	if ((CustomTreeNodeInterface__sinit != 0l)) {
-		return 0l
-	}
-	CustomTreeNodeInterface__sinit = 1l
-	return 0l
+    if ((CustomTreeNodeInterface__sinit != 0l)) {
+        return 0l
+    }
+    CustomTreeNodeInterface__sinit = 1l
+    return 0l
 }
 

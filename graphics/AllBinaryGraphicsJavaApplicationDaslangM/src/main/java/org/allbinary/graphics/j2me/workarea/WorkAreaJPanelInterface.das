@@ -14,10 +14,10 @@
 // jabstract WorkAreaJPanelInterface toDocument_0
 var WorkAreaJPanelInterface__sinit : int64 = 0l
 def WorkAreaJPanelInterface__clinit() : int64 {
-	if ((WorkAreaJPanelInterface__sinit != 0l)) {
-		return 0l
-	}
-	WorkAreaJPanelInterface__sinit = 1l
-	return 0l
+    if ((WorkAreaJPanelInterface__sinit != 0l)) {
+        return 0l
+    }
+    WorkAreaJPanelInterface__sinit = 1l
+    return 0l
 }
 

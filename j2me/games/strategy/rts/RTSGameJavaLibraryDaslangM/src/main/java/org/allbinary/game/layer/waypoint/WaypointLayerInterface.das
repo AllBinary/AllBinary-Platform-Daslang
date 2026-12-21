@@ -24,10 +24,10 @@
 // jabstract WaypointLayerInterface getWaypointRunnableLogHelper_0
 var WaypointLayerInterface__sinit : int64 = 0l
 def WaypointLayerInterface__clinit() : int64 {
-	if ((WaypointLayerInterface__sinit != 0l)) {
-		return 0l
-	}
-	WaypointLayerInterface__sinit = 1l
-	return 0l
+    if ((WaypointLayerInterface__sinit != 0l)) {
+        return 0l
+    }
+    WaypointLayerInterface__sinit = 1l
+    return 0l
 }
 

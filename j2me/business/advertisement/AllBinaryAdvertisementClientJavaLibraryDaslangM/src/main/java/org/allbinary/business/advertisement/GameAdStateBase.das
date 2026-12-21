@@ -3,119 +3,119 @@
 // jfield GameAdStateBase adConfigurationP advertisementsP okayToShowAdsP
 var GameAdStateBase__sinit : int64 = 0l
 def GameAdStateBase__clinit() : int64 {
-	if ((GameAdStateBase__sinit != 0l)) {
-		return 0l
-	}
-	GameAdStateBase__sinit = 1l
-	Object__clinit()
-	return 0l
+    if ((GameAdStateBase__sinit != 0l)) {
+        return 0l
+    }
+    GameAdStateBase__sinit = 1l
+    Object__clinit()
+    return 0l
 }
 def GameAdStateBase__initFields(var this : int64) : int64 {
-	GameAdStateBase__uset_advertisementsP(this, Advertisements__new_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    GameAdStateBase__uset_advertisementsP(this, Advertisements__new_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def GameAdStateBase__init_1(var this : int64; var p_adConfiguration : int64) : int64 {
-	var l_adConfiguration : int64 = p_adConfiguration
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameAdStateBase__initFields(this)
-	GameAdStateBase__uset_adConfigurationP(this, l_adConfiguration)
-	return 0l
+    var l_adConfiguration : int64 = p_adConfiguration
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameAdStateBase__initFields(this)
+        GameAdStateBase__uset_adConfigurationP(this, l_adConfiguration)
+    return 0l
 }
 def GameAdStateBase__new_1(var p_adConfiguration : int64) : int64 {
-	GameAdStateBase__clinit()
-	var this : int64 = jnew(jcid_GameAdStateBase, jsize_GameAdStateBase)
-	GameAdStateBase__init_1(this, p_adConfiguration)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    GameAdStateBase__clinit()
+    var this : int64 = jnew(jcid_GameAdStateBase, jsize_GameAdStateBase)
+    GameAdStateBase__init_1(this, p_adConfiguration)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def GameAdStateBase__m_initViewArray_1__pA(var this : int64; var p_viewArray : int64) : int64 {
-	var l_viewArray : int64 = p_viewArray
-	return 0l
+    var l_viewArray : int64 = p_viewArray
+    return 0l
 }
 def GameAdStateBase__m_onStart_1__pO(var this : int64; var p_anyType : int64) : int64 {
-	var l_anyType : int64 = p_anyType
-	jm_init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_anyType : int64 = p_anyType
+        jm_init_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def GameAdStateBase__m_init_0(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def GameAdStateBase__m_isShowingAtLocation_1__pI(var this : int64; var p_location : int64) : int64 {
-	var l_location : int64 = p_location
-	return 0l
+    var l_location : int64 = p_location
+        return 0l
 }
 def GameAdStateBase__m_isShowingAt_0(var this : int64) : int64 {
-	return 0l
+        return 0l
 }
 def GameAdStateBase__m_show_0(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def GameAdStateBase__m_hide_0(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def GameAdStateBase__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
-	var l_eventObject : int64 = p_eventObject
-	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_eventObject : int64 = p_eventObject
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def GameAdStateBase__m_processAdState_2__pOO(var this : int64; var p_gameState : int64; var p_gameType : int64) : int64 {
-	var l_gameState : int64 = p_gameState
-	var l_gameType : int64 = p_gameType
-	return 0l
+    var l_gameState : int64 = p_gameState
+    var l_gameType : int64 = p_gameType
+    return 0l
 }
 def GameAdStateBase__m_processPageAdState_0(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def GameAdStateBase__m_playingAdState_0(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def GameAdStateBase__m_playingAdStateWH_2__pII(var this : int64; var p_width : int64; var p_height : int64) : int64 {
-	var l_width : int64 = p_width
-	var l_height : int64 = p_height
-	return 0l
+    var l_width : int64 = p_width
+    var l_height : int64 = p_height
+    return 0l
 }
 def GameAdStateBase__m_notPlayingAdState_0(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def GameAdStateBase__m_setGameIsReady_1__pZ(var this : int64; var p_gameIsReady : int64) : int64 {
-	var l_gameIsReady : int64 = p_gameIsReady
-	return 0l
+    var l_gameIsReady : int64 = p_gameIsReady
+    return 0l
 }
 def GameAdStateBase__m_isGameIsReady_0(var this : int64) : int64 {
-	return 0l
+        return 0l
 }
 def GameAdStateBase__m_getAdvertisements_0(var this : int64) : int64 {
-	return GameAdStateBase__uget_advertisementsP(this)
+        return GameAdStateBase__uget_advertisementsP(this)
 }
 def GameAdStateBase__m_getAdConfiguration_0(var this : int64) : int64 {
-	return GameAdStateBase__uget_adConfigurationP(this)
+        return GameAdStateBase__uget_adConfigurationP(this)
 }
 def GameAdStateBase__m_isOkayToShowPageAd_0(var this : int64) : int64 {
-	return 0l
+        return 0l
 }
 def GameAdStateBase__m_setOkayToShowAds_1__pZ(var this : int64; var p_okayToShowAds : int64) : int64 {
-	var l_okayToShowAds : int64 = p_okayToShowAds
-	GameAdStateBase__uset_okayToShowAdsP(this, l_okayToShowAds)
-	return 0l
+    var l_okayToShowAds : int64 = p_okayToShowAds
+        GameAdStateBase__uset_okayToShowAdsP(this, l_okayToShowAds)
+    return 0l
 }
 def GameAdStateBase__m_isOkayToShowAds_0(var this : int64) : int64 {
-	return GameAdStateBase__uget_okayToShowAdsP(this)
+        return GameAdStateBase__uget_okayToShowAdsP(this)
 }
 def GameAdStateBase__m_isEnabled_0(var this : int64) : int64 {
-	return 0l
+        return 0l
 }
 

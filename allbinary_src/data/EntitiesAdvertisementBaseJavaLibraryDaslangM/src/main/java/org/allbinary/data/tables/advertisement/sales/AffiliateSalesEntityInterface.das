@@ -5,10 +5,10 @@
 // jabstract AffiliateSalesEntityInterface update_1
 var AffiliateSalesEntityInterface__sinit : int64 = 0l
 def AffiliateSalesEntityInterface__clinit() : int64 {
-	if ((AffiliateSalesEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	AffiliateSalesEntityInterface__sinit = 1l
-	return 0l
+    if ((AffiliateSalesEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    AffiliateSalesEntityInterface__sinit = 1l
+    return 0l
 }
 

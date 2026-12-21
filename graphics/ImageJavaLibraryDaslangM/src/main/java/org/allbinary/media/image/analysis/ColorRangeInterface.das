@@ -15,10 +15,10 @@
 // jabstract ColorRangeInterface isInRange_1
 var ColorRangeInterface__sinit : int64 = 0l
 def ColorRangeInterface__clinit() : int64 {
-	if ((ColorRangeInterface__sinit != 0l)) {
-		return 0l
-	}
-	ColorRangeInterface__sinit = 1l
-	return 0l
+    if ((ColorRangeInterface__sinit != 0l)) {
+        return 0l
+    }
+    ColorRangeInterface__sinit = 1l
+    return 0l
 }
 

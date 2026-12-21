@@ -10,10 +10,10 @@
 // jabstract OrderHistoryEntityInterface update_2
 var OrderHistoryEntityInterface__sinit : int64 = 0l
 def OrderHistoryEntityInterface__clinit() : int64 {
-	if ((OrderHistoryEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	OrderHistoryEntityInterface__sinit = 1l
-	return 0l
+    if ((OrderHistoryEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    OrderHistoryEntityInterface__sinit = 1l
+    return 0l
 }
 

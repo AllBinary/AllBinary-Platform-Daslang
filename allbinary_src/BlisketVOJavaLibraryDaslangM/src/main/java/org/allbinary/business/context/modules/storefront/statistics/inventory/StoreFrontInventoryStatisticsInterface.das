@@ -4,10 +4,10 @@
 // jabstract StoreFrontInventoryStatisticsInterface getTotal_0
 var StoreFrontInventoryStatisticsInterface__sinit : int64 = 0l
 def StoreFrontInventoryStatisticsInterface__clinit() : int64 {
-	if ((StoreFrontInventoryStatisticsInterface__sinit != 0l)) {
-		return 0l
-	}
-	StoreFrontInventoryStatisticsInterface__sinit = 1l
-	return 0l
+    if ((StoreFrontInventoryStatisticsInterface__sinit != 0l)) {
+        return 0l
+    }
+    StoreFrontInventoryStatisticsInterface__sinit = 1l
+    return 0l
 }
 

@@ -8,10 +8,10 @@
 // jabstract BasicTransformerInterface translate_1
 var BasicTransformerInterface__sinit : int64 = 0l
 def BasicTransformerInterface__clinit() : int64 {
-	if ((BasicTransformerInterface__sinit != 0l)) {
-		return 0l
-	}
-	BasicTransformerInterface__sinit = 1l
-	return 0l
+    if ((BasicTransformerInterface__sinit != 0l)) {
+        return 0l
+    }
+    BasicTransformerInterface__sinit = 1l
+    return 0l
 }
 

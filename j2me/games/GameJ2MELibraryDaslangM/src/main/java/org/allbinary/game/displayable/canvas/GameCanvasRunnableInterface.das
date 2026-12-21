@@ -16,10 +16,10 @@
 // jabstract GameCanvasRunnableInterface getType_0
 var GameCanvasRunnableInterface__sinit : int64 = 0l
 def GameCanvasRunnableInterface__clinit() : int64 {
-	if ((GameCanvasRunnableInterface__sinit != 0l)) {
-		return 0l
-	}
-	GameCanvasRunnableInterface__sinit = 1l
-	return 0l
+    if ((GameCanvasRunnableInterface__sinit != 0l)) {
+        return 0l
+    }
+    GameCanvasRunnableInterface__sinit = 1l
+    return 0l
 }
 

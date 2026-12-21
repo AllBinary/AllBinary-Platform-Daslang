@@ -12,10 +12,10 @@
 // jabstract InitInfoInterface isMainPathValid_1
 var InitInfoInterface__sinit : int64 = 0l
 def InitInfoInterface__clinit() : int64 {
-	if ((InitInfoInterface__sinit != 0l)) {
-		return 0l
-	}
-	InitInfoInterface__sinit = 1l
-	return 0l
+    if ((InitInfoInterface__sinit != 0l)) {
+        return 0l
+    }
+    InitInfoInterface__sinit = 1l
+    return 0l
 }
 

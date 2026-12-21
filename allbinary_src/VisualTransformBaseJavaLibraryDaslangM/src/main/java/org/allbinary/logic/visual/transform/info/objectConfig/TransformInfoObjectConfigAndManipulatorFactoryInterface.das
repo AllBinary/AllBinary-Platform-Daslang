@@ -5,10 +5,10 @@
 // jabstract TransformInfoObjectConfigAndManipulatorFactoryInterface getInstance_3
 var TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit : int64 = 0l
 def TransformInfoObjectConfigAndManipulatorFactoryInterface__clinit() : int64 {
-	if ((TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit != 0l)) {
-		return 0l
-	}
-	TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit = 1l
-	return 0l
+    if ((TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit != 0l)) {
+        return 0l
+    }
+    TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit = 1l
+    return 0l
 }
 

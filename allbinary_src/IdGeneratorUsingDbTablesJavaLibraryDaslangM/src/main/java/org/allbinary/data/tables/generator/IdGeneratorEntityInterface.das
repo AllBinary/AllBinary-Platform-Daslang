@@ -6,10 +6,10 @@
 // jabstract IdGeneratorEntityInterface update_1
 var IdGeneratorEntityInterface__sinit : int64 = 0l
 def IdGeneratorEntityInterface__clinit() : int64 {
-	if ((IdGeneratorEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	IdGeneratorEntityInterface__sinit = 1l
-	return 0l
+    if ((IdGeneratorEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    IdGeneratorEntityInterface__sinit = 1l
+    return 0l
 }
 

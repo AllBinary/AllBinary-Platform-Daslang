@@ -7,10 +7,10 @@
 // jabstract DisplayableInterface setCommandListener_1
 var DisplayableInterface__sinit : int64 = 0l
 def DisplayableInterface__clinit() : int64 {
-	if ((DisplayableInterface__sinit != 0l)) {
-		return 0l
-	}
-	DisplayableInterface__sinit = 1l
-	return 0l
+    if ((DisplayableInterface__sinit != 0l)) {
+        return 0l
+    }
+    DisplayableInterface__sinit = 1l
+    return 0l
 }
 

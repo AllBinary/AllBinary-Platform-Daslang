@@ -6,10 +6,10 @@
 // jabstract DropCellPositionGeneratorInterface isDropAllowedAt_1
 var DropCellPositionGeneratorInterface__sinit : int64 = 0l
 def DropCellPositionGeneratorInterface__clinit() : int64 {
-	if ((DropCellPositionGeneratorInterface__sinit != 0l)) {
-		return 0l
-	}
-	DropCellPositionGeneratorInterface__sinit = 1l
-	return 0l
+    if ((DropCellPositionGeneratorInterface__sinit != 0l)) {
+        return 0l
+    }
+    DropCellPositionGeneratorInterface__sinit = 1l
+    return 0l
 }
 

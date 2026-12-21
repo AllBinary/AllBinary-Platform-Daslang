@@ -10,10 +10,10 @@
 // jabstract HealthInterface addListener_1
 var HealthInterface__sinit : int64 = 0l
 def HealthInterface__clinit() : int64 {
-	if ((HealthInterface__sinit != 0l)) {
-		return 0l
-	}
-	HealthInterface__sinit = 1l
-	return 0l
+    if ((HealthInterface__sinit != 0l)) {
+        return 0l
+    }
+    HealthInterface__sinit = 1l
+    return 0l
 }
 

@@ -3,188 +3,188 @@
 // jfield CompoundIndexedAnimation circularIndexUtil animationInterfaceArray
 var CompoundIndexedAnimation__sinit : int64 = 0l
 def CompoundIndexedAnimation__clinit() : int64 {
-	if ((CompoundIndexedAnimation__sinit != 0l)) {
-		return 0l
-	}
-	CompoundIndexedAnimation__sinit = 1l
-	IndexedAnimation__clinit()
-	return 0l
+    if ((CompoundIndexedAnimation__sinit != 0l)) {
+        return 0l
+    }
+    CompoundIndexedAnimation__sinit = 1l
+    IndexedAnimation__clinit()
+    return 0l
 }
 def CompoundIndexedAnimation__initFields(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def CompoundIndexedAnimation__init_2(var this : int64; var p_animationInterfaceArray : int64; var p_animationBehavior : int64) : int64 {
-	var l_animationInterfaceArray : int64 = p_animationInterfaceArray
-	var l_animationBehavior : int64 = p_animationBehavior
-	IndexedAnimation__init_1(this, l_animationBehavior)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	CompoundIndexedAnimation__initFields(this)
-	CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
-	CompoundIndexedAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this))))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_animationInterfaceArray : int64 = p_animationInterfaceArray
+    var l_animationBehavior : int64 = p_animationBehavior
+        IndexedAnimation__init_1(this, l_animationBehavior)
+        if ((jexc != 0l)) {
+return 0l
+}
+        CompoundIndexedAnimation__initFields(this)
+        CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
+        CompoundIndexedAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this))))
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def CompoundIndexedAnimation__new_2(var p_animationInterfaceArray : int64; var p_animationBehavior : int64) : int64 {
-	CompoundIndexedAnimation__clinit()
-	var this : int64 = jnew(jcid_CompoundIndexedAnimation, jsize_CompoundIndexedAnimation)
-	CompoundIndexedAnimation__init_2(this, p_animationInterfaceArray, p_animationBehavior)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    CompoundIndexedAnimation__clinit()
+    var this : int64 = jnew(jcid_CompoundIndexedAnimation, jsize_CompoundIndexedAnimation)
+    CompoundIndexedAnimation__init_2(this, p_animationInterfaceArray, p_animationBehavior)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def CompoundIndexedAnimation__m_setFrame_1__pI(var this : int64; var p_index : int64) : int64 {
-	var l_index : int64 = p_index
-	var l_indexedAnimation : int64 = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_setFrame_1__hI(l_indexedAnimation, l_index)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_index : int64 = p_index
+        var l_indexedAnimation : int64 = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_setFrame_1__hI(l_indexedAnimation, l_index)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def CompoundIndexedAnimation__m_getFrame_0(var this : int64) : int64 {
-	var l_indexedAnimation : int64 = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return jm_getFrame_0(l_indexedAnimation)
+        var l_indexedAnimation : int64 = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)))
+        if ((jexc != 0l)) {
+return 0l
+}
+        return jm_getFrame_0(l_indexedAnimation)
 }
 def CompoundIndexedAnimation__m_getSize_0(var this : int64) : int64 {
-	var l_indexedAnimation : int64 = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return jm_getSize_0(l_indexedAnimation)
+        var l_indexedAnimation : int64 = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)))
+        if ((jexc != 0l)) {
+return 0l
+}
+        return jm_getSize_0(l_indexedAnimation)
 }
 def CompoundIndexedAnimation__m_previousFrame_0(var this : int64) : int64 {
-	var l_indexedAnimation : int64 = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_previousFrame_0(l_indexedAnimation)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+        var l_indexedAnimation : int64 = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_previousFrame_0(l_indexedAnimation)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def CompoundIndexedAnimation__m_setSequence_1__pA(var this : int64; var p_sequence : int64) : int64 {
-	var l_sequence : int64 = p_sequence
-	return 0l
+    var l_sequence : int64 = p_sequence
+    return 0l
 }
 def CompoundIndexedAnimation__m_getSequence_0(var this : int64) : int64 {
-	return PrimitiveIntUtil__s_getArrayInstance_0()
+        return PrimitiveIntUtil__s_getArrayInstance_0()
 }
 def CompoundIndexedAnimation__m_nextFrame_0(var this : int64) : int64 {
-	jm_nextFrame_0(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+        jm_nextFrame_0(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))))
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def CompoundIndexedAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
-	var l_graphics : int64 = p_graphics
-	var l_x : int64 = p_x
-	var l_y : int64 = p_y
-	jm_paintXY_3__hOII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_graphics : int64 = p_graphics
+    var l_x : int64 = p_x
+    var l_y : int64 = p_y
+        jm_paintXY_3__hOII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
-	var l_graphics : int64 = p_graphics
-	var l_x : int64 = p_x
-	var l_y : int64 = p_y
-	var l_z : int64 = p_z
-	jm_paintThreedXYZ_4__hOIII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_graphics : int64 = p_graphics
+    var l_x : int64 = p_x
+    var l_y : int64 = p_y
+    var l_z : int64 = p_z
+        jm_paintThreedXYZ_4__hOIII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def CompoundIndexedAnimation__m_getCurrentAnimation_0(var this : int64) : int64 {
-	return jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)))
+        return jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)))
 }
 def CompoundIndexedAnimation__m_nextAnimation_0(var this : int64) : int64 {
-	var l_frame : int64 = jm_getFrame_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_next_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_setFrame_1__hI(this, l_frame)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+        var l_frame : int64 = jm_getFrame_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_next_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_setFrame_1__hI(this, l_frame)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def CompoundIndexedAnimation__m_previousAnimation_0(var this : int64) : int64 {
-	var l_frame : int64 = jm_getFrame_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_previous_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_setFrame_1__hI(this, l_frame)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+        var l_frame : int64 = jm_getFrame_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_previous_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_setFrame_1__hI(this, l_frame)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def CompoundIndexedAnimation__m_setAnimation_1__pI(var this : int64; var p_index : int64) : int64 {
-	var l_index : int64 = p_index
-	var l_frame : int64 = jm_getFrame_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_setIndex_1__hI(CompoundIndexedAnimation__uget_circularIndexUtil(this), l_index)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_setFrame_1__hI(this, l_frame)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_index : int64 = p_index
+        var l_frame : int64 = jm_getFrame_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_setIndex_1__hI(CompoundIndexedAnimation__uget_circularIndexUtil(this), l_index)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_setFrame_1__hI(this, l_frame)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def CompoundIndexedAnimation__m_getAnimationInterfaceArray_0(var this : int64) : int64 {
-	return CompoundIndexedAnimation__uget_animationInterfaceArray(this)
+        return CompoundIndexedAnimation__uget_animationInterfaceArray(this)
 }
 def CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(var this : int64; var p_animationInterfaceArray : int64) : int64 {
-	var l_animationInterfaceArray : int64 = p_animationInterfaceArray
-	CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
-	return 0l
+    var l_animationInterfaceArray : int64 = p_animationInterfaceArray
+        CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
+    return 0l
 }
 def CompoundIndexedAnimation__m_set_1__pO(var this : int64; var p_gl : int64) : int64 {
-	var l_gl : int64 = p_gl
-	{
-		var l_index : int64 = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this))
-		var jfirst_N70214 : bool = true
-		while (true) {
-			jfirst_N70214 = false
-			if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
-				break
-			}
-			jm_set_1__hO(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
-			if ((jexc != 0l)) {
-				break
-			}
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_gl : int64 = p_gl
+        {
+            var l_index : int64 = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this))
+            var jfirst_N70214 : bool = true
+            while (true) {
+                jfirst_N70214 = false
+                if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
+                    break
+                }
+            jm_set_1__hO(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+            if ((jexc != 0l)) {
+break
+}
+            }
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 

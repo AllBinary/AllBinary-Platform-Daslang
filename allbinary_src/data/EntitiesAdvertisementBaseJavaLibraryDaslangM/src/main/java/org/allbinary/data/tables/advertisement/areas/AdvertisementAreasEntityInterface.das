@@ -7,10 +7,10 @@
 // jabstract AdvertisementAreasEntityInterface update_1
 var AdvertisementAreasEntityInterface__sinit : int64 = 0l
 def AdvertisementAreasEntityInterface__clinit() : int64 {
-	if ((AdvertisementAreasEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	AdvertisementAreasEntityInterface__sinit = 1l
-	return 0l
+    if ((AdvertisementAreasEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    AdvertisementAreasEntityInterface__sinit = 1l
+    return 0l
 }
 

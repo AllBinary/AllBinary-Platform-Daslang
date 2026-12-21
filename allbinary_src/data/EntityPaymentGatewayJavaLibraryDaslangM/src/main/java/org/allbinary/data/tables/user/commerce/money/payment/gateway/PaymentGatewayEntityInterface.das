@@ -7,10 +7,10 @@
 // jabstract PaymentGatewayEntityInterface update_1
 var PaymentGatewayEntityInterface__sinit : int64 = 0l
 def PaymentGatewayEntityInterface__clinit() : int64 {
-	if ((PaymentGatewayEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	PaymentGatewayEntityInterface__sinit = 1l
-	return 0l
+    if ((PaymentGatewayEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    PaymentGatewayEntityInterface__sinit = 1l
+    return 0l
 }
 

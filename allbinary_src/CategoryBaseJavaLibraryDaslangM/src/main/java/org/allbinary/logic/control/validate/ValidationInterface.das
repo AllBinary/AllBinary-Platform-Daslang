@@ -6,10 +6,10 @@
 // jabstract ValidationInterface validationInfo_0
 var ValidationInterface__sinit : int64 = 0l
 def ValidationInterface__clinit() : int64 {
-	if ((ValidationInterface__sinit != 0l)) {
-		return 0l
-	}
-	ValidationInterface__sinit = 1l
-	return 0l
+    if ((ValidationInterface__sinit != 0l)) {
+        return 0l
+    }
+    ValidationInterface__sinit = 1l
+    return 0l
 }
 

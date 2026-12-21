@@ -29,10 +29,10 @@
 // jabstract OrderHistoryInterface getPaymentMethod_0
 var OrderHistoryInterface__sinit : int64 = 0l
 def OrderHistoryInterface__clinit() : int64 {
-	if ((OrderHistoryInterface__sinit != 0l)) {
-		return 0l
-	}
-	OrderHistoryInterface__sinit = 1l
-	return 0l
+    if ((OrderHistoryInterface__sinit != 0l)) {
+        return 0l
+    }
+    OrderHistoryInterface__sinit = 1l
+    return 0l
 }
 

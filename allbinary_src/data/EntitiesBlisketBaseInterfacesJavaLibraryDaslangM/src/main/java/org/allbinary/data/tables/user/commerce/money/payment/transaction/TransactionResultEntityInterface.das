@@ -5,10 +5,10 @@
 // jabstract TransactionResultEntityInterface add_3
 var TransactionResultEntityInterface__sinit : int64 = 0l
 def TransactionResultEntityInterface__clinit() : int64 {
-	if ((TransactionResultEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	TransactionResultEntityInterface__sinit = 1l
-	return 0l
+    if ((TransactionResultEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    TransactionResultEntityInterface__sinit = 1l
+    return 0l
 }
 

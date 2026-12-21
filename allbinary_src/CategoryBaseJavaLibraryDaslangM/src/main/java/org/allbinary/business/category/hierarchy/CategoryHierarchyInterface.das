@@ -9,10 +9,10 @@
 // jabstract CategoryHierarchyInterface setParent_1
 var CategoryHierarchyInterface__sinit : int64 = 0l
 def CategoryHierarchyInterface__clinit() : int64 {
-	if ((CategoryHierarchyInterface__sinit != 0l)) {
-		return 0l
-	}
-	CategoryHierarchyInterface__sinit = 1l
-	return 0l
+    if ((CategoryHierarchyInterface__sinit != 0l)) {
+        return 0l
+    }
+    CategoryHierarchyInterface__sinit = 1l
+    return 0l
 }
 

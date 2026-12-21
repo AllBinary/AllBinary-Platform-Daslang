@@ -6,10 +6,10 @@
 // jabstract AdvancedRTSPlayerLayerInterface getDecalBasicColor_0
 var AdvancedRTSPlayerLayerInterface__sinit : int64 = 0l
 def AdvancedRTSPlayerLayerInterface__clinit() : int64 {
-	if ((AdvancedRTSPlayerLayerInterface__sinit != 0l)) {
-		return 0l
-	}
-	AdvancedRTSPlayerLayerInterface__sinit = 1l
-	return 0l
+    if ((AdvancedRTSPlayerLayerInterface__sinit != 0l)) {
+        return 0l
+    }
+    AdvancedRTSPlayerLayerInterface__sinit = 1l
+    return 0l
 }
 

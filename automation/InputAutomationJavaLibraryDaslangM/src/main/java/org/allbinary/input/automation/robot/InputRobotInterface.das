@@ -23,10 +23,10 @@
 // jabstract InputRobotInterface mouseMoveToTarget_3
 var InputRobotInterface__sinit : int64 = 0l
 def InputRobotInterface__clinit() : int64 {
-	if ((InputRobotInterface__sinit != 0l)) {
-		return 0l
-	}
-	InputRobotInterface__sinit = 1l
-	return 0l
+    if ((InputRobotInterface__sinit != 0l)) {
+        return 0l
+    }
+    InputRobotInterface__sinit = 1l
+    return 0l
 }
 

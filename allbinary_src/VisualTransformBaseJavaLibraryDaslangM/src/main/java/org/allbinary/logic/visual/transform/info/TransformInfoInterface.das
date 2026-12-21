@@ -26,10 +26,10 @@
 // jabstract TransformInfoInterface isChild_0
 var TransformInfoInterface__sinit : int64 = 0l
 def TransformInfoInterface__clinit() : int64 {
-	if ((TransformInfoInterface__sinit != 0l)) {
-		return 0l
-	}
-	TransformInfoInterface__sinit = 1l
-	return 0l
+    if ((TransformInfoInterface__sinit != 0l)) {
+        return 0l
+    }
+    TransformInfoInterface__sinit = 1l
+    return 0l
 }
 

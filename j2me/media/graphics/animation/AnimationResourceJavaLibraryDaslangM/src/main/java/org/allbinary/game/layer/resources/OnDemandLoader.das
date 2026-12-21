@@ -3,141 +3,141 @@
 // jfield OnDemandLoader onDemandResourcesFactory gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory resourceAnimationInterfaceFactoryInterfaceFactory
 var OnDemandLoader__sinit : int64 = 0l
 def OnDemandLoader__clinit() : int64 {
-	if ((OnDemandLoader__sinit != 0l)) {
-		return 0l
-	}
-	OnDemandLoader__sinit = 1l
-	Object__clinit()
-	return 0l
+    if ((OnDemandLoader__sinit != 0l)) {
+        return 0l
+    }
+    OnDemandLoader__sinit = 1l
+    Object__clinit()
+    return 0l
 }
 def OnDemandLoader__initFields(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def OnDemandLoader__init_3(var this : int64; var p_onDemandResourcesFactory : int64; var p_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory : int64; var p_resourceAnimationInterfaceFactoryInterfaceFactory : int64) : int64 {
-	var l_onDemandResourcesFactory : int64 = p_onDemandResourcesFactory
-	var l_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory : int64 = p_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory
-	var l_resourceAnimationInterfaceFactoryInterfaceFactory : int64 = p_resourceAnimationInterfaceFactoryInterfaceFactory
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OnDemandLoader__initFields(this)
-	OnDemandLoader__uset_onDemandResourcesFactory(this, l_onDemandResourcesFactory)
-	OnDemandLoader__uset_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this, l_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory)
-	OnDemandLoader__uset_resourceAnimationInterfaceFactoryInterfaceFactory(this, l_resourceAnimationInterfaceFactoryInterfaceFactory)
-	return 0l
+    var l_onDemandResourcesFactory : int64 = p_onDemandResourcesFactory
+    var l_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory : int64 = p_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory
+    var l_resourceAnimationInterfaceFactoryInterfaceFactory : int64 = p_resourceAnimationInterfaceFactoryInterfaceFactory
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OnDemandLoader__initFields(this)
+        OnDemandLoader__uset_onDemandResourcesFactory(this, l_onDemandResourcesFactory)
+        OnDemandLoader__uset_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this, l_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory)
+        OnDemandLoader__uset_resourceAnimationInterfaceFactoryInterfaceFactory(this, l_resourceAnimationInterfaceFactoryInterfaceFactory)
+    return 0l
 }
 def OnDemandLoader__new_3(var p_onDemandResourcesFactory : int64; var p_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory : int64; var p_resourceAnimationInterfaceFactoryInterfaceFactory : int64) : int64 {
-	OnDemandLoader__clinit()
-	var this : int64 = jnew(jcid_OnDemandLoader, jsize_OnDemandLoader)
-	OnDemandLoader__init_3(this, p_onDemandResourcesFactory, p_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory, p_resourceAnimationInterfaceFactoryInterfaceFactory)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    OnDemandLoader__clinit()
+    var this : int64 = jnew(jcid_OnDemandLoader, jsize_OnDemandLoader)
+    OnDemandLoader__init_3(this, p_onDemandResourcesFactory, p_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory, p_resourceAnimationInterfaceFactoryInterfaceFactory)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def OnDemandLoader__m_init_3__pOIS(var this : int64; var p_imageCache : int64; var p_level : int64; var p_loadingString : int64) : int64 {
-	var l_imageCache : int64 = p_imageCache
-	var l_level : int64 = p_level
-	var l_loadingString : int64 = p_loadingString
-	var l_resourceLoadingLevelFactory : int64 = ResourceLoadingLevelFactory__s_getInstance_0()
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0())))) {
-		if (jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this)))) {
-			return 0l
-		}
-		jm_initAll_2__hOS(this, l_imageCache, l_loadingString)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	} elif (jt(jb((l_level != jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))))) {
-		var l_layerPlacementInterfaceBasicArrayListFactoryInterface : int64 = jm_getInstance_1__hI(OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this), l_level)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-		jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	return 0l
+    var l_imageCache : int64 = p_imageCache
+    var l_level : int64 = p_level
+    var l_loadingString : int64 = p_loadingString
+        var l_resourceLoadingLevelFactory : int64 = ResourceLoadingLevelFactory__s_getInstance_0()
+        if ((jexc != 0l)) {
+return 0l
+}
+        if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0())))) {
+            if (jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this)))) {
+                return 0l
+            }
+            jm_initAll_2__hOS(this, l_imageCache, l_loadingString)
+            if ((jexc != 0l)) {
+return 0l
+}
+        } elif (jt(jb((l_level != jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))))) {
+            var l_layerPlacementInterfaceBasicArrayListFactoryInterface : int64 = jm_getInstance_1__hI(OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this), l_level)
+            if ((jexc != 0l)) {
+return 0l
+}
+            jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+    return 0l
 }
 def OnDemandLoader__m_initAll_2__pOS(var this : int64; var p_imageCache : int64; var p_loadingString : int64) : int64 {
-	var l_imageCache : int64 = p_imageCache
-	var l_loadingString : int64 = p_loadingString
-	var l_index : int64 = 0l
-	var l_portion : int64 = 120l
-	var l_onDemandResources : int64 = 0l
-	{
-		var l_onDemandIndex : int64 = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this))
-		var jfirst_N70714 : bool = true
-		while (true) {
-			jfirst_N70714 = false
-			if ((!jt(jb((jr_predec(l_onDemandIndex) >= 0l))))) {
-				break
-			}
-			l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
-			if ((jexc != 0l)) {
-				break
-			}
-			if (jt(jb((l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())))) {
-				l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)
-				if ((jexc != 0l)) {
-					break
-				}
-			}
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_imageCache : int64 = p_imageCache
+    var l_loadingString : int64 = p_loadingString
+        var l_index : int64 = 0l
+        var l_portion : int64 = 120l
+        var l_onDemandResources : int64 = 0l
+        {
+            var l_onDemandIndex : int64 = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this))
+            var jfirst_N70819 : bool = true
+            while (true) {
+                jfirst_N70819 = false
+                if ((!jt(jb((jr_predec(l_onDemandIndex) >= 0l))))) {
+                    break
+                }
+            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
+            if ((jexc != 0l)) {
+break
+}
+            if (jt(jb((l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())))) {
+                l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)
+                if ((jexc != 0l)) {
+break
+}
+            }
+            }
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def OnDemandLoader__m_initLevel_4__pOOIS(var this : int64; var p_layerPlacementInterfaceBasicArrayListFactoryInterface : int64; var p_imageCache : int64; var p_level : int64; var p_loadingString : int64) : int64 {
-	var l_layerPlacementInterfaceBasicArrayListFactoryInterface : int64 = p_layerPlacementInterfaceBasicArrayListFactoryInterface
-	var l_imageCache : int64 = p_imageCache
-	var l_level : int64 = p_level
-	var l_loadingString : int64 = p_loadingString
-	var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_portion : int64 = 120l
-	var l_index : int64 = 0l
-	var l_onDemandArray : int64 = jm_getOnDemandResources_0(l_layerPlacementInterfaceBasicArrayListFactoryInterface)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_onDemandArray))), this, jr_str("initLevel"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_onDemandResources : int64 = 0l
-	{
-		var l_onDemandIndex : int64 = jr_alen(l_onDemandArray)
-		var jfirst_N71338 : bool = true
-		while (true) {
-			jfirst_N71338 = false
-			if ((!jt(jb((jr_predec(l_onDemandIndex) >= 0l))))) {
-				break
-			}
-			l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
-			if ((jexc != 0l)) {
-				break
-			}
-			if (jt(jb((l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())))) {
-				l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)
-				if ((jexc != 0l)) {
-					break
-				}
-			}
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_layerPlacementInterfaceBasicArrayListFactoryInterface : int64 = p_layerPlacementInterfaceBasicArrayListFactoryInterface
+    var l_imageCache : int64 = p_imageCache
+    var l_level : int64 = p_level
+    var l_loadingString : int64 = p_loadingString
+        var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_portion : int64 = 120l
+        var l_index : int64 = 0l
+        var l_onDemandArray : int64 = jm_getOnDemandResources_0(l_layerPlacementInterfaceBasicArrayListFactoryInterface)
+        if ((jexc != 0l)) {
+return 0l
+}
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_onDemandArray))), this, jr_str("initLevel"))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_onDemandResources : int64 = 0l
+        {
+            var l_onDemandIndex : int64 = jr_alen(l_onDemandArray)
+            var jfirst_N71443 : bool = true
+            while (true) {
+                jfirst_N71443 = false
+                if ((!jt(jb((jr_predec(l_onDemandIndex) >= 0l))))) {
+                    break
+                }
+            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
+            if ((jexc != 0l)) {
+break
+}
+            if (jt(jb((l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())))) {
+                l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)
+                if ((jexc != 0l)) {
+break
+}
+            }
+            }
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 

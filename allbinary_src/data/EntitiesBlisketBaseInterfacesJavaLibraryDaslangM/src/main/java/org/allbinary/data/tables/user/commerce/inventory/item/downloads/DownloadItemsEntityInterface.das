@@ -5,10 +5,10 @@
 // jabstract DownloadItemsEntityInterface update_1
 var DownloadItemsEntityInterface__sinit : int64 = 0l
 def DownloadItemsEntityInterface__clinit() : int64 {
-	if ((DownloadItemsEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	DownloadItemsEntityInterface__sinit = 1l
-	return 0l
+    if ((DownloadItemsEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    DownloadItemsEntityInterface__sinit = 1l
+    return 0l
 }
 

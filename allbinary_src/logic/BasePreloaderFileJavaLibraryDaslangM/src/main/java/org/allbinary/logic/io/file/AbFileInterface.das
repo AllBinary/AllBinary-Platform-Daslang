@@ -26,10 +26,10 @@
 // jabstract AbFileInterface toURI_0
 var AbFileInterface__sinit : int64 = 0l
 def AbFileInterface__clinit() : int64 {
-	if ((AbFileInterface__sinit != 0l)) {
-		return 0l
-	}
-	AbFileInterface__sinit = 1l
-	return 0l
+    if ((AbFileInterface__sinit != 0l)) {
+        return 0l
+    }
+    AbFileInterface__sinit = 1l
+    return 0l
 }
 

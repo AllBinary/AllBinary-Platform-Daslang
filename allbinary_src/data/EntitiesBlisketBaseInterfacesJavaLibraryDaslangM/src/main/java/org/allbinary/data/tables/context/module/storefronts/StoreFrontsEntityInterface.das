@@ -7,10 +7,10 @@
 // jabstract StoreFrontsEntityInterface update_1
 var StoreFrontsEntityInterface__sinit : int64 = 0l
 def StoreFrontsEntityInterface__clinit() : int64 {
-	if ((StoreFrontsEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	StoreFrontsEntityInterface__sinit = 1l
-	return 0l
+    if ((StoreFrontsEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    StoreFrontsEntityInterface__sinit = 1l
+    return 0l
 }
 

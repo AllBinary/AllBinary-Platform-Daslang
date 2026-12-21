@@ -72,10 +72,10 @@
 // jabstract PaymentGatewayInterface toVector_1
 var PaymentGatewayInterface__sinit : int64 = 0l
 def PaymentGatewayInterface__clinit() : int64 {
-	if ((PaymentGatewayInterface__sinit != 0l)) {
-		return 0l
-	}
-	PaymentGatewayInterface__sinit = 1l
-	return 0l
+    if ((PaymentGatewayInterface__sinit != 0l)) {
+        return 0l
+    }
+    PaymentGatewayInterface__sinit = 1l
+    return 0l
 }
 

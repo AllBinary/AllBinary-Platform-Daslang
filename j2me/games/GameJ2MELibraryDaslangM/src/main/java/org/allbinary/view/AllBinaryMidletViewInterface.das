@@ -5,10 +5,10 @@
 // jabstract AllBinaryMidletViewInterface onDestroy_0
 var AllBinaryMidletViewInterface__sinit : int64 = 0l
 def AllBinaryMidletViewInterface__clinit() : int64 {
-	if ((AllBinaryMidletViewInterface__sinit != 0l)) {
-		return 0l
-	}
-	AllBinaryMidletViewInterface__sinit = 1l
-	return 0l
+    if ((AllBinaryMidletViewInterface__sinit != 0l)) {
+        return 0l
+    }
+    AllBinaryMidletViewInterface__sinit = 1l
+    return 0l
 }
 

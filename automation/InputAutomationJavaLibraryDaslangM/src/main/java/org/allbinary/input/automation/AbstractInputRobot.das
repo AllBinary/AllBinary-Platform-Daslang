@@ -3,95 +3,95 @@
 // jfield AbstractInputRobot logUtil helpSet
 var AbstractInputRobot__sinit : int64 = 0l
 def AbstractInputRobot__clinit() : int64 {
-	if ((AbstractInputRobot__sinit != 0l)) {
-		return 0l
-	}
-	AbstractInputRobot__sinit = 1l
-	Object__clinit()
-	return 0l
+    if ((AbstractInputRobot__sinit != 0l)) {
+        return 0l
+    }
+    AbstractInputRobot__sinit = 1l
+    Object__clinit()
+    return 0l
 }
 def AbstractInputRobot__initFields(var this : int64) : int64 {
-	AbstractInputRobot__uset_logUtil(this, LogUtil__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    AbstractInputRobot__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def AbstractInputRobot__init_1(var this : int64; var p_helpSet : int64) : int64 {
-	var l_helpSet : int64 = p_helpSet
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	AbstractInputRobot__initFields(this)
-	jm_setHelpSet_1__hO(this, l_helpSet)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_helpSet : int64 = p_helpSet
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    AbstractInputRobot__initFields(this)
+        jm_setHelpSet_1__hO(this, l_helpSet)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def AbstractInputRobot__new_1(var p_helpSet : int64) : int64 {
-	AbstractInputRobot__clinit()
-	var this : int64 = jnew(jcid_AbstractInputRobot, jsize_AbstractInputRobot)
-	AbstractInputRobot__init_1(this, p_helpSet)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    AbstractInputRobot__clinit()
+    var this : int64 = jnew(jcid_AbstractInputRobot, jsize_AbstractInputRobot)
+    AbstractInputRobot__init_1(this, p_helpSet)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def AbstractInputRobot__m_getHelpSet_0(var this : int64) : int64 {
-	return AbstractInputRobot__uget_helpSet(this)
+        return AbstractInputRobot__uget_helpSet(this)
 }
 def AbstractInputRobot__m_mouseMove_1__pO(var this : int64; var p_point : int64) : int64 {
-	var l_point : int64 = p_point
-	jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_putF_3__hSOS(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("Moved Mouse To: x: "), jr_strOfLong(jgetf_x(l_point))), jr_str(" y: ")), jr_strOfLong(jgetf_y(l_point))), this, jr_str("moveMouse"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_point : int64 = p_point
+        jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_putF_3__hSOS(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("Moved Mouse To: x: "), jr_strOfLong(jgetf_x(l_point))), jr_str(" y: ")), jr_strOfLong(jgetf_y(l_point))), this, jr_str("moveMouse"))
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def AbstractInputRobot__m_mouseMoveToTarget_3__pOOO(var this : int64; var p_rectangle : int64; var p_x : int64; var p_y : int64) : int64 {
-	var l_rectangle : int64 = p_rectangle
-	var l_x : int64 = p_x
-	var l_y : int64 = p_y
-	var l_point : int64 = PointHelper__s_getCenterPoint_1__hO(l_rectangle)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_mouseMove_2__hUU(this, jladd(jgetf_x(l_point), l_x), jladd(jgetf_y(l_point), l_y))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_putF_3__hSOS(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Moved Mouse To: x: "), jr_strOfLong(jgetf_x(l_point))), jr_str(" y: ")), jr_strOfLong(jgetf_y(l_point))), jr_str(" in the middle of: ")), jr_strOf(l_rectangle)), this, jr_str("moveMouseToTarget"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_rectangle : int64 = p_rectangle
+    var l_x : int64 = p_x
+    var l_y : int64 = p_y
+        var l_point : int64 = PointHelper__s_getCenterPoint_1__hO(l_rectangle)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_mouseMove_2__hUU(this, jladd(jgetf_x(l_point), l_x), jladd(jgetf_y(l_point), l_y))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_putF_3__hSOS(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Moved Mouse To: x: "), jr_strOfLong(jgetf_x(l_point))), jr_str(" y: ")), jr_strOfLong(jgetf_y(l_point))), jr_str(" in the middle of: ")), jr_strOf(l_rectangle)), this, jr_str("moveMouseToTarget"))
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def AbstractInputRobot__m_mouseMoveToTarget_1__pO(var this : int64; var p_rectangle : int64) : int64 {
-	var l_rectangle : int64 = p_rectangle
-	jm_mouseMoveToTarget_3__hOII(this, l_rectangle, 0l, 0l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_rectangle : int64 = p_rectangle
+        jm_mouseMoveToTarget_3__hOII(this, l_rectangle, 0l, 0l)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def AbstractInputRobot__m_mouseMove_2__pOO(var this : int64; var p_x : int64; var p_y : int64) : int64 {
-	var l_x : int64 = p_x
-	var l_y : int64 = p_y
-	jthrow(RuntimeException__new_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_x : int64 = p_x
+    var l_y : int64 = p_y
+        jthrow(RuntimeException__new_0())
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def AbstractInputRobot__m_setHelpSet_1__pO(var this : int64; var p_helpSet : int64) : int64 {
-	var l_helpSet : int64 = p_helpSet
-	AbstractInputRobot__uset_helpSet(this, l_helpSet)
-	return 0l
+    var l_helpSet : int64 = p_helpSet
+        AbstractInputRobot__uset_helpSet(this, l_helpSet)
+    return 0l
 }
 

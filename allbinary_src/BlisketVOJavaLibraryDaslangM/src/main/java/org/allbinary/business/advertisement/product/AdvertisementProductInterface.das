@@ -6,10 +6,10 @@
 // jabstract AdvertisementProductInterface getTwoDimensionalConstraint_0
 var AdvertisementProductInterface__sinit : int64 = 0l
 def AdvertisementProductInterface__clinit() : int64 {
-	if ((AdvertisementProductInterface__sinit != 0l)) {
-		return 0l
-	}
-	AdvertisementProductInterface__sinit = 1l
-	return 0l
+    if ((AdvertisementProductInterface__sinit != 0l)) {
+        return 0l
+    }
+    AdvertisementProductInterface__sinit = 1l
+    return 0l
 }
 

@@ -7,10 +7,10 @@
 // jabstract AdvertisementCampaignInterface search_1
 var AdvertisementCampaignInterface__sinit : int64 = 0l
 def AdvertisementCampaignInterface__clinit() : int64 {
-	if ((AdvertisementCampaignInterface__sinit != 0l)) {
-		return 0l
-	}
-	AdvertisementCampaignInterface__sinit = 1l
-	return 0l
+    if ((AdvertisementCampaignInterface__sinit != 0l)) {
+        return 0l
+    }
+    AdvertisementCampaignInterface__sinit = 1l
+    return 0l
 }
 

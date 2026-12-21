@@ -6,10 +6,10 @@
 // jabstract ValidatorBaseInterface toList_0
 var ValidatorBaseInterface__sinit : int64 = 0l
 def ValidatorBaseInterface__clinit() : int64 {
-	if ((ValidatorBaseInterface__sinit != 0l)) {
-		return 0l
-	}
-	ValidatorBaseInterface__sinit = 1l
-	return 0l
+    if ((ValidatorBaseInterface__sinit != 0l)) {
+        return 0l
+    }
+    ValidatorBaseInterface__sinit = 1l
+    return 0l
 }
 

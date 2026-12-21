@@ -4,592 +4,592 @@
 var OpenGLCapabilities__sinit : int64 = 0l
 var OpenGLCapabilities__sv_instance : int64 = 0l
 def OpenGLCapabilities__sget_instance() : int64 {
-	OpenGLCapabilities__clinit()
-	return OpenGLCapabilities__sv_instance
+    OpenGLCapabilities__clinit()
+    return OpenGLCapabilities__sv_instance
 }
 def OpenGLCapabilities__sset_instance(var v : int64) : int64 {
-	OpenGLCapabilities__clinit()
-	OpenGLCapabilities__sv_instance = v
-	return v
+    OpenGLCapabilities__clinit()
+    OpenGLCapabilities__sv_instance = v
+    return v
 }
 def OpenGLCapabilities__clinit() : int64 {
-	if ((OpenGLCapabilities__sinit != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__sinit = 1l
-	Object__clinit()
-	OpenGLCapabilities__sv_instance = OpenGLCapabilities__new_0()
-	return 0l
+    if ((OpenGLCapabilities__sinit != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__sinit = 1l
+    Object__clinit()
+    OpenGLCapabilities__sv_instance = OpenGLCapabilities__new_0()
+    return 0l
 }
 def OpenGLCapabilities__initFields(var this : int64) : int64 {
-	OpenGLCapabilities__uset_logUtil(this, LogUtil__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_CUSTOM_GL_SURFACE_VIEW(this, 1l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_stringUtil(this, StringUtil__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_initialized(this, 0l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_glVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_glShaderVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_shaderVersion(this, 0l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_glRenderer(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_glVendor(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_glExtensions(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_acceleratedString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_maxTextureSize(this, 64l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_VERSION_1_0(this, jr_str("1.0"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_VERSION_1_1(this, jr_str("1.1"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_VERSION_2_0(this, jr_str("2.0"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_VERSION_3_0(this, jr_str("3.0"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_VERSION_3_1(this, jr_str("3.1"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_VERSION_3_2(this, jr_str("3.2"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_VERSION_HIGHER_THAN_EXISTS(this, jr_str("999.999"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_VERSION_UNK(this, jr_str("Unk"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_GL_EXT_GPU_SHADER_100(this, jr_str("GL_ARB_shading_language_100"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_GL_EXT_GPU_SHADER4(this, jr_str("GL_EXT_gpu_shader4"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_glVersionString(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__uset_glInstanceVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    OpenGLCapabilities__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_CUSTOM_GL_SURFACE_VIEW(this, 1l)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_stringUtil(this, StringUtil__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_initialized(this, 0l)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_glVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_glShaderVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_shaderVersion(this, 0l)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_glRenderer(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_glVendor(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_glExtensions(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_acceleratedString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_maxTextureSize(this, 64l)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_VERSION_1_0(this, jr_str("1.0"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_VERSION_1_1(this, jr_str("1.1"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_VERSION_2_0(this, jr_str("2.0"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_VERSION_3_0(this, jr_str("3.0"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_VERSION_3_1(this, jr_str("3.1"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_VERSION_3_2(this, jr_str("3.2"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_VERSION_HIGHER_THAN_EXISTS(this, jr_str("999.999"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_VERSION_UNK(this, jr_str("Unk"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_GL_EXT_GPU_SHADER_100(this, jr_str("GL_ARB_shading_language_100"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_GL_EXT_GPU_SHADER4(this, jr_str("GL_EXT_gpu_shader4"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_glVersionString(this))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__uset_glInstanceVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def OpenGLCapabilities__s_getInstance_0() : int64 {
-	OpenGLCapabilities__clinit()
-	return OpenGLCapabilities__sget_instance()
+    OpenGLCapabilities__clinit()
+        return OpenGLCapabilities__sget_instance()
 }
 def OpenGLCapabilities__init_0(var this : int64) : int64 {
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	OpenGLCapabilities__initFields(this)
-	return 0l
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    OpenGLCapabilities__initFields(this)
+    return 0l
 }
 def OpenGLCapabilities__new_0() : int64 {
-	OpenGLCapabilities__clinit()
-	var this : int64 = jnew(jcid_OpenGLCapabilities, jsize_OpenGLCapabilities)
-	OpenGLCapabilities__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    OpenGLCapabilities__clinit()
+    var this : int64 = jnew(jcid_OpenGLCapabilities, jsize_OpenGLCapabilities)
+    OpenGLCapabilities__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def OpenGLCapabilities__m_isInitialized_0(var this : int64) : int64 {
-	return OpenGLCapabilities__uget_initialized(this)
+        return OpenGLCapabilities__uget_initialized(this)
 }
 def OpenGLCapabilities__m_requireInitialization_0(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def OpenGLCapabilities__m_initCapabilities_1__pO(var this : int64; var p_gl : int64) : int64 {
-	var l_gl : int64 = p_gl
-	var l_METHOD_NAME : int64 = jr_str("initGLCapabilities")
-	while (true) {
-		var l_features : int64 = Features__s_getInstance_0()
-		if ((jexc != 0l)) {
-			break
-		}
-		var l_openGLFeatureFactory : int64 = OpenGLFeatureFactory__s_getInstance_0()
-		if ((jexc != 0l)) {
-			break
-		}
-		var l_openGLImageSpecificFactory : int64 = OpenGLImageSpecificFactory__s_getInstance_0()
-		if ((jexc != 0l)) {
-			break
-		}
-		var l_stringBuffer : int64 = StringMaker__new_0()
-		if ((jexc != 0l)) {
-			break
-		}
-		OpenGLCapabilities__uset_glVersionString(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_VERSION()))
-		if ((jexc != 0l)) {
-			break
-		}
-		var l_GL_SHADING_LANGUAGE_VERSION : int64 = 35724l
-		OpenGLCapabilities__uset_glShaderVersionString(this, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION))
-		if ((jexc != 0l)) {
-			break
-		}
-		if (jt(jb((OpenGLCapabilities__uget_glShaderVersionString(this) == 0l)))) {
-			OpenGLCapabilities__uset_glShaderVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
-		}
-		while (true) {
-			if (jt(jb((jt(jb((OpenGLCapabilities__uget_glShaderVersionString(this) != 0l))) && jt(jb((String__m_indexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 46l) >= 0l))))))) {
-				var l_startIndex : int64 = String__m_lastIndexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 32l)
-				if ((jexc != 0l)) {
-					break
-				}
-				if (jt(jb((l_startIndex >= 0l)))) {
-					OpenGLCapabilities__uset_glShaderVersionString(this, jm_substring_1__hI(OpenGLCapabilities__uget_glShaderVersionString(this), ji((l_startIndex + 1l))))
-					if ((jexc != 0l)) {
-						break
-					}
-				}
-				OpenGLCapabilities__uset_shaderVersion(this, Integer__s_parseInt_1__hS(jm_replace_2__hSS(OpenGLCapabilities__uget_glShaderVersionString(this), jgetf_PERIOD(CommonSeps__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))
-				if ((jexc != 0l)) {
-					break
-				}
-			}
-			break
-		}
-		if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
-			var l_e : int64 = jexc
-			jexc = 0l
-			var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
-			if ((jexc != 0l)) {
-				break
-			}
-			jm_put_4__hSOSU(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e)
-			if ((jexc != 0l)) {
-				break
-			}
-		}
-		if ((jexc != 0l)) {
-			break
-		}
-		OpenGLCapabilities__uset_glRenderer(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_RENDERER()))
-		if ((jexc != 0l)) {
-			break
-		}
-		OpenGLCapabilities__uset_glVendor(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_VENDOR()))
-		if ((jexc != 0l)) {
-			break
-		}
-		OpenGLCapabilities__uset_glExtensions(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_EXTENSIONS()))
-		if ((jexc != 0l)) {
-			break
-		}
-		if (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), OpenGLCapabilities__uget_GL_EXT_GPU_SHADER_100(this)) >= 0l)))) {
-			OpenGLCapabilities__uset_glExtensionGPUShader100(this, 1l)
-		} else {
-			OpenGLCapabilities__uset_glExtensionGPUShader100(this, 0l)
-		}
-		if (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), OpenGLCapabilities__uget_GL_EXT_GPU_SHADER4(this)) >= 0l)))) {
-			OpenGLCapabilities__uset_glExtensionGPUShader4(this, 1l)
-		} else {
-			OpenGLCapabilities__uset_glExtensionGPUShader4(this, 0l)
-		}
-		if (jt(jb((OpenGLCapabilities__uget_glRenderer(this) == 0l)))) {
-			OpenGLCapabilities__uset_glRenderer(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
-		}
-		if (jt(jb((jm_indexOf_1__hS(jm_toLowerCase_0(OpenGLCapabilities__uget_glRenderer(this)), jr_str("pixelflinger")) >= 0l)))) {
-			OpenGLCapabilities__uset_acceleratedString(this, jr_concat(jr_str("Probably Not for "), OpenGLCapabilities__uget_glRenderer(this)))
-			OpenGLCapabilities__uset_possiblyAccelerated(this, 0l)
-		} else {
-			OpenGLCapabilities__uset_acceleratedString(this, jr_concat(jr_str("Probably for "), OpenGLCapabilities__uget_glRenderer(this)))
-			OpenGLCapabilities__uset_possiblyAccelerated(this, 1l)
-		}
-		OpenGLCapabilities__uset_glExtensionDrawTexture(this, 0l)
-		if (jt(jb((OpenGLCapabilities__uget_glVersionString(this) == 0l)))) {
-			OpenGLCapabilities__uset_glVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
-			OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this))
-		} elif (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(" 1.0")) >= 0l)))) {
-			OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_0(this))
-		} elif (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(" 1.1")) >= 0l)))) {
-			OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this))
-		} else {
-			OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this))
-		}
-		if (jt(jb(jisa(jclass(l_gl), jcid_GL11)))) {
-			OpenGLCapabilities__uset_glInstanceVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this))
-		} elif (jt(jb(jisa(jclass(l_gl), jcid_GL10)))) {
-			OpenGLCapabilities__uset_glInstanceVersion(this, OpenGLCapabilities__uget_VERSION_1_0(this))
-		}
-		if (jt(jb((OpenGLCapabilities__uget_glVendor(this) == 0l)))) {
-			OpenGLCapabilities__uset_glVendor(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
-		}
-		if (jt(jb((OpenGLCapabilities__uget_glExtensions(this) == 0l)))) {
-			OpenGLCapabilities__uset_glExtensions(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
-		}
-		if (jt(OpenGLCapabilities__uget_possiblyAccelerated(this))) {
-			PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str("VBO:?")), (jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this))))), jr_str("||")), jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))), this, l_METHOD_NAME)
-			if ((jexc != 0l)) {
-				break
-			}
-			if (jt((jb((jt(jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this)))) || jt(jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))))))) {
-				if (jt(AndroidUtil__s_isAndroid_0())) {
-					PreLogUtil__s_put_3__hSOS(jr_str("VBO implementation was detected, but disabled by default for Android"), this, l_METHOD_NAME)
-					if ((jexc != 0l)) {
-						break
-					}
-				} else {
-					PreLogUtil__s_put_3__hSOS(jr_str("VBO implementation was detected, but disabled for now"), this, l_METHOD_NAME)
-					if ((jexc != 0l)) {
-						break
-					}
-				}
-			}
-		}
-		var l_stringUtil : int64 = StringUtil__s_getInstance_0()
-		if ((jexc != 0l)) {
-			break
-		}
-		if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))) {
-			if (jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this))) {
-				jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
-				if ((jexc != 0l)) {
-					break
-				}
-			} else {
-				jm_append_1__hS(l_stringBuffer, jr_str("OpenGL is on but "))
-				if ((jexc != 0l)) {
-					break
-				}
-				jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(l_stringUtil, jgetf_OPENGL_DRAW_TEXTURE(l_openGLFeatureFactory)))
-				if ((jexc != 0l)) {
-					break
-				}
-				jm_append_1__hS(l_stringBuffer, jr_str(" was not available"))
-				if ((jexc != 0l)) {
-					break
-				}
-				PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
-				if ((jexc != 0l)) {
-					break
-				}
-				jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
-				if ((jexc != 0l)) {
-					break
-				}
-			}
-		} else {
-			jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(l_stringUtil, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))
-			if ((jexc != 0l)) {
-				break
-			}
-			jm_append_1__hS(l_stringBuffer, jr_str(" is not on"))
-			if ((jexc != 0l)) {
-				break
-			}
-			PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
-			if ((jexc != 0l)) {
-				break
-			}
-			jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
-			if ((jexc != 0l)) {
-				break
-			}
-		}
-		var l_maxTextureSizeArray : int64 = jr_newArray(1l)
-		if ((jexc != 0l)) {
-			break
-		}
-		jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0l)
-		if ((jexc != 0l)) {
-			break
-		}
-		OpenGLCapabilities__uset_maxTextureSize(this, jr_aget(l_maxTextureSizeArray, 0l))
-		if ((jexc != 0l)) {
-			break
-		}
-		OpenGLCapabilities__uset_initialized(this, 1l)
-		break
-	}
-	if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
-		var l_e_d1 : int64 = jexc
-		jexc = 0l
-		var l_commonStrings_d1 : int64 = CommonStrings__s_getInstance_0()
-		if ((jexc != 0l)) {
-			return 0l
-		}
-		jm_put_4__hSOSU(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings_d1), this, l_METHOD_NAME, l_e_d1)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_gl : int64 = p_gl
+        var l_METHOD_NAME : int64 = jr_str("initGLCapabilities")
+        while (true) {
+            var l_features : int64 = Features__s_getInstance_0()
+            if ((jexc != 0l)) {
+break
+}
+            var l_openGLFeatureFactory : int64 = OpenGLFeatureFactory__s_getInstance_0()
+            if ((jexc != 0l)) {
+break
+}
+            var l_openGLImageSpecificFactory : int64 = OpenGLImageSpecificFactory__s_getInstance_0()
+            if ((jexc != 0l)) {
+break
+}
+            var l_stringBuffer : int64 = StringMaker__new_0()
+            if ((jexc != 0l)) {
+break
+}
+            OpenGLCapabilities__uset_glVersionString(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_VERSION()))
+            if ((jexc != 0l)) {
+break
+}
+            var l_GL_SHADING_LANGUAGE_VERSION : int64 = 35724l
+            OpenGLCapabilities__uset_glShaderVersionString(this, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION))
+            if ((jexc != 0l)) {
+break
+}
+            if (jt(jb((OpenGLCapabilities__uget_glShaderVersionString(this) == 0l)))) {
+                OpenGLCapabilities__uset_glShaderVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
+            }
+            while (true) {
+                if (jt(jb((jt(jb((OpenGLCapabilities__uget_glShaderVersionString(this) != 0l))) && jt(jb((String__m_indexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 46l) >= 0l))))))) {
+                    var l_startIndex : int64 = String__m_lastIndexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 32l)
+                    if ((jexc != 0l)) {
+break
+}
+                    if (jt(jb((l_startIndex >= 0l)))) {
+                        OpenGLCapabilities__uset_glShaderVersionString(this, jm_substring_1__hI(OpenGLCapabilities__uget_glShaderVersionString(this), ji((l_startIndex + 1l))))
+                        if ((jexc != 0l)) {
+break
+}
+                    }
+                    OpenGLCapabilities__uset_shaderVersion(this, Integer__s_parseInt_1__hS(jm_replace_2__hSS(OpenGLCapabilities__uget_glShaderVersionString(this), jgetf_PERIOD(CommonSeps__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))
+                    if ((jexc != 0l)) {
+break
+}
+                }
+                break
+            }
+            if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
+                var l_e : int64 = jexc
+                jexc = 0l
+                var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
+                if ((jexc != 0l)) {
+break
+}
+                jm_put_4__hSOSU(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e)
+                if ((jexc != 0l)) {
+break
+}
+            }
+            if ((jexc != 0l)) {
+break
+}
+            OpenGLCapabilities__uset_glRenderer(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_RENDERER()))
+            if ((jexc != 0l)) {
+break
+}
+            OpenGLCapabilities__uset_glVendor(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_VENDOR()))
+            if ((jexc != 0l)) {
+break
+}
+            OpenGLCapabilities__uset_glExtensions(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_EXTENSIONS()))
+            if ((jexc != 0l)) {
+break
+}
+            if (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), OpenGLCapabilities__uget_GL_EXT_GPU_SHADER_100(this)) >= 0l)))) {
+                OpenGLCapabilities__uset_glExtensionGPUShader100(this, 1l)
+            } else {
+                OpenGLCapabilities__uset_glExtensionGPUShader100(this, 0l)
+            }
+            if (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), OpenGLCapabilities__uget_GL_EXT_GPU_SHADER4(this)) >= 0l)))) {
+                OpenGLCapabilities__uset_glExtensionGPUShader4(this, 1l)
+            } else {
+                OpenGLCapabilities__uset_glExtensionGPUShader4(this, 0l)
+            }
+            if (jt(jb((OpenGLCapabilities__uget_glRenderer(this) == 0l)))) {
+                OpenGLCapabilities__uset_glRenderer(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
+            }
+            if (jt(jb((jm_indexOf_1__hS(jm_toLowerCase_0(OpenGLCapabilities__uget_glRenderer(this)), jr_str("pixelflinger")) >= 0l)))) {
+                OpenGLCapabilities__uset_acceleratedString(this, jr_concat(jr_str("Probably Not for "), OpenGLCapabilities__uget_glRenderer(this)))
+                OpenGLCapabilities__uset_possiblyAccelerated(this, 0l)
+            } else {
+                OpenGLCapabilities__uset_acceleratedString(this, jr_concat(jr_str("Probably for "), OpenGLCapabilities__uget_glRenderer(this)))
+                OpenGLCapabilities__uset_possiblyAccelerated(this, 1l)
+            }
+            OpenGLCapabilities__uset_glExtensionDrawTexture(this, 0l)
+            if (jt(jb((OpenGLCapabilities__uget_glVersionString(this) == 0l)))) {
+                OpenGLCapabilities__uset_glVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this))
+            } elif (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(" 1.0")) >= 0l)))) {
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_0(this))
+            } elif (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(" 1.1")) >= 0l)))) {
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this))
+            } else {
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this))
+            }
+            if (jt(jb(jisa(jclass(l_gl), jcid_GL11)))) {
+                OpenGLCapabilities__uset_glInstanceVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this))
+            } elif (jt(jb(jisa(jclass(l_gl), jcid_GL10)))) {
+                OpenGLCapabilities__uset_glInstanceVersion(this, OpenGLCapabilities__uget_VERSION_1_0(this))
+            }
+            if (jt(jb((OpenGLCapabilities__uget_glVendor(this) == 0l)))) {
+                OpenGLCapabilities__uset_glVendor(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
+            }
+            if (jt(jb((OpenGLCapabilities__uget_glExtensions(this) == 0l)))) {
+                OpenGLCapabilities__uset_glExtensions(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
+            }
+            if (jt(OpenGLCapabilities__uget_possiblyAccelerated(this))) {
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str("VBO:?")), (jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this))))), jr_str("||")), jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))), this, l_METHOD_NAME)
+                if ((jexc != 0l)) {
+break
+}
+                if (jt((jb((jt(jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this)))) || jt(jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))))))) {
+                    if (jt(AndroidUtil__s_isAndroid_0())) {
+                        PreLogUtil__s_put_3__hSOS(jr_str("VBO implementation was detected, but disabled by default for Android"), this, l_METHOD_NAME)
+                        if ((jexc != 0l)) {
+break
+}
+                    } else {
+                        PreLogUtil__s_put_3__hSOS(jr_str("VBO implementation was detected, but disabled for now"), this, l_METHOD_NAME)
+                        if ((jexc != 0l)) {
+break
+}
+                    }
+                }
+            }
+            var l_stringUtil : int64 = StringUtil__s_getInstance_0()
+            if ((jexc != 0l)) {
+break
+}
+            if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))) {
+                if (jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this))) {
+                    jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
+                    if ((jexc != 0l)) {
+break
+}
+                } else {
+                    jm_append_1__hS(l_stringBuffer, jr_str("OpenGL is on but "))
+                    if ((jexc != 0l)) {
+break
+}
+                    jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(l_stringUtil, jgetf_OPENGL_DRAW_TEXTURE(l_openGLFeatureFactory)))
+                    if ((jexc != 0l)) {
+break
+}
+                    jm_append_1__hS(l_stringBuffer, jr_str(" was not available"))
+                    if ((jexc != 0l)) {
+break
+}
+                    PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
+                    if ((jexc != 0l)) {
+break
+}
+                    jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+                    if ((jexc != 0l)) {
+break
+}
+                }
+            } else {
+                jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(l_stringUtil, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))
+                if ((jexc != 0l)) {
+break
+}
+                jm_append_1__hS(l_stringBuffer, jr_str(" is not on"))
+                if ((jexc != 0l)) {
+break
+}
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
+                if ((jexc != 0l)) {
+break
+}
+                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+                if ((jexc != 0l)) {
+break
+}
+            }
+            var l_maxTextureSizeArray : int64 = jr_newArray(1l)
+            if ((jexc != 0l)) {
+break
+}
+            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0l)
+            if ((jexc != 0l)) {
+break
+}
+            OpenGLCapabilities__uset_maxTextureSize(this, jr_aget(l_maxTextureSizeArray, 0l))
+            if ((jexc != 0l)) {
+break
+}
+            OpenGLCapabilities__uset_initialized(this, 1l)
+            break
+        }
+        if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
+            var l_e_d1 : int64 = jexc
+            jexc = 0l
+            var l_commonStrings_d1 : int64 = CommonStrings__s_getInstance_0()
+            if ((jexc != 0l)) {
+return 0l
+}
+            jm_put_4__hSOSU(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings_d1), this, l_METHOD_NAME, l_e_d1)
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def OpenGLCapabilities__m_isExtension_1__pO(var this : int64; var p_gameFeature : int64) : int64 {
-	var l_gameFeature : int64 = p_gameFeature
-	var l_index : int64 = jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), jm_getName_0(l_gameFeature))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	if (jt(jb((l_index >= 0l)))) {
-		return 1l
-	} else {
-		return 0l
-	}
-	return 0l
+    var l_gameFeature : int64 = p_gameFeature
+        var l_index : int64 = jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), jm_getName_0(l_gameFeature))
+        if ((jexc != 0l)) {
+return 0l
+}
+        if (jt(jb((l_index >= 0l)))) {
+            return 1l
+        } else {
+            return 0l
+        }
+    return 0l
 }
 def OpenGLCapabilities__m_isGlExtensionDrawTexture_0(var this : int64) : int64 {
-	jm_requireInitialization_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return OpenGLCapabilities__uget_glExtensionDrawTexture(this)
+        jm_requireInitialization_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        return OpenGLCapabilities__uget_glExtensionDrawTexture(this)
 }
 def OpenGLCapabilities__m_isGlExtensionGPUShader100_0(var this : int64) : int64 {
-	return OpenGLCapabilities__uget_glExtensionGPUShader100(this)
+        return OpenGLCapabilities__uget_glExtensionGPUShader100(this)
 }
 def OpenGLCapabilities__m_isGlExtensionGPUShader4_0(var this : int64) : int64 {
-	jm_requireInitialization_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return OpenGLCapabilities__uget_glExtensionGPUShader4(this)
+        jm_requireInitialization_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        return OpenGLCapabilities__uget_glExtensionGPUShader4(this)
 }
 def OpenGLCapabilities__m_getGlVersion_0(var this : int64) : int64 {
-	jm_requireInitialization_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return OpenGLCapabilities__uget_glVersion(this)
+        jm_requireInitialization_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        return OpenGLCapabilities__uget_glVersion(this)
 }
 def OpenGLCapabilities__m_getGlVersionString_0(var this : int64) : int64 {
-	jm_requireInitialization_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return OpenGLCapabilities__uget_glVersionString(this)
+        jm_requireInitialization_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        return OpenGLCapabilities__uget_glVersionString(this)
 }
 def OpenGLCapabilities__m_getGlShaderVersion_0(var this : int64) : int64 {
-	jm_requireInitialization_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return OpenGLCapabilities__uget_glShaderVersionString(this)
+        jm_requireInitialization_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        return OpenGLCapabilities__uget_glShaderVersionString(this)
 }
 def OpenGLCapabilities__m_isGlThreedDrawTexture_0(var this : int64) : int64 {
-	jm_requireInitialization_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return OpenGLCapabilities__uget_glThreedDrawTexture(this)
+        jm_requireInitialization_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        return OpenGLCapabilities__uget_glThreedDrawTexture(this)
 }
 def OpenGLCapabilities__m_getGlRenderer_0(var this : int64) : int64 {
-	jm_requireInitialization_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return OpenGLCapabilities__uget_glRenderer(this)
+        jm_requireInitialization_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        return OpenGLCapabilities__uget_glRenderer(this)
 }
 def OpenGLCapabilities__m_isVertexBufferObjectSupport_0(var this : int64) : int64 {
-	jm_requireInitialization_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return OpenGLCapabilities__uget_vertexBufferObjectSupport(this)
+        jm_requireInitialization_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        return OpenGLCapabilities__uget_vertexBufferObjectSupport(this)
 }
 def OpenGLCapabilities__m_isTextureSizeValid_1__pI(var this : int64; var p_widthAndHeight : int64) : int64 {
-	var l_widthAndHeight : int64 = p_widthAndHeight
-	jm_requireInitialization_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	if (jt(jb((OpenGLCapabilities__uget_maxTextureSize(this) >= l_widthAndHeight)))) {
-		return 1l
-	}
-	return 0l
+    var l_widthAndHeight : int64 = p_widthAndHeight
+        jm_requireInitialization_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        if (jt(jb((OpenGLCapabilities__uget_maxTextureSize(this) >= l_widthAndHeight)))) {
+            return 1l
+        }
+        return 0l
 }
 def OpenGLCapabilities__m_toString_0(var this : int64) : int64 {
-	var l_commonSeps : int64 = CommonSeps__s_getInstance_0()
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_stringBuffer : int64 = StringMaker__new_0()
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_str("GL_VERSION: "))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, OpenGLCapabilities__uget_glVersionString(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_str(" GL_SHADING_LANGUAGE_VERSION: "))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, OpenGLCapabilities__uget_glShaderVersionString(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_str(" GL_RENDERER: "))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, OpenGLCapabilities__uget_glRenderer(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_str(" GL_VENDOR: "))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, OpenGLCapabilities__uget_glVendor(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_str(" Is Accelerated: "))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, OpenGLCapabilities__uget_acceleratedString(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_str(" VBO Support: "))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_appendboolean_1__hZ(l_stringBuffer, jm_isVertexBufferObjectSupport_0(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_str(" Max Texture Size: "))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_appendint_1__hI(l_stringBuffer, OpenGLCapabilities__uget_maxTextureSize(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_append_1__hS(l_stringBuffer, jr_str(" GL_EXTENSIONS: "))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	while (true) {
-		var l_tokenizer : int64 = Tokenizer__new_1(jgetf_SPACE(l_commonSeps))
-		if ((jexc != 0l)) {
-			break
-		}
-		var l_list : int64 = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
-		if ((jexc != 0l)) {
-			break
-		}
-		var l_size : int64 = jm_size_0(l_list)
-		if ((jexc != 0l)) {
-			break
-		}
-		{
-			var l_index : int64 = 0l
-			var jfirst_N79144 : bool = true
-			while (true) {
-				if ((!jfirst_N79144)) {
-					l_index = ji((l_index + 1l))
-				}
-				jfirst_N79144 = false
-				if ((!jt(jb((l_index < l_size))))) {
-					break
-				}
-				jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
-				if ((jexc != 0l)) {
-					break
-				}
-				jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(OpenGLCapabilities__uget_stringUtil(this), jr_aget(jgetf_objectArray(l_list), l_index)))
-				if ((jexc != 0l)) {
-					break
-				}
-			}
-		}
-		if ((jexc != 0l)) {
-			break
-		}
-		break
-	}
-	if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
-		var l_e : int64 = jexc
-		jexc = 0l
-		var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
-		if ((jexc != 0l)) {
-			return 0l
-		}
-		PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return jm_toString_0(l_stringBuffer)
+        var l_commonSeps : int64 = CommonSeps__s_getInstance_0()
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_stringBuffer : int64 = StringMaker__new_0()
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_str("GL_VERSION: "))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, OpenGLCapabilities__uget_glVersionString(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_str(" GL_SHADING_LANGUAGE_VERSION: "))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, OpenGLCapabilities__uget_glShaderVersionString(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_str(" GL_RENDERER: "))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, OpenGLCapabilities__uget_glRenderer(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_str(" GL_VENDOR: "))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, OpenGLCapabilities__uget_glVendor(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_str(" Is Accelerated: "))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, OpenGLCapabilities__uget_acceleratedString(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_str(" VBO Support: "))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isVertexBufferObjectSupport_0(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_str(" Max Texture Size: "))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_appendint_1__hI(l_stringBuffer, OpenGLCapabilities__uget_maxTextureSize(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_append_1__hS(l_stringBuffer, jr_str(" GL_EXTENSIONS: "))
+        if ((jexc != 0l)) {
+return 0l
+}
+        while (true) {
+            var l_tokenizer : int64 = Tokenizer__new_1(jgetf_SPACE(l_commonSeps))
+            if ((jexc != 0l)) {
+break
+}
+            var l_list : int64 = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
+            if ((jexc != 0l)) {
+break
+}
+            var l_size : int64 = jm_size_0(l_list)
+            if ((jexc != 0l)) {
+break
+}
+            {
+                var l_index : int64 = 0l
+                var jfirst_N80327 : bool = true
+                while (true) {
+                    if ((!jfirst_N80327)) {
+                        l_index = ji((l_index + 1l))
+                    }
+                    jfirst_N80327 = false
+                    if ((!jt(jb((l_index < l_size))))) {
+                        break
+                    }
+                jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
+                if ((jexc != 0l)) {
+break
+}
+                jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(OpenGLCapabilities__uget_stringUtil(this), jr_aget(jgetf_objectArray(l_list), l_index)))
+                if ((jexc != 0l)) {
+break
+}
+                }
+            }
+            if ((jexc != 0l)) {
+break
+}
+            break
+        }
+        if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
+            var l_e : int64 = jexc
+            jexc = 0l
+            var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
+            if ((jexc != 0l)) {
+return 0l
+}
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e)
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+        return jm_toString_0(l_stringBuffer)
 }
 

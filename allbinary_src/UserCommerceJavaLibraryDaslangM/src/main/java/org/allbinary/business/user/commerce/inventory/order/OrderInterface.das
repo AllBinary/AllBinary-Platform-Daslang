@@ -20,10 +20,10 @@
 // jabstract OrderInterface getStoreCancelComments_0
 var OrderInterface__sinit : int64 = 0l
 def OrderInterface__clinit() : int64 {
-	if ((OrderInterface__sinit != 0l)) {
-		return 0l
-	}
-	OrderInterface__sinit = 1l
-	return 0l
+    if ((OrderInterface__sinit != 0l)) {
+        return 0l
+    }
+    OrderInterface__sinit = 1l
+    return 0l
 }
 

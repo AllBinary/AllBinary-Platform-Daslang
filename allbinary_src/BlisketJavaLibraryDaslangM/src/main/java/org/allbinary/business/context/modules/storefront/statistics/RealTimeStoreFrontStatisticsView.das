@@ -3,93 +3,93 @@
 // jfield RealTimeStoreFrontStatisticsView storeFrontStatisticsInterface userRole
 var RealTimeStoreFrontStatisticsView__sinit : int64 = 0l
 def RealTimeStoreFrontStatisticsView__clinit() : int64 {
-	if ((RealTimeStoreFrontStatisticsView__sinit != 0l)) {
-		return 0l
-	}
-	RealTimeStoreFrontStatisticsView__sinit = 1l
-	Object__clinit()
-	return 0l
+    if ((RealTimeStoreFrontStatisticsView__sinit != 0l)) {
+        return 0l
+    }
+    RealTimeStoreFrontStatisticsView__sinit = 1l
+    Object__clinit()
+    return 0l
 }
 def RealTimeStoreFrontStatisticsView__initFields(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def RealTimeStoreFrontStatisticsView__init_2(var this : int64; var p_storeFrontStatisticsInterface : int64; var p_userRole : int64) : int64 {
-	var l_storeFrontStatisticsInterface : int64 = p_storeFrontStatisticsInterface
-	var l_userRole : int64 = p_userRole
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	RealTimeStoreFrontStatisticsView__initFields(this)
-	RealTimeStoreFrontStatisticsView__uset_storeFrontStatisticsInterface(this, l_storeFrontStatisticsInterface)
-	RealTimeStoreFrontStatisticsView__uset_userRole(this, l_userRole)
-	return 0l
+    var l_storeFrontStatisticsInterface : int64 = p_storeFrontStatisticsInterface
+    var l_userRole : int64 = p_userRole
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    RealTimeStoreFrontStatisticsView__initFields(this)
+        RealTimeStoreFrontStatisticsView__uset_storeFrontStatisticsInterface(this, l_storeFrontStatisticsInterface)
+        RealTimeStoreFrontStatisticsView__uset_userRole(this, l_userRole)
+    return 0l
 }
 def RealTimeStoreFrontStatisticsView__new_2(var p_storeFrontStatisticsInterface : int64; var p_userRole : int64) : int64 {
-	RealTimeStoreFrontStatisticsView__clinit()
-	var this : int64 = jnew(jcid_RealTimeStoreFrontStatisticsView, jsize_RealTimeStoreFrontStatisticsView)
-	RealTimeStoreFrontStatisticsView__init_2(this, p_storeFrontStatisticsInterface, p_userRole)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    RealTimeStoreFrontStatisticsView__clinit()
+    var this : int64 = jnew(jcid_RealTimeStoreFrontStatisticsView, jsize_RealTimeStoreFrontStatisticsView)
+    RealTimeStoreFrontStatisticsView__init_2(this, p_storeFrontStatisticsInterface, p_userRole)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
-	var l_document : int64 = p_document
-	var l_node : int64 = jm_createElement_1__hS(l_document, jgetf_NAME(StoreFrontStatisticsData__s_getInstance_0()))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_storeFrontAdvertisementsStatisticsInterface : int64 = jm_getAdvertisements_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_storeFrontAdvertisementsStatisticsDomNodeInterface : int64 = StoreFrontAdvertisementsStatisticsView__new_1(l_storeFrontAdvertisementsStatisticsInterface)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_storeFrontInventoryStatisticsInterface : int64 = jm_getInventory_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_storeFrontInventoryStatisticsDomNodeInterface : int64 = StoreFrontInventoryStatisticsView__new_1(l_storeFrontInventoryStatisticsInterface)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontInventoryStatisticsDomNodeInterface, l_document))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_storeFrontOrdersHistoryStatisticsInterface : int64 = jm_getOrders_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_storeFrontOrdersHistoryStatisticsDomNodeInterface : int64 = StoreFrontOrdersHistoryStatisticsView__new_1(l_storeFrontOrdersHistoryStatisticsInterface)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	if (jt(jb((RealTimeStoreFrontStatisticsView__uget_userRole(this) == jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()))))) {
-		var l_storeFrontUsersStatisticsInterface : int64 = jm_getUsers_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
-		if ((jexc != 0l)) {
-			return 0l
-		}
-		var l_storeFrontUsersStatisticsDomNodeInterface : int64 = StoreFrontUsersStatisticsView__new_1(l_storeFrontUsersStatisticsInterface)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-		jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontUsersStatisticsDomNodeInterface, l_document))
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	return l_node
+    var l_document : int64 = p_document
+        var l_node : int64 = jm_createElement_1__hS(l_document, jgetf_NAME(StoreFrontStatisticsData__s_getInstance_0()))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_storeFrontAdvertisementsStatisticsInterface : int64 = jm_getAdvertisements_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_storeFrontAdvertisementsStatisticsDomNodeInterface : int64 = StoreFrontAdvertisementsStatisticsView__new_1(l_storeFrontAdvertisementsStatisticsInterface)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_storeFrontInventoryStatisticsInterface : int64 = jm_getInventory_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_storeFrontInventoryStatisticsDomNodeInterface : int64 = StoreFrontInventoryStatisticsView__new_1(l_storeFrontInventoryStatisticsInterface)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontInventoryStatisticsDomNodeInterface, l_document))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_storeFrontOrdersHistoryStatisticsInterface : int64 = jm_getOrders_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_storeFrontOrdersHistoryStatisticsDomNodeInterface : int64 = StoreFrontOrdersHistoryStatisticsView__new_1(l_storeFrontOrdersHistoryStatisticsInterface)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document))
+        if ((jexc != 0l)) {
+return 0l
+}
+        if (jt(jb((RealTimeStoreFrontStatisticsView__uget_userRole(this) == jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()))))) {
+            var l_storeFrontUsersStatisticsInterface : int64 = jm_getUsers_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
+            if ((jexc != 0l)) {
+return 0l
+}
+            var l_storeFrontUsersStatisticsDomNodeInterface : int64 = StoreFrontUsersStatisticsView__new_1(l_storeFrontUsersStatisticsInterface)
+            if ((jexc != 0l)) {
+return 0l
+}
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontUsersStatisticsDomNodeInterface, l_document))
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+        return l_node
 }
 

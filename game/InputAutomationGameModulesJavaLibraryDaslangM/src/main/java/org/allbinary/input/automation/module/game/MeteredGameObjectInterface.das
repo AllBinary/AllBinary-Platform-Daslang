@@ -5,10 +5,10 @@
 // jabstract MeteredGameObjectInterface isDropping_0
 var MeteredGameObjectInterface__sinit : int64 = 0l
 def MeteredGameObjectInterface__clinit() : int64 {
-	if ((MeteredGameObjectInterface__sinit != 0l)) {
-		return 0l
-	}
-	MeteredGameObjectInterface__sinit = 1l
-	return 0l
+    if ((MeteredGameObjectInterface__sinit != 0l)) {
+        return 0l
+    }
+    MeteredGameObjectInterface__sinit = 1l
+    return 0l
 }
 

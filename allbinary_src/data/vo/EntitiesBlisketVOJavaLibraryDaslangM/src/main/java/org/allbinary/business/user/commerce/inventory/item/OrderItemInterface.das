@@ -14,10 +14,10 @@
 // jabstract OrderItemInterface getSpecial_0
 var OrderItemInterface__sinit : int64 = 0l
 def OrderItemInterface__clinit() : int64 {
-	if ((OrderItemInterface__sinit != 0l)) {
-		return 0l
-	}
-	OrderItemInterface__sinit = 1l
-	return 0l
+    if ((OrderItemInterface__sinit != 0l)) {
+        return 0l
+    }
+    OrderItemInterface__sinit = 1l
+    return 0l
 }
 

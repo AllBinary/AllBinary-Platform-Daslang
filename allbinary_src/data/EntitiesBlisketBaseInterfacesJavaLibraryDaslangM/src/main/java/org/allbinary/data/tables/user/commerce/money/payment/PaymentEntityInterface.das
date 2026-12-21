@@ -9,10 +9,10 @@
 // jabstract PaymentEntityInterface insert_1
 var PaymentEntityInterface__sinit : int64 = 0l
 def PaymentEntityInterface__clinit() : int64 {
-	if ((PaymentEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	PaymentEntityInterface__sinit = 1l
-	return 0l
+    if ((PaymentEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    PaymentEntityInterface__sinit = 1l
+    return 0l
 }
 

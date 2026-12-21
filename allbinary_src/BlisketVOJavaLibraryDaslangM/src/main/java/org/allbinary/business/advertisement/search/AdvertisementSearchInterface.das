@@ -15,10 +15,10 @@
 // jabstract AdvertisementSearchInterface setSearchParams_1
 var AdvertisementSearchInterface__sinit : int64 = 0l
 def AdvertisementSearchInterface__clinit() : int64 {
-	if ((AdvertisementSearchInterface__sinit != 0l)) {
-		return 0l
-	}
-	AdvertisementSearchInterface__sinit = 1l
-	return 0l
+    if ((AdvertisementSearchInterface__sinit != 0l)) {
+        return 0l
+    }
+    AdvertisementSearchInterface__sinit = 1l
+    return 0l
 }
 

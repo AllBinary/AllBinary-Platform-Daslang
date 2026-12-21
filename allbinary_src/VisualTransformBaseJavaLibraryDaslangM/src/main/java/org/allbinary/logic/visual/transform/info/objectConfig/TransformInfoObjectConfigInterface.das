@@ -14,10 +14,10 @@
 // jabstract TransformInfoObjectConfigInterface toString_0
 var TransformInfoObjectConfigInterface__sinit : int64 = 0l
 def TransformInfoObjectConfigInterface__clinit() : int64 {
-	if ((TransformInfoObjectConfigInterface__sinit != 0l)) {
-		return 0l
-	}
-	TransformInfoObjectConfigInterface__sinit = 1l
-	return 0l
+    if ((TransformInfoObjectConfigInterface__sinit != 0l)) {
+        return 0l
+    }
+    TransformInfoObjectConfigInterface__sinit = 1l
+    return 0l
 }
 

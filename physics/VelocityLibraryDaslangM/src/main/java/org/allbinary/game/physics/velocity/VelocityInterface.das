@@ -10,10 +10,10 @@
 // jabstract VelocityInterface setMaxReverseVelocity_1
 var VelocityInterface__sinit : int64 = 0l
 def VelocityInterface__clinit() : int64 {
-	if ((VelocityInterface__sinit != 0l)) {
-		return 0l
-	}
-	VelocityInterface__sinit = 1l
-	return 0l
+    if ((VelocityInterface__sinit != 0l)) {
+        return 0l
+    }
+    VelocityInterface__sinit = 1l
+    return 0l
 }
 

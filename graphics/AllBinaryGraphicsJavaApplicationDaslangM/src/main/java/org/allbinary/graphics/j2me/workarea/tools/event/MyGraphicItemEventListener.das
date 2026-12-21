@@ -7,10 +7,10 @@
 // jabstract MyGraphicItemEventListener deselect_1
 var MyGraphicItemEventListener__sinit : int64 = 0l
 def MyGraphicItemEventListener__clinit() : int64 {
-	if ((MyGraphicItemEventListener__sinit != 0l)) {
-		return 0l
-	}
-	MyGraphicItemEventListener__sinit = 1l
-	return 0l
+    if ((MyGraphicItemEventListener__sinit != 0l)) {
+        return 0l
+    }
+    MyGraphicItemEventListener__sinit = 1l
+    return 0l
 }
 

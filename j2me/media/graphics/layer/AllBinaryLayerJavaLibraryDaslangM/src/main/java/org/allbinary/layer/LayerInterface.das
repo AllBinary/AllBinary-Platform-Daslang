@@ -20,10 +20,10 @@
 // jabstract LayerInterface getType_0
 var LayerInterface__sinit : int64 = 0l
 def LayerInterface__clinit() : int64 {
-	if ((LayerInterface__sinit != 0l)) {
-		return 0l
-	}
-	LayerInterface__sinit = 1l
-	return 0l
+    if ((LayerInterface__sinit != 0l)) {
+        return 0l
+    }
+    LayerInterface__sinit = 1l
+    return 0l
 }
 

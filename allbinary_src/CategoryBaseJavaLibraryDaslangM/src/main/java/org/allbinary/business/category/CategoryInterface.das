@@ -16,10 +16,10 @@
 // jabstract CategoryInterface log_0
 var CategoryInterface__sinit : int64 = 0l
 def CategoryInterface__clinit() : int64 {
-	if ((CategoryInterface__sinit != 0l)) {
-		return 0l
-	}
-	CategoryInterface__sinit = 1l
-	return 0l
+    if ((CategoryInterface__sinit != 0l)) {
+        return 0l
+    }
+    CategoryInterface__sinit = 1l
+    return 0l
 }
 

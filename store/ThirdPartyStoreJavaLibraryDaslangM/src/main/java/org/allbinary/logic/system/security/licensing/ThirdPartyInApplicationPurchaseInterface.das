@@ -14,10 +14,10 @@
 // jabstract ThirdPartyInApplicationPurchaseInterface isEnabled_0
 var ThirdPartyInApplicationPurchaseInterface__sinit : int64 = 0l
 def ThirdPartyInApplicationPurchaseInterface__clinit() : int64 {
-	if ((ThirdPartyInApplicationPurchaseInterface__sinit != 0l)) {
-		return 0l
-	}
-	ThirdPartyInApplicationPurchaseInterface__sinit = 1l
-	return 0l
+    if ((ThirdPartyInApplicationPurchaseInterface__sinit != 0l)) {
+        return 0l
+    }
+    ThirdPartyInApplicationPurchaseInterface__sinit = 1l
+    return 0l
 }
 

@@ -4,109 +4,109 @@
 var GameFeatureFactory__sinit : int64 = 0l
 var GameFeatureFactory__sv_instance : int64 = 0l
 def GameFeatureFactory__sget_instance() : int64 {
-	GameFeatureFactory__clinit()
-	return GameFeatureFactory__sv_instance
+    GameFeatureFactory__clinit()
+    return GameFeatureFactory__sv_instance
 }
 def GameFeatureFactory__sset_instance(var v : int64) : int64 {
-	GameFeatureFactory__clinit()
-	GameFeatureFactory__sv_instance = v
-	return v
+    GameFeatureFactory__clinit()
+    GameFeatureFactory__sv_instance = v
+    return v
 }
 def GameFeatureFactory__clinit() : int64 {
-	if ((GameFeatureFactory__sinit != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__sinit = 1l
-	Object__clinit()
-	GameFeatureFactory__sv_instance = GameFeatureFactory__new_0()
-	return 0l
+    if ((GameFeatureFactory__sinit != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__sinit = 1l
+    Object__clinit()
+    GameFeatureFactory__sv_instance = GameFeatureFactory__new_0()
+    return 0l
 }
 def GameFeatureFactory__initFields(var this : int64) : int64 {
-	GameFeatureFactory__uset_SOUND(this, GameFeature__new_1(jr_str("Sound")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_MUSIC(this, GameFeature__new_1(jr_str("Music")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_SCREEN_SHAKE(this, Feature__new_1(jr_str("Screen Shake")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_POST_IMAGE_LOADING_MODIFICATION(this, Feature__new_1(jr_str("Post Image Loading Modification (Scaling, Rotation, or Other)")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_HEALTH_BARS(this, GameFeature__new_1(jr_str("Health Bars")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_DAMAGE_FLOATERS(this, GameFeature__new_1(jr_str("Damage Floaters")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_GAME_INPUT_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Game Input Layer Processor")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_ARTIFICIAL_INTELLEGENCE_PROCESSOR(this, GameFeature__new_1(jr_str("Artificial Intelligence Layer Processor")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Collidable Interface Layer Processor")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_TICKABLE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Tickable Layer Processor")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_CHEATING(this, GameFeature__new_1(jr_str("Cheating")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_DROPPED_ITEMS(this, GameFeature__new_1(jr_str("Drops")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_DROPPED_ITEMS_FROM_DEATH(this, GameFeature__new_1(jr_str("Drops from Dead")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_TEST_DESTROYED_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Destroyed Layer Processor")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_COLLISIONS_WITH_SOURCE(this, GameFeature__new_1(jr_str("Allow Collisions With Source")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__uset_COLLISIONS_FORCED_TWO_DIMENSIONAL(this, GameFeature__new_1(jr_str("Collisions Forced Two Dimensional")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    GameFeatureFactory__uset_SOUND(this, GameFeature__new_1(jr_str("Sound")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_MUSIC(this, GameFeature__new_1(jr_str("Music")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_SCREEN_SHAKE(this, Feature__new_1(jr_str("Screen Shake")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_POST_IMAGE_LOADING_MODIFICATION(this, Feature__new_1(jr_str("Post Image Loading Modification (Scaling, Rotation, or Other)")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_HEALTH_BARS(this, GameFeature__new_1(jr_str("Health Bars")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_DAMAGE_FLOATERS(this, GameFeature__new_1(jr_str("Damage Floaters")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_GAME_INPUT_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Game Input Layer Processor")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_ARTIFICIAL_INTELLEGENCE_PROCESSOR(this, GameFeature__new_1(jr_str("Artificial Intelligence Layer Processor")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Collidable Interface Layer Processor")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_TICKABLE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Tickable Layer Processor")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_CHEATING(this, GameFeature__new_1(jr_str("Cheating")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_DROPPED_ITEMS(this, GameFeature__new_1(jr_str("Drops")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_DROPPED_ITEMS_FROM_DEATH(this, GameFeature__new_1(jr_str("Drops from Dead")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_TEST_DESTROYED_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Destroyed Layer Processor")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_COLLISIONS_WITH_SOURCE(this, GameFeature__new_1(jr_str("Allow Collisions With Source")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__uset_COLLISIONS_FORCED_TWO_DIMENSIONAL(this, GameFeature__new_1(jr_str("Collisions Forced Two Dimensional")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def GameFeatureFactory__s_getInstance_0() : int64 {
-	GameFeatureFactory__clinit()
-	return GameFeatureFactory__sget_instance()
+    GameFeatureFactory__clinit()
+        return GameFeatureFactory__sget_instance()
 }
 def GameFeatureFactory__init_0(var this : int64) : int64 {
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	GameFeatureFactory__initFields(this)
-	return 0l
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    GameFeatureFactory__initFields(this)
+    return 0l
 }
 def GameFeatureFactory__new_0() : int64 {
-	GameFeatureFactory__clinit()
-	var this : int64 = jnew(jcid_GameFeatureFactory, jsize_GameFeatureFactory)
-	GameFeatureFactory__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    GameFeatureFactory__clinit()
+    var this : int64 = jnew(jcid_GameFeatureFactory, jsize_GameFeatureFactory)
+    GameFeatureFactory__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 

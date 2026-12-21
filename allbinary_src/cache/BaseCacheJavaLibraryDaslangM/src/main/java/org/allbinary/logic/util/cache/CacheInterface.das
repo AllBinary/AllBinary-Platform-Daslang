@@ -5,10 +5,10 @@
 // jabstract CacheInterface clear_0
 var CacheInterface__sinit : int64 = 0l
 def CacheInterface__clinit() : int64 {
-	if ((CacheInterface__sinit != 0l)) {
-		return 0l
-	}
-	CacheInterface__sinit = 1l
-	return 0l
+    if ((CacheInterface__sinit != 0l)) {
+        return 0l
+    }
+    CacheInterface__sinit = 1l
+    return 0l
 }
 

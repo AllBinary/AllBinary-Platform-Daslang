@@ -4,192 +4,192 @@
 var SmallLongFactory__sinit : int64 = 0l
 var SmallLongFactory__sv_instance : int64 = 0l
 def SmallLongFactory__sget_instance() : int64 {
-	SmallLongFactory__clinit()
-	return SmallLongFactory__sv_instance
+    SmallLongFactory__clinit()
+    return SmallLongFactory__sv_instance
 }
 def SmallLongFactory__sset_instance(var v : int64) : int64 {
-	SmallLongFactory__clinit()
-	SmallLongFactory__sv_instance = v
-	return v
+    SmallLongFactory__clinit()
+    SmallLongFactory__sv_instance = v
+    return v
 }
 def SmallLongFactory__clinit() : int64 {
-	if ((SmallLongFactory__sinit != 0l)) {
-		return 0l
-	}
-	SmallLongFactory__sinit = 1l
-	Object__clinit()
-	SmallLongFactory__sv_instance = SmallLongFactory__new_0()
-	return 0l
+    if ((SmallLongFactory__sinit != 0l)) {
+        return 0l
+    }
+    SmallLongFactory__sinit = 1l
+    Object__clinit()
+    SmallLongFactory__sv_instance = SmallLongFactory__new_0()
+    return 0l
 }
 def SmallLongFactory__initFields(var this : int64) : int64 {
-	SmallLongFactory__uset_NEGATIVE_MAX(this, 500l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	SmallLongFactory__uset_POSITIVE_MAX(this, 721l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	SmallLongFactory__uset_INTEGER_ARRAY(this, jr_newArray(ji((SmallLongFactory__uget_NEGATIVE_MAX(this) + SmallLongFactory__uget_POSITIVE_MAX(this)))))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	SmallLongFactory__uset_STRING_ARRAY(this, jr_newArray(ji((SmallLongFactory__uget_NEGATIVE_MAX(this) + SmallLongFactory__uget_POSITIVE_MAX(this)))))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	SmallLongFactory__uset_MIN(this, 0l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	SmallLongFactory__uset_lastMin(this, 0l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	SmallLongFactory__uset_lastNegativeMin(this, 0l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    SmallLongFactory__uset_NEGATIVE_MAX(this, 500l)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    SmallLongFactory__uset_POSITIVE_MAX(this, 721l)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    SmallLongFactory__uset_INTEGER_ARRAY(this, jr_newArray(ji((SmallLongFactory__uget_NEGATIVE_MAX(this) + SmallLongFactory__uget_POSITIVE_MAX(this)))))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    SmallLongFactory__uset_STRING_ARRAY(this, jr_newArray(ji((SmallLongFactory__uget_NEGATIVE_MAX(this) + SmallLongFactory__uget_POSITIVE_MAX(this)))))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    SmallLongFactory__uset_MIN(this, 0l)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    SmallLongFactory__uset_lastMin(this, 0l)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    SmallLongFactory__uset_lastNegativeMin(this, 0l)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def SmallLongFactory__s_getInstance_0() : int64 {
-	SmallLongFactory__clinit()
-	return SmallLongFactory__sget_instance()
+    SmallLongFactory__clinit()
+        return SmallLongFactory__sget_instance()
 }
 def SmallLongFactory__m_initWithRange_2__pII(var this : int64; var p_value : int64; var p_negativeValue : int64) : int64 {
-	var l_value : int64 = p_value
-	var l_negativeValue : int64 = p_negativeValue
-	{
-		var l_index : int64 = ji((l_value - 1l))
-		var jfirst_N66454 : bool = true
-		while (true) {
-			if ((!jfirst_N66454)) {
-				l_index = ji((l_index - 1l))
-			}
-			jfirst_N66454 = false
-			if ((!jt(jb((l_index >= SmallLongFactory__uget_lastMin(this)))))) {
-				break
-			}
-			jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallLongFactory__uget_NEGATIVE_MAX(this))), Long__new_1(l_index))
-			if ((jexc != 0l)) {
-				break
-			}
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	{
-		var l_index_d1 : int64 = ji((l_negativeValue - 1l))
-		var jfirst_N66615 : bool = true
-		while (true) {
-			if ((!jfirst_N66615)) {
-				l_index_d1 = ji((l_index_d1 - 1l))
-			}
-			jfirst_N66615 = false
-			if ((!jt(jb((l_index_d1 >= SmallLongFactory__uget_lastNegativeMin(this)))))) {
-				break
-			}
-			jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index_d1, Long__new_1(ji((0l - l_index_d1))))
-			if ((jexc != 0l)) {
-				break
-			}
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	if (jt(jb((SmallLongFactory__uget_lastMin(this) < l_value)))) {
-		SmallLongFactory__uset_lastMin(this, l_value)
-		SmallLongFactory__uset_MIN(this, l_value)
-	}
-	if (jt(jb((SmallLongFactory__uget_lastNegativeMin(this) < l_negativeValue)))) {
-		SmallLongFactory__uset_lastNegativeMin(this, l_negativeValue)
-	}
-	return 0l
+    var l_value : int64 = p_value
+    var l_negativeValue : int64 = p_negativeValue
+        {
+            var l_index : int64 = ji((l_value - 1l))
+            var jfirst_N66454 : bool = true
+            while (true) {
+                if ((!jfirst_N66454)) {
+                    l_index = ji((l_index - 1l))
+                }
+                jfirst_N66454 = false
+                if ((!jt(jb((l_index >= SmallLongFactory__uget_lastMin(this)))))) {
+                    break
+                }
+            jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallLongFactory__uget_NEGATIVE_MAX(this))), Long__new_1(l_index))
+            if ((jexc != 0l)) {
+break
+}
+            }
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+        {
+            var l_index_d1 : int64 = ji((l_negativeValue - 1l))
+            var jfirst_N66615 : bool = true
+            while (true) {
+                if ((!jfirst_N66615)) {
+                    l_index_d1 = ji((l_index_d1 - 1l))
+                }
+                jfirst_N66615 = false
+                if ((!jt(jb((l_index_d1 >= SmallLongFactory__uget_lastNegativeMin(this)))))) {
+                    break
+                }
+            jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index_d1, Long__new_1(ji((0l - l_index_d1))))
+            if ((jexc != 0l)) {
+break
+}
+            }
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+        if (jt(jb((SmallLongFactory__uget_lastMin(this) < l_value)))) {
+            SmallLongFactory__uset_lastMin(this, l_value)
+            SmallLongFactory__uset_MIN(this, l_value)
+        }
+        if (jt(jb((SmallLongFactory__uget_lastNegativeMin(this) < l_negativeValue)))) {
+            SmallLongFactory__uset_lastNegativeMin(this, l_negativeValue)
+        }
+    return 0l
 }
 def SmallLongFactory__m_init_0(var this : int64) : int64 {
-	if (jt(jb((jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), 0l) == 0l)))) {
-		if (jt(jb((jt(jb((SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this)))) || jt(jb((SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this)))))))) {
-			{
-				var l_index : int64 = ji((SmallLongFactory__uget_POSITIVE_MAX(this) - 1l))
-				var jfirst_N67075 : bool = true
-				while (true) {
-					if ((!jfirst_N67075)) {
-						l_index = ji((l_index - 1l))
-					}
-					jfirst_N67075 = false
-					if ((!jt(jb((l_index >= SmallLongFactory__uget_lastMin(this)))))) {
-						break
-					}
-					jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallLongFactory__uget_NEGATIVE_MAX(this))), Long__new_1(l_index))
-					if ((jexc != 0l)) {
-						break
-					}
-				}
-			}
-			if ((jexc != 0l)) {
-				return 0l
-			}
-			{
-				var l_index_d1 : int64 = ji((SmallLongFactory__uget_NEGATIVE_MAX(this) - 1l))
-				var jfirst_N67239 : bool = true
-				while (true) {
-					if ((!jfirst_N67239)) {
-						l_index_d1 = ji((l_index_d1 - 1l))
-					}
-					jfirst_N67239 = false
-					if ((!jt(jb((l_index_d1 >= SmallLongFactory__uget_lastNegativeMin(this)))))) {
-						break
-					}
-					jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index_d1, Long__new_1(ji((0l - l_index_d1))))
-					if ((jexc != 0l)) {
-						break
-					}
-				}
-			}
-			if ((jexc != 0l)) {
-				return 0l
-			}
-			SmallLongFactory__uset_lastMin(this, SmallLongFactory__uget_POSITIVE_MAX(this))
-			SmallLongFactory__uset_lastNegativeMin(this, SmallLongFactory__uget_NEGATIVE_MAX(this))
-		}
-	}
-	return 0l
+        if (jt(jb((jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), 0l) == 0l)))) {
+            if (jt(jb((jt(jb((SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this)))) || jt(jb((SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this)))))))) {
+                {
+                    var l_index : int64 = ji((SmallLongFactory__uget_POSITIVE_MAX(this) - 1l))
+                    var jfirst_N67075 : bool = true
+                    while (true) {
+                        if ((!jfirst_N67075)) {
+                            l_index = ji((l_index - 1l))
+                        }
+                        jfirst_N67075 = false
+                        if ((!jt(jb((l_index >= SmallLongFactory__uget_lastMin(this)))))) {
+                            break
+                        }
+                    jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((l_index + SmallLongFactory__uget_NEGATIVE_MAX(this))), Long__new_1(l_index))
+                    if ((jexc != 0l)) {
+break
+}
+                    }
+                }
+                if ((jexc != 0l)) {
+return 0l
+}
+                {
+                    var l_index_d1 : int64 = ji((SmallLongFactory__uget_NEGATIVE_MAX(this) - 1l))
+                    var jfirst_N67239 : bool = true
+                    while (true) {
+                        if ((!jfirst_N67239)) {
+                            l_index_d1 = ji((l_index_d1 - 1l))
+                        }
+                        jfirst_N67239 = false
+                        if ((!jt(jb((l_index_d1 >= SmallLongFactory__uget_lastNegativeMin(this)))))) {
+                            break
+                        }
+                    jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index_d1, Long__new_1(ji((0l - l_index_d1))))
+                    if ((jexc != 0l)) {
+break
+}
+                    }
+                }
+                if ((jexc != 0l)) {
+return 0l
+}
+                SmallLongFactory__uset_lastMin(this, SmallLongFactory__uget_POSITIVE_MAX(this))
+                SmallLongFactory__uset_lastNegativeMin(this, SmallLongFactory__uget_NEGATIVE_MAX(this))
+            }
+        }
+    return 0l
 }
 def SmallLongFactory__init_0(var this : int64) : int64 {
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	SmallLongFactory__initFields(this)
-	return 0l
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    SmallLongFactory__initFields(this)
+    return 0l
 }
 def SmallLongFactory__new_0() : int64 {
-	SmallLongFactory__clinit()
-	var this : int64 = jnew(jcid_SmallLongFactory, jsize_SmallLongFactory)
-	SmallLongFactory__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    SmallLongFactory__clinit()
+    var this : int64 = jnew(jcid_SmallLongFactory, jsize_SmallLongFactory)
+    SmallLongFactory__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def SmallLongFactory__m_getInstanceNoThrow_1__pL(var this : int64; var p_index : int64) : int64 {
-	var l_index : int64 = p_index
-	if (jt(jb((jladd(l_index, SmallLongFactory__uget_NEGATIVE_MAX(this)) > ji((jr_alen(SmallLongFactory__uget_INTEGER_ARRAY(this)) - 1l)))))) {
-		return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((((-1l)) + SmallLongFactory__uget_NEGATIVE_MAX(this))))
-	}
-	return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), ji(((ji(l_index)) + SmallLongFactory__uget_NEGATIVE_MAX(this))))
+    var l_index : int64 = p_index
+        if (jt(jb((jladd(l_index, SmallLongFactory__uget_NEGATIVE_MAX(this)) > ji((jr_alen(SmallLongFactory__uget_INTEGER_ARRAY(this)) - 1l)))))) {
+            return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((((-1l)) + SmallLongFactory__uget_NEGATIVE_MAX(this))))
+        }
+        return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), ji(((ji(l_index)) + SmallLongFactory__uget_NEGATIVE_MAX(this))))
 }
 def SmallLongFactory__m_getString_1__pI(var this : int64; var p_index : int64) : int64 {
-	var l_index : int64 = p_index
-	var l_i : int64 = ji((l_index + SmallLongFactory__uget_NEGATIVE_MAX(this)))
-	if (jt(jb((jr_aget(SmallLongFactory__uget_STRING_ARRAY(this), l_i) == 0l)))) {
-		jr_aset(SmallLongFactory__uget_STRING_ARRAY(this), l_i, jm_toString_0(jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), l_i)))
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	return jr_aget(SmallLongFactory__uget_STRING_ARRAY(this), l_i)
+    var l_index : int64 = p_index
+        var l_i : int64 = ji((l_index + SmallLongFactory__uget_NEGATIVE_MAX(this)))
+        if (jt(jb((jr_aget(SmallLongFactory__uget_STRING_ARRAY(this), l_i) == 0l)))) {
+            jr_aset(SmallLongFactory__uget_STRING_ARRAY(this), l_i, jm_toString_0(jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), l_i)))
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+        return jr_aget(SmallLongFactory__uget_STRING_ARRAY(this), l_i)
 }
 

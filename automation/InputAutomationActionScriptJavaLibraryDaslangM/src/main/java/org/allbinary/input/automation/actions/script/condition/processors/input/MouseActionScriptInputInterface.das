@@ -7,10 +7,10 @@
 // jabstract MouseActionScriptInputInterface log_0
 var MouseActionScriptInputInterface__sinit : int64 = 0l
 def MouseActionScriptInputInterface__clinit() : int64 {
-	if ((MouseActionScriptInputInterface__sinit != 0l)) {
-		return 0l
-	}
-	MouseActionScriptInputInterface__sinit = 1l
-	return 0l
+    if ((MouseActionScriptInputInterface__sinit != 0l)) {
+        return 0l
+    }
+    MouseActionScriptInputInterface__sinit = 1l
+    return 0l
 }
 

@@ -10,10 +10,10 @@
 // jabstract AbeLicenseInterface toString_0
 var AbeLicenseInterface__sinit : int64 = 0l
 def AbeLicenseInterface__clinit() : int64 {
-	if ((AbeLicenseInterface__sinit != 0l)) {
-		return 0l
-	}
-	AbeLicenseInterface__sinit = 1l
-	return 0l
+    if ((AbeLicenseInterface__sinit != 0l)) {
+        return 0l
+    }
+    AbeLicenseInterface__sinit = 1l
+    return 0l
 }
 

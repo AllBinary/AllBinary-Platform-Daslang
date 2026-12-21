@@ -5,10 +5,10 @@
 // jabstract PermissionItemsEntityInterface update_1
 var PermissionItemsEntityInterface__sinit : int64 = 0l
 def PermissionItemsEntityInterface__clinit() : int64 {
-	if ((PermissionItemsEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	PermissionItemsEntityInterface__sinit = 1l
-	return 0l
+    if ((PermissionItemsEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    PermissionItemsEntityInterface__sinit = 1l
+    return 0l
 }
 

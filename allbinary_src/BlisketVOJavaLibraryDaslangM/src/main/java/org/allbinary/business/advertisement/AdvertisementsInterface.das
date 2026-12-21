@@ -19,10 +19,10 @@
 // jabstract AdvertisementsInterface toString_0
 var AdvertisementsInterface__sinit : int64 = 0l
 def AdvertisementsInterface__clinit() : int64 {
-	if ((AdvertisementsInterface__sinit != 0l)) {
-		return 0l
-	}
-	AdvertisementsInterface__sinit = 1l
-	return 0l
+    if ((AdvertisementsInterface__sinit != 0l)) {
+        return 0l
+    }
+    AdvertisementsInterface__sinit = 1l
+    return 0l
 }
 

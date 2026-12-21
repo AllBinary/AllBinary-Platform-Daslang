@@ -14,10 +14,10 @@
 // jabstract BasicVelocityInterface addVelocityi_3
 var BasicVelocityInterface__sinit : int64 = 0l
 def BasicVelocityInterface__clinit() : int64 {
-	if ((BasicVelocityInterface__sinit != 0l)) {
-		return 0l
-	}
-	BasicVelocityInterface__sinit = 1l
-	return 0l
+    if ((BasicVelocityInterface__sinit != 0l)) {
+        return 0l
+    }
+    BasicVelocityInterface__sinit = 1l
+    return 0l
 }
 

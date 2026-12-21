@@ -6,10 +6,10 @@
 // jabstract LayerPlacementInterface getInstance_0
 var LayerPlacementInterface__sinit : int64 = 0l
 def LayerPlacementInterface__clinit() : int64 {
-	if ((LayerPlacementInterface__sinit != 0l)) {
-		return 0l
-	}
-	LayerPlacementInterface__sinit = 1l
-	return 0l
+    if ((LayerPlacementInterface__sinit != 0l)) {
+        return 0l
+    }
+    LayerPlacementInterface__sinit = 1l
+    return 0l
 }
 

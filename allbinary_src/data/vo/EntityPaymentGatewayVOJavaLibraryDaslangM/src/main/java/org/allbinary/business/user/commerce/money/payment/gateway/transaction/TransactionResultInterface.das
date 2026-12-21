@@ -25,10 +25,10 @@
 // jabstract TransactionResultInterface getException7_0
 var TransactionResultInterface__sinit : int64 = 0l
 def TransactionResultInterface__clinit() : int64 {
-	if ((TransactionResultInterface__sinit != 0l)) {
-		return 0l
-	}
-	TransactionResultInterface__sinit = 1l
-	return 0l
+    if ((TransactionResultInterface__sinit != 0l)) {
+        return 0l
+    }
+    TransactionResultInterface__sinit = 1l
+    return 0l
 }
 

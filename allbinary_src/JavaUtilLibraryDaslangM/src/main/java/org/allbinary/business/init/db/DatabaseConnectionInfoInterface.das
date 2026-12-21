@@ -20,10 +20,10 @@
 // jabstract DatabaseConnectionInfoInterface getPasswordKey_0
 var DatabaseConnectionInfoInterface__sinit : int64 = 0l
 def DatabaseConnectionInfoInterface__clinit() : int64 {
-	if ((DatabaseConnectionInfoInterface__sinit != 0l)) {
-		return 0l
-	}
-	DatabaseConnectionInfoInterface__sinit = 1l
-	return 0l
+    if ((DatabaseConnectionInfoInterface__sinit != 0l)) {
+        return 0l
+    }
+    DatabaseConnectionInfoInterface__sinit = 1l
+    return 0l
 }
 

@@ -3,83 +3,83 @@
 // jfield RepairTechnology level maxLevel
 var RepairTechnology__sinit : int64 = 0l
 def RepairTechnology__clinit() : int64 {
-	if ((RepairTechnology__sinit != 0l)) {
-		return 0l
-	}
-	RepairTechnology__sinit = 1l
-	Object__clinit()
-	return 0l
+    if ((RepairTechnology__sinit != 0l)) {
+        return 0l
+    }
+    RepairTechnology__sinit = 1l
+    Object__clinit()
+    return 0l
 }
 def RepairTechnology__initFields(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def RepairTechnology__init_1(var this : int64; var p_maxLevel : int64) : int64 {
-	var l_maxLevel : int64 = p_maxLevel
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	RepairTechnology__initFields(this)
-	RepairTechnology__uset_maxLevel(this, l_maxLevel)
-	return 0l
+    var l_maxLevel : int64 = p_maxLevel
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    RepairTechnology__initFields(this)
+        RepairTechnology__uset_maxLevel(this, l_maxLevel)
+    return 0l
 }
 def RepairTechnology__new_1(var p_maxLevel : int64) : int64 {
-	RepairTechnology__clinit()
-	var this : int64 = jnew(jcid_RepairTechnology, jsize_RepairTechnology)
-	RepairTechnology__init_1(this, p_maxLevel)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    RepairTechnology__clinit()
+    var this : int64 = jnew(jcid_RepairTechnology, jsize_RepairTechnology)
+    RepairTechnology__init_1(this, p_maxLevel)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def RepairTechnology__m_isCompleted_0(var this : int64) : int64 {
-	return 0l
+        return 0l
 }
 def RepairTechnology__m_getPercentComplete_0(var this : int64) : int64 {
-	return 0l
+        return 0l
 }
 def RepairTechnology__m_getLevel_0(var this : int64) : int64 {
-	return RepairTechnology__uget_level(this)
+        return RepairTechnology__uget_level(this)
 }
 def RepairTechnology__m_getMaxLevel_0(var this : int64) : int64 {
-	return RepairTechnology__uget_maxLevel(this)
+        return RepairTechnology__uget_maxLevel(this)
 }
 def RepairTechnology__m_getCost_0(var this : int64) : int64 {
-	return 0l
+        return 0l
 }
 def RepairTechnology__m_downgrade_0(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def RepairTechnology__m_getDowngradeCost_0(var this : int64) : int64 {
-	return 0l
+        return 0l
 }
 def RepairTechnology__m_isDowngradeable_0(var this : int64) : int64 {
-	return 0l
+        return 0l
 }
 def RepairTechnology__m_getUpgradeCost_0(var this : int64) : int64 {
-	return ji(((ji((jm_getLevel_0(this) * jm_getLevel_0(this)))) * 1000l))
+        return ji(((ji((jm_getLevel_0(this) * jm_getLevel_0(this)))) * 1000l))
 }
 def RepairTechnology__m_isUpgradeable_0(var this : int64) : int64 {
-	if (jt(jb((jm_getLevel_0(this) < jm_getMaxLevel_0(this))))) {
-		return 1l
-	} else {
-		return 0l
-	}
-	return 0l
+        if (jt(jb((jm_getLevel_0(this) < jm_getMaxLevel_0(this))))) {
+            return 1l
+        } else {
+            return 0l
+        }
+    return 0l
 }
 def RepairTechnology__m_upgrade_0(var this : int64) : int64 {
-	RepairTechnology__uset_level(this, ji((RepairTechnology__uget_level(this) + 1l)))
-	var l_unitTechnologySingletonFactory : int64 = UnitTechnologySingletonFactory__s_getInstance_0()
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_setRepair_1__hI(l_unitTechnologySingletonFactory, ji((jm_getRepair_0(l_unitTechnologySingletonFactory) + (ji((jm_getLevel_0(this) * 10l))))))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+        RepairTechnology__uset_level(this, ji((RepairTechnology__uget_level(this) + 1l)))
+        var l_unitTechnologySingletonFactory : int64 = UnitTechnologySingletonFactory__s_getInstance_0()
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_setRepair_1__hI(l_unitTechnologySingletonFactory, ji((jm_getRepair_0(l_unitTechnologySingletonFactory) + (ji((jm_getLevel_0(this) * 10l))))))
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def RepairTechnology__m_isSelfUpgradeable_0(var this : int64) : int64 {
-	return 0l
+        return 0l
 }
 

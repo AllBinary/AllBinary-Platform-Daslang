@@ -26,10 +26,10 @@
 // jabstract WeblisketSessionInterface setUserName_1
 var WeblisketSessionInterface__sinit : int64 = 0l
 def WeblisketSessionInterface__clinit() : int64 {
-	if ((WeblisketSessionInterface__sinit != 0l)) {
-		return 0l
-	}
-	WeblisketSessionInterface__sinit = 1l
-	return 0l
+    if ((WeblisketSessionInterface__sinit != 0l)) {
+        return 0l
+    }
+    WeblisketSessionInterface__sinit = 1l
+    return 0l
 }
 

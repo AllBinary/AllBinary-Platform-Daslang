@@ -12,10 +12,10 @@
 // jabstract OperatingSystemInterface toString_0
 var OperatingSystemInterface__sinit : int64 = 0l
 def OperatingSystemInterface__clinit() : int64 {
-	if ((OperatingSystemInterface__sinit != 0l)) {
-		return 0l
-	}
-	OperatingSystemInterface__sinit = 1l
-	return 0l
+    if ((OperatingSystemInterface__sinit != 0l)) {
+        return 0l
+    }
+    OperatingSystemInterface__sinit = 1l
+    return 0l
 }
 

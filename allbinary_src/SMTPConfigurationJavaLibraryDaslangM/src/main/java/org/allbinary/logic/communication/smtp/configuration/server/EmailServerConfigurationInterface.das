@@ -10,10 +10,10 @@
 // jabstract EmailServerConfigurationInterface toString_0
 var EmailServerConfigurationInterface__sinit : int64 = 0l
 def EmailServerConfigurationInterface__clinit() : int64 {
-	if ((EmailServerConfigurationInterface__sinit != 0l)) {
-		return 0l
-	}
-	EmailServerConfigurationInterface__sinit = 1l
-	return 0l
+    if ((EmailServerConfigurationInterface__sinit != 0l)) {
+        return 0l
+    }
+    EmailServerConfigurationInterface__sinit = 1l
+    return 0l
 }
 

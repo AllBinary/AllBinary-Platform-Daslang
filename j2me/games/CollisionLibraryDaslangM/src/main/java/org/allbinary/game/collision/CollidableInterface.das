@@ -6,10 +6,10 @@
 // jabstract CollidableInterface getCollisionTypeWith_1
 var CollidableInterface__sinit : int64 = 0l
 def CollidableInterface__clinit() : int64 {
-	if ((CollidableInterface__sinit != 0l)) {
-		return 0l
-	}
-	CollidableInterface__sinit = 1l
-	return 0l
+    if ((CollidableInterface__sinit != 0l)) {
+        return 0l
+    }
+    CollidableInterface__sinit = 1l
+    return 0l
 }
 

@@ -8,10 +8,10 @@
 // jabstract TestInputInterface strafeRight_0
 var TestInputInterface__sinit : int64 = 0l
 def TestInputInterface__clinit() : int64 {
-	if ((TestInputInterface__sinit != 0l)) {
-		return 0l
-	}
-	TestInputInterface__sinit = 1l
-	return 0l
+    if ((TestInputInterface__sinit != 0l)) {
+        return 0l
+    }
+    TestInputInterface__sinit = 1l
+    return 0l
 }
 

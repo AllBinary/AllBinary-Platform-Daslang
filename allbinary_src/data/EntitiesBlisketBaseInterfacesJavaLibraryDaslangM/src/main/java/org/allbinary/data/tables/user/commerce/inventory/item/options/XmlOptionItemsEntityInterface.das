@@ -5,10 +5,10 @@
 // jabstract XmlOptionItemsEntityInterface update_1
 var XmlOptionItemsEntityInterface__sinit : int64 = 0l
 def XmlOptionItemsEntityInterface__clinit() : int64 {
-	if ((XmlOptionItemsEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	XmlOptionItemsEntityInterface__sinit = 1l
-	return 0l
+    if ((XmlOptionItemsEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    XmlOptionItemsEntityInterface__sinit = 1l
+    return 0l
 }
 

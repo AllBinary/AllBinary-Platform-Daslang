@@ -6,10 +6,10 @@
 // jabstract ProfileActionScriptInputInterface setTime_1
 var ProfileActionScriptInputInterface__sinit : int64 = 0l
 def ProfileActionScriptInputInterface__clinit() : int64 {
-	if ((ProfileActionScriptInputInterface__sinit != 0l)) {
-		return 0l
-	}
-	ProfileActionScriptInputInterface__sinit = 1l
-	return 0l
+    if ((ProfileActionScriptInputInterface__sinit != 0l)) {
+        return 0l
+    }
+    ProfileActionScriptInputInterface__sinit = 1l
+    return 0l
 }
 

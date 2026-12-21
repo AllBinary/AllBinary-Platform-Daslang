@@ -14,10 +14,10 @@
 // jabstract PaymentInterface isDefault_0
 var PaymentInterface__sinit : int64 = 0l
 def PaymentInterface__clinit() : int64 {
-	if ((PaymentInterface__sinit != 0l)) {
-		return 0l
-	}
-	PaymentInterface__sinit = 1l
-	return 0l
+    if ((PaymentInterface__sinit != 0l)) {
+        return 0l
+    }
+    PaymentInterface__sinit = 1l
+    return 0l
 }
 

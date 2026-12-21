@@ -65,10 +65,10 @@
 // jabstract StoreFrontInterface install_2
 var StoreFrontInterface__sinit : int64 = 0l
 def StoreFrontInterface__clinit() : int64 {
-	if ((StoreFrontInterface__sinit != 0l)) {
-		return 0l
-	}
-	StoreFrontInterface__sinit = 1l
-	return 0l
+    if ((StoreFrontInterface__sinit != 0l)) {
+        return 0l
+    }
+    StoreFrontInterface__sinit = 1l
+    return 0l
 }
 

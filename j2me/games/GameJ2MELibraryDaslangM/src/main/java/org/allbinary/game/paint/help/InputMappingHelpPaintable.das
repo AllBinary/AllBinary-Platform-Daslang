@@ -4,621 +4,621 @@
 var InputMappingHelpPaintable__sinit : int64 = 0l
 var InputMappingHelpPaintable__sv_AND : int64 = 0l
 def InputMappingHelpPaintable__sget_AND() : int64 {
-	InputMappingHelpPaintable__clinit()
-	return InputMappingHelpPaintable__sv_AND
+    InputMappingHelpPaintable__clinit()
+    return InputMappingHelpPaintable__sv_AND
 }
 def InputMappingHelpPaintable__sset_AND(var v : int64) : int64 {
-	InputMappingHelpPaintable__clinit()
-	InputMappingHelpPaintable__sv_AND = v
-	return v
+    InputMappingHelpPaintable__clinit()
+    InputMappingHelpPaintable__sv_AND = v
+    return v
 }
 var InputMappingHelpPaintable__sv_SEP : int64 = 0l
 def InputMappingHelpPaintable__sget_SEP() : int64 {
-	InputMappingHelpPaintable__clinit()
-	return InputMappingHelpPaintable__sv_SEP
+    InputMappingHelpPaintable__clinit()
+    return InputMappingHelpPaintable__sv_SEP
 }
 def InputMappingHelpPaintable__sset_SEP(var v : int64) : int64 {
-	InputMappingHelpPaintable__clinit()
-	InputMappingHelpPaintable__sv_SEP = v
-	return v
+    InputMappingHelpPaintable__clinit()
+    InputMappingHelpPaintable__sv_SEP = v
+    return v
 }
 var InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND : int64 = 0l
 def InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND() : int64 {
-	InputMappingHelpPaintable__clinit()
-	return InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND
+    InputMappingHelpPaintable__clinit()
+    return InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND
 }
 def InputMappingHelpPaintable__sset_MORE_THAN_TWO_IN_LIST_AND(var v : int64) : int64 {
-	InputMappingHelpPaintable__clinit()
-	InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = v
-	return v
+    InputMappingHelpPaintable__clinit()
+    InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = v
+    return v
 }
 def InputMappingHelpPaintable__clinit() : int64 {
-	if ((InputMappingHelpPaintable__sinit != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__sinit = 1l
-	HelpPaintable__clinit()
-	InputMappingHelpPaintable__sv_AND = jr_str(" and ")
-	InputMappingHelpPaintable__sv_SEP = jr_str(", ")
-	InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = jr_str(", and ")
-	return 0l
+    if ((InputMappingHelpPaintable__sinit != 0l)) {
+        return 0l
+    }
+    InputMappingHelpPaintable__sinit = 1l
+    HelpPaintable__clinit()
+    InputMappingHelpPaintable__sv_AND = jr_str(" and ")
+    InputMappingHelpPaintable__sv_SEP = jr_str(", ")
+    InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = jr_str(", and ")
+    return 0l
 }
 def InputMappingHelpPaintable__initFields(var this : int64) : int64 {
-	InputMappingHelpPaintable__uset_logUtil(this, LogUtil__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_commonStrings(this, CommonStrings__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_commonSeps(this, CommonSeps__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_stringUtil(this, StringUtil__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_basicColorFactory(this, BasicColorFactory__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_NONE(this, jgetf_NONE(GameKeyFactory__s_getInstance_0()))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_EMPTY_STRING(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_keyMappingArray(this, jr_newArray(0l))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_actionBasicColor(this, jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_inputBasicColorArray(this, jr_newArray2(0l, 0l))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_updateMyFontProperties(this, UpdateMyFontProperties__new_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    InputMappingHelpPaintable__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    InputMappingHelpPaintable__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    InputMappingHelpPaintable__uset_commonSeps(this, CommonSeps__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    InputMappingHelpPaintable__uset_stringUtil(this, StringUtil__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    InputMappingHelpPaintable__uset_basicColorFactory(this, BasicColorFactory__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    InputMappingHelpPaintable__uset_NONE(this, jgetf_NONE(GameKeyFactory__s_getInstance_0()))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    InputMappingHelpPaintable__uset_EMPTY_STRING(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    InputMappingHelpPaintable__uset_keyMappingArray(this, jr_newArray(0l))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    InputMappingHelpPaintable__uset_actionBasicColor(this, jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    InputMappingHelpPaintable__uset_inputBasicColorArray(this, jr_newArray2(0l, 0l))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    InputMappingHelpPaintable__uset_updateMyFontProperties(this, UpdateMyFontProperties__new_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def InputMappingHelpPaintable__init_3(var this : int64; var p_gameInputMappingArray : int64; var p_backgroundBasicColor : int64; var p_basicColor : int64) : int64 {
-	var l_gameInputMappingArray : int64 = p_gameInputMappingArray
-	var l_backgroundBasicColor : int64 = p_backgroundBasicColor
-	var l_basicColor : int64 = p_basicColor
-	HelpPaintable__init_3(this, jr_str("Input Mapping"), l_backgroundBasicColor, l_basicColor)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__initFields(this)
-	InputMappingHelpPaintable__uset_gameInputMappingArray(this, l_gameInputMappingArray)
-	jm_update_2__hOO(this, InputMappingHelpPaintable__uget_NONE(this), InputMappingHelpPaintable__uget_NONE(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	if (jt(jb((jt(jb((l_backgroundBasicColor == jgetf_WHITE(InputMappingHelpPaintable__uget_basicColorFactory(this))))) || jt(jb((l_basicColor == jgetf_WHITE(InputMappingHelpPaintable__uget_basicColorFactory(this))))))))) {
-		InputMappingHelpPaintable__uset_selectedBasicColor(this, jgetf_RED(InputMappingHelpPaintable__uget_basicColorFactory(this)))
-	} else {
-		InputMappingHelpPaintable__uset_selectedBasicColor(this, jgetf_WHITE(InputMappingHelpPaintable__uget_basicColorFactory(this)))
-	}
-	return 0l
+    var l_gameInputMappingArray : int64 = p_gameInputMappingArray
+    var l_backgroundBasicColor : int64 = p_backgroundBasicColor
+    var l_basicColor : int64 = p_basicColor
+        HelpPaintable__init_3(this, jr_str("Input Mapping"), l_backgroundBasicColor, l_basicColor)
+        if ((jexc != 0l)) {
+return 0l
+}
+        InputMappingHelpPaintable__initFields(this)
+        InputMappingHelpPaintable__uset_gameInputMappingArray(this, l_gameInputMappingArray)
+        jm_update_2__hOO(this, InputMappingHelpPaintable__uget_NONE(this), InputMappingHelpPaintable__uget_NONE(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        if (jt(jb((jt(jb((l_backgroundBasicColor == jgetf_WHITE(InputMappingHelpPaintable__uget_basicColorFactory(this))))) || jt(jb((l_basicColor == jgetf_WHITE(InputMappingHelpPaintable__uget_basicColorFactory(this))))))))) {
+            InputMappingHelpPaintable__uset_selectedBasicColor(this, jgetf_RED(InputMappingHelpPaintable__uget_basicColorFactory(this)))
+        } else {
+            InputMappingHelpPaintable__uset_selectedBasicColor(this, jgetf_WHITE(InputMappingHelpPaintable__uget_basicColorFactory(this)))
+        }
+    return 0l
 }
 def InputMappingHelpPaintable__new_3(var p_gameInputMappingArray : int64; var p_backgroundBasicColor : int64; var p_basicColor : int64) : int64 {
-	InputMappingHelpPaintable__clinit()
-	var this : int64 = jnew(jcid_InputMappingHelpPaintable, jsize_InputMappingHelpPaintable)
-	InputMappingHelpPaintable__init_3(this, p_gameInputMappingArray, p_backgroundBasicColor, p_basicColor)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    InputMappingHelpPaintable__clinit()
+    var this : int64 = jnew(jcid_InputMappingHelpPaintable, jsize_InputMappingHelpPaintable)
+    InputMappingHelpPaintable__init_3(this, p_gameInputMappingArray, p_backgroundBasicColor, p_basicColor)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def InputMappingHelpPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
-	var l_graphics : int64 = p_graphics
-	var l_font : int64 = jm_getFont_0(l_graphics)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_updateMyFontProperties : int64 = UpdateMyFontProperties__new_0()
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jsetf_charHeight(l_updateMyFontProperties, jm_getHeight_0(l_font))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_stringMaker : int64 = StringMaker__new_0()
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_inputInfo : int64 = InputMappingHelpPaintable__uget_inputInfo(this)
-	var l_size : int64 = jr_alen(l_inputInfo)
-	jsetf_actionStringArray(l_updateMyFontProperties, jr_newArray(l_size))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jsetf_keymappingBeginWidthArray(l_updateMyFontProperties, jr_newArray(l_size))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jsetf_actionStringDeltaXArray(l_updateMyFontProperties, jr_newArray(l_size))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jsetf_inputDeltaXArray(l_updateMyFontProperties, jr_newArray2(l_size, 0l))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jsetf_sepArray(l_updateMyFontProperties, jr_newArray2(l_size, 0l))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jsetf_sepWidthArray(l_updateMyFontProperties, jr_newArray2(l_size, 0l))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_list : int64 = 0l
-	var l_keyMappings : int64 = 0l
-	var l_actionString : int64 = 0l
-	var l_input : int64 = 0l
-	var l_size2 : int64 = 0l
-	{
-		var l_index : int64 = 0l
-		var jfirst_N73813 : bool = true
-		while (true) {
-			if ((!jfirst_N73813)) {
-				l_index = ji((l_index + 1l))
-			}
-			jfirst_N73813 = false
-			if ((!jt(jb((l_index < l_size))))) {
-				break
-			}
-			l_list = jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index)
-			if ((jexc != 0l)) {
-				break
-			}
-			l_keyMappings = jm_get_1__hO(this, l_list)
-			if ((jexc != 0l)) {
-				break
-			}
-			jm_delete_2__hII(l_stringMaker, 0l, jm_length_0(l_stringMaker))
-			if ((jexc != 0l)) {
-				break
-			}
-			l_actionString = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_aget(l_inputInfo, l_index)), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))))
-			if ((jexc != 0l)) {
-				break
-			}
-			jr_aset(jgetf_actionStringArray(l_updateMyFontProperties), l_index, l_actionString)
-			if ((jexc != 0l)) {
-				break
-			}
-			jm_delete_2__hII(l_stringMaker, 0l, jm_length_0(l_stringMaker))
-			if ((jexc != 0l)) {
-				break
-			}
-			jr_aset(jgetf_keymappingBeginWidthArray(l_updateMyFontProperties), l_index, (jishr(jm_stringWidth_1__hS(l_font, jm_toString_0(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jr_aget(jgetf_actionStringArray(l_updateMyFontProperties), l_index)), l_keyMappings))), 1l)))
-			if ((jexc != 0l)) {
-				break
-			}
-			jr_aset(jgetf_actionStringDeltaXArray(l_updateMyFontProperties), l_index, jm_stringWidth_1__hS(l_font, l_actionString))
-			if ((jexc != 0l)) {
-				break
-			}
-			l_size2 = jm_size_0(l_list)
-			if ((jexc != 0l)) {
-				break
-			}
-			jr_aset(jgetf_inputDeltaXArray(l_updateMyFontProperties), l_index, jr_newArray(l_size2))
-			if ((jexc != 0l)) {
-				break
-			}
-			jr_aset(jgetf_sepArray(l_updateMyFontProperties), l_index, jr_newArray(l_size2))
-			if ((jexc != 0l)) {
-				break
-			}
-			jr_aset(jgetf_sepWidthArray(l_updateMyFontProperties), l_index, jr_newArray(l_size2))
-			if ((jexc != 0l)) {
-				break
-			}
-			{
-				var l_index2 : int64 = 0l
-				var jfirst_N74608 : bool = true
-				while (true) {
-					if ((!jfirst_N74608)) {
-						l_index2 = ji((l_index2 + 1l))
-					}
-					jfirst_N74608 = false
-					if ((!jt(jb((l_index2 < l_size2))))) {
-						break
-					}
-					l_input = jr_aget(jgetf_objectArray(l_list), l_index2)
-					if ((jexc != 0l)) {
-						break
-					}
-					jr_aset(jr_aget(jgetf_inputDeltaXArray(l_updateMyFontProperties), l_index), l_index2, jm_stringWidth_1__hS(l_font, jm_getName_0(l_input)))
-					if ((jexc != 0l)) {
-						break
-					}
-					jr_aset(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2, InputMappingHelpPaintable__uget_EMPTY_STRING(this))
-					if ((jexc != 0l)) {
-						break
-					}
-					if (jt(jb((ji((l_index2 + 1l)) < jm_size_0(l_list))))) {
-						if (jt(jb((jm_size_0(l_list) == 2l)))) {
-							jr_aset(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2, InputMappingHelpPaintable__sget_AND())
-							if ((jexc != 0l)) {
-								break
-							}
-						} else {
-							if (jt(jb((ji((l_index2 + 2l)) == jm_size_0(l_list))))) {
-								jr_aset(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2, InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND())
-								if ((jexc != 0l)) {
-									break
-								}
-							} else {
-								jr_aset(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2, InputMappingHelpPaintable__sget_SEP())
-								if ((jexc != 0l)) {
-									break
-								}
-							}
-						}
-					}
-					if (jt(jb((jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2) != InputMappingHelpPaintable__uget_EMPTY_STRING(this))))) {
-						jr_aset(jr_aget(jgetf_sepWidthArray(l_updateMyFontProperties), l_index), l_index2, jm_stringWidth_1__hU(l_font, jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2)))
-						if ((jexc != 0l)) {
-							break
-						}
-					}
-				}
-			}
-			if ((jexc != 0l)) {
-				break
-			}
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_updateMyFontProperties(this, l_updateMyFontProperties)
-	HelpPaintable__m_updateMeasurement_1__hO(this, l_graphics)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_graphics : int64 = p_graphics
+        var l_font : int64 = jm_getFont_0(l_graphics)
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_updateMyFontProperties : int64 = UpdateMyFontProperties__new_0()
+        if ((jexc != 0l)) {
+return 0l
+}
+        jsetf_charHeight(l_updateMyFontProperties, jm_getHeight_0(l_font))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_stringMaker : int64 = StringMaker__new_0()
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_inputInfo : int64 = InputMappingHelpPaintable__uget_inputInfo(this)
+        var l_size : int64 = jr_alen(l_inputInfo)
+        jsetf_actionStringArray(l_updateMyFontProperties, jr_newArray(l_size))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jsetf_keymappingBeginWidthArray(l_updateMyFontProperties, jr_newArray(l_size))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jsetf_actionStringDeltaXArray(l_updateMyFontProperties, jr_newArray(l_size))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jsetf_inputDeltaXArray(l_updateMyFontProperties, jr_newArray2(l_size, 0l))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jsetf_sepArray(l_updateMyFontProperties, jr_newArray2(l_size, 0l))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jsetf_sepWidthArray(l_updateMyFontProperties, jr_newArray2(l_size, 0l))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_list : int64 = 0l
+        var l_keyMappings : int64 = 0l
+        var l_actionString : int64 = 0l
+        var l_input : int64 = 0l
+        var l_size2 : int64 = 0l
+        {
+            var l_index : int64 = 0l
+            var jfirst_N73813 : bool = true
+            while (true) {
+                if ((!jfirst_N73813)) {
+                    l_index = ji((l_index + 1l))
+                }
+                jfirst_N73813 = false
+                if ((!jt(jb((l_index < l_size))))) {
+                    break
+                }
+            l_list = jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index)
+            if ((jexc != 0l)) {
+break
+}
+            l_keyMappings = jm_get_1__hO(this, l_list)
+            if ((jexc != 0l)) {
+break
+}
+            jm_delete_2__hII(l_stringMaker, 0l, jm_length_0(l_stringMaker))
+            if ((jexc != 0l)) {
+break
+}
+            l_actionString = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_aget(l_inputInfo, l_index)), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))))
+            if ((jexc != 0l)) {
+break
+}
+            jr_aset(jgetf_actionStringArray(l_updateMyFontProperties), l_index, l_actionString)
+            if ((jexc != 0l)) {
+break
+}
+            jm_delete_2__hII(l_stringMaker, 0l, jm_length_0(l_stringMaker))
+            if ((jexc != 0l)) {
+break
+}
+            jr_aset(jgetf_keymappingBeginWidthArray(l_updateMyFontProperties), l_index, (jishr(jm_stringWidth_1__hS(l_font, jm_toString_0(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jr_aget(jgetf_actionStringArray(l_updateMyFontProperties), l_index)), l_keyMappings))), 1l)))
+            if ((jexc != 0l)) {
+break
+}
+            jr_aset(jgetf_actionStringDeltaXArray(l_updateMyFontProperties), l_index, jm_stringWidth_1__hS(l_font, l_actionString))
+            if ((jexc != 0l)) {
+break
+}
+            l_size2 = jm_size_0(l_list)
+            if ((jexc != 0l)) {
+break
+}
+            jr_aset(jgetf_inputDeltaXArray(l_updateMyFontProperties), l_index, jr_newArray(l_size2))
+            if ((jexc != 0l)) {
+break
+}
+            jr_aset(jgetf_sepArray(l_updateMyFontProperties), l_index, jr_newArray(l_size2))
+            if ((jexc != 0l)) {
+break
+}
+            jr_aset(jgetf_sepWidthArray(l_updateMyFontProperties), l_index, jr_newArray(l_size2))
+            if ((jexc != 0l)) {
+break
+}
+            {
+                var l_index2 : int64 = 0l
+                var jfirst_N74608 : bool = true
+                while (true) {
+                    if ((!jfirst_N74608)) {
+                        l_index2 = ji((l_index2 + 1l))
+                    }
+                    jfirst_N74608 = false
+                    if ((!jt(jb((l_index2 < l_size2))))) {
+                        break
+                    }
+                l_input = jr_aget(jgetf_objectArray(l_list), l_index2)
+                if ((jexc != 0l)) {
+break
+}
+                jr_aset(jr_aget(jgetf_inputDeltaXArray(l_updateMyFontProperties), l_index), l_index2, jm_stringWidth_1__hS(l_font, jm_getName_0(l_input)))
+                if ((jexc != 0l)) {
+break
+}
+                jr_aset(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2, InputMappingHelpPaintable__uget_EMPTY_STRING(this))
+                if ((jexc != 0l)) {
+break
+}
+                if (jt(jb((ji((l_index2 + 1l)) < jm_size_0(l_list))))) {
+                    if (jt(jb((jm_size_0(l_list) == 2l)))) {
+                        jr_aset(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2, InputMappingHelpPaintable__sget_AND())
+                        if ((jexc != 0l)) {
+break
+}
+                    } else {
+                        if (jt(jb((ji((l_index2 + 2l)) == jm_size_0(l_list))))) {
+                            jr_aset(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2, InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND())
+                            if ((jexc != 0l)) {
+break
+}
+                        } else {
+                            jr_aset(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2, InputMappingHelpPaintable__sget_SEP())
+                            if ((jexc != 0l)) {
+break
+}
+                        }
+                    }
+                }
+                if (jt(jb((jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2) != InputMappingHelpPaintable__uget_EMPTY_STRING(this))))) {
+                    jr_aset(jr_aget(jgetf_sepWidthArray(l_updateMyFontProperties), l_index), l_index2, jm_stringWidth_1__hU(l_font, jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2)))
+                    if ((jexc != 0l)) {
+break
+}
+                }
+                }
+            }
+            if ((jexc != 0l)) {
+break
+}
+            }
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+        InputMappingHelpPaintable__uset_updateMyFontProperties(this, l_updateMyFontProperties)
+        HelpPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def InputMappingHelpPaintable__m_update_2__pOO(var this : int64; var p_selectedGameKey : int64; var p_selectedInput : int64) : int64 {
-	var l_selectedGameKey : int64 = p_selectedGameKey
-	var l_selectedInput : int64 = p_selectedInput
-	var l_stringMaker : int64 = StringMaker__new_0()
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(" Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_gameKeyMapping : int64 = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_size : int64 = jr_alen(InputMappingHelpPaintable__uget_gameInputMappingArray(this))
-	var l_keyInfo : int64 = jr_newArray(l_size)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_keyMappingArray : int64 = jr_newArray(l_size)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_actionBasicColor : int64 = jr_newArray(l_size)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_inputBasicColorArray : int64 = jr_newArray(l_size)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_gameInputMapping : int64 = 0l
-	var l_gameKey : int64 = 0l
-	var l_list : int64 = 0l
-	{
-		var l_index : int64 = 0l
-		var jfirst_N76295 : bool = true
-		while (true) {
-			if ((!jfirst_N76295)) {
-				l_index = ji((l_index + 1l))
-			}
-			jfirst_N76295 = false
-			if ((!jt(jb((l_index < l_size))))) {
-				break
-			}
-			l_gameInputMapping = jr_aget(InputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index)
-			if ((jexc != 0l)) {
-				break
-			}
-			l_gameKey = jm_getGameKey_0(l_gameInputMapping)
-			if ((jexc != 0l)) {
-				break
-			}
-			l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
-			if ((jexc != 0l)) {
-				break
-			}
-			var l_size2 : int64 = jm_size_0(l_list)
-			if ((jexc != 0l)) {
-				break
-			}
-			jr_aset(l_inputBasicColorArray, l_index, jr_newArray(l_size2))
-			if ((jexc != 0l)) {
-				break
-			}
-			{
-				var l_index2 : int64 = 0l
-				var jfirst_N76523 : bool = true
-				while (true) {
-					if ((!jfirst_N76523)) {
-						l_index2 = ji((l_index2 + 1l))
-					}
-					jfirst_N76523 = false
-					if ((!jt(jb((l_index2 < l_size2))))) {
-						break
-					}
-					jr_aset(jr_aget(l_inputBasicColorArray, l_index), l_index2, InputMappingHelpPaintable__uget_basicColor(this))
-					if ((jexc != 0l)) {
-						break
-					}
-				}
-			}
-			if ((jexc != 0l)) {
-				break
-			}
-			if (jt(jb((l_gameKey == l_selectedGameKey)))) {
-				jm_delete_2__hII(l_stringMaker, 0l, jm_length_0(l_stringMaker))
-				if ((jexc != 0l)) {
-					break
-				}
-				jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
-				if ((jexc != 0l)) {
-					break
-				}
-				jr_aset(l_actionBasicColor, l_index, InputMappingHelpPaintable__uget_selectedBasicColor(this))
-				if ((jexc != 0l)) {
-					break
-				}
-				var l_indexOfSelectedInput : int64 = jm_indexOf_1__hO(l_list, l_selectedInput)
-				if ((jexc != 0l)) {
-					break
-				}
-				if (jt(jb((l_indexOfSelectedInput >= 0l)))) {
-					jm_delete_2__hII(l_stringMaker, 0l, jm_length_0(l_stringMaker))
-					if ((jexc != 0l)) {
-						break
-					}
-					jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
-					if ((jexc != 0l)) {
-						break
-					}
-					jr_aset(jr_aget(l_inputBasicColorArray, l_index), l_indexOfSelectedInput, InputMappingHelpPaintable__uget_selectedBasicColor(this))
-					if ((jexc != 0l)) {
-						break
-					}
-				}
-			} else {
-				jr_aset(l_actionBasicColor, l_index, InputMappingHelpPaintable__uget_basicColor(this))
-				if ((jexc != 0l)) {
-					break
-				}
-			}
-			jr_aset(l_keyInfo, l_index, jm_getName_0(l_gameInputMapping))
-			if ((jexc != 0l)) {
-				break
-			}
-			jr_aset(l_keyMappingArray, l_index, l_list)
-			if ((jexc != 0l)) {
-				break
-			}
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_keyMappingArray(this, l_keyMappingArray)
-	InputMappingHelpPaintable__uset_actionBasicColor(this, l_actionBasicColor)
-	InputMappingHelpPaintable__uset_inputBasicColorArray(this, l_inputBasicColorArray)
-	HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	InputMappingHelpPaintable__uset_myFontProcessor(this, InputMappingHelpPaintable__uget_updateMyFontProcessor(this))
-	return 0l
+    var l_selectedGameKey : int64 = p_selectedGameKey
+    var l_selectedInput : int64 = p_selectedInput
+        var l_stringMaker : int64 = StringMaker__new_0()
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(" Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_gameKeyMapping : int64 = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_size : int64 = jr_alen(InputMappingHelpPaintable__uget_gameInputMappingArray(this))
+        var l_keyInfo : int64 = jr_newArray(l_size)
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_keyMappingArray : int64 = jr_newArray(l_size)
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_actionBasicColor : int64 = jr_newArray(l_size)
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_inputBasicColorArray : int64 = jr_newArray(l_size)
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_gameInputMapping : int64 = 0l
+        var l_gameKey : int64 = 0l
+        var l_list : int64 = 0l
+        {
+            var l_index : int64 = 0l
+            var jfirst_N76295 : bool = true
+            while (true) {
+                if ((!jfirst_N76295)) {
+                    l_index = ji((l_index + 1l))
+                }
+                jfirst_N76295 = false
+                if ((!jt(jb((l_index < l_size))))) {
+                    break
+                }
+            l_gameInputMapping = jr_aget(InputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index)
+            if ((jexc != 0l)) {
+break
+}
+            l_gameKey = jm_getGameKey_0(l_gameInputMapping)
+            if ((jexc != 0l)) {
+break
+}
+            l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+            if ((jexc != 0l)) {
+break
+}
+            var l_size2 : int64 = jm_size_0(l_list)
+            if ((jexc != 0l)) {
+break
+}
+            jr_aset(l_inputBasicColorArray, l_index, jr_newArray(l_size2))
+            if ((jexc != 0l)) {
+break
+}
+            {
+                var l_index2 : int64 = 0l
+                var jfirst_N76523 : bool = true
+                while (true) {
+                    if ((!jfirst_N76523)) {
+                        l_index2 = ji((l_index2 + 1l))
+                    }
+                    jfirst_N76523 = false
+                    if ((!jt(jb((l_index2 < l_size2))))) {
+                        break
+                    }
+                jr_aset(jr_aget(l_inputBasicColorArray, l_index), l_index2, InputMappingHelpPaintable__uget_basicColor(this))
+                if ((jexc != 0l)) {
+break
+}
+                }
+            }
+            if ((jexc != 0l)) {
+break
+}
+            if (jt(jb((l_gameKey == l_selectedGameKey)))) {
+                jm_delete_2__hII(l_stringMaker, 0l, jm_length_0(l_stringMaker))
+                if ((jexc != 0l)) {
+break
+}
+                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+                if ((jexc != 0l)) {
+break
+}
+                jr_aset(l_actionBasicColor, l_index, InputMappingHelpPaintable__uget_selectedBasicColor(this))
+                if ((jexc != 0l)) {
+break
+}
+                var l_indexOfSelectedInput : int64 = jm_indexOf_1__hO(l_list, l_selectedInput)
+                if ((jexc != 0l)) {
+break
+}
+                if (jt(jb((l_indexOfSelectedInput >= 0l)))) {
+                    jm_delete_2__hII(l_stringMaker, 0l, jm_length_0(l_stringMaker))
+                    if ((jexc != 0l)) {
+break
+}
+                    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+                    if ((jexc != 0l)) {
+break
+}
+                    jr_aset(jr_aget(l_inputBasicColorArray, l_index), l_indexOfSelectedInput, InputMappingHelpPaintable__uget_selectedBasicColor(this))
+                    if ((jexc != 0l)) {
+break
+}
+                }
+            } else {
+                jr_aset(l_actionBasicColor, l_index, InputMappingHelpPaintable__uget_basicColor(this))
+                if ((jexc != 0l)) {
+break
+}
+            }
+            jr_aset(l_keyInfo, l_index, jm_getName_0(l_gameInputMapping))
+            if ((jexc != 0l)) {
+break
+}
+            jr_aset(l_keyMappingArray, l_index, l_list)
+            if ((jexc != 0l)) {
+break
+}
+            }
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+        InputMappingHelpPaintable__uset_keyMappingArray(this, l_keyMappingArray)
+        InputMappingHelpPaintable__uset_actionBasicColor(this, l_actionBasicColor)
+        InputMappingHelpPaintable__uset_inputBasicColorArray(this, l_inputBasicColorArray)
+        HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+        if ((jexc != 0l)) {
+return 0l
+}
+        InputMappingHelpPaintable__uset_myFontProcessor(this, InputMappingHelpPaintable__uget_updateMyFontProcessor(this))
+    return 0l
 }
 def InputMappingHelpPaintable__m_get_1__pO(var this : int64; var p_keyList : int64) : int64 {
-	var l_keyList : int64 = p_keyList
-	var l_stringBuffer : int64 = StringMaker__new_0()
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_key : int64 = 0l
-	var l_size : int64 = jm_size_0(l_keyList)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	{
-		var l_index : int64 = 0l
-		var jfirst_N77712 : bool = true
-		while (true) {
-			if ((!jfirst_N77712)) {
-				l_index = ji((l_index + 1l))
-			}
-			jfirst_N77712 = false
-			if ((!jt(jb((l_index < l_size))))) {
-				break
-			}
-			l_key = jr_aget(jgetf_objectArray(l_keyList), l_index)
-			if ((jexc != 0l)) {
-				break
-			}
-			jm_append_1__hS(l_stringBuffer, jm_getName_0(l_key))
-			if ((jexc != 0l)) {
-				break
-			}
-			if (jt(jb((ji((l_index + 1l)) < jm_size_0(l_keyList))))) {
-				if (jt(jb((jm_size_0(l_keyList) == 2l)))) {
-					jm_append_1__hS(l_stringBuffer, InputMappingHelpPaintable__sget_AND())
-					if ((jexc != 0l)) {
-						break
-					}
-				} else {
-					if (jt(jb((ji((l_index + 2l)) == jm_size_0(l_keyList))))) {
-						jm_append_1__hS(l_stringBuffer, InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND())
-						if ((jexc != 0l)) {
-							break
-						}
-					} else {
-						jm_append_1__hS(l_stringBuffer, InputMappingHelpPaintable__sget_SEP())
-						if ((jexc != 0l)) {
-							break
-						}
-					}
-				}
-			}
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return jm_toString_0(l_stringBuffer)
+    var l_keyList : int64 = p_keyList
+        var l_stringBuffer : int64 = StringMaker__new_0()
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_key : int64 = 0l
+        var l_size : int64 = jm_size_0(l_keyList)
+        if ((jexc != 0l)) {
+return 0l
+}
+        {
+            var l_index : int64 = 0l
+            var jfirst_N77712 : bool = true
+            while (true) {
+                if ((!jfirst_N77712)) {
+                    l_index = ji((l_index + 1l))
+                }
+                jfirst_N77712 = false
+                if ((!jt(jb((l_index < l_size))))) {
+                    break
+                }
+            l_key = jr_aget(jgetf_objectArray(l_keyList), l_index)
+            if ((jexc != 0l)) {
+break
+}
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(l_key))
+            if ((jexc != 0l)) {
+break
+}
+            if (jt(jb((ji((l_index + 1l)) < jm_size_0(l_keyList))))) {
+                if (jt(jb((jm_size_0(l_keyList) == 2l)))) {
+                    jm_append_1__hS(l_stringBuffer, InputMappingHelpPaintable__sget_AND())
+                    if ((jexc != 0l)) {
+break
+}
+                } else {
+                    if (jt(jb((ji((l_index + 2l)) == jm_size_0(l_keyList))))) {
+                        jm_append_1__hS(l_stringBuffer, InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND())
+                        if ((jexc != 0l)) {
+break
+}
+                    } else {
+                        jm_append_1__hS(l_stringBuffer, InputMappingHelpPaintable__sget_SEP())
+                        if ((jexc != 0l)) {
+break
+}
+                    }
+                }
+            }
+            }
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+        return jm_toString_0(l_stringBuffer)
 }
 def InputMappingHelpPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
-	var l_graphics : int64 = p_graphics
-	jm_process_1__hO(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_halfWidth : int64 = jm_getLastHalfWidth_0(InputMappingHelpPaintable__uget_displayInfo(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_setColor_1__hI(l_graphics, jm_intValue_0(InputMappingHelpPaintable__uget_basicColor(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_drawString_4__hUUIU(l_graphics, InputMappingHelpPaintable__uget_title(this), ji((l_halfWidth - InputMappingHelpPaintable__uget_titleBeginWidth(this))), jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), InputMappingHelpPaintable__uget_anchor(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_inputInfo : int64 = InputMappingHelpPaintable__uget_inputInfo(this)
-	var l_size : int64 = jr_alen(l_inputInfo)
-	var l_y : int64 = 0l
-	var l_deltaX : int64 = 0l
-	var l_size2 : int64 = 0l
-	var l_actionString : int64 = 0l
-	var l_input : int64 = 0l
-	var l_list : int64 = 0l
-	var l_sep : int64 = 0l
-	var l_beginWidth : int64 = 0l
-	{
-		var l_index : int64 = 0l
-		var jfirst_N78746 : bool = true
-		while (true) {
-			if ((!jfirst_N78746)) {
-				l_index = ji((l_index + 1l))
-			}
-			jfirst_N78746 = false
-			if ((!jt(jb((l_index < l_size))))) {
-				break
-			}
-			l_y = ji(((ji((l_index + 3l))) * jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this))))
-			l_deltaX = 0l
-			l_list = jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index)
-			if ((jexc != 0l)) {
-				break
-			}
-			l_size2 = jm_size_0(l_list)
-			if ((jexc != 0l)) {
-				break
-			}
-			l_beginWidth = jr_aget(jgetf_keymappingBeginWidthArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index)
-			if ((jexc != 0l)) {
-				break
-			}
-			jm_setColor_1__hI(l_graphics, jm_intValue_0(jr_aget(InputMappingHelpPaintable__uget_actionBasicColor(this), l_index)))
-			if ((jexc != 0l)) {
-				break
-			}
-			l_actionString = jr_aget(jgetf_actionStringArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index)
-			if ((jexc != 0l)) {
-				break
-			}
-			jm_drawString_4__hSIIU(l_graphics, l_actionString, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
-			if ((jexc != 0l)) {
-				break
-			}
-			l_deltaX = ji((l_deltaX + jr_aget(jgetf_actionStringDeltaXArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index)))
-			if ((jexc != 0l)) {
-				break
-			}
-			{
-				var l_index2 : int64 = 0l
-				var jfirst_N79208 : bool = true
-				while (true) {
-					if ((!jfirst_N79208)) {
-						l_index2 = ji((l_index2 + 1l))
-					}
-					jfirst_N79208 = false
-					if ((!jt(jb((l_index2 < l_size2))))) {
-						break
-					}
-					l_input = jr_aget(jgetf_objectArray(l_list), l_index2)
-					if ((jexc != 0l)) {
-						break
-					}
-					jm_setColor_1__hI(l_graphics, jm_intValue_0(jr_aget(jr_aget(InputMappingHelpPaintable__uget_inputBasicColorArray(this), l_index), l_index2)))
-					if ((jexc != 0l)) {
-						break
-					}
-					jm_drawString_4__hSIIU(l_graphics, jm_getName_0(l_input), ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
-					if ((jexc != 0l)) {
-						break
-					}
-					l_deltaX = ji((l_deltaX + jr_aget(jr_aget(jgetf_inputDeltaXArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index), l_index2)))
-					if ((jexc != 0l)) {
-						break
-					}
-					l_sep = jr_aget(jr_aget(jgetf_sepArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index), l_index2)
-					if ((jexc != 0l)) {
-						break
-					}
-					jm_setColor_1__hI(l_graphics, jm_intValue_0(InputMappingHelpPaintable__uget_basicColor(this)))
-					if ((jexc != 0l)) {
-						break
-					}
-					jm_drawString_4__hSIIU(l_graphics, l_sep, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
-					if ((jexc != 0l)) {
-						break
-					}
-					l_deltaX = ji((l_deltaX + jr_aget(jr_aget(jgetf_sepWidthArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index), l_index2)))
-					if ((jexc != 0l)) {
-						break
-					}
-				}
-			}
-			if ((jexc != 0l)) {
-				break
-			}
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_graphics : int64 = p_graphics
+        jm_process_1__hO(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_halfWidth : int64 = jm_getLastHalfWidth_0(InputMappingHelpPaintable__uget_displayInfo(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_setColor_1__hI(l_graphics, jm_intValue_0(InputMappingHelpPaintable__uget_basicColor(this)))
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_drawString_4__hUUIU(l_graphics, InputMappingHelpPaintable__uget_title(this), ji((l_halfWidth - InputMappingHelpPaintable__uget_titleBeginWidth(this))), jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), InputMappingHelpPaintable__uget_anchor(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_inputInfo : int64 = InputMappingHelpPaintable__uget_inputInfo(this)
+        var l_size : int64 = jr_alen(l_inputInfo)
+        var l_y : int64 = 0l
+        var l_deltaX : int64 = 0l
+        var l_size2 : int64 = 0l
+        var l_actionString : int64 = 0l
+        var l_input : int64 = 0l
+        var l_list : int64 = 0l
+        var l_sep : int64 = 0l
+        var l_beginWidth : int64 = 0l
+        {
+            var l_index : int64 = 0l
+            var jfirst_N78746 : bool = true
+            while (true) {
+                if ((!jfirst_N78746)) {
+                    l_index = ji((l_index + 1l))
+                }
+                jfirst_N78746 = false
+                if ((!jt(jb((l_index < l_size))))) {
+                    break
+                }
+            l_y = ji(((ji((l_index + 3l))) * jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this))))
+            l_deltaX = 0l
+            l_list = jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index)
+            if ((jexc != 0l)) {
+break
+}
+            l_size2 = jm_size_0(l_list)
+            if ((jexc != 0l)) {
+break
+}
+            l_beginWidth = jr_aget(jgetf_keymappingBeginWidthArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index)
+            if ((jexc != 0l)) {
+break
+}
+            jm_setColor_1__hI(l_graphics, jm_intValue_0(jr_aget(InputMappingHelpPaintable__uget_actionBasicColor(this), l_index)))
+            if ((jexc != 0l)) {
+break
+}
+            l_actionString = jr_aget(jgetf_actionStringArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index)
+            if ((jexc != 0l)) {
+break
+}
+            jm_drawString_4__hSIIU(l_graphics, l_actionString, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
+            if ((jexc != 0l)) {
+break
+}
+            l_deltaX = ji((l_deltaX + jr_aget(jgetf_actionStringDeltaXArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index)))
+            if ((jexc != 0l)) {
+break
+}
+            {
+                var l_index2 : int64 = 0l
+                var jfirst_N79208 : bool = true
+                while (true) {
+                    if ((!jfirst_N79208)) {
+                        l_index2 = ji((l_index2 + 1l))
+                    }
+                    jfirst_N79208 = false
+                    if ((!jt(jb((l_index2 < l_size2))))) {
+                        break
+                    }
+                l_input = jr_aget(jgetf_objectArray(l_list), l_index2)
+                if ((jexc != 0l)) {
+break
+}
+                jm_setColor_1__hI(l_graphics, jm_intValue_0(jr_aget(jr_aget(InputMappingHelpPaintable__uget_inputBasicColorArray(this), l_index), l_index2)))
+                if ((jexc != 0l)) {
+break
+}
+                jm_drawString_4__hSIIU(l_graphics, jm_getName_0(l_input), ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
+                if ((jexc != 0l)) {
+break
+}
+                l_deltaX = ji((l_deltaX + jr_aget(jr_aget(jgetf_inputDeltaXArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index), l_index2)))
+                if ((jexc != 0l)) {
+break
+}
+                l_sep = jr_aget(jr_aget(jgetf_sepArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index), l_index2)
+                if ((jexc != 0l)) {
+break
+}
+                jm_setColor_1__hI(l_graphics, jm_intValue_0(InputMappingHelpPaintable__uget_basicColor(this)))
+                if ((jexc != 0l)) {
+break
+}
+                jm_drawString_4__hSIIU(l_graphics, l_sep, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
+                if ((jexc != 0l)) {
+break
+}
+                l_deltaX = ji((l_deltaX + jr_aget(jr_aget(jgetf_sepWidthArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index), l_index2)))
+                if ((jexc != 0l)) {
+break
+}
+                }
+            }
+            if ((jexc != 0l)) {
+break
+}
+            }
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 

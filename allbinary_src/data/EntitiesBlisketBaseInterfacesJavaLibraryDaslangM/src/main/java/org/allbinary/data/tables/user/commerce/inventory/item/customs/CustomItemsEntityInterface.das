@@ -5,10 +5,10 @@
 // jabstract CustomItemsEntityInterface update_1
 var CustomItemsEntityInterface__sinit : int64 = 0l
 def CustomItemsEntityInterface__clinit() : int64 {
-	if ((CustomItemsEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	CustomItemsEntityInterface__sinit = 1l
-	return 0l
+    if ((CustomItemsEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    CustomItemsEntityInterface__sinit = 1l
+    return 0l
 }
 

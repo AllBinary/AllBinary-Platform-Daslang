@@ -3,48 +3,48 @@
 // jfield SimpleGravityVelocityMovement gravityUtil
 var SimpleGravityVelocityMovement__sinit : int64 = 0l
 def SimpleGravityVelocityMovement__clinit() : int64 {
-	if ((SimpleGravityVelocityMovement__sinit != 0l)) {
-		return 0l
-	}
-	SimpleGravityVelocityMovement__sinit = 1l
-	BasicConstantVelocityMovement__clinit()
-	return 0l
+    if ((SimpleGravityVelocityMovement__sinit != 0l)) {
+        return 0l
+    }
+    SimpleGravityVelocityMovement__sinit = 1l
+    BasicConstantVelocityMovement__clinit()
+    return 0l
 }
 def SimpleGravityVelocityMovement__initFields(var this : int64) : int64 {
-	SimpleGravityVelocityMovement__uset_gravityUtil(this, GravityUtil__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    SimpleGravityVelocityMovement__uset_gravityUtil(this, GravityUtil__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def SimpleGravityVelocityMovement__init_1(var this : int64; var p_speedBasicDecimal : int64) : int64 {
-	var l_speedBasicDecimal : int64 = p_speedBasicDecimal
-	BasicConstantVelocityMovement__init_2(this, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	SimpleGravityVelocityMovement__initFields(this)
-	return 0l
+    var l_speedBasicDecimal : int64 = p_speedBasicDecimal
+        BasicConstantVelocityMovement__init_2(this, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))))
+        if ((jexc != 0l)) {
+return 0l
+}
+        SimpleGravityVelocityMovement__initFields(this)
+    return 0l
 }
 def SimpleGravityVelocityMovement__new_1(var p_speedBasicDecimal : int64) : int64 {
-	SimpleGravityVelocityMovement__clinit()
-	var this : int64 = jnew(jcid_SimpleGravityVelocityMovement, jsize_SimpleGravityVelocityMovement)
-	SimpleGravityVelocityMovement__init_1(this, p_speedBasicDecimal)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    SimpleGravityVelocityMovement__clinit()
+    var this : int64 = jnew(jcid_SimpleGravityVelocityMovement, jsize_SimpleGravityVelocityMovement)
+    SimpleGravityVelocityMovement__init_1(this, p_speedBasicDecimal)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def SimpleGravityVelocityMovement__m_process_1__pO(var this : int64; var p_layer : int64) : int64 {
-	var l_layer : int64 = p_layer
-	jm_process_2__hUI(SimpleGravityVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(SimpleGravityVelocityMovement__uget_gravityUtil(this)))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_layer : int64 = p_layer
+        jm_process_2__hUI(SimpleGravityVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(SimpleGravityVelocityMovement__uget_gravityUtil(this)))
+        if ((jexc != 0l)) {
+return 0l
+}
+        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 

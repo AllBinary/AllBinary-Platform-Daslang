@@ -8,10 +8,10 @@
 // jabstract BundleContext getServiceReference_1
 var BundleContext__sinit : int64 = 0l
 def BundleContext__clinit() : int64 {
-	if ((BundleContext__sinit != 0l)) {
-		return 0l
-	}
-	BundleContext__sinit = 1l
-	return 0l
+    if ((BundleContext__sinit != 0l)) {
+        return 0l
+    }
+    BundleContext__sinit = 1l
+    return 0l
 }
 

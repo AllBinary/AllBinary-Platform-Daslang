@@ -7,10 +7,10 @@
 // jabstract ColorAtActionScriptConditionInterface log_0
 var ColorAtActionScriptConditionInterface__sinit : int64 = 0l
 def ColorAtActionScriptConditionInterface__clinit() : int64 {
-	if ((ColorAtActionScriptConditionInterface__sinit != 0l)) {
-		return 0l
-	}
-	ColorAtActionScriptConditionInterface__sinit = 1l
-	return 0l
+    if ((ColorAtActionScriptConditionInterface__sinit != 0l)) {
+        return 0l
+    }
+    ColorAtActionScriptConditionInterface__sinit = 1l
+    return 0l
 }
 

@@ -11,10 +11,10 @@
 // jabstract CpuInterface compareTo_1
 var CpuInterface__sinit : int64 = 0l
 def CpuInterface__clinit() : int64 {
-	if ((CpuInterface__sinit != 0l)) {
-		return 0l
-	}
-	CpuInterface__sinit = 1l
-	return 0l
+    if ((CpuInterface__sinit != 0l)) {
+        return 0l
+    }
+    CpuInterface__sinit = 1l
+    return 0l
 }
 

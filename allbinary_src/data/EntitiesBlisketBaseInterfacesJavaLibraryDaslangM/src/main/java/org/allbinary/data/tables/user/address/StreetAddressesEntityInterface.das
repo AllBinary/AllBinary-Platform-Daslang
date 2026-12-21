@@ -8,10 +8,10 @@
 // jabstract StreetAddressesEntityInterface setDefault_1
 var StreetAddressesEntityInterface__sinit : int64 = 0l
 def StreetAddressesEntityInterface__clinit() : int64 {
-	if ((StreetAddressesEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	StreetAddressesEntityInterface__sinit = 1l
-	return 0l
+    if ((StreetAddressesEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    StreetAddressesEntityInterface__sinit = 1l
+    return 0l
 }
 

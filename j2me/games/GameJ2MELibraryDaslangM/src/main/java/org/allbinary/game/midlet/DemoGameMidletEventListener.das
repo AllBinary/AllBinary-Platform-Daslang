@@ -5,10 +5,10 @@
 // jabstract DemoGameMidletEventListener onDemoGameMidletEvent_1
 var DemoGameMidletEventListener__sinit : int64 = 0l
 def DemoGameMidletEventListener__clinit() : int64 {
-	if ((DemoGameMidletEventListener__sinit != 0l)) {
-		return 0l
-	}
-	DemoGameMidletEventListener__sinit = 1l
-	return 0l
+    if ((DemoGameMidletEventListener__sinit != 0l)) {
+        return 0l
+    }
+    DemoGameMidletEventListener__sinit = 1l
+    return 0l
 }
 

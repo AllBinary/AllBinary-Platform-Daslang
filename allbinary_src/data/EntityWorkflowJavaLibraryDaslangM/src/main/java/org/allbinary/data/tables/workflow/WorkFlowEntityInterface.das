@@ -7,10 +7,10 @@
 // jabstract WorkFlowEntityInterface update_1
 var WorkFlowEntityInterface__sinit : int64 = 0l
 def WorkFlowEntityInterface__clinit() : int64 {
-	if ((WorkFlowEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	WorkFlowEntityInterface__sinit = 1l
-	return 0l
+    if ((WorkFlowEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    WorkFlowEntityInterface__sinit = 1l
+    return 0l
 }
 

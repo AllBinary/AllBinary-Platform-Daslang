@@ -7,10 +7,10 @@
 // jabstract ABCustomItemInterface paintUnselected_3
 var ABCustomItemInterface__sinit : int64 = 0l
 def ABCustomItemInterface__clinit() : int64 {
-	if ((ABCustomItemInterface__sinit != 0l)) {
-		return 0l
-	}
-	ABCustomItemInterface__sinit = 1l
-	return 0l
+    if ((ABCustomItemInterface__sinit != 0l)) {
+        return 0l
+    }
+    ABCustomItemInterface__sinit = 1l
+    return 0l
 }
 

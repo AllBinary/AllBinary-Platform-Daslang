@@ -3,81 +3,81 @@
 // jfield StoreTagWorkFlowHelper logUtil abeClientInformation storeWorkFlowInterface
 var StoreTagWorkFlowHelper__sinit : int64 = 0l
 def StoreTagWorkFlowHelper__clinit() : int64 {
-	if ((StoreTagWorkFlowHelper__sinit != 0l)) {
-		return 0l
-	}
-	StoreTagWorkFlowHelper__sinit = 1l
-	TagHelper__clinit()
-	return 0l
+    if ((StoreTagWorkFlowHelper__sinit != 0l)) {
+        return 0l
+    }
+    StoreTagWorkFlowHelper__sinit = 1l
+    TagHelper__clinit()
+    return 0l
 }
 def StoreTagWorkFlowHelper__initFields(var this : int64) : int64 {
-	StoreTagWorkFlowHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	StoreTagWorkFlowHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    StoreTagWorkFlowHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    StoreTagWorkFlowHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def StoreTagWorkFlowHelper__init_2(var this : int64; var p_hashMap : int64; var p_pageContext : int64) : int64 {
-	var l_hashMap : int64 = p_hashMap
-	var l_pageContext : int64 = p_pageContext
-	TagHelper__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	StoreTagWorkFlowHelper__initFields(this)
-	if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())))) {
-		jm_putF_3__hSOS(StoreTagWorkFlowHelper__uget_logUtil(this), jr_concat(jr_str("Properties: "), jm_toString_0(l_hashMap)), this, jr_str("StoreTagWorkFlowHelper()"))
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	StoreTagWorkFlowHelper__uset_storeWorkFlowInterface(this, jm_getInstance_3__hOOO(StoreTagWorkFlowFactory__s_getInstance_0(), StoreTagWorkFlowHelper__uget_abeClientInformation(this), l_hashMap, l_pageContext))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_hashMap : int64 = p_hashMap
+    var l_pageContext : int64 = p_pageContext
+    TagHelper__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    StoreTagWorkFlowHelper__initFields(this)
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(StoreTagWorkFlowHelper__uget_logUtil(this), jr_concat(jr_str("Properties: "), jm_toString_0(l_hashMap)), this, jr_str("StoreTagWorkFlowHelper()"))
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+        StoreTagWorkFlowHelper__uset_storeWorkFlowInterface(this, jm_getInstance_3__hOOO(StoreTagWorkFlowFactory__s_getInstance_0(), StoreTagWorkFlowHelper__uget_abeClientInformation(this), l_hashMap, l_pageContext))
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def StoreTagWorkFlowHelper__new_2(var p_hashMap : int64; var p_pageContext : int64) : int64 {
-	StoreTagWorkFlowHelper__clinit()
-	var this : int64 = jnew(jcid_StoreTagWorkFlowHelper, jsize_StoreTagWorkFlowHelper)
-	StoreTagWorkFlowHelper__init_2(this, p_hashMap, p_pageContext)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    StoreTagWorkFlowHelper__clinit()
+    var this : int64 = jnew(jcid_StoreTagWorkFlowHelper, jsize_StoreTagWorkFlowHelper)
+    StoreTagWorkFlowHelper__init_2(this, p_hashMap, p_pageContext)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def StoreTagWorkFlowHelper__m_process_0(var this : int64) : int64 {
-	while (true) {
-		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())))) {
-			jm_putF_3__hSOS(StoreTagWorkFlowHelper__uget_logUtil(this), jr_str("Process"), this, jgetf_PROCESS(StoreTagWorkFlowHelper__uget_commonStrings(this)))
-			if ((jexc != 0l)) {
-				break
-			}
-		}
-		return jm_process_0(StoreTagWorkFlowHelper__uget_storeWorkFlowInterface(this))
-	}
-	if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
-		var l_e : int64 = jexc
-		jexc = 0l
-		var l_error : int64 = jr_str("Failed to process workflow: ")
-		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
-			jm_put_4__hSOSU(StoreTagWorkFlowHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreTagWorkFlowHelper__uget_commonStrings(this)), this, jr_str("view()"), l_e)
-			if ((jexc != 0l)) {
-				return 0l
-			}
-		}
-		jthrow(l_e)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+        while (true) {
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_putF_3__hSOS(StoreTagWorkFlowHelper__uget_logUtil(this), jr_str("Process"), this, jgetf_PROCESS(StoreTagWorkFlowHelper__uget_commonStrings(this)))
+                if ((jexc != 0l)) {
+break
+}
+            }
+            return jm_process_0(StoreTagWorkFlowHelper__uget_storeWorkFlowInterface(this))
+        }
+        if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
+            var l_e : int64 = jexc
+            jexc = 0l
+            var l_error : int64 = jr_str("Failed to process workflow: ")
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_put_4__hSOSU(StoreTagWorkFlowHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreTagWorkFlowHelper__uget_commonStrings(this)), this, jr_str("view()"), l_e)
+                if ((jexc != 0l)) {
+return 0l
+}
+            }
+            jthrow(l_e)
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 

@@ -9,10 +9,10 @@
 // jabstract MyCanvasEventListener center_1
 var MyCanvasEventListener__sinit : int64 = 0l
 def MyCanvasEventListener__clinit() : int64 {
-	if ((MyCanvasEventListener__sinit != 0l)) {
-		return 0l
-	}
-	MyCanvasEventListener__sinit = 1l
-	return 0l
+    if ((MyCanvasEventListener__sinit != 0l)) {
+        return 0l
+    }
+    MyCanvasEventListener__sinit = 1l
+    return 0l
 }
 

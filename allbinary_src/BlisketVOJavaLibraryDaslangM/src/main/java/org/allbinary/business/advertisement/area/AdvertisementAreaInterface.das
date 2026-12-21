@@ -12,10 +12,10 @@
 // jabstract AdvertisementAreaInterface setCampaign_1
 var AdvertisementAreaInterface__sinit : int64 = 0l
 def AdvertisementAreaInterface__clinit() : int64 {
-	if ((AdvertisementAreaInterface__sinit != 0l)) {
-		return 0l
-	}
-	AdvertisementAreaInterface__sinit = 1l
-	return 0l
+    if ((AdvertisementAreaInterface__sinit != 0l)) {
+        return 0l
+    }
+    AdvertisementAreaInterface__sinit = 1l
+    return 0l
 }
 

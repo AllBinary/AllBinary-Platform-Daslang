@@ -8,10 +8,10 @@
 // jabstract TransformInfoEntityInterface update_1
 var TransformInfoEntityInterface__sinit : int64 = 0l
 def TransformInfoEntityInterface__clinit() : int64 {
-	if ((TransformInfoEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	TransformInfoEntityInterface__sinit = 1l
-	return 0l
+    if ((TransformInfoEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    TransformInfoEntityInterface__sinit = 1l
+    return 0l
 }
 

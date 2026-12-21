@@ -16,10 +16,10 @@
 // jabstract AbeClientInformationInterface toShortString_0
 var AbeClientInformationInterface__sinit : int64 = 0l
 def AbeClientInformationInterface__clinit() : int64 {
-	if ((AbeClientInformationInterface__sinit != 0l)) {
-		return 0l
-	}
-	AbeClientInformationInterface__sinit = 1l
-	return 0l
+    if ((AbeClientInformationInterface__sinit != 0l)) {
+        return 0l
+    }
+    AbeClientInformationInterface__sinit = 1l
+    return 0l
 }
 

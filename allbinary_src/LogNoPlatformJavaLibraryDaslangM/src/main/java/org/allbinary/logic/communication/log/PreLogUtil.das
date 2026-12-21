@@ -2,66 +2,66 @@
 // jclass PreLogUtil extends Object
 var PreLogUtil__sinit : int64 = 0l
 def PreLogUtil__clinit() : int64 {
-	if ((PreLogUtil__sinit != 0l)) {
-		return 0l
-	}
-	PreLogUtil__sinit = 1l
-	Object__clinit()
-	return 0l
+    if ((PreLogUtil__sinit != 0l)) {
+        return 0l
+    }
+    PreLogUtil__sinit = 1l
+    Object__clinit()
+    return 0l
 }
 def PreLogUtil__initFields(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def PreLogUtil__init_0(var this : int64) : int64 {
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	PreLogUtil__initFields(this)
-	return 0l
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    PreLogUtil__initFields(this)
+    return 0l
 }
 def PreLogUtil__new_0() : int64 {
-	PreLogUtil__clinit()
-	var this : int64 = jnew(jcid_PreLogUtil, jsize_PreLogUtil)
-	PreLogUtil__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    PreLogUtil__clinit()
+    var this : int64 = jnew(jcid_PreLogUtil, jsize_PreLogUtil)
+    PreLogUtil__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def PreLogUtil__s_put_3__pSOS(var p_specialMessage : int64; var p_anyType : int64; var p_functionName : int64) : int64 {
-	PreLogUtil__clinit()
-	var l_specialMessage : int64 = p_specialMessage
-	var l_anyType : int64 = p_anyType
-	var l_functionName : int64 = p_functionName
-	PreLogUtil__s_putOE_4__hSOSU(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    PreLogUtil__clinit()
+    var l_specialMessage : int64 = p_specialMessage
+    var l_anyType : int64 = p_anyType
+    var l_functionName : int64 = p_functionName
+        PreLogUtil__s_putOE_4__hSOSU(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def PreLogUtil__s_putOE_4__pSOSO(var p_specialMessage : int64; var p_anyType : int64; var p_functionName : int64; var p_exception : int64) : int64 {
-	PreLogUtil__clinit()
-	var l_specialMessage : int64 = p_specialMessage
-	var l_anyType : int64 = p_anyType
-	var l_functionName : int64 = p_functionName
-	var l_exception : int64 = p_exception
-	jthrow(RuntimeException__new_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    PreLogUtil__clinit()
+    var l_specialMessage : int64 = p_specialMessage
+    var l_anyType : int64 = p_anyType
+    var l_functionName : int64 = p_functionName
+    var l_exception : int64 = p_exception
+        jthrow(RuntimeException__new_0())
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def PreLogUtil__s_putSE_4__pSSSO(var p_specialMessage : int64; var p_className : int64; var p_functionName : int64; var p_exception : int64) : int64 {
-	PreLogUtil__clinit()
-	var l_specialMessage : int64 = p_specialMessage
-	var l_className : int64 = p_className
-	var l_functionName : int64 = p_functionName
-	var l_exception : int64 = p_exception
-	jthrow(RuntimeException__new_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    PreLogUtil__clinit()
+    var l_specialMessage : int64 = p_specialMessage
+    var l_className : int64 = p_className
+    var l_functionName : int64 = p_functionName
+    var l_exception : int64 = p_exception
+        jthrow(RuntimeException__new_0())
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 

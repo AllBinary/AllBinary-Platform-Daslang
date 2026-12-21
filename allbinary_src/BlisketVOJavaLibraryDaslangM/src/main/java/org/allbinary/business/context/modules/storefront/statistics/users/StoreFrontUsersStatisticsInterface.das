@@ -4,10 +4,10 @@
 // jabstract StoreFrontUsersStatisticsInterface getNumberOfUsersByRole_1
 var StoreFrontUsersStatisticsInterface__sinit : int64 = 0l
 def StoreFrontUsersStatisticsInterface__clinit() : int64 {
-	if ((StoreFrontUsersStatisticsInterface__sinit != 0l)) {
-		return 0l
-	}
-	StoreFrontUsersStatisticsInterface__sinit = 1l
-	return 0l
+    if ((StoreFrontUsersStatisticsInterface__sinit != 0l)) {
+        return 0l
+    }
+    StoreFrontUsersStatisticsInterface__sinit = 1l
+    return 0l
 }
 

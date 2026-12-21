@@ -5,10 +5,10 @@
 // jabstract PathFindingInfoInterface getPathFinder_0
 var PathFindingInfoInterface__sinit : int64 = 0l
 def PathFindingInfoInterface__clinit() : int64 {
-	if ((PathFindingInfoInterface__sinit != 0l)) {
-		return 0l
-	}
-	PathFindingInfoInterface__sinit = 1l
-	return 0l
+    if ((PathFindingInfoInterface__sinit != 0l)) {
+        return 0l
+    }
+    PathFindingInfoInterface__sinit = 1l
+    return 0l
 }
 

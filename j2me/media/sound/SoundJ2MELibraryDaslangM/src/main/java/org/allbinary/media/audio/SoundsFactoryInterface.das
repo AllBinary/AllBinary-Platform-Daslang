@@ -6,10 +6,10 @@
 // jabstract SoundsFactoryInterface isInitialized_0
 var SoundsFactoryInterface__sinit : int64 = 0l
 def SoundsFactoryInterface__clinit() : int64 {
-	if ((SoundsFactoryInterface__sinit != 0l)) {
-		return 0l
-	}
-	SoundsFactoryInterface__sinit = 1l
-	return 0l
+    if ((SoundsFactoryInterface__sinit != 0l)) {
+        return 0l
+    }
+    SoundsFactoryInterface__sinit = 1l
+    return 0l
 }
 

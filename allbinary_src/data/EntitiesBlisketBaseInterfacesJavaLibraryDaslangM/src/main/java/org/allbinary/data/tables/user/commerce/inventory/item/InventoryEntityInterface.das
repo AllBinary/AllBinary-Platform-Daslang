@@ -8,10 +8,10 @@
 // jabstract InventoryEntityInterface update_1
 var InventoryEntityInterface__sinit : int64 = 0l
 def InventoryEntityInterface__clinit() : int64 {
-	if ((InventoryEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	InventoryEntityInterface__sinit = 1l
-	return 0l
+    if ((InventoryEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    InventoryEntityInterface__sinit = 1l
+    return 0l
 }
 

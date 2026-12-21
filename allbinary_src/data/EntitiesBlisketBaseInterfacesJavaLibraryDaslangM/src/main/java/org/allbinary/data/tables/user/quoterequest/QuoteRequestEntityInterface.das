@@ -7,10 +7,10 @@
 // jabstract QuoteRequestEntityInterface update_2
 var QuoteRequestEntityInterface__sinit : int64 = 0l
 def QuoteRequestEntityInterface__clinit() : int64 {
-	if ((QuoteRequestEntityInterface__sinit != 0l)) {
-		return 0l
-	}
-	QuoteRequestEntityInterface__sinit = 1l
-	return 0l
+    if ((QuoteRequestEntityInterface__sinit != 0l)) {
+        return 0l
+    }
+    QuoteRequestEntityInterface__sinit = 1l
+    return 0l
 }
 

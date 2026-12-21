@@ -25,10 +25,10 @@
 // jabstract AdvertisementInterface setThumbnail_1
 var AdvertisementInterface__sinit : int64 = 0l
 def AdvertisementInterface__clinit() : int64 {
-	if ((AdvertisementInterface__sinit != 0l)) {
-		return 0l
-	}
-	AdvertisementInterface__sinit = 1l
-	return 0l
+    if ((AdvertisementInterface__sinit != 0l)) {
+        return 0l
+    }
+    AdvertisementInterface__sinit = 1l
+    return 0l
 }
 

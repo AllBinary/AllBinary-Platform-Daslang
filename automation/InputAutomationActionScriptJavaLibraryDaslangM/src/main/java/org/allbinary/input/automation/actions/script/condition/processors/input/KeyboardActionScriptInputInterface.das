@@ -13,10 +13,10 @@
 // jabstract KeyboardActionScriptInputInterface log_0
 var KeyboardActionScriptInputInterface__sinit : int64 = 0l
 def KeyboardActionScriptInputInterface__clinit() : int64 {
-	if ((KeyboardActionScriptInputInterface__sinit != 0l)) {
-		return 0l
-	}
-	KeyboardActionScriptInputInterface__sinit = 1l
-	return 0l
+    if ((KeyboardActionScriptInputInterface__sinit != 0l)) {
+        return 0l
+    }
+    KeyboardActionScriptInputInterface__sinit = 1l
+    return 0l
 }
 

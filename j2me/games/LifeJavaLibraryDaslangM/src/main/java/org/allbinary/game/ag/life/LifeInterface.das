@@ -9,10 +9,10 @@
 // jabstract LifeInterface isAlive_0
 var LifeInterface__sinit : int64 = 0l
 def LifeInterface__clinit() : int64 {
-	if ((LifeInterface__sinit != 0l)) {
-		return 0l
-	}
-	LifeInterface__sinit = 1l
-	return 0l
+    if ((LifeInterface__sinit != 0l)) {
+        return 0l
+    }
+    LifeInterface__sinit = 1l
+    return 0l
 }
 

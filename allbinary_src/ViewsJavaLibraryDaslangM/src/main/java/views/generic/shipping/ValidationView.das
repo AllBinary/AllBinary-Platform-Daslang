@@ -2,48 +2,48 @@
 // jclass ValidationView extends ShippingMethodsView implements ValidationComponentInterface
 var ValidationView__sinit : int64 = 0l
 def ValidationView__clinit() : int64 {
-	if ((ValidationView__sinit != 0l)) {
-		return 0l
-	}
-	ValidationView__sinit = 1l
-	ShippingMethodsView__clinit()
-	return 0l
+    if ((ValidationView__sinit != 0l)) {
+        return 0l
+    }
+    ValidationView__sinit = 1l
+    ShippingMethodsView__clinit()
+    return 0l
 }
 def ValidationView__initFields(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def ValidationView__init_1(var this : int64; var p_transformInfoInterface : int64) : int64 {
-	var l_transformInfoInterface : int64 = p_transformInfoInterface
-	ShippingMethodsView__init_1(this, l_transformInfoInterface)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	ValidationView__initFields(this)
-	return 0l
+    var l_transformInfoInterface : int64 = p_transformInfoInterface
+        ShippingMethodsView__init_1(this, l_transformInfoInterface)
+        if ((jexc != 0l)) {
+return 0l
+}
+        ValidationView__initFields(this)
+    return 0l
 }
 def ValidationView__new_1(var p_transformInfoInterface : int64) : int64 {
-	ValidationView__clinit()
-	var this : int64 = jnew(jcid_ValidationView, jsize_ValidationView)
-	ValidationView__init_1(this, p_transformInfoInterface)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    ValidationView__clinit()
+    var this : int64 = jnew(jcid_ValidationView, jsize_ValidationView)
+    ValidationView__init_1(this, p_transformInfoInterface)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def ValidationView__m_isValid_0(var this : int64) : int64 {
-	return 1l
+        return 1l
 }
 def ValidationView__m_toValidationInfoDoc_0(var this : int64) : int64 {
-	return 0l
+        return 0l
 }
 def ValidationView__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
-	var l_document : int64 = p_document
-	return 0l
+    var l_document : int64 = p_document
+        return 0l
 }
 def ValidationView__m_validationInfo_0(var this : int64) : int64 {
-	return MESSAGES__sget_CONTACTADMIN()
+        return MESSAGES__sget_CONTACTADMIN()
 }
 def ValidationView__m_getTransformInfoInterface_0(var this : int64) : int64 {
-	return ShippingMethodsView__m_getTransformInfoInterface_0(this)
+        return ShippingMethodsView__m_getTransformInfoInterface_0(this)
 }
 

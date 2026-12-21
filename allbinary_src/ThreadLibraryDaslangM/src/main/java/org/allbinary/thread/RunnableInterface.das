@@ -5,10 +5,10 @@
 // jabstract RunnableInterface setThread_1
 var RunnableInterface__sinit : int64 = 0l
 def RunnableInterface__clinit() : int64 {
-	if ((RunnableInterface__sinit != 0l)) {
-		return 0l
-	}
-	RunnableInterface__sinit = 1l
-	return 0l
+    if ((RunnableInterface__sinit != 0l)) {
+        return 0l
+    }
+    RunnableInterface__sinit = 1l
+    return 0l
 }
 

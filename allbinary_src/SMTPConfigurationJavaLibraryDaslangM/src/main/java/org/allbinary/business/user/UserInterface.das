@@ -52,10 +52,10 @@
 // jabstract UserInterface isSessionValid_0
 var UserInterface__sinit : int64 = 0l
 def UserInterface__clinit() : int64 {
-	if ((UserInterface__sinit != 0l)) {
-		return 0l
-	}
-	UserInterface__sinit = 1l
-	return 0l
+    if ((UserInterface__sinit != 0l)) {
+        return 0l
+    }
+    UserInterface__sinit = 1l
+    return 0l
 }
 

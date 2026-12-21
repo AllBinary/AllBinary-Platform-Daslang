@@ -9,10 +9,10 @@
 // jabstract ImageActionScriptOutputInterface log_0
 var ImageActionScriptOutputInterface__sinit : int64 = 0l
 def ImageActionScriptOutputInterface__clinit() : int64 {
-	if ((ImageActionScriptOutputInterface__sinit != 0l)) {
-		return 0l
-	}
-	ImageActionScriptOutputInterface__sinit = 1l
-	return 0l
+    if ((ImageActionScriptOutputInterface__sinit != 0l)) {
+        return 0l
+    }
+    ImageActionScriptOutputInterface__sinit = 1l
+    return 0l
 }
 

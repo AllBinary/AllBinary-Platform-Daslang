@@ -6,10 +6,10 @@
 // jabstract KeyInterface keyReleasedByDevice_2
 var KeyInterface__sinit : int64 = 0l
 def KeyInterface__clinit() : int64 {
-	if ((KeyInterface__sinit != 0l)) {
-		return 0l
-	}
-	KeyInterface__sinit = 1l
-	return 0l
+    if ((KeyInterface__sinit != 0l)) {
+        return 0l
+    }
+    KeyInterface__sinit = 1l
+    return 0l
 }
 

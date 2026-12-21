@@ -12,10 +12,10 @@
 // jabstract MotionGestureEventListener released_1
 var MotionGestureEventListener__sinit : int64 = 0l
 def MotionGestureEventListener__clinit() : int64 {
-	if ((MotionGestureEventListener__sinit != 0l)) {
-		return 0l
-	}
-	MotionGestureEventListener__sinit = 1l
-	return 0l
+    if ((MotionGestureEventListener__sinit != 0l)) {
+        return 0l
+    }
+    MotionGestureEventListener__sinit = 1l
+    return 0l
 }
 

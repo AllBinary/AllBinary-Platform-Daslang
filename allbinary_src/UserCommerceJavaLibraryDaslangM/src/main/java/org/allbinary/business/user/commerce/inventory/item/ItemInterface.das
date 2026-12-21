@@ -61,10 +61,10 @@
 // jabstract ItemInterface getTotal_0
 var ItemInterface__sinit : int64 = 0l
 def ItemInterface__clinit() : int64 {
-	if ((ItemInterface__sinit != 0l)) {
-		return 0l
-	}
-	ItemInterface__sinit = 1l
-	return 0l
+    if ((ItemInterface__sinit != 0l)) {
+        return 0l
+    }
+    ItemInterface__sinit = 1l
+    return 0l
 }
 

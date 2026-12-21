@@ -8,10 +8,10 @@
 // jabstract UserConfigurationInterface setTimeLastModified_1
 var UserConfigurationInterface__sinit : int64 = 0l
 def UserConfigurationInterface__clinit() : int64 {
-	if ((UserConfigurationInterface__sinit != 0l)) {
-		return 0l
-	}
-	UserConfigurationInterface__sinit = 1l
-	return 0l
+    if ((UserConfigurationInterface__sinit != 0l)) {
+        return 0l
+    }
+    UserConfigurationInterface__sinit = 1l
+    return 0l
 }
 

@@ -14,10 +14,10 @@
 // jabstract SpecialGameInputInterface special5_2
 var SpecialGameInputInterface__sinit : int64 = 0l
 def SpecialGameInputInterface__clinit() : int64 {
-	if ((SpecialGameInputInterface__sinit != 0l)) {
-		return 0l
-	}
-	SpecialGameInputInterface__sinit = 1l
-	return 0l
+    if ((SpecialGameInputInterface__sinit != 0l)) {
+        return 0l
+    }
+    SpecialGameInputInterface__sinit = 1l
+    return 0l
 }
 

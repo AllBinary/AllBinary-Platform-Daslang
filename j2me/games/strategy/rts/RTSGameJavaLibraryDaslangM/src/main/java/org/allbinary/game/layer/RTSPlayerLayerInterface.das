@@ -7,10 +7,10 @@
 // jabstract RTSPlayerLayerInterface implmentsArtificialIntelligenceCompositeInterface_0
 var RTSPlayerLayerInterface__sinit : int64 = 0l
 def RTSPlayerLayerInterface__clinit() : int64 {
-	if ((RTSPlayerLayerInterface__sinit != 0l)) {
-		return 0l
-	}
-	RTSPlayerLayerInterface__sinit = 1l
-	return 0l
+    if ((RTSPlayerLayerInterface__sinit != 0l)) {
+        return 0l
+    }
+    RTSPlayerLayerInterface__sinit = 1l
+    return 0l
 }
 

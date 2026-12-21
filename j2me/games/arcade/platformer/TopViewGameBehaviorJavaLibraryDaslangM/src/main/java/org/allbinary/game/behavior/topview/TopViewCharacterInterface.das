@@ -9,10 +9,10 @@
 // jabstract TopViewCharacterInterface reset_0
 var TopViewCharacterInterface__sinit : int64 = 0l
 def TopViewCharacterInterface__clinit() : int64 {
-	if ((TopViewCharacterInterface__sinit != 0l)) {
-		return 0l
-	}
-	TopViewCharacterInterface__sinit = 1l
-	return 0l
+    if ((TopViewCharacterInterface__sinit != 0l)) {
+        return 0l
+    }
+    TopViewCharacterInterface__sinit = 1l
+    return 0l
 }
 

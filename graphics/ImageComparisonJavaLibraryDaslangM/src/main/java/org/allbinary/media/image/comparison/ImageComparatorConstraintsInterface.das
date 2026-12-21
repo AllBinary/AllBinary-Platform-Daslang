@@ -8,10 +8,10 @@
 // jabstract ImageComparatorConstraintsInterface isFrameAllowed_1
 var ImageComparatorConstraintsInterface__sinit : int64 = 0l
 def ImageComparatorConstraintsInterface__clinit() : int64 {
-	if ((ImageComparatorConstraintsInterface__sinit != 0l)) {
-		return 0l
-	}
-	ImageComparatorConstraintsInterface__sinit = 1l
-	return 0l
+    if ((ImageComparatorConstraintsInterface__sinit != 0l)) {
+        return 0l
+    }
+    ImageComparatorConstraintsInterface__sinit = 1l
+    return 0l
 }
 

@@ -4,72 +4,72 @@
 var CachePolicyFactory__sinit : int64 = 0l
 var CachePolicyFactory__sv_instance : int64 = 0l
 def CachePolicyFactory__sget_instance() : int64 {
-	CachePolicyFactory__clinit()
-	return CachePolicyFactory__sv_instance
+    CachePolicyFactory__clinit()
+    return CachePolicyFactory__sv_instance
 }
 def CachePolicyFactory__sset_instance(var v : int64) : int64 {
-	CachePolicyFactory__clinit()
-	CachePolicyFactory__sv_instance = v
-	return v
+    CachePolicyFactory__clinit()
+    CachePolicyFactory__sv_instance = v
+    return v
 }
 def CachePolicyFactory__clinit() : int64 {
-	if ((CachePolicyFactory__sinit != 0l)) {
-		return 0l
-	}
-	CachePolicyFactory__sinit = 1l
-	Object__clinit()
-	CachePolicyFactory__sv_instance = CachePolicyFactory__new_0()
-	return 0l
+    if ((CachePolicyFactory__sinit != 0l)) {
+        return 0l
+    }
+    CachePolicyFactory__sinit = 1l
+    Object__clinit()
+    CachePolicyFactory__sv_instance = CachePolicyFactory__new_0()
+    return 0l
 }
 def CachePolicyFactory__initFields(var this : int64) : int64 {
-	CachePolicyFactory__uset_NAME(this, jr_str("lru"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	CachePolicyFactory__uset_MAX_TIME_THOUSAND_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), Long__sget_MAX_VALUE(), 1000l))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	CachePolicyFactory__uset_THIRTY_MINUTES_TEN_THOUSAND_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000l * 60l)) * 30l)), 10000l))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	CachePolicyFactory__uset_THIRTY_MINUTES_FIFTY_THOUSAND_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000l * 60l)) * 30l)), 100000l))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	CachePolicyFactory__uset_ONE_MINUTE_FIVE_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000l * 60l)) * 1l)), 5l))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	CachePolicyFactory__uset_ONE_MINUTE_TEN_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000l * 60l)) * 1l)), 10l))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	CachePolicyFactory__uset_ONE_MINUTE_ONE_HUNDRED_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000l * 60l)) * 1l)), 100l))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    CachePolicyFactory__uset_NAME(this, jr_str("lru"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    CachePolicyFactory__uset_MAX_TIME_THOUSAND_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), Long__sget_MAX_VALUE(), 1000l))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    CachePolicyFactory__uset_THIRTY_MINUTES_TEN_THOUSAND_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000l * 60l)) * 30l)), 10000l))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    CachePolicyFactory__uset_THIRTY_MINUTES_FIFTY_THOUSAND_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000l * 60l)) * 30l)), 100000l))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    CachePolicyFactory__uset_ONE_MINUTE_FIVE_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000l * 60l)) * 1l)), 5l))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    CachePolicyFactory__uset_ONE_MINUTE_TEN_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000l * 60l)) * 1l)), 10l))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    CachePolicyFactory__uset_ONE_MINUTE_ONE_HUNDRED_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000l * 60l)) * 1l)), 100l))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def CachePolicyFactory__init_0(var this : int64) : int64 {
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return CachePolicyFactory__initFields(this)
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return CachePolicyFactory__initFields(this)
 }
 def CachePolicyFactory__new_0() : int64 {
-	CachePolicyFactory__clinit()
-	var this : int64 = jnew(jcid_CachePolicyFactory, jsize_CachePolicyFactory)
-	CachePolicyFactory__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    CachePolicyFactory__clinit()
+    var this : int64 = jnew(jcid_CachePolicyFactory, jsize_CachePolicyFactory)
+    CachePolicyFactory__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def CachePolicyFactory__s_getInstance_0() : int64 {
-	CachePolicyFactory__clinit()
-	return CachePolicyFactory__sget_instance()
+    CachePolicyFactory__clinit()
+        return CachePolicyFactory__sget_instance()
 }
 

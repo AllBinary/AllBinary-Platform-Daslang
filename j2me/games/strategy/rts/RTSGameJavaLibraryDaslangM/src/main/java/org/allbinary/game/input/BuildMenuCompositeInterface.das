@@ -5,10 +5,10 @@
 // jabstract BuildMenuCompositeInterface getBuildingScrollSelectionForm_0
 var BuildMenuCompositeInterface__sinit : int64 = 0l
 def BuildMenuCompositeInterface__clinit() : int64 {
-	if ((BuildMenuCompositeInterface__sinit != 0l)) {
-		return 0l
-	}
-	BuildMenuCompositeInterface__sinit = 1l
-	return 0l
+    if ((BuildMenuCompositeInterface__sinit != 0l)) {
+        return 0l
+    }
+    BuildMenuCompositeInterface__sinit = 1l
+    return 0l
 }
 

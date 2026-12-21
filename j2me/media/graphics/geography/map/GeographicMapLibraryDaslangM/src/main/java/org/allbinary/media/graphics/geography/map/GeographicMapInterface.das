@@ -16,10 +16,10 @@
 // jabstract GeographicMapInterface getBackgroundBasicColor_0
 var GeographicMapInterface__sinit : int64 = 0l
 def GeographicMapInterface__clinit() : int64 {
-	if ((GeographicMapInterface__sinit != 0l)) {
-		return 0l
-	}
-	GeographicMapInterface__sinit = 1l
-	return 0l
+    if ((GeographicMapInterface__sinit != 0l)) {
+        return 0l
+    }
+    GeographicMapInterface__sinit = 1l
+    return 0l
 }
 

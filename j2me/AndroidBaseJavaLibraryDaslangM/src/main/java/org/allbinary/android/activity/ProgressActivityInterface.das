@@ -6,10 +6,10 @@
 // jabstract ProgressActivityInterface onTitleProgressBarSetProgress_1
 var ProgressActivityInterface__sinit : int64 = 0l
 def ProgressActivityInterface__clinit() : int64 {
-	if ((ProgressActivityInterface__sinit != 0l)) {
-		return 0l
-	}
-	ProgressActivityInterface__sinit = 1l
-	return 0l
+    if ((ProgressActivityInterface__sinit != 0l)) {
+        return 0l
+    }
+    ProgressActivityInterface__sinit = 1l
+    return 0l
 }
 

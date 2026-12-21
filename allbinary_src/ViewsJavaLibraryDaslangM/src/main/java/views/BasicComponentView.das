@@ -3,132 +3,132 @@
 // jfield BasicComponentView logUtil commonStrings abeClientInformation transformDocumentInterface transformInfoInterface NO_TYPE
 var BasicComponentView__sinit : int64 = 0l
 def BasicComponentView__clinit() : int64 {
-	if ((BasicComponentView__sinit != 0l)) {
-		return 0l
-	}
-	BasicComponentView__sinit = 1l
-	Object__clinit()
-	return 0l
+    if ((BasicComponentView__sinit != 0l)) {
+        return 0l
+    }
+    BasicComponentView__sinit = 1l
+    Object__clinit()
+    return 0l
 }
 def BasicComponentView__initFields(var this : int64) : int64 {
-	BasicComponentView__uset_logUtil(this, LogUtil__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	BasicComponentView__uset_commonStrings(this, CommonStrings__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	BasicComponentView__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	BasicComponentView__uset_NO_TYPE(this, 0l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    BasicComponentView__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    BasicComponentView__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    BasicComponentView__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0())
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    BasicComponentView__uset_NO_TYPE(this, 0l)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def BasicComponentView__init_1(var this : int64; var p_transformInfoInterface : int64) : int64 {
-	var l_transformInfoInterface : int64 = p_transformInfoInterface
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	BasicComponentView__initFields(this)
-	if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
-		jm_putF_3__hSOS(BasicComponentView__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(BasicComponentView__uget_commonStrings(this)))
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	jm_setTransformInfoInterface_1__hO(this, l_transformInfoInterface)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_setTransformDocumentInterface_1__hU(this, TransformDocumentFactory__s_getInstance_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_transformInfoInterface : int64 = p_transformInfoInterface
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    BasicComponentView__initFields(this)
+        if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+            jm_putF_3__hSOS(BasicComponentView__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(BasicComponentView__uget_commonStrings(this)))
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+        jm_setTransformInfoInterface_1__hO(this, l_transformInfoInterface)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_setTransformDocumentInterface_1__hU(this, TransformDocumentFactory__s_getInstance_0())
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def BasicComponentView__new_1(var p_transformInfoInterface : int64) : int64 {
-	BasicComponentView__clinit()
-	var this : int64 = jnew(jcid_BasicComponentView, jsize_BasicComponentView)
-	BasicComponentView__init_1(this, p_transformInfoInterface)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    BasicComponentView__clinit()
+    var this : int64 = jnew(jcid_BasicComponentView, jsize_BasicComponentView)
+    BasicComponentView__init_1(this, p_transformInfoInterface)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def BasicComponentView__m_getTypeId_0(var this : int64) : int64 {
-	return BasicComponentView__uget_NO_TYPE(this)
+        return BasicComponentView__uget_NO_TYPE(this)
 }
 def BasicComponentView__m_getTransformDocumentInterface_0(var this : int64) : int64 {
-	return BasicComponentView__uget_transformDocumentInterface(this)
+        return BasicComponentView__uget_transformDocumentInterface(this)
 }
 def BasicComponentView__m_setTransformDocumentInterface_1__pO(var this : int64; var p_transformDocumentInterface : int64) : int64 {
-	var l_transformDocumentInterface : int64 = p_transformDocumentInterface
-	BasicComponentView__uset_transformDocumentInterface(this, l_transformDocumentInterface)
-	return 0l
+    var l_transformDocumentInterface : int64 = p_transformDocumentInterface
+        BasicComponentView__uset_transformDocumentInterface(this, l_transformDocumentInterface)
+    return 0l
 }
 def BasicComponentView__m_getTransformInfoInterface_0(var this : int64) : int64 {
-	return BasicComponentView__uget_transformInfoInterface(this)
+        return BasicComponentView__uget_transformInfoInterface(this)
 }
 def BasicComponentView__m_setTransformInfoInterface_1__pO(var this : int64; var p_transformInfoInterface : int64) : int64 {
-	var l_transformInfoInterface : int64 = p_transformInfoInterface
-	BasicComponentView__uset_transformInfoInterface(this, l_transformInfoInterface)
-	return 0l
+    var l_transformInfoInterface : int64 = p_transformInfoInterface
+        BasicComponentView__uset_transformInfoInterface(this, l_transformInfoInterface)
+    return 0l
 }
 def BasicComponentView__m_toXmlDoc_0(var this : int64) : int64 {
-	return jm_getDoc_0(BasicComponentView__uget_transformDocumentInterface(this))
+        return jm_getDoc_0(BasicComponentView__uget_transformDocumentInterface(this))
 }
 def BasicComponentView__m_getDoc_0(var this : int64) : int64 {
-	var l_document : int64 = jm_getDataDocument_0(jm_getTransformInfoInterface_0(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_dataNode : int64 = jm_importNode_2__hUZ(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), jm_getFirstChild_0(l_document), 1l)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	if (jt(jb((l_dataNode != 0l)))) {
-		jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	return jm_getDoc_0(jm_getTransformDocumentInterface_0(this))
+        var l_document : int64 = jm_getDataDocument_0(jm_getTransformInfoInterface_0(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_dataNode : int64 = jm_importNode_2__hUZ(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), jm_getFirstChild_0(l_document), 1l)
+        if ((jexc != 0l)) {
+return 0l
+}
+        if (jt(jb((l_dataNode != 0l)))) {
+            jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode)
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+        return jm_getDoc_0(jm_getTransformDocumentInterface_0(this))
 }
 def BasicComponentView__m_view_0(var this : int64) : int64 {
-	while (true) {
-		var l_success : int64 = XmlDocumentHelper__s_toString_1__hO(jm_getDoc_0(this))
-		if ((jexc != 0l)) {
-			break
-		}
-		var l_result : int64 = jm_translate_1__hS(BasicTransformer__new_2(BasicComponentView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this)), l_success)
-		if ((jexc != 0l)) {
-			break
-		}
-		return l_result
-	}
-	if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
-		var l_e : int64 = jexc
-		jexc = 0l
-		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())))) {
-			jm_put_4__hSOSU(BasicComponentView__uget_logUtil(this), jgetf_EXCEPTION(BasicComponentView__uget_commonStrings(this)), this, jr_str("view()"), l_e)
-			if ((jexc != 0l)) {
-				return 0l
-			}
-		}
-		jthrow(l_e)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+        while (true) {
+            var l_success : int64 = XmlDocumentHelper__s_toString_1__hO(jm_getDoc_0(this))
+            if ((jexc != 0l)) {
+break
+}
+            var l_result : int64 = jm_translate_1__hS(BasicTransformer__new_2(BasicComponentView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this)), l_success)
+            if ((jexc != 0l)) {
+break
+}
+            return l_result
+        }
+        if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
+            var l_e : int64 = jexc
+            jexc = 0l
+            if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+                jm_put_4__hSOSU(BasicComponentView__uget_logUtil(this), jgetf_EXCEPTION(BasicComponentView__uget_commonStrings(this)), this, jr_str("view()"), l_e)
+                if ((jexc != 0l)) {
+return 0l
+}
+            }
+            jthrow(l_e)
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 

@@ -3,236 +3,236 @@
 // jfield MiniMapLayer allBinaryTiledLayer geographicMapCellPositionFactory list basicColorList positionList animationInterface
 var MiniMapLayer__sinit : int64 = 0l
 def MiniMapLayer__clinit() : int64 {
-	if ((MiniMapLayer__sinit != 0l)) {
-		return 0l
-	}
-	MiniMapLayer__sinit = 1l
-	AllBinaryLayer__clinit()
-	return 0l
+    if ((MiniMapLayer__sinit != 0l)) {
+        return 0l
+    }
+    MiniMapLayer__sinit = 1l
+    AllBinaryLayer__clinit()
+    return 0l
 }
 def MiniMapLayer__initFields(var this : int64) : int64 {
-	return 0l
+    return 0l
 }
 def MiniMapLayer__init_2(var this : int64; var p_geographicMapInterface : int64; var p_viewPosition : int64) : int64 {
-	var l_geographicMapInterface : int64 = p_geographicMapInterface
-	var l_viewPosition : int64 = p_viewPosition
-	AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jm_createXY_2__hII(PointFactory__s_getInstance_0(), 0l, jm_getY_0(l_viewPosition)), jm_getWidth_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)), jm_getHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))), l_viewPosition)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	MiniMapLayer__initFields(this)
-	MiniMapLayer__uset_allBinaryTiledLayer(this, jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	MiniMapLayer__uset_geographicMapCellPositionFactory(this, jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	MiniMapLayer__uset_animationInterface(this, CircleFilledAnimation__new_3(jm_getCellWidth_0(MiniMapLayer__uget_allBinaryTiledLayer(this)), jm_getCellHeight_0(MiniMapLayer__uget_allBinaryTiledLayer(this)), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	MiniMapLayer__uset_list(this, BasicArrayListD__new_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	MiniMapLayer__uset_basicColorList(this, BasicArrayListD__new_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	MiniMapLayer__uset_positionList(this, BasicArrayListD__new_0())
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_addListener_1__hO(GeographicMapCellPositionEventHandler__s_getInstance_0(), this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_geographicMapInterface : int64 = p_geographicMapInterface
+    var l_viewPosition : int64 = p_viewPosition
+        AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jm_createXY_2__hII(PointFactory__s_getInstance_0(), 0l, jm_getY_0(l_viewPosition)), jm_getWidth_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)), jm_getHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))), l_viewPosition)
+        if ((jexc != 0l)) {
+return 0l
+}
+        MiniMapLayer__initFields(this)
+        MiniMapLayer__uset_allBinaryTiledLayer(this, jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))
+        if ((jexc != 0l)) {
+return 0l
+}
+        MiniMapLayer__uset_geographicMapCellPositionFactory(this, jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface))
+        if ((jexc != 0l)) {
+return 0l
+}
+        MiniMapLayer__uset_animationInterface(this, CircleFilledAnimation__new_3(jm_getCellWidth_0(MiniMapLayer__uget_allBinaryTiledLayer(this)), jm_getCellHeight_0(MiniMapLayer__uget_allBinaryTiledLayer(this)), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
+        if ((jexc != 0l)) {
+return 0l
+}
+        MiniMapLayer__uset_list(this, BasicArrayListD__new_0())
+        if ((jexc != 0l)) {
+return 0l
+}
+        MiniMapLayer__uset_basicColorList(this, BasicArrayListD__new_0())
+        if ((jexc != 0l)) {
+return 0l
+}
+        MiniMapLayer__uset_positionList(this, BasicArrayListD__new_0())
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_addListener_1__hO(GeographicMapCellPositionEventHandler__s_getInstance_0(), this)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_init_0(this)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def MiniMapLayer__new_2(var p_geographicMapInterface : int64; var p_viewPosition : int64) : int64 {
-	MiniMapLayer__clinit()
-	var this : int64 = jnew(jcid_MiniMapLayer, jsize_MiniMapLayer)
-	MiniMapLayer__init_2(this, p_geographicMapInterface, p_viewPosition)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    MiniMapLayer__clinit()
+    var this : int64 = jnew(jcid_MiniMapLayer, jsize_MiniMapLayer)
+    MiniMapLayer__init_2(this, p_geographicMapInterface, p_viewPosition)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def MiniMapLayer__m_init_0(var this : int64) : int64 {
-	jm_setPosition_3__hUUU(MiniMapLayer__uget_allBinaryTiledLayer(this), MiniMapLayer__uget_x(this), MiniMapLayer__uget_y(this), MiniMapLayer__uget_z(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+        jm_setPosition_3__hUUU(MiniMapLayer__uget_allBinaryTiledLayer(this), MiniMapLayer__uget_x(this), MiniMapLayer__uget_y(this), MiniMapLayer__uget_z(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def MiniMapLayer__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
-	var l_eventObject : int64 = p_eventObject
-	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_eventObject : int64 = p_eventObject
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO(var this : int64; var p_geographicMapCellPositionEvent : int64) : int64 {
-	var l_geographicMapCellPositionEvent : int64 = p_geographicMapCellPositionEvent
-	var l_colorCompositeInterface : int64 = jm_getSource_0(l_geographicMapCellPositionEvent)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_index : int64 = jm_indexOf_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	if (jt(jb((l_index >= 0l)))) {
-		jm_removeAt_1__hI(MiniMapLayer__uget_list(this), l_index)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-		jm_removeAt_1__hI(MiniMapLayer__uget_basicColorList(this), l_index)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-		jm_removeAt_1__hI(MiniMapLayer__uget_positionList(this), l_index)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	return 0l
+    var l_geographicMapCellPositionEvent : int64 = p_geographicMapCellPositionEvent
+        var l_colorCompositeInterface : int64 = jm_getSource_0(l_geographicMapCellPositionEvent)
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_index : int64 = jm_indexOf_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
+        if ((jexc != 0l)) {
+return 0l
+}
+        if (jt(jb((l_index >= 0l)))) {
+            jm_removeAt_1__hI(MiniMapLayer__uget_list(this), l_index)
+            if ((jexc != 0l)) {
+return 0l
+}
+            jm_removeAt_1__hI(MiniMapLayer__uget_basicColorList(this), l_index)
+            if ((jexc != 0l)) {
+return 0l
+}
+            jm_removeAt_1__hI(MiniMapLayer__uget_positionList(this), l_index)
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+    return 0l
 }
 def MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(var this : int64; var p_geographicMapCellPositionEvent : int64) : int64 {
-	var l_geographicMapCellPositionEvent : int64 = p_geographicMapCellPositionEvent
-	var l_colorCompositeInterface : int64 = jm_getSource_0(l_geographicMapCellPositionEvent)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_layerIndex : int64 = ((-1l))
-	var l_size : int64 = jm_size_0(MiniMapLayer__uget_list(this))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_nextColorCompositeInterface : int64 = 0l
-	{
-		var l_index : int64 = 0l
-		var jfirst_N73839 : bool = true
-		while (true) {
-			if ((!jfirst_N73839)) {
-				l_index = ji((l_index + 1l))
-			}
-			jfirst_N73839 = false
-			if ((!jt(jb((l_index < l_size))))) {
-				break
-			}
-			l_nextColorCompositeInterface = jm_get_1__hI(MiniMapLayer__uget_list(this), l_index)
-			if ((jexc != 0l)) {
-				break
-			}
-			if (jt(jb((l_nextColorCompositeInterface == l_colorCompositeInterface)))) {
-				l_layerIndex = l_index
-				break
-			}
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_geographicMapCellPosition : int64 = jm_getInstance_1__hU(MiniMapLayer__uget_geographicMapCellPositionFactory(this), jm_getGeographicMapCellPosition_0(l_geographicMapCellPositionEvent))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_point : int64 = jm_getPoint_0(l_geographicMapCellPosition)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	if (jt(jb((l_layerIndex == ((-1l)))))) {
-		jm_add_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-		var l_basicColor : int64 = jm_getBasicColorP_0(l_colorCompositeInterface)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-		jm_add_1__hO(MiniMapLayer__uget_basicColorList(this), l_basicColor)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-		jm_add_1__hO(MiniMapLayer__uget_positionList(this), l_point)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-		l_layerIndex = ji((jm_size_0(MiniMapLayer__uget_basicColorList(this)) - 1l))
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	} else {
-		jm_set_2__hIO(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point)
-		if ((jexc != 0l)) {
-			return 0l
-		}
-	}
-	return 0l
+    var l_geographicMapCellPositionEvent : int64 = p_geographicMapCellPositionEvent
+        var l_colorCompositeInterface : int64 = jm_getSource_0(l_geographicMapCellPositionEvent)
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_layerIndex : int64 = ((-1l))
+        var l_size : int64 = jm_size_0(MiniMapLayer__uget_list(this))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_nextColorCompositeInterface : int64 = 0l
+        {
+            var l_index : int64 = 0l
+            var jfirst_N73866 : bool = true
+            while (true) {
+                if ((!jfirst_N73866)) {
+                    l_index = ji((l_index + 1l))
+                }
+                jfirst_N73866 = false
+                if ((!jt(jb((l_index < l_size))))) {
+                    break
+                }
+            l_nextColorCompositeInterface = jm_get_1__hI(MiniMapLayer__uget_list(this), l_index)
+            if ((jexc != 0l)) {
+break
+}
+            if (jt(jb((l_nextColorCompositeInterface == l_colorCompositeInterface)))) {
+                l_layerIndex = l_index
+                break
+            }
+            }
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_geographicMapCellPosition : int64 = jm_getInstance_1__hU(MiniMapLayer__uget_geographicMapCellPositionFactory(this), jm_getGeographicMapCellPosition_0(l_geographicMapCellPositionEvent))
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_point : int64 = jm_getPoint_0(l_geographicMapCellPosition)
+        if ((jexc != 0l)) {
+return 0l
+}
+        if (jt(jb((l_layerIndex == ((-1l)))))) {
+            jm_add_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface)
+            if ((jexc != 0l)) {
+return 0l
+}
+            var l_basicColor : int64 = jm_getBasicColorP_0(l_colorCompositeInterface)
+            if ((jexc != 0l)) {
+return 0l
+}
+            jm_add_1__hO(MiniMapLayer__uget_basicColorList(this), l_basicColor)
+            if ((jexc != 0l)) {
+return 0l
+}
+            jm_add_1__hO(MiniMapLayer__uget_positionList(this), l_point)
+            if ((jexc != 0l)) {
+return 0l
+}
+            l_layerIndex = ji((jm_size_0(MiniMapLayer__uget_basicColorList(this)) - 1l))
+            if ((jexc != 0l)) {
+return 0l
+}
+        } else {
+            jm_set_2__hIO(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point)
+            if ((jexc != 0l)) {
+return 0l
+}
+        }
+    return 0l
 }
 def MiniMapLayer__m_paintDots_1__pO(var this : int64; var p_graphics : int64) : int64 {
-	var l_graphics : int64 = p_graphics
-	var l_localPositionList : int64 = MiniMapLayer__uget_positionList(this)
-	var l_localBasicColorList : int64 = MiniMapLayer__uget_basicColorList(this)
-	var l_length : int64 = jm_size_0(l_localPositionList)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	var l_point : int64 = 0l
-	var l_basicColor : int64 = 0l
-	{
-		var l_index : int64 = l_length
-		var jfirst_N74695 : bool = true
-		while (true) {
-			jfirst_N74695 = false
-			if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
-				break
-			}
-			l_point = jm_get_1__hI(l_localPositionList, l_index)
-			if ((jexc != 0l)) {
-				break
-			}
-			l_basicColor = jm_get_1__hI(l_localBasicColorList, l_index)
-			if ((jexc != 0l)) {
-				break
-			}
-			jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor))
-			if ((jexc != 0l)) {
-				break
-			}
-			jm_setBasicColorP_1__hO(MiniMapLayer__uget_animationInterface(this), l_basicColor)
-			if ((jexc != 0l)) {
-				break
-			}
-			jm_paintXY_3__hOUU(MiniMapLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_point) + MiniMapLayer__uget_x(this))), ji((jm_getY_0(l_point) + MiniMapLayer__uget_y(this))))
-			if ((jexc != 0l)) {
-				break
-			}
-		}
-	}
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_graphics : int64 = p_graphics
+        var l_localPositionList : int64 = MiniMapLayer__uget_positionList(this)
+        var l_localBasicColorList : int64 = MiniMapLayer__uget_basicColorList(this)
+        var l_length : int64 = jm_size_0(l_localPositionList)
+        if ((jexc != 0l)) {
+return 0l
+}
+        var l_point : int64 = 0l
+        var l_basicColor : int64 = 0l
+        {
+            var l_index : int64 = l_length
+            var jfirst_N74722 : bool = true
+            while (true) {
+                jfirst_N74722 = false
+                if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
+                    break
+                }
+            l_point = jm_get_1__hI(l_localPositionList, l_index)
+            if ((jexc != 0l)) {
+break
+}
+            l_basicColor = jm_get_1__hI(l_localBasicColorList, l_index)
+            if ((jexc != 0l)) {
+break
+}
+            jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor))
+            if ((jexc != 0l)) {
+break
+}
+            jm_setBasicColorP_1__hO(MiniMapLayer__uget_animationInterface(this), l_basicColor)
+            if ((jexc != 0l)) {
+break
+}
+            jm_paintXY_3__hOUU(MiniMapLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_point) + MiniMapLayer__uget_x(this))), ji((jm_getY_0(l_point) + MiniMapLayer__uget_y(this))))
+            if ((jexc != 0l)) {
+break
+}
+            }
+        }
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 def MiniMapLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
-	var l_graphics : int64 = p_graphics
-	jm_paint_1__hO(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	jm_paintDots_1__hO(this, l_graphics)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    var l_graphics : int64 = p_graphics
+        jm_paint_1__hO(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics)
+        if ((jexc != 0l)) {
+return 0l
+}
+        jm_paintDots_1__hO(this, l_graphics)
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
 }
 

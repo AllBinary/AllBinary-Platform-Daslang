@@ -4,116 +4,116 @@
 var UnitWaypointStrings__sinit : int64 = 0l
 var UnitWaypointStrings__sv_instance : int64 = 0l
 def UnitWaypointStrings__sget_instance() : int64 {
-	UnitWaypointStrings__clinit()
-	return UnitWaypointStrings__sv_instance
+    UnitWaypointStrings__clinit()
+    return UnitWaypointStrings__sv_instance
 }
 def UnitWaypointStrings__sset_instance(var v : int64) : int64 {
-	UnitWaypointStrings__clinit()
-	UnitWaypointStrings__sv_instance = v
-	return v
+    UnitWaypointStrings__clinit()
+    UnitWaypointStrings__sv_instance = v
+    return v
 }
 def UnitWaypointStrings__clinit() : int64 {
-	if ((UnitWaypointStrings__sinit != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__sinit = 1l
-	Object__clinit()
-	UnitWaypointStrings__sv_instance = UnitWaypointStrings__new_0()
-	return 0l
+    if ((UnitWaypointStrings__sinit != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__sinit = 1l
+    Object__clinit()
+    UnitWaypointStrings__sv_instance = UnitWaypointStrings__new_0()
+    return 0l
 }
 def UnitWaypointStrings__initFields(var this : int64) : int64 {
-	UnitWaypointStrings__uset_PATHING(this, jr_str("Pathing"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_WANDERING(this, jr_str("Order?"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_THINKING(this, jr_str("Thinking"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_THINKING_ABOUT_TARGET(this, jr_str("Hmmm"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_TARGET(this, jr_str("Target"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_KILL(this, jr_str("Kill!"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_STOP(this, jr_str("Stop"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_WAYPOINT_DESTROYED_SHORT(this, jr_str("Uh Oh"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_WAYPOINT_DESTROYED(this, jr_str("Waypoint Destroyed"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_ALL_VISITED_SHORT(this, jr_str("Arrived"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_ALL_VISITED(this, jr_str("All Visited"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_ALREADY_THERE_SHORT(this, jr_str("Again?"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_ALREADY_THERE(this, jr_str("Already There"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_NEXT_PATH_NODE(this, jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_str(" Path Node")))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset__ALL_VISITED_SHORT(this, jr_str(" Arrived"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset__ALREADY_THERE_SHORT(this, jr_str(" Again?"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_VISITED_MOST_OF_THE_PATH(this, jr_str(" visited most of the path"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	UnitWaypointStrings__uset_RETURNING_AS_WAYPOINT_PATH_LIST(this, jr_str(" returning as waypointPathsList was runningWaypointPathList"))
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return 0l
+    UnitWaypointStrings__uset_PATHING(this, jr_str("Pathing"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_WANDERING(this, jr_str("Order?"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_THINKING(this, jr_str("Thinking"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_THINKING_ABOUT_TARGET(this, jr_str("Hmmm"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_TARGET(this, jr_str("Target"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_KILL(this, jr_str("Kill!"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_STOP(this, jr_str("Stop"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_WAYPOINT_DESTROYED_SHORT(this, jr_str("Uh Oh"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_WAYPOINT_DESTROYED(this, jr_str("Waypoint Destroyed"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_ALL_VISITED_SHORT(this, jr_str("Arrived"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_ALL_VISITED(this, jr_str("All Visited"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_ALREADY_THERE_SHORT(this, jr_str("Again?"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_ALREADY_THERE(this, jr_str("Already There"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_NEXT_PATH_NODE(this, jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_str(" Path Node")))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset__ALL_VISITED_SHORT(this, jr_str(" Arrived"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset__ALREADY_THERE_SHORT(this, jr_str(" Again?"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_VISITED_MOST_OF_THE_PATH(this, jr_str(" visited most of the path"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    UnitWaypointStrings__uset_RETURNING_AS_WAYPOINT_PATH_LIST(this, jr_str(" returning as waypointPathsList was runningWaypointPathList"))
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return 0l
 }
 def UnitWaypointStrings__init_0(var this : int64) : int64 {
-	Object__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return UnitWaypointStrings__initFields(this)
+    Object__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return UnitWaypointStrings__initFields(this)
 }
 def UnitWaypointStrings__new_0() : int64 {
-	UnitWaypointStrings__clinit()
-	var this : int64 = jnew(jcid_UnitWaypointStrings, jsize_UnitWaypointStrings)
-	UnitWaypointStrings__init_0(this)
-	if ((jexc != 0l)) {
-		return 0l
-	}
-	return this
+    UnitWaypointStrings__clinit()
+    var this : int64 = jnew(jcid_UnitWaypointStrings, jsize_UnitWaypointStrings)
+    UnitWaypointStrings__init_0(this)
+    if ((jexc != 0l)) {
+        return 0l
+    }
+    return this
 }
 def UnitWaypointStrings__s_getInstance_0() : int64 {
-	UnitWaypointStrings__clinit()
-	return UnitWaypointStrings__sget_instance()
+    UnitWaypointStrings__clinit()
+        return UnitWaypointStrings__sget_instance()
 }
 
