@@ -46,7 +46,7 @@ def CategoryPrivateTree__new_1(var p_categoryFactoryInterface : int64) : int64 {
     }
     return this
 }
-def CategoryPrivateTree__m_save_1__pO(var this : int64; var p_categoryInterface : int64) : int64 {
+def CategoryPrivateTree__m_save_1__pO__xCategoryInterface(var this : int64; var p_categoryInterface : int64) : int64 {
     var l_categoryInterface : int64 = p_categoryInterface
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
             jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_concat(jr_str("Saving Category File: "), jr_strOf(jm_getFilePath_0(l_categoryInterface))), this, jr_str("save()"))
@@ -74,7 +74,7 @@ return 0l
         }
     return 0l
 }
-def CategoryPrivateTree__m_delete_1__pO(var this : int64; var p_categoryInterface : int64) : int64 {
+def CategoryPrivateTree__m_delete_1__pO__xCategoryInterface(var this : int64; var p_categoryInterface : int64) : int64 {
     var l_categoryInterface : int64 = p_categoryInterface
         if (jt(jm_isLeaf_0(l_categoryInterface))) {
             var l_categoryFile : int64 = AbFile__s_createAbFileFromAbPath_1__hU(jm_getFilePath_0(l_categoryInterface))

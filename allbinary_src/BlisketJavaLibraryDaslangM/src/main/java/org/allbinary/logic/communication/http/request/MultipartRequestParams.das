@@ -28,7 +28,7 @@ def MultipartRequestParams__init_1(var this : int64; var p_request : int64) : in
 return 0l
 }
         MultipartRequestParams__initFields(this)
-        jm_processMultipartRequest_1__hO(this, l_request)
+        jm_processMultipartRequest_1__hO__xHttpServletRequest(this, l_request)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -50,7 +50,7 @@ def MultipartRequestParams__init_b_1(var this : int64; var p_pageContext : int64
 return 0l
 }
         MultipartRequestParams__initFields(this)
-        jm_processMultipartRequest_1__hO(this, jm_getRequest_0(l_pageContext))
+        jm_processMultipartRequest_1__hO__xHttpServletRequest(this, jm_getRequest_0(l_pageContext))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -69,14 +69,14 @@ def MultipartRequestParams__m_setSpecial_0(var this : int64) : int64 {
         MultipartRequestParams__uset_special(this, 1l)
     return 0l
 }
-def MultipartRequestParams__m_processMultipartRequest_1__pO(var this : int64; var p_request : int64) : int64 {
+def MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest(var this : int64; var p_request : int64) : int64 {
     var l_request : int64 = p_request
         while (true) {
             var l_specialRequest : int64 = jm_createHashMap_0(StdUtil__s_getInstance_0())
             if ((jexc != 0l)) {
 break
 }
-            var l_multipartRequestList : int64 = jm_getFileItemStreamList_1__hO(AbFileUploadFactory__s_getInstance_0(), l_request)
+            var l_multipartRequestList : int64 = jm_getFileItemStreamList_1__hO__xHttpServletRequest(AbFileUploadFactory__s_getInstance_0(), l_request)
             if ((jexc != 0l)) {
 break
 }
@@ -137,7 +137,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setMap_1__hO(this, l_specialRequest)
+                jm_setMap_1__hO__xHashMap(this, l_specialRequest)
                 if ((jexc != 0l)) {
 break
 }

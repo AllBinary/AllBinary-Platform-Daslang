@@ -55,6 +55,6 @@ def InventoryHelperFactory__s_getInstance_2__pOO(var p_hashMap : int64; var p_pa
     InventoryHelperFactory__clinit()
     var l_hashMap : int64 = p_hashMap
     var l_pageContext : int64 = p_pageContext
-        return HelperFactory__s_getInstance_4__hSSOO(InventoryHelperFactory__uget_FACTORYNAME(0l), InventoryHelperFactory__uget_CLASSNAME(0l), l_hashMap, l_pageContext)
+        return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(InventoryHelperFactory__uget_FACTORYNAME(0l), InventoryHelperFactory__uget_CLASSNAME(0l), l_hashMap, l_pageContext)
 }
 

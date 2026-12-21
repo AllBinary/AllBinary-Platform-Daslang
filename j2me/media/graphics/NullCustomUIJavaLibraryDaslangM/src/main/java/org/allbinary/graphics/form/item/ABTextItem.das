@@ -38,7 +38,7 @@ def ABTextItem__m_keyPressed_1__pI(var this : int64; var p_keyCode : int64) : in
     var l_keyCode : int64 = p_keyCode
     return 0l
 }
-def ABTextItem__m_paintUnselected_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -56,11 +56,11 @@ def ABTextItem__m_getMinimumHeight_0(var this : int64) : int64 {
 def ABTextItem__m_getLabel_0(var this : int64) : int64 {
         return CustomCustomItem__m_getLabel_0(this)
 }
-def ABTextItem__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def ABTextItem__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        CustomCustomItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+        CustomCustomItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }

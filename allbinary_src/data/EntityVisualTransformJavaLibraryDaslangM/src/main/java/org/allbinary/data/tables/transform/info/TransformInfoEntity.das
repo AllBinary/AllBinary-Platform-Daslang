@@ -52,10 +52,10 @@ def TransformInfoEntity__new_3(var p_transformInfoObjectConfigGeneratorFactoryIn
     }
     return this
 }
-def TransformInfoEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def TransformInfoEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         while (true) {
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -112,7 +112,7 @@ return 0l
 }
     return 0l
 }
-def TransformInfoEntity__m_get_3__pSOO(var this : int64; var p_name : int64; var p_propertiesHashMap : int64; var p_pageContext : int64) : int64 {
+def TransformInfoEntity__m_get_3__pSOO__xString_HashMap_PageContext(var this : int64; var p_name : int64; var p_propertiesHashMap : int64; var p_pageContext : int64) : int64 {
     var l_name : int64 = p_name
     var l_propertiesHashMap : int64 = p_propertiesHashMap
     var l_pageContext : int64 = p_pageContext
@@ -128,7 +128,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_hashMap : int64 = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues)
+        var l_hashMap : int64 = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -139,7 +139,7 @@ return 0l
 }
             if (jt(jb((l_anyType != 0l)))) {
                 var l_string : int64 = l_anyType
-                jm_put_2__hSO(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string)))
+                jm_put_2__hSO__xString_String(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string)))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -150,12 +150,12 @@ return 0l
 }
             if (jt(jb((l_objectData != 0l)))) {
                 var l_string_d1 : int64 = l_objectData
-                jm_put_2__hSO(l_hashMap, jgetf_DATA(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string_d1)))
+                jm_put_2__hSO__xString_String(l_hashMap, jgetf_DATA(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string_d1)))
                 if ((jexc != 0l)) {
 return 0l
 }
             }
-            return jm_getInstance_3__hOOO(TransformInfoEntity__uget_transformInfoFactoryInterface(this), l_hashMap, l_propertiesHashMap, l_pageContext)
+            return jm_getInstance_3__hOOO__xHashMap_HashMap_PageContext(TransformInfoEntity__uget_transformInfoFactoryInterface(this), l_hashMap, l_propertiesHashMap, l_pageContext)
         } else {
             return 0l
         }
@@ -375,9 +375,9 @@ return 0l
 def TransformInfoEntity__m_createTable_0(var this : int64) : int64 {
         return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this))
 }
-def TransformInfoEntity__m_update_1__pO(var this : int64; var p_updatedValues : int64) : int64 {
+def TransformInfoEntity__m_update_1__pO__xHashMap(var this : int64; var p_updatedValues : int64) : int64 {
     var l_updatedValues : int64 = p_updatedValues
-        AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(TransformInfoData__s_getInstance_0())), l_updatedValues)
+        AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(TransformInfoData__s_getInstance_0())), l_updatedValues)
         if ((jexc != 0l)) {
 return 0l
 }

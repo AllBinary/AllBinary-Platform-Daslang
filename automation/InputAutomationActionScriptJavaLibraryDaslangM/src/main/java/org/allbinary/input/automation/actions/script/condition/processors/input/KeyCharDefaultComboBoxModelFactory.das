@@ -58,7 +58,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_keyChar : int64 = KeyStrokeMap__s_getChar_1__hO(l_keyStroke)
+            var l_keyChar : int64 = KeyStrokeMap__s_getChar_1__hO__xKeyStroke(l_keyStroke)
             if ((jexc != 0l)) {
 break
 }

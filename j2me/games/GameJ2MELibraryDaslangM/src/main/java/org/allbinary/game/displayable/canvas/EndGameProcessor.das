@@ -54,7 +54,7 @@ return 0l
                         if ((jexc != 0l)) {
 return 0l
 }
-                        jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores)
+                        jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores)
                         if ((jexc != 0l)) {
 return 0l
 }

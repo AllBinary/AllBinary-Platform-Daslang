@@ -46,10 +46,10 @@ def StaticPagesEntity__new_0() : int64 {
     }
     return this
 }
-def StaticPagesEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def StaticPagesEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         while (true) {
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -91,7 +91,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_file : int64 = AbSqlBean__m_getField_2__hOS(this, l_whereHashMap, SearchData__sget_PAGE())
+        var l_file : int64 = AbSqlBean__m_getField_2__hOS__xHashMap_String(this, l_whereHashMap, SearchData__sget_PAGE())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -112,9 +112,9 @@ return 0l
 }
         return l_returnStr
 }
-def StaticPagesEntity__m_update_1__pO(var this : int64; var p_updatedValues : int64) : int64 {
+def StaticPagesEntity__m_update_1__pO__xHashMap(var this : int64; var p_updatedValues : int64) : int64 {
     var l_updatedValues : int64 = p_updatedValues
-        AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this))), l_updatedValues)
+        AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this))), l_updatedValues)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -45,17 +45,17 @@ def RaceTrackPickupLayer__new_0() : int64 {
     }
     return this
 }
-def RaceTrackPickupLayer__m_setTiledLayer_1__pO(var this : int64; var p_tiledLayer : int64) : int64 {
+def RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer(var this : int64; var p_tiledLayer : int64) : int64 {
     var l_tiledLayer : int64 = p_tiledLayer
         var l_viewPosition : int64 = jm_getViewPosition_0(this)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer)
+        jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(this), this)
+        jm_addListener_1__hO__xAllBinaryLayer(RaceTrackPickupLayer__uget_viewPositionEventHandler(this), this)
         if ((jexc != 0l)) {
 return 0l
 }

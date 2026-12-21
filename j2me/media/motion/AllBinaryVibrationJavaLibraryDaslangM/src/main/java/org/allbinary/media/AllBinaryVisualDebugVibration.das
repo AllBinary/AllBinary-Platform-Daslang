@@ -49,7 +49,7 @@ def AllBinaryVisualDebugVibration__new_0() : int64 {
     }
     return this
 }
-def AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -72,11 +72,11 @@ def AllBinaryVisualDebugVibration__m_vibrate_3__pIII(var this : int64; var p_dur
         jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), l_duration)
     return 0l
 }
-def AllBinaryVisualDebugVibration__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         if (jt(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this)))) {
             jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE())
-            jm_process_1__hO(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
+            jm_process_1__hO__xGraphics(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
             if ((jexc != 0l)) {
 return 0l
 }

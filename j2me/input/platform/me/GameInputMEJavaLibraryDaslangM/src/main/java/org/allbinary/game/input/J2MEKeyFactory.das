@@ -74,53 +74,53 @@ return 0l
 }
     return 0l
 }
-def J2MEKeyFactory__m_isSubmission_1__pO(var this : int64; var p_input : int64) : int64 {
+def J2MEKeyFactory__m_isSubmission_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
             return 1l
         }
         return 0l
 }
-def J2MEKeyFactory__m_isDelete_1__pO(var this : int64; var p_input : int64) : int64 {
+def J2MEKeyFactory__m_isDelete_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == jgetf_GAME_D(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
             return 1l
         }
         return 0l
 }
-def J2MEKeyFactory__m_isBackSpace_1__pO(var this : int64; var p_input : int64) : int64 {
+def J2MEKeyFactory__m_isBackSpace_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         return 0l
 }
-def J2MEKeyFactory__m_isUp_1__pO(var this : int64; var p_input : int64) : int64 {
+def J2MEKeyFactory__m_isUp_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
             return 1l
         }
         return 0l
 }
-def J2MEKeyFactory__m_isDown_1__pO(var this : int64; var p_input : int64) : int64 {
+def J2MEKeyFactory__m_isDown_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
             return 1l
         }
         return 0l
 }
-def J2MEKeyFactory__m_isLeft_1__pO(var this : int64; var p_input : int64) : int64 {
+def J2MEKeyFactory__m_isLeft_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == jgetf_LEFT(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
             return 1l
         }
         return 0l
 }
-def J2MEKeyFactory__m_isRight_1__pO(var this : int64; var p_input : int64) : int64 {
+def J2MEKeyFactory__m_isRight_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
             return 1l
         }
         return 0l
 }
-def J2MEKeyFactory__m_isEnter_1__pO(var this : int64; var p_input : int64) : int64 {
+def J2MEKeyFactory__m_isEnter_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
             return 1l

@@ -29,7 +29,7 @@ def CssElementsValidationFactory__new_0() : int64 {
     }
     return this
 }
-def CssElementsValidationFactory__s_getInstance_1__pO(var p_cssElementStyleNodeList : int64) : int64 {
+def CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList(var p_cssElementStyleNodeList : int64) : int64 {
     CssElementsValidationFactory__clinit()
     var l_cssElementStyleNodeList : int64 = p_cssElementStyleNodeList
         var l_styles : int64 = BasicArrayListD__new_0()
@@ -57,11 +57,11 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            l_cssValidationInterface = CssElementValidationFactory__s_getInstance_1__hO(l_cssElementStyleNode)
+            l_cssValidationInterface = CssElementValidationFactory__s_getInstance_1__hO__xNode(l_cssElementStyleNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_styles, l_cssValidationInterface)
+            jm_add_1__hO__xValidationInterface(l_styles, l_cssValidationInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -72,7 +72,7 @@ return 0l
 }
         return l_styles
 }
-def CssElementsValidationFactory__s_getInstance_1__pO(var p_hashMap : int64) : int64 {
+def CssElementsValidationFactory__s_getInstance_1__pO__xHashMap(var p_hashMap : int64) : int64 {
     CssElementsValidationFactory__clinit()
     var l_hashMap : int64 = p_hashMap
         var l_styles : int64 = BasicArrayListD__new_0()

@@ -39,7 +39,7 @@ def NullCommandListener__new_0() : int64 {
     }
     return this
 }
-def NullCommandListener__m_commandAction_2__pOO(var this : int64; var p_c : int64; var p_d : int64) : int64 {
+def NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable(var this : int64; var p_c : int64; var p_d : int64) : int64 {
     var l_c : int64 = p_c
     var l_d : int64 = p_d
     return 0l

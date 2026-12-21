@@ -29,18 +29,18 @@ def TickableLayerProcessor__new_0() : int64 {
     }
     return this
 }
-def TickableLayerProcessor__m_processAt_3__pOOI(var this : int64; var p_allBinaryLayerManager : int64; var p_layerInterface : int64; var p_index : int64) : int64 {
+def TickableLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(var this : int64; var p_allBinaryLayerManager : int64; var p_layerInterface : int64; var p_index : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
     var l_layerInterface : int64 = p_layerInterface
     var l_index : int64 = p_index
         var l_tickableInterface : int64 = l_layerInterface
-        jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager)
+        jm_processTick_1__hO__xAllBinaryLayerManager(l_tickableInterface, l_allBinaryLayerManager)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def TickableLayerProcessor__m_isProcessorLayer_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def TickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         if (jt(jm_implmentsTickableInterface_0(l_layerInterface))) {
             return 1l

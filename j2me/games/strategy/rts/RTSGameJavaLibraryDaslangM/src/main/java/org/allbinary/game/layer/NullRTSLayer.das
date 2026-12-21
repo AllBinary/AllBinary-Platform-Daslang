@@ -46,7 +46,7 @@ return 0l
 }
     return 0l
 }
-def NullRTSLayer__m_processInput_1__pO(var this : int64; var p_layerManager : int64) : int64 {
+def NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager(var this : int64; var p_layerManager : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -75,7 +75,7 @@ return 0l
 }
     return 0l
 }
-def NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO(var this : int64; var p_currentScrollSelectionForm : int64) : int64 {
+def NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm(var this : int64; var p_currentScrollSelectionForm : int64) : int64 {
     var l_currentScrollSelectionForm : int64 = p_currentScrollSelectionForm
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -97,7 +97,7 @@ return 0l
 }
     return 0l
 }
-def NullRTSLayer__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -105,7 +105,7 @@ return 0l
 }
     return 0l
 }
-def NullRTSLayer__m_onDestroyed_1__pO(var this : int64; var p_destroyedEvent : int64) : int64 {
+def NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent(var this : int64; var p_destroyedEvent : int64) : int64 {
     var l_destroyedEvent : int64 = p_destroyedEvent
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -113,7 +113,7 @@ return 0l
 }
     return 0l
 }
-def NullRTSLayer__m_processTick_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -131,7 +131,7 @@ return 0l
 def NullRTSLayer__m_getRTSFormInput_0(var this : int64) : int64 {
         return NullRTSFormInputFactory__s_getInstance_0()
 }
-def NullRTSLayer__m_add_1__pO(var this : int64; var p_sound : int64) : int64 {
+def NullRTSLayer__m_add_1__pO__xSound(var this : int64; var p_sound : int64) : int64 {
     var l_sound : int64 = p_sound
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

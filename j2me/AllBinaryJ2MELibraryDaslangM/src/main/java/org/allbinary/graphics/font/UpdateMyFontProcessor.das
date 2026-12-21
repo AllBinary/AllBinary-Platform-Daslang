@@ -32,9 +32,9 @@ def UpdateMyFontProcessor__new_1(var p_keyValueDrawCharArray : int64) : int64 {
     }
     return this
 }
-def UpdateMyFontProcessor__m_process_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def UpdateMyFontProcessor__m_process_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics)
+        jm_updateMeasurement_1__hO__xGraphics(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

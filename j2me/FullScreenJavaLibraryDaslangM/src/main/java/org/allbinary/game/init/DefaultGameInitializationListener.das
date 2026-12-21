@@ -39,7 +39,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addListenerInterface_1__hO(l_gameInitializedEventHandler, this)
+        jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler, this)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -54,7 +54,7 @@ def DefaultGameInitializationListener__new_0() : int64 {
     }
     return this
 }
-def DefaultGameInitializationListener__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -62,7 +62,7 @@ return 0l
 }
     return 0l
 }
-def DefaultGameInitializationListener__m_onGameInitialized_1__pO(var this : int64; var p_gameInitializedEvent : int64) : int64 {
+def DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent(var this : int64; var p_gameInitializedEvent : int64) : int64 {
     var l_gameInitializedEvent : int64 = p_gameInitializedEvent
         var l_ON_GAME_INITIALIZED : int64 = jr_str("onGameInitialized")
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()

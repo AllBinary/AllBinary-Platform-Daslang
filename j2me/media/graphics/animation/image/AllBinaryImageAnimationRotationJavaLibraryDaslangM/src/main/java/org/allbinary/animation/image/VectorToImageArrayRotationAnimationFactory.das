@@ -68,7 +68,7 @@ def VectorToImageArrayRotationAnimationFactory__m_getInstance_1__pI(var this : i
 def VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0(var this : int64) : int64 {
         return VectorToImageArrayRotationAnimationFactory__uget_angleIncrement(this)
 }
-def VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
     return 0l
 }

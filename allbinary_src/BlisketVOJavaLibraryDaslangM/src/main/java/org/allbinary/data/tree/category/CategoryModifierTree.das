@@ -49,7 +49,7 @@ def CategoryModifierTree__new_1(var p_categoryFactoryInterface : int64) : int64 
     }
     return this
 }
-def CategoryModifierTree__m_insert_2__pOO(var this : int64; var p_parentCategoryInterface : int64; var p_newChildCategoryInterface : int64) : int64 {
+def CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface(var this : int64; var p_parentCategoryInterface : int64; var p_newChildCategoryInterface : int64) : int64 {
     var l_parentCategoryInterface : int64 = p_parentCategoryInterface
     var l_newChildCategoryInterface : int64 = p_newChildCategoryInterface
         while (true) {
@@ -60,7 +60,7 @@ break
 }
             }
             if (jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface)))) {
-                jm_addChild_1__hO(l_parentCategoryInterface, l_newChildCategoryInterface)
+                jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_newChildCategoryInterface)
                 if ((jexc != 0l)) {
 break
 }
@@ -68,7 +68,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_create_1__hO(CategoryModifierTree__uget_directory(this), l_directoryToBeCreatedAbPath)
+                jm_create_1__hO__xAbPath(CategoryModifierTree__uget_directory(this), l_directoryToBeCreatedAbPath)
                 if ((jexc != 0l)) {
 break
 }
@@ -78,11 +78,11 @@ break
 break
 }
                 }
-                jm_save_1__hO(this, l_parentCategoryInterface)
+                jm_save_1__hO__xCategoryInterface(this, l_parentCategoryInterface)
                 if ((jexc != 0l)) {
 break
 }
-                jm_save_1__hO(this, l_newChildCategoryInterface)
+                jm_save_1__hO__xCategoryInterface(this, l_newChildCategoryInterface)
                 if ((jexc != 0l)) {
 break
 }
@@ -109,12 +109,12 @@ return 0l
 }
     return 0l
 }
-def CategoryModifierTree__m_delete_2__pOO(var this : int64; var p_parentCategoryInterface : int64; var p_existingChildCategoryInterface : int64) : int64 {
+def CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface(var this : int64; var p_parentCategoryInterface : int64; var p_existingChildCategoryInterface : int64) : int64 {
     var l_parentCategoryInterface : int64 = p_parentCategoryInterface
     var l_existingChildCategoryInterface : int64 = p_existingChildCategoryInterface
         while (true) {
             if (jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface)))) {
-                jm_addChild_1__hO(l_parentCategoryInterface, l_existingChildCategoryInterface)
+                jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_existingChildCategoryInterface)
                 if ((jexc != 0l)) {
 break
 }
@@ -122,19 +122,19 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_delete_1__hO(this, l_existingChildCategoryInterface)
+                jm_delete_1__hO__xCategoryInterface(this, l_existingChildCategoryInterface)
                 if ((jexc != 0l)) {
 break
 }
-                jm_removeChild_1__hO(l_parentCategoryInterface, l_existingChildCategoryInterface)
+                jm_removeChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_existingChildCategoryInterface)
                 if ((jexc != 0l)) {
 break
 }
-                jm_save_1__hO(this, l_parentCategoryInterface)
+                jm_save_1__hO__xCategoryInterface(this, l_parentCategoryInterface)
                 if ((jexc != 0l)) {
 break
 }
-                jm_remove_1__hO(CategoryModifierTree__uget_directory(this), l_directoryToBeDeletedAbPath)
+                jm_remove_1__hO__xAbPath(CategoryModifierTree__uget_directory(this), l_directoryToBeDeletedAbPath)
                 if ((jexc != 0l)) {
 break
 }

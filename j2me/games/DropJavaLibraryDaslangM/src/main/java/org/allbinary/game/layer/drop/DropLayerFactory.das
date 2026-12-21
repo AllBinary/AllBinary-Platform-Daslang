@@ -66,9 +66,9 @@ def DropLayerFactory__m_getSize_0(var this : int64) : int64 {
 def DropLayerFactory__m_getRandomInstance_0(var this : int64) : int64 {
         return jm_getRandom_1__hO(DropLayerFactory__uget_basicArrayListUtil(this), DropLayerFactory__uget_list(this))
 }
-def DropLayerFactory__m_add_1__pO(var this : int64; var p_layerInterfaceFactoryInterface : int64) : int64 {
+def DropLayerFactory__m_add_1__pO__xPickedUpLayerInterfaceFactoryInterface(var this : int64; var p_layerInterfaceFactoryInterface : int64) : int64 {
     var l_layerInterfaceFactoryInterface : int64 = p_layerInterfaceFactoryInterface
-        jm_add_1__hO(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+        jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }

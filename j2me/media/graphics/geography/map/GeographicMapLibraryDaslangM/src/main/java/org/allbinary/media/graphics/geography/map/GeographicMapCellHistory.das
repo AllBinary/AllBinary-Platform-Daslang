@@ -85,7 +85,7 @@ def GeographicMapCellHistory__new_0() : int64 {
     }
     return this
 }
-def GeographicMapCellHistory__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -110,7 +110,7 @@ def GeographicMapCellHistory__m_getTotalNotVisited_0(var this : int64) : int64 {
 def GeographicMapCellHistory__m_getSize_0(var this : int64) : int64 {
         return jm_size_0(GeographicMapCellHistory__uget_list(this))
 }
-def GeographicMapCellHistory__m_trackAll_1__pO(var this : int64; var p_list : int64) : int64 {
+def GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_size : int64 = jm_size_0(l_list)
         if ((jexc != 0l)) {
@@ -140,7 +140,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_track_1__hO(this, l_geographicMapCellPosition)
+            jm_track_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
             if ((jexc != 0l)) {
 break
 }
@@ -151,10 +151,10 @@ return 0l
 }
     return 0l
 }
-def GeographicMapCellHistory__m_track_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
-        if (jt(jnot(jm_contains_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)))) {
-            jm_add_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
+        if (jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)))) {
+            jm_add_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -171,10 +171,10 @@ def GeographicMapCellHistory__m_getTracked_0(var this : int64) : int64 {
 def GeographicMapCellHistory__m_getVisited_0(var this : int64) : int64 {
         return GeographicMapCellHistory__uget_visitedList(this)
 }
-def GeographicMapCellHistory__m_getAfterIfNotLast_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         var l_localList : int64 = GeographicMapCellHistory__uget_list(this)
-        var l_index : int64 = jm_indexOf_1__hO(l_localList, l_geographicMapCellPosition)
+        var l_index : int64 = jm_indexOf_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -248,7 +248,7 @@ return 0l
 }
         return 0l
 }
-def GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(var this : int64; var p_pathList : int64) : int64 {
+def GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList(var this : int64; var p_pathList : int64) : int64 {
     var l_pathList : int64 = p_pathList
         var l_inPathButNotTrackedList : int64 = BasicArrayListD__new_0()
         if ((jexc != 0l)) {
@@ -275,8 +275,8 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jnot(jm_contains_1__hO(l_localList, l_geographicMapCellPosition)))) {
-                jm_add_1__hO(l_inPathButNotTrackedList, l_geographicMapCellPosition)
+            if (jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition)))) {
+                jm_add_1__hO__xGeographicMapCellPosition(l_inPathButNotTrackedList, l_geographicMapCellPosition)
                 if ((jexc != 0l)) {
 break
 }
@@ -288,9 +288,9 @@ return 0l
 }
         return l_inPathButNotTrackedList
 }
-def GeographicMapCellHistory__m_isVisited_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
-        var l_index : int64 = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
+        var l_index : int64 = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -306,9 +306,9 @@ return 0l
         }
         return 0l
 }
-def GeographicMapCellHistory__m_visit_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
-        var l_index : int64 = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
+        var l_index : int64 = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -320,7 +320,7 @@ return 0l
 }
             var l_TRUE : int64 = jgetf_TRUE(GeographicMapCellHistory__uget_booleanFactory(this))
             if (jt(jb((l_value != l_TRUE)))) {
-                jm_set_2__hIO(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE)
+                jm_set_2__hIO__xint_Boolean(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -347,7 +347,7 @@ def GeographicMapCellHistory__m_isAllVisited2_0(var this : int64) : int64 {
         }
     return 0l
 }
-def GeographicMapCellHistory__m_isPortionVisited_1__pO(var this : int64; var p_basicDecimal : int64) : int64 {
+def GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal(var this : int64; var p_basicDecimal : int64) : int64 {
     var l_basicDecimal : int64 = p_basicDecimal
         var l_size : int64 = jm_getSize_0(this)
         if ((jexc != 0l)) {
@@ -386,7 +386,7 @@ return 0l
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
-            jm_set_2__hIO(l_localVisitedList, l_index, l_localFalseBoolean)
+            jm_set_2__hIO__xint_Boolean(l_localVisitedList, l_index, l_localFalseBoolean)
             if ((jexc != 0l)) {
 break
 }
@@ -398,7 +398,7 @@ return 0l
         GeographicMapCellHistory__uset_totalVisited(this, 0l)
     return 0l
 }
-def GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO(var this : int64; var p_graphics : int64; var p_tiledLayer : int64; var p_point : int64) : int64 {
+def GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint(var this : int64; var p_graphics : int64; var p_tiledLayer : int64; var p_point : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_tiledLayer : int64 = p_tiledLayer
     var l_point : int64 = p_point
@@ -417,17 +417,17 @@ return 0l
 }
         }
         var l_height : int64 = ji((2l * GeographicMapCellHistory__uget_fontHeight(this)))
-        jm_paintXY_3__hOII(GeographicMapCellHistory__uget_animation(this), l_graphics, ji((l_x + GeographicMapCellHistory__uget_halfWidth(this))), ji((l_y + (l_height))))
+        jm_paintXY_3__hOII__xGraphics_int_int(GeographicMapCellHistory__uget_animation(this), l_graphics, ji((l_x + GeographicMapCellHistory__uget_halfWidth(this))), ji((l_y + (l_height))))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GeographicMapCellHistory__m_paintNotVisited_2__pOO(var this : int64; var p_graphics : int64; var p_geographicMapInterface : int64) : int64 {
+def GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap(var this : int64; var p_graphics : int64; var p_geographicMapInterface : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_geographicMapInterface : int64 = p_geographicMapInterface
         while (true) {
-            jm_process_1__hO(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics)
+            jm_process_1__hO__xGraphics(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics)
             if ((jexc != 0l)) {
 break
 }

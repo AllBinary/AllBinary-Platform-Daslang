@@ -44,7 +44,7 @@ def LogFormatUtil__new_0() : int64 {
     }
     return this
 }
-def LogFormatUtil__m_get_4__pSSSO(var this : int64; var p_className : int64; var p_functionName : int64; var p_specialMessage : int64; var p_exception : int64) : int64 {
+def LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(var this : int64; var p_className : int64; var p_functionName : int64; var p_specialMessage : int64; var p_exception : int64) : int64 {
     var l_className : int64 = p_className
     var l_functionName : int64 = p_functionName
     var l_specialMessage : int64 = p_specialMessage
@@ -65,7 +65,7 @@ return 0l
 }
     return 0l
 }
-def LogFormatUtil__m_getO_1__pO(var this : int64; var p_exception : int64) : int64 {
+def LogFormatUtil__m_getO_1__pO__xAny(var this : int64; var p_exception : int64) : int64 {
     var l_exception : int64 = p_exception
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

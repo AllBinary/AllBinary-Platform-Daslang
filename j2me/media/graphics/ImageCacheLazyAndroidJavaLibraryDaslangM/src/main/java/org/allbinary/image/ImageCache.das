@@ -94,24 +94,24 @@ return 0l
 }
                 ImageCache__uset_nextIndex(this, ji((ImageCache__uget_nextIndex(this) + 1l)))
             }
-            jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
+            jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
             if ((jexc != 0l)) {
 return 0l
 }
         }
         return l_image
 }
-def ImageCache__m_get_1__pO(var this : int64; var p_key : int64) : int64 {
+def ImageCache__m_get_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
         var l_resourceUtil : int64 = ResourceUtil__s_getInstance_0()
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_resourceId : int64 = jm_getResourceId_1__hO(l_resourceUtil, l_key)
+        var l_resourceId : int64 = jm_getResourceId_1__hO__xString(l_resourceUtil, l_key)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_image : int64 = jm_getImage_1__hO(this, l_resourceId)
+        var l_image : int64 = jm_getImage_1__hO__xInteger(this, l_resourceId)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -122,7 +122,7 @@ return 0l
                 if ((jexc != 0l)) {
 break
 }
-                l_image = jm_createImage_2__hOO(this, l_key, l_inputStream)
+                l_image = jm_createImage_2__hOO__xAny_InputStream(this, l_key, l_inputStream)
                 if ((jexc != 0l)) {
 break
 }
@@ -155,7 +155,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                l_image = jm_createImage_2__hOO(this, l_key, l_inputStream)
+                l_image = jm_createImage_2__hOO__xAny_InputStream(this, l_key, l_inputStream)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -163,14 +163,14 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_put_2__hOO(ImageCache__uget_hashtable(this), l_resourceId, l_image)
+            jm_put_2__hOO__xInteger_Image(ImageCache__uget_hashtable(this), l_resourceId, l_image)
             if ((jexc != 0l)) {
 return 0l
 }
         }
         return l_image
 }
-def ImageCache__m_getIndex_1__pO(var this : int64; var p_key : int64) : int64 {
+def ImageCache__m_getIndex_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
         var l_gdResources : int64 = GDResources__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -180,12 +180,12 @@ return 0l
         var l_size : int64 = jr_alen(l_resourceStringArray)
         {
             var l_index : int64 = 0l
-            var jfirst_N77746 : bool = true
+            var jfirst_N77787 : bool = true
             while (true) {
-                if ((!jfirst_N77746)) {
+                if ((!jfirst_N77787)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N77746 = false
+                jfirst_N77787 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -197,7 +197,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("unable to find key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
+        jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("unable to find key: ")), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -207,10 +207,10 @@ return 0l
 }
     return 0l
 }
-def ImageCache__m_createImage_2__pOO(var this : int64; var p_key : int64; var p_inputStream : int64) : int64 {
+def ImageCache__m_createImage_2__pOO__xAny_InputStream(var this : int64; var p_key : int64; var p_inputStream : int64) : int64 {
     var l_key : int64 = p_key
     var l_inputStream : int64 = p_inputStream
-        return Image__s_createImageLater_3__hOII(l_key, ((-1l)), ((-1l)))
+        return Image__s_createImageLater_3__hOII__xString_int_int(l_key, ((-1l)), ((-1l)))
 }
 def ImageCache__m_isLazy_0(var this : int64) : int64 {
         jthrow(RuntimeException__new_0())

@@ -48,7 +48,7 @@ def NullTickable__s_getInstance_0() : int64 {
     NullTickable__clinit()
         return NullTickable__sget_SINGLETON()
 }
-def NullTickable__m_processTick_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def NullTickable__m_processTick_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
     return 0l
 }

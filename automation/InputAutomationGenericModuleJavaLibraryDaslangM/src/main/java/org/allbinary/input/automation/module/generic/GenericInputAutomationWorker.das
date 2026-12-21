@@ -39,23 +39,23 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCaptureWorker_1__hU(this, GenericProfileCaptureWorkerFactory__s_getInstance_1__hO(l_genericProfile))
+        jm_setCaptureWorker_1__hU(this, GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile(l_genericProfile))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setInputAutomationActionInterface_1__hO(this, l_inputAutomationActionInterface)
+        jm_setInputAutomationActionInterface_1__hO__xInputAutomationActionInterface(this, l_inputAutomationActionInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setImageComparisonWorker_1__hO(this, ImageComparisonWorker__new_1(l_imageComparatorConstraintsInterface))
+        jm_setImageComparisonWorker_1__hO__xImageComparisonWorker(this, ImageComparisonWorker__new_1(l_imageComparatorConstraintsInterface))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMotionRectanglesWorker_1__hO(this, MotionRectanglesWorker__new_1(l_motionRectangleConstraintsInterface))
+        jm_setMotionRectanglesWorker_1__hO__xMotionRectanglesWorker(this, MotionRectanglesWorker__new_1(l_motionRectangleConstraintsInterface))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setGenericProfile_1__hO(this, l_genericProfile)
+        jm_setGenericProfile_1__hO__xGenericProfile(this, l_genericProfile)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -135,7 +135,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setFrame_1__hO(this, jr_aget(l_keyArray, ji((jr_alen(l_keyArray) - 1l))))
+            jm_setFrame_1__hO__xLong(this, jr_aget(l_keyArray, ji((jr_alen(l_keyArray) - 1l))))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -232,7 +232,7 @@ return 0l
 def GenericInputAutomationWorker__m_getGenericProfile_0(var this : int64) : int64 {
         return GenericInputAutomationWorker__uget_genericProfile(this)
 }
-def GenericInputAutomationWorker__m_setGenericProfile_1__pO(var this : int64; var p_genericProfile : int64) : int64 {
+def GenericInputAutomationWorker__m_setGenericProfile_1__pO__xGenericProfile(var this : int64; var p_genericProfile : int64) : int64 {
     var l_genericProfile : int64 = p_genericProfile
         GenericInputAutomationWorker__uset_genericProfile(this, l_genericProfile)
     return 0l
@@ -240,7 +240,7 @@ def GenericInputAutomationWorker__m_setGenericProfile_1__pO(var this : int64; va
 def GenericInputAutomationWorker__m_getFrame_0(var this : int64) : int64 {
         return GenericInputAutomationWorker__uget_frame(this)
 }
-def GenericInputAutomationWorker__m_setFrame_1__pO(var this : int64; var p_frame : int64) : int64 {
+def GenericInputAutomationWorker__m_setFrame_1__pO__xLong(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         GenericInputAutomationWorker__uset_frame(this, l_frame)
     return 0l

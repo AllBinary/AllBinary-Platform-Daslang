@@ -29,7 +29,7 @@ return 0l
         AllBinaryJ2METiledLayer__initFields(this)
         AllBinaryJ2METiledLayer__uset_tiledLayerP(this, l_tiledLayer)
         AllBinaryJ2METiledLayer__uset_debugColor(this, l_debugColor)
-        jm_setCells_1__hA(this, l_mapTwoDArray)
+        jm_setCells_1__hA__xintAA(this, l_mapTwoDArray)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -44,15 +44,15 @@ def AllBinaryJ2METiledLayer__new_4(var p_dataId : int64; var p_tiledLayer : int6
     }
     return this
 }
-def AllBinaryJ2METiledLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paint_1__hO(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
+        jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def AllBinaryJ2METiledLayer__m_paintDebug_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -159,7 +159,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setFont_1__hO(l_graphics, l_font)
+        jm_setFont_1__hO__xFont(l_graphics, l_font)
         if ((jexc != 0l)) {
 return 0l
 }

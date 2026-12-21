@@ -35,7 +35,7 @@ def InputMappingEvent__new_1(var p_anyType : int64) : int64 {
     }
     return this
 }
-def InputMappingEvent__m_setInputToGameKeyMapping_1__pO(var this : int64; var p_inputToGameKeyMapping : int64) : int64 {
+def InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping(var this : int64; var p_inputToGameKeyMapping : int64) : int64 {
     var l_inputToGameKeyMapping : int64 = p_inputToGameKeyMapping
         InputMappingEvent__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping)
     return 0l

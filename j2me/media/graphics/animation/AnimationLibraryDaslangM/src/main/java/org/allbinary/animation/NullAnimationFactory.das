@@ -68,11 +68,11 @@ def NullAnimationFactory__m_getInstance_1__pI(var this : int64; var p_instanceId
     var l_instanceId : int64 = p_instanceId
         return NullAnimationFactory__uget_NULL_ANIMATION(this)
 }
-def NullAnimationFactory__m_getInstanceAnimation_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         return NullAnimationFactory__uget_NULL_ANIMATION(this)
 }
-def NullAnimationFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
     return 0l
 }
@@ -98,7 +98,7 @@ def NullAnimationFactory_1__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def NullAnimationFactory_1__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y

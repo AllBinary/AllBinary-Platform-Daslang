@@ -45,9 +45,9 @@ def ImageArrayRotationAnimationPool__s_getInstance_0() : int64 {
     ImageArrayRotationAnimationPool__clinit()
         return ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL()
 }
-def ImageArrayRotationAnimationPool__m_remove_1__pO(var this : int64; var p_key : int64) : int64 {
+def ImageArrayRotationAnimationPool__m_remove_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
-        var l_cacheableInterface : int64 = BasicArrayListResetablePool__m_remove_1__hO(this, l_key)
+        var l_cacheableInterface : int64 = BasicArrayListResetablePool__m_remove_1__hO__xAny(this, l_key)
         if ((jexc != 0l)) {
 return 0l
 }

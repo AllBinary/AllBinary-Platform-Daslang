@@ -64,12 +64,12 @@ return 0l
             var l_size : int64 = jr_alen(l_imageArray)
             {
                 var l_index : int64 = 0l
-                var jfirst_N71903 : bool = true
+                var jfirst_N71944 : bool = true
                 while (true) {
-                    if ((!jfirst_N71903)) {
+                    if ((!jfirst_N71944)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N71903 = false
+                    jfirst_N71944 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }
@@ -82,14 +82,14 @@ break
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+            jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def ChoiceGroupImageUtil__m_update_1__pO(var this : int64; var p_gl : int64) : int64 {
+def ChoiceGroupImageUtil__m_update_1__pO__xGL(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
         var l_features : int64 = Features__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -111,12 +111,12 @@ return 0l
             var l_size : int64 = jr_alen(l_imageArray)
             {
                 var l_index : int64 = 0l
-                var jfirst_N72406 : bool = true
+                var jfirst_N72447 : bool = true
                 while (true) {
-                    if ((!jfirst_N72406)) {
+                    if ((!jfirst_N72447)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N72406 = false
+                    jfirst_N72447 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }
@@ -130,13 +130,13 @@ break
 return 0l
 }
         }
-        jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+        jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ChoiceGroupImageUtil__m_update_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ChoiceGroupImageUtil__m_update_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_features : int64 = Features__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -158,12 +158,12 @@ return 0l
             var l_size : int64 = jr_alen(l_imageArray)
             {
                 var l_index : int64 = 0l
-                var jfirst_N72912 : bool = true
+                var jfirst_N72953 : bool = true
                 while (true) {
-                    if ((!jfirst_N72912)) {
+                    if ((!jfirst_N72953)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N72912 = false
+                    jfirst_N72953 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }
@@ -177,7 +177,7 @@ break
 return 0l
 }
         }
-        jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+        jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
         if ((jexc != 0l)) {
 return 0l
 }

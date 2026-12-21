@@ -34,7 +34,7 @@ def HtmlMetaAttributeData__new_2(var p_id : int64; var p_value : int64) : int64 
     }
     return this
 }
-def HtmlMetaAttributeData__m_equals_1__pO(var this : int64; var p_htmlMetaAttributeData : int64) : int64 {
+def HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData(var this : int64; var p_htmlMetaAttributeData : int64) : int64 {
     var l_htmlMetaAttributeData : int64 = p_htmlMetaAttributeData
         if (jt(jb((jgetf_id(l_htmlMetaAttributeData) == HtmlMetaAttributeData__uget_id(this))))) {
             return 1l

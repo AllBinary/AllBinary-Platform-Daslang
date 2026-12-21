@@ -68,7 +68,7 @@ def RelativeRelationship__m_getZ_0(var this : int64) : int64 {
 def RelativeRelationship__m_getTypesAllowedList_0(var this : int64) : int64 {
         return RelativeRelationship__uget_typesAllowedList(this)
 }
-def RelativeRelationship__m_setTypesAllowedList_1__pO(var this : int64; var p_typesAllowedList : int64) : int64 {
+def RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList(var this : int64; var p_typesAllowedList : int64) : int64 {
     var l_typesAllowedList : int64 = p_typesAllowedList
         RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList)
     return 0l

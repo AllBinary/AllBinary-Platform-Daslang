@@ -134,7 +134,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setDownloads_1__hO(this, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this))))
+        jm_setDownloads_1__hO__xString(this, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -333,7 +333,7 @@ def BasicItem__m_setLastModified_1__pS(var this : int64; var p_value : int64) : 
         BasicItem__uset_lastModified(this, l_value)
     return 0l
 }
-def BasicItem__m_setPrice_1__pO(var this : int64; var p_value : int64) : int64 {
+def BasicItem__m_setPrice_1__pO__xMoney(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         BasicItem__uset_price(this, l_value)
     return 0l

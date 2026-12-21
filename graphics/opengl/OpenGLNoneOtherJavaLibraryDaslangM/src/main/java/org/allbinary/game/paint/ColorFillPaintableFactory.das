@@ -43,7 +43,7 @@ def ColorFillPaintableFactory__s_getInstance_0() : int64 {
     ColorFillPaintableFactory__clinit()
         return ColorFillPaintableFactory__sget_instance()
 }
-def ColorFillPaintableFactory__m_getInstance_2__pOZ(var this : int64; var p_basicColor : int64; var p_forThreedCanvas : int64) : int64 {
+def ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean(var this : int64; var p_basicColor : int64; var p_forThreedCanvas : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
     var l_forThreedCanvas : int64 = p_forThreedCanvas
         var l_operatingSystem : int64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())

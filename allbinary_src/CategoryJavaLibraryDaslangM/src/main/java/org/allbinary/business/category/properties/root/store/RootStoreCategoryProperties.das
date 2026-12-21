@@ -106,7 +106,7 @@ def RootStoreCategoryProperties__init_b_2(var this : int64; var p_transformInfoI
     }
     RootStoreCategoryProperties__initFields(this)
         RootStoreCategoryProperties__uset_transformInfoInterface(this, l_transformInfoInterface)
-        var l_categoryPath : int64 = CategoryUtil__s_getNameFromNode_1__hO(l_node)
+        var l_categoryPath : int64 = CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -209,7 +209,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setRootFilePath_1__hO(this, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), l_postPath), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
+        jm_setRootFilePath_1__hO__xAbPath(this, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), l_postPath), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -224,12 +224,12 @@ def RootStoreCategoryProperties__m_isRoot_0(var this : int64) : int64 {
 def RootStoreCategoryProperties__m_getKey_0(var this : int64) : int64 {
         return jm_getValue_0(this)
 }
-def RootStoreCategoryProperties__m_setPath_1__pO(var this : int64; var p_path : int64) : int64 {
+def RootStoreCategoryProperties__m_setPath_1__pO__xAbPath(var this : int64; var p_path : int64) : int64 {
     var l_path : int64 = p_path
         RootStoreCategoryProperties__uset_abPath(this, l_path)
     return 0l
 }
-def RootStoreCategoryProperties__m_setRootFilePath_1__pO(var this : int64; var p_value : int64) : int64 {
+def RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         RootStoreCategoryProperties__uset_fileAbPath(this, l_value)
     return 0l
@@ -243,7 +243,7 @@ def RootStoreCategoryProperties__m_getValue_0(var this : int64) : int64 {
 def RootStoreCategoryProperties__m_getWebAppPath_0(var this : int64) : int64 {
         return RootStoreCategoryProperties__uget_webAppAbPath(this)
 }
-def RootStoreCategoryProperties__m_getPath_1__pO(var this : int64; var p_categoryHierarchyInterface : int64) : int64 {
+def RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface(var this : int64; var p_categoryHierarchyInterface : int64) : int64 {
     var l_categoryHierarchyInterface : int64 = p_categoryHierarchyInterface
         return RootStoreCategoryProperties__uget_abPath(this)
 }
@@ -283,7 +283,7 @@ return 0l
 def RootStoreCategoryProperties__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def RootStoreCategoryProperties__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

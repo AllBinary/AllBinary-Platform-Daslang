@@ -44,9 +44,9 @@ def SequenceAI__new_3(var p_artificialIntelligenceInterfaceArray : int64; var p_
     }
     return this
 }
-def SequenceAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
-        jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager)
+        jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager)
         if ((jexc != 0l)) {
 return 0l
 }

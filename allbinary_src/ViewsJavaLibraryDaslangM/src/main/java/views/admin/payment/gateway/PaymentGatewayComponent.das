@@ -50,7 +50,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addDomNodeInterface_1__hO(this, l_domNodeInterface)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, l_domNodeInterface)
         if ((jexc != 0l)) {
 return 0l
 }

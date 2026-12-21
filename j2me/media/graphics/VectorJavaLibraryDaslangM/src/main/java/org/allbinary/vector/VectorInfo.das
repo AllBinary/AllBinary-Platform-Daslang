@@ -57,7 +57,7 @@ def VectorInfo__m_setHeight_1__pI(var this : int64; var p_height : int64) : int6
 def VectorInfo__m_getPoints_0(var this : int64) : int64 {
         return VectorInfo__uget_points(this)
 }
-def VectorInfo__m_setPoints_1__pA(var this : int64; var p_points : int64) : int64 {
+def VectorInfo__m_setPoints_1__pA__xintAA(var this : int64; var p_points : int64) : int64 {
     var l_points : int64 = p_points
         VectorInfo__uset_points(this, l_points)
     return 0l

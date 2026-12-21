@@ -42,7 +42,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_newValueNode, l_newValueTextNode)
+        jm_appendChild_1__hO__xNode(l_newValueNode, l_newValueTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -52,19 +52,19 @@ def ModDomHelper__s_createValueNode_2__pOS(var p_document : int64; var p_text : 
     ModDomHelper__clinit()
     var l_document : int64 = p_document
     var l_text : int64 = p_text
-        return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_VALUE(), l_text)
+        return ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, DomData__sget_VALUE(), l_text)
 }
 def ModDomHelper__s_createNameNode_2__pOS(var p_document : int64; var p_text : int64) : int64 {
     ModDomHelper__clinit()
     var l_document : int64 = p_document
     var l_text : int64 = p_text
-        return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_NAME(), l_text)
+        return ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, DomData__sget_NAME(), l_text)
 }
 def ModDomHelper__s_createIndexNode_2__pOI(var p_document : int64; var p_index : int64) : int64 {
     ModDomHelper__clinit()
     var l_document : int64 = p_document
     var l_index : int64 = p_index
-        return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_INDEX(), jm_toString_0(Integer__new_1(l_index)))
+        return ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, DomData__sget_INDEX(), jm_toString_0(Integer__new_1(l_index)))
 }
 def ModDomHelper__s_createNameValueNodes_4__pOSSS(var p_document : int64; var p_elementName : int64; var p_nameText : int64; var p_valueText : int64) : int64 {
     ModDomHelper__clinit()
@@ -76,11 +76,11 @@ def ModDomHelper__s_createNameValueNodes_4__pOSSS(var p_document : int64; var p_
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createNameNode_2__hOS(l_document, l_nameText))
+        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createNameNode_2__hOS__xDocument_String(l_document, l_nameText))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createValueNode_2__hOS(l_document, l_valueText))
+        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createValueNode_2__hOS__xDocument_String(l_document, l_valueText))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -91,7 +91,7 @@ def ModDomHelper__s_createNameValueNodes_3__pOSS(var p_document : int64; var p_e
     var l_document : int64 = p_document
     var l_elementNameAndNameText : int64 = p_elementNameAndNameText
     var l_valueText : int64 = p_valueText
-        var l_newNode : int64 = ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText)
+        var l_newNode : int64 = ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -103,11 +103,11 @@ def ModDomHelper__s_createNameValueIndexNodes_4__pOSIS(var p_document : int64; v
     var l_elementNameAndNameText : int64 = p_elementNameAndNameText
     var l_index : int64 = p_index
     var l_valueText : int64 = p_valueText
-        var l_newNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_elementNameAndNameText, l_valueText)
+        var l_newNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_elementNameAndNameText, l_valueText)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createIndexNode_2__hOI(l_document, l_index))
+        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createIndexNode_2__hOI__xDocument_int(l_document, l_index))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -122,7 +122,7 @@ def ModDomHelper__s_createNameValueNodes_3__pOSO(var p_document : int64; var p_r
         if ((jexc != 0l)) {
 return 0l
 }
-        return ModDomHelper__s_createNameValueNodes_3__hOOO(l_document, l_node, l_hashMap)
+        return ModDomHelper__s_createNameValueNodes_3__hOOO__xDocument_Node_HashMap(l_document, l_node, l_hashMap)
 }
 def ModDomHelper__s_createNameValueNodes_3__pOOO(var p_document : int64; var p_node : int64; var p_hashMap : int64) : int64 {
     ModDomHelper__clinit()
@@ -158,32 +158,32 @@ return 0l
 break
 }
             var l_name : int64 = l_objectKey
-            var l_anyType : int64 = jm_get_1__hO(l_hashMap, l_objectKey)
+            var l_anyType : int64 = jm_get_1__hO__xAny(l_hashMap, l_objectKey)
             if ((jexc != 0l)) {
 break
 }
             if (jt(jb((l_anyType == 0l)))) {
                 var l_value : int64 = jgetf_EMPTY_STRING(l_stringUtil)
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
                 if ((jexc != 0l)) {
 break
 }
             } elif (jt(jb(jisa(jclass(l_anyType), jcid_String)))) {
-                var l_value_d1 : int64 = jm_getNonNull_1__hO(l_stringUtil, l_anyType)
+                var l_value_d1 : int64 = jm_getNonNull_1__hO__xString(l_stringUtil, l_anyType)
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value_d1))
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value_d1))
                 if ((jexc != 0l)) {
 break
 }
             } elif (jt(jb(jisa(jclass(l_anyType), jcid_HashMap)))) {
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, l_name, l_hashMap))
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, l_name, l_hashMap))
                 if ((jexc != 0l)) {
 break
 }
             } else {
-                jthrow(Exception__new_1(jr_concat(jr_str("HashMap value is the wrong instance and is: "), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))))
+                jthrow(Exception__new_1(jr_concat(jr_str("HashMap value is the wrong instance and is: "), ClassUtil__s_viewAll_2__hOS__xAny_String(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))))
                 if ((jexc != 0l)) {
 break
 }
@@ -224,11 +224,11 @@ return 0l
                 if ((!jt(jb((l_i < l_size))))) {
                     break
                 }
-            var l_value : int64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_i))
+            var l_value : int64 = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hI(l_valueVector, l_i))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_duplicateNodeName, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_duplicateNodeName, l_value))
             if ((jexc != 0l)) {
 break
 }
@@ -268,11 +268,11 @@ return 0l
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            var l_value : int64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_index))
+            var l_value : int64 = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hI(l_valueVector, l_index))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS(l_document, l_duplicateNodeName, l_index, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String(l_document, l_duplicateNodeName, l_index, l_value))
             if ((jexc != 0l)) {
 break
 }
@@ -292,7 +292,7 @@ def ModDomHelper__s_createNodeWithValueNodes_3__pOSO(var p_document : int64; var
         if ((jexc != 0l)) {
 return 0l
 }
-        return ModDomHelper__s_createNodeWithValueNodes_3__hOOO(l_document, l_node, l_hashMap)
+        return ModDomHelper__s_createNodeWithValueNodes_3__hOOO__xDocument_Node_HashMap(l_document, l_node, l_hashMap)
 }
 def ModDomHelper__s_createNodeWithValueNodes_3__pOOO(var p_document : int64; var p_node : int64; var p_hashMap : int64) : int64 {
     ModDomHelper__clinit()
@@ -331,11 +331,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_value : int64 = jm_getNonNull_1__hO(l_stringUtil, l_anyType)
+            var l_value : int64 = jm_getNonNull_1__hO__xString(l_stringUtil, l_anyType)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createTextNode_3__hOSS(l_document, l_name, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if ((jexc != 0l)) {
 break
 }

@@ -61,7 +61,7 @@ return 0l
 break
 }
             if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPE()) == 0l)))) {
-                var l_nextImageTypeString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                var l_nextImageTypeString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -109,11 +109,11 @@ return 0l
                 if ((!jt(jb((l_index < jr_alen(l_anyType)))))) {
                     break
                 }
-            var l_imageType : int64 = InputImageType__s_getInstance_1__hO(jr_aget(l_anyType, l_index))
+            var l_imageType : int64 = InputImageType__s_getInstance_1__hO__xString(jr_aget(l_anyType, l_index))
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(jm_getVector_0(l_imageTypes), l_imageType)
+            jm_add_1__hO__xInputImageType(jm_getVector_0(l_imageTypes), l_imageType)
             if ((jexc != 0l)) {
 break
 }
@@ -127,7 +127,7 @@ return 0l
 def ImageTypes__m_getVector_0(var this : int64) : int64 {
         return ImageTypes__uget_vector(this)
 }
-def ImageTypes__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ImageTypes__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_newNode : int64 = jm_createElement_1__hS(l_document, ImageActionScriptOutputData__sget_TYPES())
         if ((jexc != 0l)) {
@@ -152,7 +152,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createTextNode_3__hOSS(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType)))
+            jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType)))
             if ((jexc != 0l)) {
 break
 }

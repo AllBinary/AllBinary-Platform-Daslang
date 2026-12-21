@@ -36,21 +36,21 @@ def VectorRotationAnimation__new_3(var p_currentPoints : int64; var p_basicColor
     }
     return this
 }
-def VectorRotationAnimation__m_setFrameByDirection_1__pO(var this : int64; var p_direction : int64) : int64 {
+def VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection(var this : int64; var p_direction : int64) : int64 {
     var l_direction : int64 = p_direction
-        var l_angle : int64 = jm_getFrameAngle_1__hO(VectorRotationAnimation__uget_directionUtil(this), l_direction)
+        var l_angle : int64 = jm_getFrameAngle_1__hO__xDirection(VectorRotationAnimation__uget_directionUtil(this), l_direction)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_adjustFrameToAngle_1__hO(this, l_angle)
+        jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def VectorRotationAnimation__m_setFrameToAngle_1__pO(var this : int64; var p_angle : int64) : int64 {
+def VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle(var this : int64; var p_angle : int64) : int64 {
     var l_angle : int64 = p_angle
-        jm_adjustFrameToAngle_1__hO(this, l_angle)
+        jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -76,7 +76,7 @@ return 0l
 }
     return 0l
 }
-def VectorRotationAnimation__m_adjustFrameToAngle_1__pO(var this : int64; var p_newAngle : int64) : int64 {
+def VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(var this : int64; var p_newAngle : int64) : int64 {
     var l_newAngle : int64 = p_newAngle
         jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle))
         if ((jexc != 0l)) {

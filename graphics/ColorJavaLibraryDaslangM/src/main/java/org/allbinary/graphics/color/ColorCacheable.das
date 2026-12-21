@@ -42,7 +42,7 @@ def ColorCacheable__m_getKey_0(var this : int64) : int64 {
 def ColorCacheable__m_getColor_0(var this : int64) : int64 {
         return ColorCacheable__uget_color(this)
 }
-def ColorCacheable__m_setColor_1__pO(var this : int64; var p_color : int64) : int64 {
+def ColorCacheable__m_setColor_1__pO__xColor(var this : int64; var p_color : int64) : int64 {
     var l_color : int64 = p_color
         ColorCacheable__uset_color(this, l_color)
     return 0l

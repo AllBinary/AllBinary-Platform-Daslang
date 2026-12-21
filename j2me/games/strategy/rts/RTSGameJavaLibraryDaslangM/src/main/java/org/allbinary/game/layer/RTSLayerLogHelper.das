@@ -43,12 +43,12 @@ def RTSLayerLogHelper__s_getInstance_0() : int64 {
     RTSLayerLogHelper__clinit()
         return RTSLayerLogHelper__sget_instance()
 }
-def RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_pathsList : int64) : int64 {
+def RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_pathsList : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_pathsList : int64 = p_pathsList
     return 0l
 }
-def RTSLayerLogHelper__m_trackTo_5__pOOIIS(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_nextUnvisitedPathGeographicMapCellPosition : int64; var p_dx : int64; var p_dy : int64; var p_reason : int64) : int64 {
+def RTSLayerLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_nextUnvisitedPathGeographicMapCellPosition : int64; var p_dx : int64; var p_dy : int64; var p_reason : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_nextUnvisitedPathGeographicMapCellPosition : int64 = p_nextUnvisitedPathGeographicMapCellPosition
     var l_dx : int64 = p_dx
@@ -56,7 +56,7 @@ def RTSLayerLogHelper__m_trackTo_5__pOOIIS(var this : int64; var p_associatedAdv
     var l_reason : int64 = p_reason
     return 0l
 }
-def RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_dx : int64; var p_dy : int64; var p_angleInfo : int64; var p_angle : int64; var p_movementAngle : int64; var p_evading : int64; var p_targetAngle : int64) : int64 {
+def RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_dx : int64; var p_dy : int64; var p_angleInfo : int64; var p_angle : int64; var p_movementAngle : int64; var p_evading : int64; var p_targetAngle : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
@@ -67,56 +67,56 @@ def RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI(var this : int64; var p_associatedA
     var l_targetAngle : int64 = p_targetAngle
     return 0l
 }
-def RTSLayerLogHelper__m_doneMoving_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def RTSLayerLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     return 0l
 }
-def RTSLayerLogHelper__m_closeEnough_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def RTSLayerLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     return 0l
 }
-def RTSLayerLogHelper__m_movingLeft_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def RTSLayerLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     return 0l
 }
-def RTSLayerLogHelper__m_movingRight_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def RTSLayerLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     return 0l
 }
-def RTSLayerLogHelper__m_movingUp_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def RTSLayerLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     return 0l
 }
-def RTSLayerLogHelper__m_movingDown_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def RTSLayerLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     return 0l
 }
-def RTSLayerLogHelper__m_currentMoveEnded_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def RTSLayerLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     return 0l
 }
-def RTSLayerLogHelper__m_evade_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def RTSLayerLogHelper__m_evade_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     return 0l
 }
-def RTSLayerLogHelper__m_rotateLeft_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def RTSLayerLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     return 0l
 }
-def RTSLayerLogHelper__m_rotateRight_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def RTSLayerLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     return 0l
 }
-def RTSLayerLogHelper__m_handle_2__pOO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_movementAngle : int64) : int64 {
+def RTSLayerLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_movementAngle : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_movementAngle : int64 = p_movementAngle
     return 0l
 }
-def RTSLayerLogHelper__m_noRotation_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def RTSLayerLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     return 0l
 }
-def RTSLayerLogHelper__m_notOnPath_4__pOOOO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_geographicMapCellHistory : int64; var p_currentGeographicMapCellPosition : int64; var p_pathList : int64) : int64 {
+def RTSLayerLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_geographicMapCellHistory : int64; var p_currentGeographicMapCellPosition : int64; var p_pathList : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_geographicMapCellHistory : int64 = p_geographicMapCellHistory
     var l_currentGeographicMapCellPosition : int64 = p_currentGeographicMapCellPosition

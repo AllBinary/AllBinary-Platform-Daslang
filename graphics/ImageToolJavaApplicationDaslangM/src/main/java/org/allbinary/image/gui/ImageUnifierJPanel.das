@@ -44,7 +44,7 @@ def ImageUnifierJPanel__init_1(var this : int64; var p_imageProcessorInput : int
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setImageProcessorInput_1__hO(this, l_imageProcessorInput)
+        jm_setImageProcessorInput_1__hO__xImageProcessorInput(this, l_imageProcessorInput)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -116,7 +116,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_setModel_1__hO(ImageUnifierJPanel__uget_imageJList(this), l_defaultListModel)
+            jm_setModel_1__hO__xDefaultListModel(ImageUnifierJPanel__uget_imageJList(this), l_defaultListModel)
             if ((jexc != 0l)) {
 break
 }
@@ -181,7 +181,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_averageRatio : int64 = jm_getAverage_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages)
+            var l_averageRatio : int64 = jm_getAverage_2__hAI__xBufferedImageA_int(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages)
             if ((jexc != 0l)) {
 break
 }
@@ -203,7 +203,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jnot(jm_isEqual_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages)))) {
+            if (jt(jnot(jm_isEqual_2__hAI__xBufferedImageA_int(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages)))) {
                 if (jt(ImageUnifierJPanel__uget_isImageFillIn(this))) {
                     jm_setEnabled_1__hZ(ImageUnifierJPanel__uget_fudgeItJButton(this), 1l)
                     if ((jexc != 0l)) {
@@ -211,7 +211,7 @@ break
 }
                 }
             }
-            jm_updateImage_1__hA(this, l_tempBufferedImageArray)
+            jm_updateImage_1__hA__xBufferedImageA(this, l_tempBufferedImageArray)
             if ((jexc != 0l)) {
 break
 }
@@ -272,15 +272,15 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_averageRatio : int64 = jm_getAverage_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages)
+            var l_averageRatio : int64 = jm_getAverage_2__hAI__xBufferedImageA_int(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages)
             if ((jexc != 0l)) {
 break
 }
-            var l_fudgedBufferedImageArray : int64 = jm_fudge_3__hAID(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages, l_averageRatio)
+            var l_fudgedBufferedImageArray : int64 = jm_fudge_3__hAID__xBufferedImageA_int_double(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages, l_averageRatio)
             if ((jexc != 0l)) {
 break
 }
-            jm_updateImage_1__hA(this, l_fudgedBufferedImageArray)
+            jm_updateImage_1__hA__xBufferedImageA(this, l_fudgedBufferedImageArray)
             if ((jexc != 0l)) {
 break
 }
@@ -299,7 +299,7 @@ return 0l
 }
     return 0l
 }
-def ImageUnifierJPanel__m_updateImage_1__pA(var this : int64; var p_tempBufferedImageArray : int64) : int64 {
+def ImageUnifierJPanel__m_updateImage_1__pA__xBufferedImageA(var this : int64; var p_tempBufferedImageArray : int64) : int64 {
     var l_tempBufferedImageArray : int64 = p_tempBufferedImageArray
         ImageUnifierJPanel__uset_result(this, jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, ImageUnifierJPanel__uget_imageUnifierProperties(this)))
         if ((jexc != 0l)) {
@@ -313,7 +313,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(jm_getViewport_0(ImageUnifierJPanel__uget_jScrollPane2(this)), l_label)
+        jm_add_1__hO__xJLabel(jm_getViewport_0(ImageUnifierJPanel__uget_jScrollPane2(this)), l_label)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -329,11 +329,11 @@ def ImageUnifierJPanel__m_updateOnPropertiesChange_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setRows_1__hO(ImageUnifierJPanel__uget_imageUnifierProperties(this), Integer__new_1(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))))
+            jm_setRows_1__hO__xInteger(ImageUnifierJPanel__uget_imageUnifierProperties(this), Integer__new_1(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))))
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setColumns_1__hO(ImageUnifierJPanel__uget_imageUnifierProperties(this), Integer__new_1(jm_getText_0(ImageUnifierJPanel__uget_columnsJTextField(this))))
+            jm_setColumns_1__hO__xInteger(ImageUnifierJPanel__uget_imageUnifierProperties(this), Integer__new_1(jm_getText_0(ImageUnifierJPanel__uget_columnsJTextField(this))))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -341,7 +341,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setImageUnifierCell_1__hO(ImageUnifierJPanel__uget_imageUnifierProperties(this), l_imageUnifierCell)
+            jm_setImageUnifierCell_1__hO__xImageUnifierCell(ImageUnifierJPanel__uget_imageUnifierProperties(this), l_imageUnifierCell)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -463,15 +463,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        ImageUnifierJPanel__u_setMinimumSize_1__hO(this, Dimension__new_2(500l, 375l))
+        ImageUnifierJPanel__u_setMinimumSize_1__hO__xDimension(this, Dimension__new_2(500l, 375l))
         if ((jexc != 0l)) {
 return 0l
 }
-        ImageUnifierJPanel__u_setPreferredSize_1__hO(this, Dimension__new_2(0l, 0l))
+        ImageUnifierJPanel__u_setPreferredSize_1__hO__xDimension(this, Dimension__new_2(0l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMinimumSize_1__hO(ImageUnifierJPanel__uget_imageJList(this), Dimension__new_2(50l, 0l))
+        jm_setMinimumSize_1__hO__xDimension(ImageUnifierJPanel__uget_imageJList(this), Dimension__new_2(50l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -483,7 +483,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(ImageUnifierJPanel__uget_jButton1(this), ImageUnifierJPanel_1__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(ImageUnifierJPanel__uget_jButton1(this), ImageUnifierJPanel_1__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -491,7 +491,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(ImageUnifierJPanel__uget_upJButton(this), ImageUnifierJPanel_2__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(ImageUnifierJPanel__uget_upJButton(this), ImageUnifierJPanel_2__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -499,7 +499,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(ImageUnifierJPanel__uget_downJButton(this), ImageUnifierJPanel_3__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(ImageUnifierJPanel__uget_downJButton(this), ImageUnifierJPanel_3__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -507,7 +507,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(ImageUnifierJPanel__uget_fudgeItJButton(this), ImageUnifierJPanel_4__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(ImageUnifierJPanel__uget_fudgeItJButton(this), ImageUnifierJPanel_4__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -519,15 +519,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(ImageUnifierJPanel__uget_columnsJTextField(this), ImageUnifierJPanel_5__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(ImageUnifierJPanel__uget_columnsJTextField(this), ImageUnifierJPanel_5__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addPropertyChangeListener_1__hO(ImageUnifierJPanel__uget_columnsJTextField(this), ImageUnifierJPanel_6__new_1(this))
+        jm_addPropertyChangeListener_1__hO__xPropertyChangeListener(ImageUnifierJPanel__uget_columnsJTextField(this), ImageUnifierJPanel_6__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addKeyListener_1__hO(ImageUnifierJPanel__uget_columnsJTextField(this), ImageUnifierJPanel_7__new_1(this))
+        jm_addKeyListener_1__hO__xKeyAdapter(ImageUnifierJPanel__uget_columnsJTextField(this), ImageUnifierJPanel_7__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -539,7 +539,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(ImageUnifierJPanel__uget_rowsJTextField(this), ImageUnifierJPanel_8__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(ImageUnifierJPanel__uget_rowsJTextField(this), ImageUnifierJPanel_8__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -551,7 +551,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(ImageUnifierJPanel__uget_cellWidthJTextField(this), ImageUnifierJPanel_9__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(ImageUnifierJPanel__uget_cellWidthJTextField(this), ImageUnifierJPanel_9__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -563,7 +563,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(ImageUnifierJPanel__uget_cellHeightJTextField(this), ImageUnifierJPanel_10__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(ImageUnifierJPanel__uget_cellHeightJTextField(this), ImageUnifierJPanel_10__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -587,7 +587,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(ImageUnifierJPanel__uget_jButton2(this), ImageUnifierJPanel_11__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(ImageUnifierJPanel__uget_jButton2(this), ImageUnifierJPanel_11__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -595,7 +595,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(ImageUnifierJPanel__uget_jButtonOrder(this), ImageUnifierJPanel_12__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(ImageUnifierJPanel__uget_jButtonOrder(this), ImageUnifierJPanel_12__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -603,15 +603,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(ImageUnifierJPanel__uget_jPanel1(this), l_jPanel1Layout)
+        jm_setLayout_1__hO__xGroupLayout(ImageUnifierJPanel__uget_jPanel1(this), l_jPanel1Layout)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setHorizontalGroup_1__hU(l_jPanel1Layout, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addContainerGap_0(jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel1Layout)), jm_addComponent_4__hOUII(jm_addGroup_2__hUU(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addGroup_2__hUU(jm_addGroup_2__hUU(jm_addComponent_5__hOUUII(jm_addGroup_1__hU(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_TRAILING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jButton1(this), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), jm_addComponent_4__hOUIU(jm_addPreferredGap_3__hUII(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_upJButton(this), GroupLayout__sget_PREFERRED_SIZE(), 71l, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 10l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_downJButton(this), GroupLayout__sget_PREFERRED_SIZE(), 70l, GroupLayout__sget_PREFERRED_SIZE())), ImageUnifierJPanel__uget_fudgeItJButton(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addPreferredGap_3__hUIU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_jLabel3(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 99l, GroupLayout__sget_PREFERRED_SIZE())), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addPreferredGap_3__hUIU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_jLabel4(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 96l, GroupLayout__sget_PREFERRED_SIZE())), ImageUnifierJPanel__uget_avgRatioJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jLabel6(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellRatioJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jLabel5(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellHeightJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellWidthJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jButton2(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_jPanel1Layout), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel2(this)), ImageUnifierJPanel__uget_jLabel1(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addGroup_1__hU(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_rowsJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 103l, Short__sget_MAX_VALUE()), jm_addGap_3__hIII(jm_addComponent_4__hOUII(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_columnsJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 102l, Short__sget_MAX_VALUE()), 1l, 1l, 1l)))), ImageUnifierJPanel__uget_jButtonOrder(this), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE())))))
+        jm_setHorizontalGroup_1__hU(l_jPanel1Layout, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addContainerGap_0(jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel1Layout)), jm_addComponent_4__hOUII(jm_addGroup_2__hUU(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addGroup_2__hUU(jm_addGroup_2__hUU(jm_addComponent_5__hOUUII(jm_addGroup_1__hU(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_TRAILING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jButton1(this), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), jm_addComponent_4__hOUIU(jm_addPreferredGap_3__hUII(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_upJButton(this), GroupLayout__sget_PREFERRED_SIZE(), 71l, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 10l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_downJButton(this), GroupLayout__sget_PREFERRED_SIZE(), 70l, GroupLayout__sget_PREFERRED_SIZE())), ImageUnifierJPanel__uget_fudgeItJButton(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addPreferredGap_3__hUIU(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_jLabel3(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 99l, GroupLayout__sget_PREFERRED_SIZE())), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addPreferredGap_3__hUIU(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_jLabel4(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 96l, GroupLayout__sget_PREFERRED_SIZE())), ImageUnifierJPanel__uget_avgRatioJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jLabel6(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellRatioJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jLabel5(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellHeightJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellWidthJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jButton2(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE()), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_jPanel1Layout), jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel2(this)), ImageUnifierJPanel__uget_jLabel1(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addGroup_1__hU(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_rowsJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 103l, Short__sget_MAX_VALUE()), jm_addGap_3__hIII(jm_addComponent_4__hOUII(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_columnsJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 102l, Short__sget_MAX_VALUE()), 1l, 1l, 1l)))), ImageUnifierJPanel__uget_jButtonOrder(this), GroupLayout__sget_DEFAULT_SIZE(), 151l, Short__sget_MAX_VALUE())))))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setVerticalGroup_1__hU(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_4__hOUUU(jm_addPreferredGap_3__hUUI(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel1Layout)), ImageUnifierJPanel__uget_jButton1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_upJButton(this)), ImageUnifierJPanel__uget_downJButton(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jButtonOrder(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_fudgeItJButton(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel2(this)), ImageUnifierJPanel__uget_columnsJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel1(this)), ImageUnifierJPanel__uget_rowsJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel3(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_cellWidthJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel4(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_cellHeightJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jButton2(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel5(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellRatioJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), 7l, 7l, 7l), ImageUnifierJPanel__uget_jLabel6(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_avgRatioJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), 66l, 66l, 66l)))
+        jm_setVerticalGroup_1__hU(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_addGap_3__hIII(jm_addComponent_4__hOUUU(jm_addPreferredGap_3__hUUI(jm_addComponent_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel1Layout)), ImageUnifierJPanel__uget_jButton1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_upJButton(this)), ImageUnifierJPanel__uget_downJButton(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jButtonOrder(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_fudgeItJButton(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel2(this)), ImageUnifierJPanel__uget_columnsJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel1(this)), ImageUnifierJPanel__uget_rowsJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel3(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_cellWidthJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel4(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_cellHeightJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jButton2(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel5(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellRatioJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), 7l, 7l, 7l), ImageUnifierJPanel__uget_jLabel6(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_avgRatioJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), 66l, 66l, 66l)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -619,7 +619,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(this, l_layout)
+        jm_setLayout_1__hO__xGroupLayout(this, l_layout)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -633,7 +633,7 @@ return 0l
 }
     return 0l
 }
-def ImageUnifierJPanel__m_jButton2ActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_jButton2ActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_updateOnPropertiesChange_0(this)
         if ((jexc != 0l)) {
@@ -641,19 +641,19 @@ return 0l
 }
     return 0l
 }
-def ImageUnifierJPanel__m_columnsJTextFieldKeyPressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_columnsJTextFieldKeyPressed_1__pO__xAwtKeyEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def ImageUnifierJPanel__m_columnsJTextFieldKeyTyped_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_columnsJTextFieldKeyTyped_1__pO__xAwtKeyEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def ImageUnifierJPanel__m_columnsJTextFieldPropertyChange_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_columnsJTextFieldPropertyChange_1__pO__xPropertyChangeEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def ImageUnifierJPanel__m_fudgeItJButtonActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_fudgeItJButtonActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_updateImageWithFudgedImages_0(this)
         if ((jexc != 0l)) {
@@ -661,7 +661,7 @@ return 0l
 }
     return 0l
 }
-def ImageUnifierJPanel__m_cellHeightJTextFieldActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_cellHeightJTextFieldActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_updateOnPropertiesChange_0(this)
         if ((jexc != 0l)) {
@@ -669,7 +669,7 @@ return 0l
 }
     return 0l
 }
-def ImageUnifierJPanel__m_cellWidthJTextFieldActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_cellWidthJTextFieldActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_updateOnPropertiesChange_0(this)
         if ((jexc != 0l)) {
@@ -677,7 +677,7 @@ return 0l
 }
     return 0l
 }
-def ImageUnifierJPanel__m_columnsJTextFieldActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_columnsJTextFieldActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_updateOnPropertiesChange_0(this)
         if ((jexc != 0l)) {
@@ -685,7 +685,7 @@ return 0l
 }
     return 0l
 }
-def ImageUnifierJPanel__m_rowsJTextFieldActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_rowsJTextFieldActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_updateOnPropertiesChange_0(this)
         if ((jexc != 0l)) {
@@ -693,7 +693,7 @@ return 0l
 }
     return 0l
 }
-def ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
             var l_fileArray : int64 = jm_getFiles_0(ImageUnifierJPanel__uget_imageProcessorInput(this))
@@ -724,7 +724,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_saveWithBatik_2__hUO(ImagePersistanceUtil__s_getInstance_0(), FileWrapperUtil__s_wrapFile_1__hO(l_outputFile), ImageUnifierJPanel__uget_result(this))
+            jm_saveWithBatik_2__hUO(ImagePersistanceUtil__s_getInstance_0(), FileWrapperUtil__s_wrapFile_1__hO__xFile(l_outputFile), ImageUnifierJPanel__uget_result(this))
             if ((jexc != 0l)) {
 break
 }
@@ -743,7 +743,7 @@ return 0l
 }
     return 0l
 }
-def ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         var l_index : int64 = jm_getSelectedIndex_0(ImageUnifierJPanel__uget_imageJList(this))
         if ((jexc != 0l)) {
@@ -758,7 +758,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_insertElementAt_2__hOI(l_defaultListModel, l_indexedImageIcon, ji((l_index + 1l)))
+            jm_insertElementAt_2__hOI__xImageIconUnique_int(l_defaultListModel, l_indexedImageIcon, ji((l_index + 1l)))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -773,7 +773,7 @@ return 0l
         }
     return 0l
 }
-def ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         var l_index : int64 = jm_getSelectedIndex_0(ImageUnifierJPanel__uget_imageJList(this))
         if ((jexc != 0l)) {
@@ -788,7 +788,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_insertElementAt_2__hOI(l_defaultListModel, l_indexedImageIcon, ji((l_index - 1l)))
+            jm_insertElementAt_2__hOI__xImageIconUnique_int(l_defaultListModel, l_indexedImageIcon, ji((l_index - 1l)))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -803,7 +803,7 @@ return 0l
         }
     return 0l
 }
-def ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         var l_defaultListModel : int64 = jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this))
         if ((jexc != 0l)) {
@@ -829,7 +829,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_insertElementAt_2__hOI(l_defaultListModel, l_indexedImageIcon, ji((l_last - l_index)))
+            jm_insertElementAt_2__hOI__xImageIconUnique_int(l_defaultListModel, l_indexedImageIcon, ji((l_last - l_index)))
             if ((jexc != 0l)) {
 break
 }
@@ -853,7 +853,7 @@ return 0l
 def ImageUnifierJPanel__m_getImageProcessorInput_0(var this : int64) : int64 {
         return ImageUnifierJPanel__uget_imageProcessorInput(this)
 }
-def ImageUnifierJPanel__m_setImageProcessorInput_1__pO(var this : int64; var p_imageProcessorInput : int64) : int64 {
+def ImageUnifierJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(var this : int64; var p_imageProcessorInput : int64) : int64 {
     var l_imageProcessorInput : int64 = p_imageProcessorInput
         ImageUnifierJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
         jm_init_0(this)
@@ -884,9 +884,9 @@ def ImageUnifierJPanel_1__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_1__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_1__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_1__u_jButton1ActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_1__u_jButton1ActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -914,9 +914,9 @@ def ImageUnifierJPanel_2__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_2__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_2__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_2__u_upJButtonActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_2__u_upJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -944,9 +944,9 @@ def ImageUnifierJPanel_3__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_3__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_3__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_3__u_downJButtonActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_3__u_downJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -974,9 +974,9 @@ def ImageUnifierJPanel_4__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_4__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_4__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_4__u_fudgeItJButtonActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_4__u_fudgeItJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1004,9 +1004,9 @@ def ImageUnifierJPanel_5__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_5__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_5__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_5__u_columnsJTextFieldActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_5__u_columnsJTextFieldActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1034,9 +1034,9 @@ def ImageUnifierJPanel_6__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_6__m_propertyChange_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_6__m_propertyChange_1__pO__xPropertyChangeEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_6__u_columnsJTextFieldPropertyChange_1__hU(this, l_evt)
+                ImageUnifierJPanel_6__u_columnsJTextFieldPropertyChange_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1064,17 +1064,17 @@ def ImageUnifierJPanel_7__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_7__m_keyPressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_7__m_keyPressed_1__pO__xAwtKeyEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_7__u_columnsJTextFieldKeyPressed_1__hU(this, l_evt)
+                ImageUnifierJPanel_7__u_columnsJTextFieldKeyPressed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ImageUnifierJPanel_7__m_keyTyped_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_7__m_keyTyped_1__pO__xAwtKeyEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_7__u_columnsJTextFieldKeyTyped_1__hU(this, l_evt)
+                ImageUnifierJPanel_7__u_columnsJTextFieldKeyTyped_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1102,9 +1102,9 @@ def ImageUnifierJPanel_8__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_8__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_8__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_8__u_rowsJTextFieldActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_8__u_rowsJTextFieldActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1132,9 +1132,9 @@ def ImageUnifierJPanel_9__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_9__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_9__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_9__u_cellWidthJTextFieldActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_9__u_cellWidthJTextFieldActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1162,9 +1162,9 @@ def ImageUnifierJPanel_10__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_10__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_10__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_10__u_cellHeightJTextFieldActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_10__u_cellHeightJTextFieldActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1192,9 +1192,9 @@ def ImageUnifierJPanel_11__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_11__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_11__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_11__u_jButton2ActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_11__u_jButton2ActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1222,9 +1222,9 @@ def ImageUnifierJPanel_12__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def ImageUnifierJPanel_12__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def ImageUnifierJPanel_12__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                ImageUnifierJPanel_12__u_jButtonOrderActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_12__u_jButtonOrderActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }

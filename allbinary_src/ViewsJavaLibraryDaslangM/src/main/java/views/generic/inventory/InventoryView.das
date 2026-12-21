@@ -35,7 +35,7 @@ def InventoryView__new_1(var p_transformInfoInterface : int64) : int64 {
     }
     return this
 }
-def InventoryView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def InventoryView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -56,7 +56,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector)))))
+            jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector)))))
             if ((jexc != 0l)) {
 break
 }
@@ -80,11 +80,11 @@ break
 break
 }
                 if (jt(jb((l_itemInterface != 0l)))) {
-                    var l_node : int64 = jm_toXmlNode_1__hO(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), l_document)
+                    var l_node : int64 = jm_toXmlNode_1__hO__xDocument(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), l_document)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_appendChild_1__hO(l_inventoryNode, l_node)
+                    jm_appendChild_1__hO__xNode(l_inventoryNode, l_node)
                     if ((jexc != 0l)) {
 break
 }
@@ -121,7 +121,7 @@ return 0l
     return 0l
 }
 def InventoryView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -57,13 +57,13 @@ def FileUtil2__new_0() : int64 {
     }
     return this
 }
-def FileUtil2__m_loadFileAsList_3__pOIA(var this : int64; var p_file : int64; var p_max : int64; var p_byteArray1 : int64) : int64 {
+def FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA(var this : int64; var p_file : int64; var p_max : int64; var p_byteArray1 : int64) : int64 {
     var l_file : int64 = p_file
     var l_max : int64 = p_max
     var l_byteArray1 : int64 = p_byteArray1
         var l_inputStream : int64 = 0l
         while (true) {
-            l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+            l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
             if ((jexc != 0l)) {
 break
 }
@@ -80,6 +80,6 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_loadFileAsList_3__hOIA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1)
+        return jm_loadFileAsList_3__hOIA__xAbFileInputStream_int_byteA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1)
 }
 

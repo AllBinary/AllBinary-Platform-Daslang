@@ -78,7 +78,7 @@ def NullShaderComposite_1__new_9(var p_jouter : int64; var a1 : int64; var a2 : 
     }
     return this
 }
-def NullShaderComposite_1__m_init_1__pO(var this : int64; var p_gl : int64) : int64 {
+def NullShaderComposite_1__m_init_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
     return 0l
 }

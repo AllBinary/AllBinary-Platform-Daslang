@@ -79,15 +79,15 @@ def MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI(var this : int64; var p
         }
     return 0l
 }
-def MyRandomFactory__m_shuffle_1__pA(var this : int64; var p_intArray : int64) : int64 {
+def MyRandomFactory__m_shuffle_1__pA__xintA(var this : int64; var p_intArray : int64) : int64 {
     var l_intArray : int64 = p_intArray
-        jm_shuffleTotal_2__hAI(this, l_intArray, ji((jr_alen(l_intArray) * 7l)))
+        jm_shuffleTotal_2__hAI__xintA_int(this, l_intArray, ji((jr_alen(l_intArray) * 7l)))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def MyRandomFactory__m_shuffleTotal_2__pAI(var this : int64; var p_intArray : int64; var p_shuffleTotal : int64) : int64 {
+def MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(var this : int64; var p_intArray : int64; var p_shuffleTotal : int64) : int64 {
     var l_intArray : int64 = p_intArray
     var l_shuffleTotal : int64 = p_shuffleTotal
         var l_size : int64 = jr_alen(l_intArray)
@@ -132,16 +132,16 @@ return 0l
 }
     return 0l
 }
-def MyRandomFactory__m_shuffle2_2__pAA(var this : int64; var p_intArray : int64; var p_intArray2 : int64) : int64 {
+def MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(var this : int64; var p_intArray : int64; var p_intArray2 : int64) : int64 {
     var l_intArray : int64 = p_intArray
     var l_intArray2 : int64 = p_intArray2
-        jm_shuffle2Total_3__hAAI(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7l)))
+        jm_shuffle2Total_3__hAAI__xintA_intA_int(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7l)))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def MyRandomFactory__m_shuffle2Total_3__pAAI(var this : int64; var p_intArray : int64; var p_intArray2 : int64; var p_shuffleTotal : int64) : int64 {
+def MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(var this : int64; var p_intArray : int64; var p_intArray2 : int64; var p_shuffleTotal : int64) : int64 {
     var l_intArray : int64 = p_intArray
     var l_intArray2 : int64 = p_intArray2
     var l_shuffleTotal : int64 = p_shuffleTotal
@@ -277,7 +277,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2)
+        jm_shuffle2_2__hAA__xintA_intA(l_randomFactory, l_intArray, l_intArray2)
         if ((jexc != 0l)) {
 return 0l
 }

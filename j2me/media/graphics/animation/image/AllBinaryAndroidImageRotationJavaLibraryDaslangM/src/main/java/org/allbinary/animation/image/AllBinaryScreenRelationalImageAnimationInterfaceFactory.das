@@ -32,7 +32,7 @@ return 0l
 return 0l
 }
         }
-        var l_scale : int64 = jm_getScaleImage_1__hO(ScreenRelationalUtil__s_getInstance_0(), l_image)
+        var l_scale : int64 = jm_getScaleImage_1__hO__xImage(ScreenRelationalUtil__s_getInstance_0(), l_image)
         if ((jexc != 0l)) {
 return 0l
 }

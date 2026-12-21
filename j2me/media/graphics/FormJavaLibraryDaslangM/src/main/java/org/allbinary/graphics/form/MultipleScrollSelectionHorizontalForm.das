@@ -50,7 +50,7 @@ def MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO(var p_title 
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+        jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -86,7 +86,7 @@ def MultipleScrollSelectionHorizontalForm__new_6(var p_title : int64; var p_item
     }
     return this
 }
-def MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_setColor_1__hI(l_graphics, MultipleScrollSelectionHorizontalForm__uget_backgroundColor(this))
         if ((jexc != 0l)) {
@@ -98,10 +98,10 @@ return 0l
 }
     return 0l
 }
-def MultipleScrollSelectionHorizontalForm__m_init_2__pOO(var this : int64; var p_rectangle : int64; var p_formType : int64) : int64 {
+def MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType(var this : int64; var p_rectangle : int64; var p_formType : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
     var l_formType : int64 = p_formType
-        ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType)
+        ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -128,7 +128,7 @@ return 0l
         }
     return 0l
 }
-def MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -144,34 +144,34 @@ return 0l
 }
     return 0l
 }
-def MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
-        var l_dx2 : int64 = ji((jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this)))
+        var l_dx2 : int64 = ji((jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
+        jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
         if ((jexc != 0l)) {
 return 0l
 }
         l_dx = l_dx2
         return l_dx
 }
-def MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
-        jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_dx, l_dy)
+        jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_dx, l_dy)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
+        jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -180,10 +180,10 @@ return 0l
 def MultipleScrollSelectionHorizontalForm__m_getStartIndex_0(var this : int64) : int64 {
         return jm_getSelectedIndex_0(this)
 }
-def MultipleScrollSelectionHorizontalForm__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         while (true) {
-            jm_process_1__hO(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics)
+            jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics)
             if ((jexc != 0l)) {
 break
 }
@@ -197,7 +197,7 @@ break
 }
             var l_dx : int64 = MultipleScrollSelectionHorizontalForm__uget_x(this)
             var l_dy : int64 = MultipleScrollSelectionHorizontalForm__uget_y(this)
-            jm_paint_1__hO(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this), l_graphics)
+            jm_paint_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this), l_graphics)
             if ((jexc != 0l)) {
 break
 }
@@ -231,7 +231,7 @@ break
 }
                     }
                 }
-                l_dx = jm_paint_5__hOIOII(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_dx, l_dy)
+                l_dx = jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_dx, l_dy)
                 if ((jexc != 0l)) {
 break
 }

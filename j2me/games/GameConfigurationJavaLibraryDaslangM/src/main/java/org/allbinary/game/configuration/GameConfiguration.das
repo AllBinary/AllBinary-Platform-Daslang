@@ -62,7 +62,7 @@ def GameConfiguration__init_4(var this : int64; var p_name : int64; var p_defaul
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setDefaultValue_1__hO(this, l_defaultValue)
+        jm_setDefaultValue_1__hO__xInteger(this, l_defaultValue)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -70,11 +70,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMinValue_1__hO(this, l_minValue)
+        jm_setMinValue_1__hO__xInteger(this, l_minValue)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMaxValue_1__hO(this, l_maxValue)
+        jm_setMaxValue_1__hO__xInteger(this, l_maxValue)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -93,12 +93,12 @@ def GameConfiguration__new_4(var p_name : int64; var p_defaultValue : int64; var
     }
     return this
 }
-def GameConfiguration__m_setValue_1__pO(var this : int64; var p_value : int64) : int64 {
+def GameConfiguration__m_setValue_1__pO__xInteger(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         if (jt(jb((GameConfiguration__uget_value(this) != l_value)))) {
             var l_oldValue : int64 = GameConfiguration__uget_value(this)
             GameConfiguration__uset_value(this, l_value)
-            jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(" value: from: ")), jm_intValue_0(l_oldValue)), jr_str(" to ")), jm_intValue_0(GameConfiguration__uget_value(this))))))
+            jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(" value: from: ")), jm_intValue_0(l_oldValue)), jr_str(" to ")), jm_intValue_0(GameConfiguration__uget_value(this))))))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -108,7 +108,7 @@ return 0l
 def GameConfiguration__m_getValue_0(var this : int64) : int64 {
         return GameConfiguration__uget_value(this)
 }
-def GameConfiguration__m_setMaxValue_1__pO(var this : int64; var p_maxValue : int64) : int64 {
+def GameConfiguration__m_setMaxValue_1__pO__xInteger(var this : int64; var p_maxValue : int64) : int64 {
     var l_maxValue : int64 = p_maxValue
         GameConfiguration__uset_maxValue(this, l_maxValue)
     return 0l
@@ -116,7 +116,7 @@ def GameConfiguration__m_setMaxValue_1__pO(var this : int64; var p_maxValue : in
 def GameConfiguration__m_getMaxValue_0(var this : int64) : int64 {
         return GameConfiguration__uget_maxValue(this)
 }
-def GameConfiguration__m_setMinValue_1__pO(var this : int64; var p_minValue : int64) : int64 {
+def GameConfiguration__m_setMinValue_1__pO__xInteger(var this : int64; var p_minValue : int64) : int64 {
     var l_minValue : int64 = p_minValue
         GameConfiguration__uset_minValue(this, l_minValue)
     return 0l
@@ -132,7 +132,7 @@ def GameConfiguration__m_setName_1__pS(var this : int64; var p_name : int64) : i
 def GameConfiguration__m_getName_0(var this : int64) : int64 {
         return GameConfiguration__uget_name(this)
 }
-def GameConfiguration__m_setDefaultValue_1__pO(var this : int64; var p_defaultValue : int64) : int64 {
+def GameConfiguration__m_setDefaultValue_1__pO__xInteger(var this : int64; var p_defaultValue : int64) : int64 {
     var l_defaultValue : int64 = p_defaultValue
         GameConfiguration__uset_defaultValue(this, l_defaultValue)
     return 0l
@@ -202,7 +202,7 @@ return 0l
 }
         return jm_toString_0(l_stringBuffer)
 }
-def GameConfiguration__m_setModifiable_1__pO(var this : int64; var p_modifiable : int64) : int64 {
+def GameConfiguration__m_setModifiable_1__pO__xBoolean(var this : int64; var p_modifiable : int64) : int64 {
     var l_modifiable : int64 = p_modifiable
         GameConfiguration__uset_modifiable(this, l_modifiable)
     return 0l

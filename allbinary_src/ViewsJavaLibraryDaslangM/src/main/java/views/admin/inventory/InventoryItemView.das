@@ -93,7 +93,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject))) {
+        if (jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject))) {
             var l_fileItem : int64 = l_imageFileItemObject
             if (jt(jb((jt(jb((l_fileItem != 0l))) && jt(jb((jm_getSize_0(l_fileItem) > 1l))))))) {
                 InventoryItemView__uset_imageFileName(this, jm_generateFileName_1__hS(HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem)))
@@ -175,7 +175,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_vector, DownloadableItemView__new_1(l_downloadableItem))
+            jm_add_1__hO__xDownloadableItemView(l_vector, DownloadableItemView__new_1(l_downloadableItem))
             if ((jexc != 0l)) {
 break
 }
@@ -184,7 +184,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addDomNodeInterface_1__hO(this, BasicItemView__new_2(InventoryItemView__uget_itemInterface(this), l_vector))
+        jm_addDomNodeInterface_1__hO__xBasicItemView(this, BasicItemView__new_2(InventoryItemView__uget_itemInterface(this), l_vector))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -270,7 +270,7 @@ return 0l
 }
     return 0l
 }
-def InventoryItemView__m_setRequestHashMap_1__pO(var this : int64; var p_requestHashMap : int64) : int64 {
+def InventoryItemView__m_setRequestHashMap_1__pO__xHashMap(var this : int64; var p_requestHashMap : int64) : int64 {
     var l_requestHashMap : int64 = p_requestHashMap
         InventoryItemView__uset_requestHashMap(this, l_requestHashMap)
     return 0l

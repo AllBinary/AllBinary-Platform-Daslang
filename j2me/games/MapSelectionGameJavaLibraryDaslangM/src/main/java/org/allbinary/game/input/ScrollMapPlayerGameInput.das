@@ -257,7 +257,7 @@ return 0l
 }
     return 0l
 }
-def ScrollMapPlayerGameInput__m_processInput_1__pO(var this : int64; var p_layerManager : int64) : int64 {
+def ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(var this : int64; var p_layerManager : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
         while (true) {
             var l_size : int64 = jm_size_0(ScrollMapPlayerGameInput__uget_inputList(this))

@@ -74,11 +74,11 @@ def EditCssStyleValidation__m_validationInfo_0(var this : int64) : int64 {
 def EditCssStyleValidation__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def EditCssStyleValidation__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }
-def EditCssStyleValidation__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def EditCssStyleValidation__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, jgetf_NAME(StylesData__s_getInstance_0()))
         if ((jexc != 0l)) {
@@ -88,11 +88,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_node, l_styleNode)
+        jm_appendChild_1__hO__xNode(l_node, l_styleNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO(ColorsView__new_0(), l_document))
+        jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO__xDocument(ColorsView__new_0(), l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -115,7 +115,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO(l_styleDomNodeInterface, l_document))
+            jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface, l_document))
             if ((jexc != 0l)) {
 break
 }

@@ -61,7 +61,7 @@ def MediaData__m_getType_0(var this : int64) : int64 {
 def MediaData__m_getExtension_0(var this : int64) : int64 {
         return MediaData__uget_extension(this)
 }
-def MediaData__m_isConvertableTo_1__pO(var this : int64; var p_mediaData : int64) : int64 {
+def MediaData__m_isConvertableTo_1__pO__xMediaData(var this : int64; var p_mediaData : int64) : int64 {
     var l_mediaData : int64 = p_mediaData
         if (jt(jb((jt(jb((this == jgetf_GIF(MediaDataFactory__s_getInstance_0())))) && jt(jb((l_mediaData == jgetf_JPG(MediaDataFactory__s_getInstance_0())))))))) {
             return 1l

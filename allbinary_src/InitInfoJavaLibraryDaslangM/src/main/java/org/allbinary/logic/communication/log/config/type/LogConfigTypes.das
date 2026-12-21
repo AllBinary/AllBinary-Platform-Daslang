@@ -29,10 +29,12 @@ def LogConfigTypes__clinit() : int64 {
     Object__clinit()
     LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION = jr_str("in JSP Not In Function")
     LogConfigTypes__sv_LOGGING = BasicArrayListD__new_0()
+    {
         LogConfigTypes__s_init_0()
         if ((jexc != 0l)) {
 return 0l
 }
+    }
     return 0l
 }
 def LogConfigTypes__initFields(var this : int64) : int64 {
@@ -82,7 +84,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_addAllList_1__hO(LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector)
+            jm_addAllList_1__hO__xBasicArrayList(LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector)
             if ((jexc != 0l)) {
 break
 }
@@ -112,7 +114,7 @@ def LogConfigTypes__s_getInstance_1__pO(var p_node : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_name : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode)
+        var l_name : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -121,7 +123,7 @@ return 0l
 return 0l
 }
         if (jt(jb((l_descriptionValueNode != 0l)))) {
-            var l_description : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode)
+            var l_description : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode)
             if ((jexc != 0l)) {
 return 0l
 }

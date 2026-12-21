@@ -48,7 +48,7 @@ def BasicGeographicMapUtil__s_getInstance_0() : int64 {
     BasicGeographicMapUtil__clinit()
         return BasicGeographicMapUtil__sget_instance()
 }
-def BasicGeographicMapUtil__m_getBorderingRow_2__pIO(var this : int64; var p_direction : int64; var p_oldGeographicMapCellPosition : int64) : int64 {
+def BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition(var this : int64; var p_direction : int64; var p_oldGeographicMapCellPosition : int64) : int64 {
     var l_direction : int64 = p_direction
     var l_oldGeographicMapCellPosition : int64 = p_oldGeographicMapCellPosition
         var l_LOCATION_CHANGE : int64 = 1l
@@ -76,7 +76,7 @@ return 0l
 }
     return 0l
 }
-def BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(var this : int64; var p_direction : int64; var p_oldGeographicMapCellPosition : int64) : int64 {
+def BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition(var this : int64; var p_direction : int64; var p_oldGeographicMapCellPosition : int64) : int64 {
     var l_direction : int64 = p_direction
     var l_oldGeographicMapCellPosition : int64 = p_oldGeographicMapCellPosition
         var l_LOCATION_CHANGE : int64 = 1l
@@ -104,7 +104,7 @@ return 0l
 }
     return 0l
 }
-def BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(var this : int64; var p_fromGeographicMapCellPosition : int64; var p_toGeographicMapCellPosition : int64) : int64 {
+def BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(var this : int64; var p_fromGeographicMapCellPosition : int64; var p_toGeographicMapCellPosition : int64) : int64 {
     var l_fromGeographicMapCellPosition : int64 = p_fromGeographicMapCellPosition
     var l_toGeographicMapCellPosition : int64 = p_toGeographicMapCellPosition
         var l_fromColumn : int64 = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -130,15 +130,15 @@ return 0l
         }
     return 0l
 }
-def BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA(var this : int64; var p_geographicMapInterfaceArray : int64) : int64 {
+def BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA(var this : int64; var p_geographicMapInterfaceArray : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
         var l_tiledLayerArray : int64 = jr_newArray(jr_alen(l_geographicMapInterfaceArray))
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_getAllBinaryTiledLayerArray_3__hAAI(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0l)
+        return jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0l)
 }
-def BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(var this : int64; var p_geographicMapInterfaceArray : int64; var p_tiledLayerArray : int64; var p_startIndex : int64) : int64 {
+def BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int(var this : int64; var p_geographicMapInterfaceArray : int64; var p_tiledLayerArray : int64; var p_startIndex : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_tiledLayerArray : int64 = p_tiledLayerArray
     var l_startIndex : int64 = p_startIndex
@@ -168,7 +168,7 @@ return 0l
 }
         return l_tiledLayerArray
 }
-def BasicGeographicMapUtil__m_move_3__pAII(var this : int64; var p_geographicMapInterfaceArray : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int(var this : int64; var p_geographicMapInterfaceArray : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
@@ -197,7 +197,7 @@ return 0l
 }
     return 0l
 }
-def BasicGeographicMapUtil__m_setPosition_3__pAII(var this : int64; var p_geographicMapInterfaceArray : int64; var p_x : int64; var p_y : int64) : int64 {
+def BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int(var this : int64; var p_geographicMapInterfaceArray : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_x : int64 = p_x
     var l_y : int64 = p_y

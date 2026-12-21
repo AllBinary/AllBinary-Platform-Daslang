@@ -29,7 +29,7 @@ def WeaponLayerCircularPool__new_0() : int64 {
     }
     return this
 }
-def WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(var this : int64; var p_sourceLayerInterface : int64; var p_x : int64; var p_y : int64; var p_z : int64; var p_angle : int64; var p_otherAngle : int64; var p_weaponProperties : int64; var p_scoreable : int64) : int64 {
+def WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(var this : int64; var p_sourceLayerInterface : int64; var p_x : int64; var p_y : int64; var p_z : int64; var p_angle : int64; var p_otherAngle : int64; var p_weaponProperties : int64; var p_scoreable : int64) : int64 {
     var l_sourceLayerInterface : int64 = p_sourceLayerInterface
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -46,7 +46,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_5__hOIIOO(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
+        jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
         if ((jexc != 0l)) {
 return 0l
 }

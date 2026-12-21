@@ -54,7 +54,7 @@ def MineLayer__m_initXYZ_3__pIII(var this : int64; var p_x : int64; var p_y : in
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this)
+        jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(this), this)
         if ((jexc != 0l)) {
 return 0l
 }

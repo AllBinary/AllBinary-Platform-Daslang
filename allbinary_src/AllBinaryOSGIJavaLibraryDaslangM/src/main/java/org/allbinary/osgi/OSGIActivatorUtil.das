@@ -46,7 +46,7 @@ def OSGIActivatorUtil__s_registerAsService_4__pOOSO(var p_bundleContext : int64;
     var l_anyType : int64 = p_anyType
     var l_serviceName : int64 = p_serviceName
     var l_properties : int64 = p_properties
-        var l_serviceRegistration : int64 = jm_registerService_3__hSOO(l_bundleContext, l_serviceName, l_anyType, l_properties)
+        var l_serviceRegistration : int64 = jm_registerService_3__hSOO__xString_Any_ABHashtable(l_bundleContext, l_serviceName, l_anyType, l_properties)
         if ((jexc != 0l)) {
 return 0l
 }

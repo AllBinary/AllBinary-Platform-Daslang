@@ -38,28 +38,28 @@ def ServiceReferenceMap__m_size_0(var this : int64) : int64 {
 def ServiceReferenceMap__m_isEmpty_0(var this : int64) : int64 {
         return 0l
 }
-def ServiceReferenceMap__m_containsKey_1__pO(var this : int64; var p_key : int64) : int64 {
+def ServiceReferenceMap__m_containsKey_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
         return 0l
 }
-def ServiceReferenceMap__m_containsValue_1__pO(var this : int64; var p_value : int64) : int64 {
+def ServiceReferenceMap__m_containsValue_1__pO__xAny(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         return 0l
 }
-def ServiceReferenceMap__m_get_1__pO(var this : int64; var p_key : int64) : int64 {
+def ServiceReferenceMap__m_get_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
-        return jm_getProperty_1__hO(ServiceReferenceMap__uget_serviceReference(this), l_key)
+        return jm_getProperty_1__hO__xString(ServiceReferenceMap__uget_serviceReference(this), l_key)
 }
-def ServiceReferenceMap__m_put_2__pOO(var this : int64; var p_key : int64; var p_value : int64) : int64 {
+def ServiceReferenceMap__m_put_2__pOO__xAny_Any(var this : int64; var p_key : int64; var p_value : int64) : int64 {
     var l_key : int64 = p_key
     var l_value : int64 = p_value
         return 0l
 }
-def ServiceReferenceMap__m_remove_1__pO(var this : int64; var p_key : int64) : int64 {
+def ServiceReferenceMap__m_remove_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
         return 0l
 }
-def ServiceReferenceMap__m_putAll_1__pO(var this : int64; var p_m : int64) : int64 {
+def ServiceReferenceMap__m_putAll_1__pO__xMap(var this : int64; var p_m : int64) : int64 {
     var l_m : int64 = p_m
     return 0l
 }

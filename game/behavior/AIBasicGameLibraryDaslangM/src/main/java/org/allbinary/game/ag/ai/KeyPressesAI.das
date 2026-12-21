@@ -30,23 +30,23 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_objectArray : int64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+        var l_objectArray : int64 = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
         if ((jexc != 0l)) {
 return 0l
 }
         var l_size : int64 = jr_alen(l_objectArray)
         {
             var l_index : int64 = 0l
-            var jfirst_N71192 : bool = true
+            var jfirst_N71198 : bool = true
             while (true) {
-                if ((!jfirst_N71192)) {
+                if ((!jfirst_N71198)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N71192 = false
+                jfirst_N71198 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)))
+            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)))
             if ((jexc != 0l)) {
 break
 }
@@ -66,17 +66,17 @@ def KeyPressesAI__new_3(var p_hashtable : int64; var p_ownerLayerInterface : int
     }
     return this
 }
-def KeyPressesAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         if (jt(KeyPressesAI__uget_on(this))) {
             {
                 var l_index : int64 = 0l
-                var jfirst_N71475 : bool = true
+                var jfirst_N71481 : bool = true
                 while (true) {
-                    if ((!jfirst_N71475)) {
+                    if ((!jfirst_N71481)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N71475 = false
+                    jfirst_N71481 = false
                     if ((!jt(jb((l_index < jr_alen(KeyPressesAI__uget_keys(this))))))) {
                         break
                     }

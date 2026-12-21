@@ -38,7 +38,7 @@ def LimitCommandsVisitor__new_0() : int64 {
     }
     return this
 }
-def LimitCommandsVisitor__m_visit_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def LimitCommandsVisitor__m_visit_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         var l_command : int64 = l_anyType
         var l_booleanFactory : int64 = BooleanFactory__s_getInstance_0()

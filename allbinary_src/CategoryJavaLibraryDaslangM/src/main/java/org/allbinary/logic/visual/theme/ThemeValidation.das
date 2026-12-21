@@ -165,7 +165,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        ThemeValidation__uset_themeName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode))
+        ThemeValidation__uset_themeName(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -177,7 +177,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        ThemeValidation__uset_themePreviewImageName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_previewImageNameValueNode))
+        ThemeValidation__uset_themePreviewImageName(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_previewImageNameValueNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -185,7 +185,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_1__hO(this, l_storeThemeCategoryInterface)
+        jm_init_1__hO__xStoreThemeCategoryInterface(this, l_storeThemeCategoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -205,7 +205,7 @@ def ThemeValidation__m_init_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_categoryLoaderInterface : int64 = CategoryLoaderFactory__s_getInstance_1__hO(l_categoryFactoryInterface)
+        var l_categoryLoaderInterface : int64 = CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface(l_categoryFactoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -213,13 +213,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_1__hO(this, l_rootStoreThemeCategoryInterface)
+        jm_init_1__hO__xStoreThemeCategoryInterface(this, l_rootStoreThemeCategoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ThemeValidation__m_init_1__pO(var this : int64; var p_storeThemeCategoryInterface : int64) : int64 {
+def ThemeValidation__m_init_1__pO__xStoreThemeCategoryInterface(var this : int64; var p_storeThemeCategoryInterface : int64) : int64 {
     var l_storeThemeCategoryInterface : int64 = p_storeThemeCategoryInterface
         ThemeValidation__uset_fileAbPath(this, AbPath__new_2(jr_concat(jm_toString_0(jm_getRootFilePath_0(l_storeThemeCategoryInterface)), jm_toString_0(ThemeValidation__uget_categoryAbPath(this))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
         if ((jexc != 0l)) {
@@ -256,7 +256,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_document : int64 = DomDocumentHelper__s_create_1__hU(jm_get_1__hO(l_cryptFileReader, l_cssStyleFileAbPath))
+            var l_document : int64 = DomDocumentHelper__s_create_1__hU(jm_get_1__hO__xAbPath(l_cryptFileReader, l_cssStyleFileAbPath))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -340,7 +340,7 @@ return 0l
 def ThemeValidation__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def ThemeValidation__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ThemeValidation__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }
@@ -397,7 +397,7 @@ return 0l
 }
         return l_hashMap
 }
-def ThemeValidation__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ThemeValidation__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(this))
         if ((jexc != 0l)) {
@@ -407,7 +407,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_domNodeInterface, l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document))
         if ((jexc != 0l)) {
 return 0l
 }

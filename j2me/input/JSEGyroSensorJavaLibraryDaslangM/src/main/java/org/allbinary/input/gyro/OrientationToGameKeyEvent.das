@@ -45,7 +45,7 @@ def OrientationToGameKeyEvent__new_0() : int64 {
     }
     return this
 }
-def OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO(var this : int64; var p_allBinaryGyroSensor : int64) : int64 {
+def OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor(var this : int64; var p_allBinaryGyroSensor : int64) : int64 {
     var l_allBinaryGyroSensor : int64 = p_allBinaryGyroSensor
         OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, l_allBinaryGyroSensor)
     return 0l
@@ -56,7 +56,7 @@ def OrientationToGameKeyEvent__m_getAllBinaryGyroSensor_0(var this : int64) : in
 def OrientationToGameKeyEvent__m_process_0(var this : int64) : int64 {
     return 0l
 }
-def OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII(var this : int64; var p_orientation : int64; var p_yaw : int64; var p_pitch : int64; var p_roll : int64) : int64 {
+def OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int(var this : int64; var p_orientation : int64; var p_yaw : int64; var p_pitch : int64; var p_roll : int64) : int64 {
     var l_orientation : int64 = p_orientation
     var l_yaw : int64 = p_yaw
     var l_pitch : int64 = p_pitch

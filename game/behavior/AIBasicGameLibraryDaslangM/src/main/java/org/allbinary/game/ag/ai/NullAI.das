@@ -29,7 +29,7 @@ def NullAI__new_0() : int64 {
     }
     return this
 }
-def NullAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def NullAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
     return 0l
 }

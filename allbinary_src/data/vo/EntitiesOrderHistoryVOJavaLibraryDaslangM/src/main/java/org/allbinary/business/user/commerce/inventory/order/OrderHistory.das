@@ -91,19 +91,19 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        Order__m_setUserComments_1__hO(this, jm_getUserComments_0(l_orderHistory))
+        Order__m_setUserComments_1__hO__xString(this, jm_getUserComments_0(l_orderHistory))
         if ((jexc != 0l)) {
 return 0l
 }
-        Order__m_setUserCancelComments_1__hO(this, jm_getUserCancelComments_0(l_orderHistory))
+        Order__m_setUserCancelComments_1__hO__xString(this, jm_getUserCancelComments_0(l_orderHistory))
         if ((jexc != 0l)) {
 return 0l
 }
-        Order__m_setStoreComments_1__hO(this, jm_getStoreComments_0(l_orderHistory))
+        Order__m_setStoreComments_1__hO__xString(this, jm_getStoreComments_0(l_orderHistory))
         if ((jexc != 0l)) {
 return 0l
 }
-        Order__m_setStoreCancelComments_1__hO(this, jm_getStoreCancelComments_0(l_orderHistory))
+        Order__m_setStoreCancelComments_1__hO__xString(this, jm_getStoreCancelComments_0(l_orderHistory))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -178,19 +178,19 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        Order__m_setUserComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCOMMENT()))
+        Order__m_setUserComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCOMMENT()))
         if ((jexc != 0l)) {
 return 0l
 }
-        Order__m_setUserCancelComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCANCELCOMMENT()))
+        Order__m_setUserCancelComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCANCELCOMMENT()))
         if ((jexc != 0l)) {
 return 0l
 }
-        Order__m_setStoreComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECOMMENT()))
+        Order__m_setStoreComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECOMMENT()))
         if ((jexc != 0l)) {
 return 0l
 }
-        Order__m_setStoreCancelComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECANCELCOMMENT()))
+        Order__m_setStoreCancelComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECANCELCOMMENT()))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -210,17 +210,17 @@ def OrderHistory__m_setUserName_1__pS(var this : int64; var p_value : int64) : i
         OrderHistory__uset_userName(this, l_value)
     return 0l
 }
-def OrderHistory__m_setDefaultShippingAddress_1__pO(var this : int64; var p_shippingAddress : int64) : int64 {
+def OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress(var this : int64; var p_shippingAddress : int64) : int64 {
     var l_shippingAddress : int64 = p_shippingAddress
         OrderHistory__uset_shippingAddress(this, l_shippingAddress)
     return 0l
 }
-def OrderHistory__m_setBillingAddress_1__pO(var this : int64; var p_billingAddress : int64) : int64 {
+def OrderHistory__m_setBillingAddress_1__pO__xStreetAddress(var this : int64; var p_billingAddress : int64) : int64 {
     var l_billingAddress : int64 = p_billingAddress
         OrderHistory__uset_billingAddress(this, l_billingAddress)
     return 0l
 }
-def OrderHistory__m_setPaymentInfo_1__pO(var this : int64; var p_payment : int64) : int64 {
+def OrderHistory__m_setPaymentInfo_1__pO__xPayment(var this : int64; var p_payment : int64) : int64 {
     var l_payment : int64 = p_payment
         OrderHistory__uset_payment(this, l_payment)
     return 0l
@@ -250,22 +250,22 @@ def OrderHistory__m_setStatus_1__pS(var this : int64; var p_value : int64) : int
         OrderHistory__uset_status(this, l_value)
     return 0l
 }
-def OrderHistory__m_setSubTotal_1__pO(var this : int64; var p_value : int64) : int64 {
+def OrderHistory__m_setSubTotal_1__pO__xMoney(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         OrderHistory__uset_subTotal(this, l_value)
     return 0l
 }
-def OrderHistory__m_setShippingCost_1__pO(var this : int64; var p_value : int64) : int64 {
+def OrderHistory__m_setShippingCost_1__pO__xMoney(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         OrderHistory__uset_shippingCost(this, l_value)
     return 0l
 }
-def OrderHistory__m_setTaxes_1__pO(var this : int64; var p_value : int64) : int64 {
+def OrderHistory__m_setTaxes_1__pO__xMoney(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         OrderHistory__uset_taxes(this, l_value)
     return 0l
 }
-def OrderHistory__m_setTotal_1__pO(var this : int64; var p_value : int64) : int64 {
+def OrderHistory__m_setTotal_1__pO__xMoney(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         OrderHistory__uset_total(this, l_value)
     return 0l
@@ -372,7 +372,7 @@ return 0l
 }
         return l_hashMap
 }
-def OrderHistory__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def OrderHistory__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_hashMap : int64 = jm_toHashMap_0(this)
         if ((jexc != 0l)) {
@@ -391,7 +391,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, Order__m_toXmlNode_1__hO(this, l_document))
+        jm_appendChild_1__hU(l_node, Order__m_toXmlNode_1__hO__xDocument(this, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -399,7 +399,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_billingAddressNode, jm_toXmlNode_1__hO(OrderHistory__uget_billingAddress(this), l_document))
+        jm_appendChild_1__hU(l_billingAddressNode, jm_toXmlNode_1__hO__xDocument(OrderHistory__uget_billingAddress(this), l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -407,19 +407,19 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO(OrderHistory__uget_shippingAddress(this), l_document))
+        jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO__xDocument(OrderHistory__uget_shippingAddress(this), l_document))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_node, l_billingAddressNode)
+        jm_appendChild_1__hO__xNode(l_node, l_billingAddressNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_node, l_shippingAddressNode)
+        jm_appendChild_1__hO__xNode(l_node, l_shippingAddressNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(OrderHistory__uget_payment(this), l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(OrderHistory__uget_payment(this), l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -446,7 +446,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if ((jexc != 0l)) {
 break
 }

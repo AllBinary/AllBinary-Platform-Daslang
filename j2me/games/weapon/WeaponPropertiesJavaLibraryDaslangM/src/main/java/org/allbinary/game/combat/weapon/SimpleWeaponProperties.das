@@ -29,7 +29,7 @@ def SimpleWeaponProperties__new_0() : int64 {
     }
     return this
 }
-def SimpleWeaponProperties__m_set_1__pO(var this : int64; var p_simpleWeaponProperties : int64) : int64 {
+def SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties(var this : int64; var p_simpleWeaponProperties : int64) : int64 {
     var l_simpleWeaponProperties : int64 = p_simpleWeaponProperties
         jm_setDamage_1__hI(this, jm_getDamage_0(l_simpleWeaponProperties))
         if ((jexc != 0l)) {

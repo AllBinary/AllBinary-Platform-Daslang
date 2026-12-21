@@ -43,7 +43,7 @@ def DisplayPointScalar__s_getInstance_0() : int64 {
     DisplayPointScalar__clinit()
         return DisplayPointScalar__sget_instance()
 }
-def DisplayPointScalar__m_process_1__pO(var this : int64; var p_point : int64) : int64 {
+def DisplayPointScalar__m_process_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         return l_point
 }

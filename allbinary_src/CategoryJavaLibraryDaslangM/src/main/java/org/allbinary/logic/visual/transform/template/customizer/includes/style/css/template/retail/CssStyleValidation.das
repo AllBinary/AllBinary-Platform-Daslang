@@ -45,7 +45,7 @@ def CssStyleValidation__init_1(var this : int64; var p_document : int64) : int64
         return 0l
     }
     CssStyleValidation__initFields(this)
-        CssStyleValidation__uset_cssStyleElementVector(this, jm_getInstance_1__hO(StylesValidationFactory__s_getInstance_0(), l_document))
+        CssStyleValidation__uset_cssStyleElementVector(this, jm_getInstance_1__hO__xDocument(StylesValidationFactory__s_getInstance_0(), l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -67,7 +67,7 @@ def CssStyleValidation__init_b_1(var this : int64; var p_hashMap : int64) : int6
         return 0l
     }
     CssStyleValidation__initFields(this)
-        CssStyleValidation__uset_cssStyleElementVector(this, StylesValidationFactory__s_getInstance_1__hO(l_hashMap))
+        CssStyleValidation__uset_cssStyleElementVector(this, StylesValidationFactory__s_getInstance_1__hO__xHashMap(l_hashMap))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -169,11 +169,11 @@ return 0l
 def CssStyleValidation__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def CssStyleValidation__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }
-def CssStyleValidation__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def CssStyleValidation__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, jgetf_NAME(StylesData__s_getInstance_0()))
         if ((jexc != 0l)) {
@@ -183,7 +183,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_node, l_styleNode)
+        jm_appendChild_1__hO__xNode(l_node, l_styleNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -206,7 +206,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO(l_styleDomNodeInterface, l_document))
+            jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface, l_document))
             if ((jexc != 0l)) {
 break
 }

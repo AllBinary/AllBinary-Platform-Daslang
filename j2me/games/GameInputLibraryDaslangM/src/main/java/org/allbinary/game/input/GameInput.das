@@ -46,13 +46,13 @@ def GameInput__new_2(var p_gameKeyEventList : int64; var p_removalGameKeyEventLi
     }
     return this
 }
-def GameInput__m_add_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def GameInput__m_add_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
-        if (jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)))))) {
+        if (jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)))))) {
             return 0l
         }
         if (jt(jb((l_gameKeyEvent != 0l)))) {
-            jm_add_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
+            jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -64,17 +64,17 @@ return 0l
         }
     return 0l
 }
-def GameInput__m_addForRemoval_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def GameInput__m_addForRemoval_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
-        jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameInput__m_isForRemoval_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def GameInput__m_isForRemoval_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
-        return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+        return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
 }
 def GameInput__m_clear_0(var this : int64) : int64 {
         jm_clear_0(GameInput__uget_gameKeyEventList(this))

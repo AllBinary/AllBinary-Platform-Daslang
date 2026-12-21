@@ -20,7 +20,7 @@ def BufferedLineReader__init_1(var this : int64; var p_file : int64) : int64 {
         return 0l
     }
     BufferedLineReader__initFields(this)
-        BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))))
+        BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))))
         if ((jexc != 0l)) {
 return 0l
 }

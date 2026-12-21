@@ -28,7 +28,7 @@ def GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0() : int64 {
     }
     return this
 }
-def GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(var this : int64; var p_tiledLayer : int64; var p_cellPosition : int64) : int64 {
+def GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(var this : int64; var p_tiledLayer : int64; var p_cellPosition : int64) : int64 {
     var l_tiledLayer : int64 = p_tiledLayer
     var l_cellPosition : int64 = p_cellPosition
         var l_geologicalGeographicMapCellPosition : int64 = (l_cellPosition)

@@ -68,10 +68,10 @@ def GameConfigurationUtil__s_getInstance_0() : int64 {
     GameConfigurationUtil__clinit()
         return GameConfigurationUtil__sget_instance()
 }
-def GameConfigurationUtil__m_change_2__pOO(var this : int64; var p_gameOptionsForm : int64; var p_gauge : int64) : int64 {
+def GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge(var this : int64; var p_gameOptionsForm : int64; var p_gauge : int64) : int64 {
     var l_gameOptionsForm : int64 = p_gameOptionsForm
     var l_gauge : int64 = p_gauge
-        jm_update_1__hO(this, l_gauge)
+        jm_update_1__hO__xGameConfigurationGauge(this, l_gauge)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -83,13 +83,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration)
+        jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this, l_gameOptionsForm, l_gameConfiguration)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameConfigurationUtil__m_update_1__pO(var this : int64; var p_gauge : int64) : int64 {
+def GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge(var this : int64; var p_gauge : int64) : int64 {
     var l_gauge : int64 = p_gauge
         var l_gameConfigurationSingleton : int64 = GameConfigurationSingleton__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -139,13 +139,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setValue_1__hO(l_gameConfiguration, l_value)
+        jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameConfigurationUtil__m_setDefault_1__pO(var this : int64; var p_gauge : int64) : int64 {
+def GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge(var this : int64; var p_gauge : int64) : int64 {
     var l_gauge : int64 = p_gauge
         var l_gameConfigurationSingleton : int64 = GameConfigurationSingleton__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -189,7 +189,7 @@ return 0l
 }
     return 0l
 }
-def GameConfigurationUtil__m_updateChallange_2__pOO(var this : int64; var p_gameOptionsForm : int64; var p_gameConfiguration : int64) : int64 {
+def GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration(var this : int64; var p_gameOptionsForm : int64; var p_gameConfiguration : int64) : int64 {
     var l_gameOptionsForm : int64 = p_gameOptionsForm
     var l_gameConfiguration : int64 = p_gameConfiguration
         var l_gameConfigurationSingleton : int64 = GameConfigurationSingleton__s_getInstance_0()
@@ -227,12 +227,12 @@ return 0l
 }
             {
                 var l_index : int64 = 0l
-                var jfirst_N80665 : bool = true
+                var jfirst_N81035 : bool = true
                 while (true) {
-                    if ((!jfirst_N80665)) {
+                    if ((!jfirst_N81035)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N80665 = false
+                    jfirst_N81035 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }

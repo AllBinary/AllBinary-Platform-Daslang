@@ -32,7 +32,7 @@ def UserDomNode__new_1(var p_dataMappingInterface : int64) : int64 {
     }
     return this
 }
-def UserDomNode__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def UserDomNode__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_EMPTY_STRING : int64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if ((jexc != 0l)) {
@@ -54,7 +54,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserData__sget_NAME(), l_hashMap)
+        return ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserData__sget_NAME(), l_hashMap)
 }
 def UserDomNode__m_toXmlDoc_0(var this : int64) : int64 {
         return 0l

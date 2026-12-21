@@ -80,7 +80,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_position_2__hOI(this, l_buffer, 0l)
+        jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -119,13 +119,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_position_2__hOI(this, l_buffer, 0l)
+        jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_buffer
 }
-def GLUtil__m_makeFloatBuffer_1__pO(var this : int64; var p_byteBuffer : int64) : int64 {
+def GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer(var this : int64; var p_byteBuffer : int64) : int64 {
     var l_byteBuffer : int64 = p_byteBuffer
         var l_b : int64 = ByteBuffer__s_allocateDirect_1__hU(ji((jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(this))))
         if ((jexc != 0l)) {
@@ -155,18 +155,18 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_position_2__hOI(this, l_buffer, 0l)
+        jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_buffer
 }
-def GLUtil__m_position_2__pOI(var this : int64; var p_buffer : int64; var p_newPosition : int64) : int64 {
+def GLUtil__m_position_2__pOI__xBuffer_int(var this : int64; var p_buffer : int64; var p_newPosition : int64) : int64 {
     var l_buffer : int64 = p_buffer
     var l_newPosition : int64 = p_newPosition
         return jm_position_1__hI(l_buffer, l_newPosition)
 }
-def GLUtil__m_rotateUVs_4__pADDD(var this : int64; var p_uvs : int64; var p_angleDegrees : int64; var p_pivotU : int64; var p_pivotV : int64) : int64 {
+def GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float(var this : int64; var p_uvs : int64; var p_angleDegrees : int64; var p_pivotU : int64; var p_pivotV : int64) : int64 {
     var l_uvs : int64 = p_uvs
     var l_angleDegrees : int64 = p_angleDegrees
     var l_pivotU : int64 = p_pivotU

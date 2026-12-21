@@ -28,7 +28,7 @@ def PacePatrolAIFactory__new_0() : int64 {
     }
     return this
 }
-def PacePatrolAIFactory__m_getInstance_3__pOOO(var this : int64; var p_hashtable : int64; var p_ownerLayerInterface : int64; var p_gameInput : int64) : int64 {
+def PacePatrolAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(var this : int64; var p_hashtable : int64; var p_ownerLayerInterface : int64; var p_gameInput : int64) : int64 {
     var l_hashtable : int64 = p_hashtable
     var l_ownerLayerInterface : int64 = p_ownerLayerInterface
     var l_gameInput : int64 = p_gameInput

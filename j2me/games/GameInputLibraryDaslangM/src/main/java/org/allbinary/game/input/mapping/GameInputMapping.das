@@ -33,7 +33,7 @@ def GameInputMapping__init_2(var this : int64; var p_name : int64; var p_gameKey
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setGameKey_1__hO(this, l_gameKey)
+        jm_setGameKey_1__hO__xGameKey(this, l_gameKey)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -48,7 +48,7 @@ def GameInputMapping__new_2(var p_name : int64; var p_gameKey : int64) : int64 {
     }
     return this
 }
-def GameInputMapping__m_setGameKey_1__pO(var this : int64; var p_gameKey : int64) : int64 {
+def GameInputMapping__m_setGameKey_1__pO__xGameKey(var this : int64; var p_gameKey : int64) : int64 {
     var l_gameKey : int64 = p_gameKey
         GameInputMapping__uset_gameKey(this, l_gameKey)
     return 0l

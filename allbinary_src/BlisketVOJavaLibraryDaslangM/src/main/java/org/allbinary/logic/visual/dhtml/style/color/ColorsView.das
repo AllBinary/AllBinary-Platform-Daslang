@@ -46,7 +46,7 @@ def ColorsView__new_0() : int64 {
     }
     return this
 }
-def ColorsView__m_getColorNode_4__pOIII(var this : int64; var p_document : int64; var p_redIndex : int64; var p_greenIndex : int64; var p_blueIndex : int64) : int64 {
+def ColorsView__m_getColorNode_4__pOIII__xDocument_int_int_int(var this : int64; var p_document : int64; var p_redIndex : int64; var p_greenIndex : int64; var p_blueIndex : int64) : int64 {
     var l_document : int64 = p_document
     var l_redIndex : int64 = p_redIndex
     var l_greenIndex : int64 = p_greenIndex
@@ -85,23 +85,23 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_colorNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
+        var l_colorNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
         if ((jexc != 0l)) {
 return 0l
 }
         return l_colorNode
 }
-def ColorsView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ColorsView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorsData__s_getInstance_0()), jr_str("RGB Colors In Hex"))
+        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorsData__s_getInstance_0()), jr_str("RGB Colors In Hex"))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_blackNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str("000000"))
+        var l_blackNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str("000000"))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_node, l_blackNode)
+        jm_appendChild_1__hO__xNode(l_node, l_blackNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -150,11 +150,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_colorNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
+            var l_colorNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_node, l_colorNode)
+            jm_appendChild_1__hO__xNode(l_node, l_colorNode)
             if ((jexc != 0l)) {
 break
 }
@@ -163,11 +163,11 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_whiteNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str("FFFFFF"))
+        var l_whiteNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str("FFFFFF"))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_node, l_whiteNode)
+        jm_appendChild_1__hO__xNode(l_node, l_whiteNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -204,7 +204,7 @@ return 0l
                         if ((!jt(jb((l_redIndex < jidiv(ColorsView__uget_MAX(this), 2l)))))) {
                             break
                         }
-                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
+                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
                     if ((jexc != 0l)) {
 break
 }
@@ -256,7 +256,7 @@ return 0l
                         if ((!jt(jb((l_blueIndex_d1 < jidiv(ColorsView__uget_MAX(this), 2l)))))) {
                             break
                         }
-                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex_d1, l_greenIndex_d1, l_blueIndex_d1))
+                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex_d1, l_greenIndex_d1, l_blueIndex_d1))
                     if ((jexc != 0l)) {
 break
 }
@@ -308,7 +308,7 @@ return 0l
                         if ((!jt(jb((l_blueIndex_d2 < jidiv(ColorsView__uget_MAX(this), 2l)))))) {
                             break
                         }
-                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex_d2, l_greenIndex_d2, l_blueIndex_d2))
+                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex_d2, l_greenIndex_d2, l_blueIndex_d2))
                     if ((jexc != 0l)) {
 break
 }
@@ -360,7 +360,7 @@ return 0l
                         if ((!jt(jb((l_blueIndex_d3 < ColorsView__uget_MAX(this)))))) {
                             break
                         }
-                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex_d3, l_greenIndex_d3, l_blueIndex_d3))
+                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex_d3, l_greenIndex_d3, l_blueIndex_d3))
                     if ((jexc != 0l)) {
 break
 }

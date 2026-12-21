@@ -59,7 +59,7 @@ def GameInputMotionEventProcessorAPI1__new_0() : int64 {
     }
     return this
 }
-def GameInputMotionEventProcessorAPI1__m_process_1__pO(var this : int64; var p_motionEvent : int64) : int64 {
+def GameInputMotionEventProcessorAPI1__m_process_1__pO__xMotionEvent(var this : int64; var p_motionEvent : int64) : int64 {
     var l_motionEvent : int64 = p_motionEvent
         while (true) {
             var l_x : int64 = ji(jm_getX_0(l_motionEvent))

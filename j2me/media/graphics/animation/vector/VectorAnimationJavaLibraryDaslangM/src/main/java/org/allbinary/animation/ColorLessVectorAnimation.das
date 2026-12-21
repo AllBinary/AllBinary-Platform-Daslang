@@ -31,11 +31,11 @@ def ColorLessVectorAnimation__new_2(var p_currentPoints : int64; var p_animation
     }
     return this
 }
-def ColorLessVectorAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def ColorLessVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y)
+        jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }

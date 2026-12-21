@@ -147,7 +147,7 @@ break
 }
             var l_tempConnection : int64 = AbSqlBasic__uget_conn(this)
             AbSqlBasic__uset_conn(this, 0l)
-            jm_add_2__hSO(AbSqlBasic__uget_sqlConnectionPool(this), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this)), l_tempConnection)
+            jm_add_2__hSO__xString_Connection(AbSqlBasic__uget_sqlConnectionPool(this), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this)), l_tempConnection)
             if ((jexc != 0l)) {
 break
 }
@@ -314,7 +314,7 @@ return 0l
 def AbSqlBasic__m_getDatabaseConnectionInfoInterface_0(var this : int64) : int64 {
         return AbSqlBasic__uget_databaseConnectionInfoInterface(this)
 }
-def AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO(var this : int64; var p_databaseConnectionInfoInterface : int64) : int64 {
+def AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo(var this : int64; var p_databaseConnectionInfoInterface : int64) : int64 {
     var l_databaseConnectionInfoInterface : int64 = p_databaseConnectionInfoInterface
         AbSqlBasic__uset_databaseConnectionInfoInterface(this, l_databaseConnectionInfoInterface)
     return 0l

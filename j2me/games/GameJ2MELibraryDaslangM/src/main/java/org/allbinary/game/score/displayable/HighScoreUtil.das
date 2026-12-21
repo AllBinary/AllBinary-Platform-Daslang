@@ -69,7 +69,7 @@ def HighScoreUtil__new_7(var p_highScoresFactoryInterface : int64; var p_highSco
     }
     return this
 }
-def HighScoreUtil__m_setHighScoresArray_1__pA(var this : int64; var p_highScoresArray : int64) : int64 {
+def HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA(var this : int64; var p_highScoresArray : int64) : int64 {
     var l_highScoresArray : int64 = p_highScoresArray
         HighScoreUtil__uset_highScoresArray(this, l_highScoresArray)
         HighScoreUtil__uset_firstTime(this, 0l)
@@ -148,7 +148,7 @@ return 0l
 }
     return 0l
 }
-def HighScoreUtil__m_submit_1__pO(var this : int64; var p_myCanvas : int64) : int64 {
+def HighScoreUtil__m_submit_1__pO__xMyCanvas(var this : int64; var p_myCanvas : int64) : int64 {
     var l_myCanvas : int64 = p_myCanvas
         var l_commandListener : int64 = jm_getCustomCommandListener_0(l_myCanvas)
         if ((jexc != 0l)) {

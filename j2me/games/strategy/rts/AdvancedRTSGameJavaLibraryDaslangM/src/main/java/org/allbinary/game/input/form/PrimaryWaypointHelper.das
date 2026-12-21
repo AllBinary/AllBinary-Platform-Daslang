@@ -52,7 +52,7 @@ def PrimaryWaypointHelper__new_0() : int64 {
 def PrimaryWaypointHelper__m_getWaypointLayer_0(var this : int64) : int64 {
         return PrimaryWaypointHelper__uget_waypointLayer(this)
 }
-def PrimaryWaypointHelper__m_setWaypointLayer_1__pO(var this : int64; var p_waypointLayer : int64) : int64 {
+def PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer(var this : int64; var p_waypointLayer : int64) : int64 {
     var l_waypointLayer : int64 = p_waypointLayer
         PrimaryWaypointHelper__uset_waypointLayer(this, l_waypointLayer)
     return 0l

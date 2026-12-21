@@ -22,11 +22,11 @@ def HtmlPasswordInput__init_4(var this : int64; var p_before : int64; var p_name
 return 0l
 }
         HtmlPasswordInput__initFields(this)
-        HtmlPasswordInput__u_setSize_1__hO(this, Integer__new_1(32l))
+        HtmlPasswordInput__u_setSize_1__hO__xInteger(this, Integer__new_1(32l))
         if ((jexc != 0l)) {
 return 0l
 }
-        HtmlPasswordInput__u_setMaxLength_1__hO(this, Integer__new_1(128l))
+        HtmlPasswordInput__u_setMaxLength_1__hO__xInteger(this, Integer__new_1(128l))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -125,12 +125,12 @@ break
 break
 }
                 if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())))) {
-                    jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), XmlDocumentHelper__s_toString_1__hO(l_document), this, jr_str("getXmlData()"))
+                    jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document), this, jr_str("getXmlData()"))
                     if ((jexc != 0l)) {
 break
 }
                 }
-                jm_setCategoryLoader_1__hO(this, l_requestNode)
+                jm_setCategoryLoader_1__hO__xNode(this, l_requestNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -142,7 +142,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                CategoryRequestHelper__uset_categoryInterface(this, jm_getRootInstanceFromNode_1__hO(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this)), l_categoryNode))
+                CategoryRequestHelper__uset_categoryInterface(this, jm_getRootInstanceFromNode_1__hO__xNode(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this)), l_categoryNode))
                 if ((jexc != 0l)) {
 break
 }
@@ -171,7 +171,7 @@ break
 break
 }
                     }
-                    CategoryRequestHelper__uset_childCategoryInterface(this, jm_getInstance_1__hO(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this)), l_childCategoryNode))
+                    CategoryRequestHelper__uset_childCategoryInterface(this, jm_getInstance_1__hO__xNode(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this)), l_childCategoryNode))
                     if ((jexc != 0l)) {
 break
 }
@@ -206,14 +206,14 @@ return 0l
 }
     return 0l
 }
-def CategoryRequestHelper__m_setCategoryLoader_1__pO(var this : int64; var p_requestNode : int64) : int64 {
+def CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode(var this : int64; var p_requestNode : int64) : int64 {
     var l_requestNode : int64 = p_requestNode
         var l_storeNameNode : int64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_getChildNodes_0(l_requestNode))
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_storeNameNode != 0l)))) {
-            var l_storeName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_storeNameNode)
+            var l_storeName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_storeNameNode)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -236,7 +236,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                CategoryRequestHelper__uset_categoryLoaderInterface(this, CategoryLoaderFactory__s_getInstance_1__hO(l_storeCategoryFactory))
+                CategoryRequestHelper__uset_categoryLoaderInterface(this, CategoryLoaderFactory__s_getInstance_1__hO__xStoreCategoryFactory(l_storeCategoryFactory))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -354,7 +354,7 @@ def CategoryRequestHelper__m_viewCategory_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            var l_xmlString : int64 = XmlDocumentHelper__s_toString_1__hO(l_document)
+            var l_xmlString : int64 = XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)
             if ((jexc != 0l)) {
 break
 }

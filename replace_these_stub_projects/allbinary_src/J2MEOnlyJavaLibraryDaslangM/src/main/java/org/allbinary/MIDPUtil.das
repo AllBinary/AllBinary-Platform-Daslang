@@ -48,22 +48,22 @@ def MIDPUtil__m_createImageWH_2__pII(var this : int64; var p_width : int64; var 
     var l_height : int64 = p_height
         return Image__s_createImageWH_2(l_width, l_height)
 }
-def MIDPUtil__m_createImageFromByteArray_3__pAII(var this : int64; var p_imageData : int64; var p_imageOffset : int64; var p_imageLength : int64) : int64 {
+def MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int(var this : int64; var p_imageData : int64; var p_imageOffset : int64; var p_imageLength : int64) : int64 {
     var l_imageData : int64 = p_imageData
     var l_imageOffset : int64 = p_imageOffset
     var l_imageLength : int64 = p_imageLength
         return Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength)
 }
-def MIDPUtil__m_createImageFromInputStream_1__pO(var this : int64; var p_inputStream : int64) : int64 {
+def MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream(var this : int64; var p_inputStream : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
         return Image__s_createImageFromInputStream_1(l_inputStream)
 }
-def MIDPUtil__m_createPlayerFromInputStream_2__pOS(var this : int64; var p_inputStream : int64; var p_type : int64) : int64 {
+def MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String(var this : int64; var p_inputStream : int64; var p_type : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
     var l_type : int64 = p_type
         return Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type)
 }
-def MIDPUtil__m_appendItem_2__pOO(var this : int64; var p_form : int64; var p_item : int64) : int64 {
+def MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem(var this : int64; var p_form : int64; var p_item : int64) : int64 {
     var l_form : int64 = p_form
     var l_item : int64 = p_item
         return jm_appendItem_1(l_form, l_item)

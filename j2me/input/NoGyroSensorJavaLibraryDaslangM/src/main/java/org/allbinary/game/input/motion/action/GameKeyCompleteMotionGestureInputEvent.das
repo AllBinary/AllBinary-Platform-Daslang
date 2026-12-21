@@ -47,7 +47,7 @@ def GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0(var this : int64) : 
 def GameKeyCompleteMotionGestureInputEvent__m_update_0(var this : int64) : int64 {
     return 0l
 }
-def GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
         GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent)
     return 0l
@@ -55,7 +55,7 @@ def GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(var this : i
 def GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(var this : int64) : int64 {
         return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this)
 }
-def GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(var this : int64; var p_gameKey : int64) : int64 {
+def GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey(var this : int64; var p_gameKey : int64) : int64 {
     var l_gameKey : int64 = p_gameKey
         GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey)
     return 0l

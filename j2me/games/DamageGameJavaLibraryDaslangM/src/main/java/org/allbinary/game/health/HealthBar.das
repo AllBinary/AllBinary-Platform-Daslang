@@ -52,17 +52,17 @@ return 0l
 }
     return 0l
 }
-def HealthBar__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def HealthBar__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paintXY_3__hOII(HealthBar__uget_animationInterface(this), l_graphics, 0l, 0l)
+        jm_paintXY_3__hOII__xGraphics_int_int(HealthBar__uget_animationInterface(this), l_graphics, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def HealthBar__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def HealthBar__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(this), l_graphics, 0l, 0l, 0l)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthBar__uget_animationInterface(this), l_graphics, 0l, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }

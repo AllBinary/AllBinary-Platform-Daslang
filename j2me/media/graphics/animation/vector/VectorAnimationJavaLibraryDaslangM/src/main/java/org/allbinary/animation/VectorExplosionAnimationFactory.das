@@ -30,7 +30,7 @@ def VectorExplosionAnimationFactory__init_2(var this : int64; var p_basicColor :
     }
     VectorExplosionAnimationFactory__initFields(this)
         VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory)
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -45,7 +45,7 @@ def VectorExplosionAnimationFactory__new_2(var p_basicColor : int64; var p_anima
     }
     return this
 }
-def VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         var l_vectorRotationAnimationInterface : int64 = l_animationInterface
         var l_frame : int64 = jm_getFrame_0(l_vectorRotationAnimationInterface)
@@ -62,7 +62,7 @@ return 0l
 }
         return VectorRotationAnimation__new_3(l_points, jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorExplosionAnimationFactory__uget_animationBehaviorFactory(this)))
 }
-def VectorExplosionAnimationFactory__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         VectorExplosionAnimationFactory__uset_basicColor(this, l_basicColor)
     return 0l

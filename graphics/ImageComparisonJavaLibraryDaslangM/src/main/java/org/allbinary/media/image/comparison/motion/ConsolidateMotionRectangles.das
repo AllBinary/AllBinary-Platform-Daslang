@@ -142,7 +142,7 @@ break
                 var l_rightX : int64 = ji((jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2)))
                 var l_bottomY : int64 = ji((jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2)))
                 if (jt(jb((jt(jb((jt(jb((jt(jb((jgetf_x(l_rectangle) <= jgetf_x(l_rectangle2)))) && jt(jb((jgetf_y(l_rectangle) <= jgetf_y(l_rectangle2))))))) && jt(jb((l_x2 >= l_rightX)))))) && jt(jb((l_y2 >= l_bottomY))))))) {
-                    jm_add_1__hO(l_removeVector, l_motionRectangle2)
+                    jm_add_1__hO__xMotionRectangle(l_removeVector, l_motionRectangle2)
                     if ((jexc != 0l)) {
 break
 }
@@ -157,13 +157,13 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_remove_1__hO(this, l_removeVector)
+        jm_remove_1__hO__xBasicArrayList(this, l_removeVector)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ConsolidateMotionRectangles__m_remove_1__pO(var this : int64; var p_removeVector : int64) : int64 {
+def ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList(var this : int64; var p_removeVector : int64) : int64 {
     var l_removeVector : int64 = p_removeVector
         var l_vector : int64 = jm_getVector_0(this)
         if ((jexc != 0l)) {

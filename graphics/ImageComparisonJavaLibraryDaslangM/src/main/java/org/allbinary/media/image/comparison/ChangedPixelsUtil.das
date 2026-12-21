@@ -115,7 +115,7 @@ return 0l
                 if ((!jt(jb((l_index < jr_alen(l_bufferedImageCacheables)))))) {
                     break
                 }
-            var l_bufferedImageCacheable : int64 = jm_remove_1__hO(l_poolInterface, l_bufferedImageInfo)
+            var l_bufferedImageCacheable : int64 = jm_remove_1__hO__xBufferedImageInfo(l_poolInterface, l_bufferedImageInfo)
             if ((jexc != 0l)) {
 break
 }

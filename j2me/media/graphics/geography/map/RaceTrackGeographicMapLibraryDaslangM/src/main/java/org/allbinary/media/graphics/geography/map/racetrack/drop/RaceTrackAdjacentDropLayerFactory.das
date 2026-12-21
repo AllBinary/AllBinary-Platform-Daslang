@@ -66,9 +66,9 @@ def RaceTrackAdjacentDropLayerFactory__m_getSize_0(var this : int64) : int64 {
 def RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0(var this : int64) : int64 {
         return jm_getRandom_1__hO(RaceTrackAdjacentDropLayerFactory__uget_basicArrayListUtil(this), RaceTrackAdjacentDropLayerFactory__uget_list(this))
 }
-def RaceTrackAdjacentDropLayerFactory__m_add_1__pO(var this : int64; var p_layerInterfaceFactoryInterface : int64) : int64 {
+def RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(var this : int64; var p_layerInterfaceFactoryInterface : int64) : int64 {
     var l_layerInterfaceFactoryInterface : int64 = p_layerInterfaceFactoryInterface
-        jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+        jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }

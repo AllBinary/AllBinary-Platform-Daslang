@@ -53,7 +53,7 @@ def PaymentTransactionInterfaceRequestFactory__new_0() : int64 {
     }
     return this
 }
-def PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(var this : int64; var p_transformInfoInterface : int64) : int64 {
+def PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoInterface(var this : int64; var p_transformInfoInterface : int64) : int64 {
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         while (true) {
             var l_httpTransformInfoInterface : int64 = l_transformInfoInterface
@@ -70,7 +70,7 @@ break
 break
 }
             if (jt(jb((jt(jb((l_command != 0l))) && jt(jb((jm_compareTo_1__hS(l_command, GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0l))))))) {
-                return jm_generateFromTestData_1__hO(this, l_transformInfoInterface)
+                return jm_generateFromTestData_1__hO__xTransformInfoInterface(this, l_transformInfoInterface)
             } else {
                 var l_propertiesHashMap : int64 = jm_getPropertiesHashMap_0(l_httpTransformInfoInterface)
                 if ((jexc != 0l)) {
@@ -112,7 +112,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setPaymentInfo_1__hO(l_orderReview, l_orderPaymentInfo)
+                jm_setPaymentInfo_1__hO__xPayment(l_orderReview, l_orderPaymentInfo)
                 if ((jexc != 0l)) {
 break
 }
@@ -122,7 +122,7 @@ break
 break
 }
                 }
-                var l_paymentTransactionInterface : int64 = jm_getInstance_1__hO(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview)
+                var l_paymentTransactionInterface : int64 = jm_getInstance_1__hO__xOrderHistory(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview)
                 if ((jexc != 0l)) {
 break
 }
@@ -149,7 +149,7 @@ return 0l
 }
     return 0l
 }
-def PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO(var this : int64; var p_transformInfoInterface : int64) : int64 {
+def PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransformInfoInterface(var this : int64; var p_transformInfoInterface : int64) : int64 {
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         while (true) {
             var l_httpTransformInfoInterface : int64 = l_transformInfoInterface
@@ -344,11 +344,11 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setTotal_1__hO(l_orderReview, Money__new_1(l_amount))
+                jm_setTotal_1__hO__xMoney(l_orderReview, Money__new_1(l_amount))
                 if ((jexc != 0l)) {
 break
 }
-                jm_setBillingAddress_1__hO(l_orderReview, l_streetAddress)
+                jm_setBillingAddress_1__hO__xStreetAddress(l_orderReview, l_streetAddress)
                 if ((jexc != 0l)) {
 break
 }
@@ -358,11 +358,11 @@ break
 break
 }
             }
-            jm_setPaymentInfo_1__hO(l_orderReview, l_payment)
+            jm_setPaymentInfo_1__hO__xPayment(l_orderReview, l_payment)
             if ((jexc != 0l)) {
 break
 }
-            var l_paymentTransactionInterface : int64 = jm_getInstance_1__hO(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview)
+            var l_paymentTransactionInterface : int64 = jm_getInstance_1__hO__xOrderHistory(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview)
             if ((jexc != 0l)) {
 break
 }

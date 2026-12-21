@@ -53,7 +53,7 @@ def GameNotificationHud__new_4(var p_location : int64; var p_direction : int64; 
     }
     return this
 }
-def GameNotificationHud__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -61,7 +61,7 @@ return 0l
 }
     return 0l
 }
-def GameNotificationHud__m_onGameNotificationEvent_1__pO(var this : int64; var p_gameNotificationEvent : int64) : int64 {
+def GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent(var this : int64; var p_gameNotificationEvent : int64) : int64 {
     var l_gameNotificationEvent : int64 = p_gameNotificationEvent
         if (jt(jb((GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent)))) {
             GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent)
@@ -76,7 +76,7 @@ return 0l
 }
     return 0l
 }
-def GameNotificationHud__m_add_4__pSOOO(var this : int64; var p_string : int64; var p_seconds : int64; var p_basicColor : int64; var p_permanent : int64) : int64 {
+def GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(var this : int64; var p_string : int64; var p_seconds : int64; var p_basicColor : int64; var p_permanent : int64) : int64 {
     var l_string : int64 = p_string
     var l_seconds : int64 = p_seconds
     var l_basicColor : int64 = p_basicColor
@@ -86,7 +86,7 @@ def GameNotificationHud__m_add_4__pSOOO(var this : int64; var p_string : int64; 
 def GameNotificationHud__m_processTick_0(var this : int64) : int64 {
     return 0l
 }
-def GameNotificationHud__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def GameNotificationHud__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

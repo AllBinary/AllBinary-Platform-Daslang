@@ -33,7 +33,7 @@ def DynamicRaceTracksPathPrinter__new_0() : int64 {
     }
     return this
 }
-def DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI(var this : int64; var p_raceTrackGeographicMapInterfaceFactoryInterface : int64; var p_pathFindingInfo : int64; var p_size : int64) : int64 {
+def DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int(var this : int64; var p_raceTrackGeographicMapInterfaceFactoryInterface : int64; var p_pathFindingInfo : int64; var p_size : int64) : int64 {
     var l_raceTrackGeographicMapInterfaceFactoryInterface : int64 = p_raceTrackGeographicMapInterfaceFactoryInterface
     var l_pathFindingInfo : int64 = p_pathFindingInfo
     var l_size : int64 = p_size
@@ -61,7 +61,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_printPaths_1__hO(this, l_list)
+                jm_printPaths_1__hO__xBasicArrayList(this, l_list)
                 if ((jexc != 0l)) {
 break
 }

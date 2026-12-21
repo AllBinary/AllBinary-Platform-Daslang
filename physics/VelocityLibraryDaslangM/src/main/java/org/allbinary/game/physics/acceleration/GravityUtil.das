@@ -52,7 +52,7 @@ def GravityUtil__s_getInstance_0() : int64 {
     GravityUtil__clinit()
         return GravityUtil__sget_instance()
 }
-def GravityUtil__m_process_2__pOI(var this : int64; var p_velocityProperties : int64; var p_customGravity : int64) : int64 {
+def GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int(var this : int64; var p_velocityProperties : int64; var p_customGravity : int64) : int64 {
     var l_velocityProperties : int64 = p_velocityProperties
     var l_customGravity : int64 = p_customGravity
         jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity)

@@ -32,7 +32,7 @@ def ComboSequenceAI__new_3(var p_artificialIntelligenceInterface : int64; var p_
     }
     return this
 }
-def ComboSequenceAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         var l_artificialIntelligenceInterfaceArray : int64 = jm_getArtificialIntelligenceInterface_0(this)
         if ((jexc != 0l)) {
@@ -41,12 +41,12 @@ return 0l
         var l_size : int64 = jr_alen(l_artificialIntelligenceInterfaceArray)
         {
             var l_index : int64 = 0l
-            var jfirst_N70259 : bool = true
+            var jfirst_N70265 : bool = true
             while (true) {
-                if ((!jfirst_N70259)) {
+                if ((!jfirst_N70265)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N70259 = false
+                jfirst_N70265 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -54,7 +54,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+            SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
             if ((jexc != 0l)) {
 break
 }

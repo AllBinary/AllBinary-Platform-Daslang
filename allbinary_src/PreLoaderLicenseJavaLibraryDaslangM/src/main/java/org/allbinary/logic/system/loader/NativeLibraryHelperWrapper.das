@@ -60,11 +60,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_constructor : int64 = jm_getConstructor_1__hA(l_myClass, l_classes)
+        var l_constructor : int64 = jm_getConstructor_1__hA__xClassA(l_myClass, l_classes)
         if ((jexc != 0l)) {
 return 0l
 }
-        NativeLibraryHelperWrapper__uset_anyType(this, jm_newInstance_1__hA(l_constructor, l_params))
+        NativeLibraryHelperWrapper__uset_anyType(this, jm_newInstance_1__hA__xAnyA(l_constructor, l_params))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -41,7 +41,7 @@ def CustomCustomItem__new_3(var p_label : int64; var p_backgroundBasicColor : in
     }
     return this
 }
-def CustomCustomItem__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def CustomCustomItem__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

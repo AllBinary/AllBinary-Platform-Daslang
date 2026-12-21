@@ -32,21 +32,21 @@ def VisitorFileFilter__new_1(var p_booleanVisitorInterface : int64) : int64 {
     }
     return this
 }
-def VisitorFileFilter__m_accept_1__pO(var this : int64; var p_file : int64) : int64 {
+def VisitorFileFilter__m_accept_1__pO__xFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
-        var l_abFile : int64 = FileWrapperUtil__s_wrapFile_1__hO(l_file)
+        var l_abFile : int64 = FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_isFileAcceptable : int64 = jm_booleanValue_0((jm_visit_1__hO(VisitorFileFilter__uget_booleanVisitorInterface(this), l_abFile)))
+        var l_isFileAcceptable : int64 = jm_booleanValue_0((jm_visit_1__hO__xAbFile(VisitorFileFilter__uget_booleanVisitorInterface(this), l_abFile)))
         if ((jexc != 0l)) {
 return 0l
 }
         return jb((jt(l_isFileAcceptable) || jt(jm_isDirectory_0(l_file))))
 }
-def VisitorFileFilter__m_accept_1__pO(var this : int64; var p_file : int64) : int64 {
+def VisitorFileFilter__m_accept_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
-        var l_isFileAcceptable : int64 = jm_booleanValue_0((jm_visit_1__hO(VisitorFileFilter__uget_booleanVisitorInterface(this), l_file)))
+        var l_isFileAcceptable : int64 = jm_booleanValue_0((jm_visit_1__hO__xAbFile(VisitorFileFilter__uget_booleanVisitorInterface(this), l_file)))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -116,7 +116,7 @@ return 0l
 }
     return 0l
 }
-def BasicGeographicMapCellPositionFactory__m_visit_1__pO(var this : int64; var p_geographicMapCelPositionFactoryInitVisitorInterface : int64) : int64 {
+def BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface(var this : int64; var p_geographicMapCelPositionFactoryInitVisitorInterface : int64) : int64 {
     var l_geographicMapCelPositionFactoryInitVisitorInterface : int64 = p_geographicMapCelPositionFactoryInitVisitorInterface
         var l_tiledLayer : int64 = BasicGeographicMapCellPositionFactory__uget_tiledLayer(this)
         var l_columns : int64 = jm_getColumns_0(this)
@@ -155,7 +155,7 @@ return 0l
                     if ((jexc != 0l)) {
 break
 }
-                    jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
+                    jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
                     if ((jexc != 0l)) {
 break
 }
@@ -197,7 +197,7 @@ def BasicGeographicMapCellPositionFactory__m_getAt_2__pII(var this : int64; var 
     var l_i_row : int64 = p_i_row
         return jr_aget(jr_aget(BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionArray(this), l_i_row), l_i_column)
 }
-def BasicGeographicMapCellPositionFactory__m_getInstance_1__pO(var this : int64; var p_anotherMapGeographicMapCellPosition : int64) : int64 {
+def BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition(var this : int64; var p_anotherMapGeographicMapCellPosition : int64) : int64 {
     var l_anotherMapGeographicMapCellPosition : int64 = p_anotherMapGeographicMapCellPosition
         return jm_getAt_2__hII(this, jm_getColumn_0(l_anotherMapGeographicMapCellPosition), jm_getRow_0(l_anotherMapGeographicMapCellPosition))
 }

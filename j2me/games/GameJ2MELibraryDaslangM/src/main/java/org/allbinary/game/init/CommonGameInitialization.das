@@ -36,11 +36,11 @@ def CommonGameInitialization__new_2(var p_resourceInitializationArray : int64; v
     }
     return this
 }
-def CommonGameInitialization__m_init_3__pOOI(var this : int64; var p_abeClientInformation : int64; var p_commandListener : int64; var p_level : int64) : int64 {
+def CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(var this : int64; var p_abeClientInformation : int64; var p_commandListener : int64; var p_level : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_commandListener : int64 = p_commandListener
     var l_level : int64 = p_level
-        BaseGameInitialization__m_init_3__hOOI(this, l_abeClientInformation, l_commandListener, l_level)
+        BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this, l_abeClientInformation, l_commandListener, l_level)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -90,7 +90,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_setSize_1__hO(this, l_dimension)
+            jm_setSize_1__hO__xDimension(this, l_dimension)
             if ((jexc != 0l)) {
 break
 }
@@ -147,7 +147,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_setSize_1__hO(this, l_dimension)
+            jm_setSize_1__hO__xDimension(this, l_dimension)
             if ((jexc != 0l)) {
 break
 }
@@ -179,7 +179,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(CanvasJPanel__uget_canvasTreeNode(this), l_graphicItemTreeNode)
+                jm_add_1__hO__xMutableTreeNode(CanvasJPanel__uget_canvasTreeNode(this), l_graphicItemTreeNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -256,7 +256,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCanvasDimension_1__hO(this, IntegerDimension__new_2(0l, 0l))
+        jm_setCanvasDimension_1__hO__xIntegerDimension(this, IntegerDimension__new_2(0l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -283,7 +283,7 @@ def CanvasJPanel__m_getTreeNode_0(var this : int64) : int64 {
         return CanvasJPanel__uget_canvasTreeNode(this)
 }
 def CanvasJPanel__m_initComponents_0(var this : int64) : int64 {
-        CanvasJPanel__u_setLayout_1__hO(this, GridLayout__new_2(1l, 1l))
+        CanvasJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_2(1l, 1l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -313,14 +313,14 @@ return 0l
         if (jt(jb((l_y > jm_getHeight_0(this))))) {
             jsetf_isGridPossible(CanvasJPanel__uget_grid(this), 0l)
         }
-        jm_setCanvasDimension_1__hO(this, IntegerDimension__new_2(l_x, l_y))
+        jm_setCanvasDimension_1__hO__xIntegerDimension(this, IntegerDimension__new_2(l_x, l_y))
         if ((jexc != 0l)) {
 return 0l
 }
         jsetf_isChanged(CanvasJPanel__uget_grid(this), 1l)
     return 0l
 }
-def CanvasJPanel__m_setGrid_1__pO(var this : int64; var p_point : int64) : int64 {
+def CanvasJPanel__m_setGrid_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         jm_setGrid_2__hII(this, jm_getX_0(l_point), jm_getY_0(l_point))
         if ((jexc != 0l)) {
@@ -417,7 +417,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_graphicItem : int64 = jm_get_1__hO(jm_getGraphicItemHashMap_0(this), l_graphicItemNode)
+            var l_graphicItem : int64 = jm_get_1__hO__xMutableTreeNode(jm_getGraphicItemHashMap_0(this), l_graphicItemNode)
             if ((jexc != 0l)) {
 break
 }
@@ -436,16 +436,16 @@ break
 break
 }
                     if (jt(jb((jt(jb((l_pointOne != 0l))) && jt(jb((l_pointTwo != 0l))))))) {
-                        jm_addPoint_1__hO(l_newGraphicItem, l_pointOne)
+                        jm_addPoint_1__hO__xGPoint(l_newGraphicItem, l_pointOne)
                         if ((jexc != 0l)) {
 break
 }
-                        jm_addPoint_1__hO(l_newGraphicItem, l_pointTwo)
+                        jm_addPoint_1__hO__xGPoint(l_newGraphicItem, l_pointTwo)
                         if ((jexc != 0l)) {
 break
 }
                     }
-                    jm_add_1__hO(l_newPoints, l_newGraphicItem)
+                    jm_add_1__hO__xGraphicItemInterface(l_newPoints, l_newGraphicItem)
                     if ((jexc != 0l)) {
 break
 }
@@ -536,11 +536,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_addPoints_1__hO(l_newPoints, l_basicArrayList)
+            jm_addPoints_1__hO__xBasicArrayList(l_newPoints, l_basicArrayList)
             if ((jexc != 0l)) {
 break
 }
-            jm_setPointsInterface_1__hO(l_item, l_newPoints)
+            jm_setPointsInterface_1__hO__xPoints(l_item, l_newPoints)
             if ((jexc != 0l)) {
 break
 }
@@ -596,11 +596,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_addPoints_1__hO(l_newPoints, l_basicArrayList)
+            jm_addPoints_1__hO__xBasicArrayList(l_newPoints, l_basicArrayList)
             if ((jexc != 0l)) {
 break
 }
-            jm_setPointsInterface_1__hO(l_item, l_newPoints)
+            jm_setPointsInterface_1__hO__xPoints(l_item, l_newPoints)
             if ((jexc != 0l)) {
 break
 }
@@ -644,7 +644,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(CanvasJPanel__uget_canvasTreeNode(this), l_newNode)
+            jm_add_1__hO__xMutableTreeNode(CanvasJPanel__uget_canvasTreeNode(this), l_newNode)
             if ((jexc != 0l)) {
 break
 }
@@ -665,7 +665,7 @@ return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_duplicateGraphicItem_1__pO(var this : int64; var p_graphicItem : int64) : int64 {
+def CanvasJPanel__m_duplicateGraphicItem_1__pO__xGraphicItemInterface(var this : int64; var p_graphicItem : int64) : int64 {
     var l_graphicItem : int64 = p_graphicItem
         var l_graphicItemClone : int64 = jm_duplicate_0(l_graphicItem)
         if ((jexc != 0l)) {
@@ -681,7 +681,7 @@ return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         var l_mutableTreeNodeArray : int64 = jm_toArray_0(jm_keySet_0(l_hashMap))
         if ((jexc != 0l)) {
@@ -703,11 +703,11 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_graphicItem : int64 = jm_get_1__hO(l_hashMap, l_treeNode)
+            var l_graphicItem : int64 = jm_get_1__hO__xMutableTreeNode(l_hashMap, l_treeNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_duplicateGraphicItem_1__hO(this, l_graphicItem)
+            jm_duplicateGraphicItem_1__hO__xGraphicItemInterface(this, l_graphicItem)
             if ((jexc != 0l)) {
 break
 }
@@ -748,7 +748,7 @@ return 0l
 def CanvasJPanel__m_getSelectedTool_0(var this : int64) : int64 {
         return CanvasJPanel__uget_selectedTool(this)
 }
-def CanvasJPanel__m_drawItems_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def CanvasJPanel__m_drawItems_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_angleDouble : int64 = Double__new_1(CanvasJPanel__uget_angle(this))
         if ((jexc != 0l)) {
@@ -785,7 +785,7 @@ return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_drawGrid_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def CanvasJPanel__m_drawGrid_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_xAdjust : int64 = jidiv((jirem(jm_getWidth_0(this), jm_getXPixelsPerWorkAreaPixel_0(this))), 2l)
         if ((jexc != 0l)) {
@@ -851,7 +851,7 @@ return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def CanvasJPanel__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         while (true) {
             if (jt(jgetf_isChanged(jm_getGrid_0(this)))) {
@@ -868,12 +868,12 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_drawGrid_1__hO(this, l_graphics)
+                    jm_drawGrid_1__hO__xGraphics(this, l_graphics)
                     if ((jexc != 0l)) {
 break
 }
                 }
-                jm_drawItems_1__hO(this, l_graphics)
+                jm_drawItems_1__hO__xGraphics(this, l_graphics)
                 if ((jexc != 0l)) {
 break
 }
@@ -911,9 +911,9 @@ def CanvasJPanel__m_changed_0(var this : int64) : int64 {
         jsetf_isChanged(CanvasJPanel__uget_grid(this), 1l)
     return 0l
 }
-def CanvasJPanel__m_mouseClicked_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
-        jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_CLICKED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this, l_mouseEvent))))
+        jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_CLICKED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -922,7 +922,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_mouseClicked_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
+            jm_mouseClicked_3__hOII__xMouseEvent_int_int(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -936,7 +936,7 @@ return 0l
 return 0l
 }
             if (jt(jb((l_graphicItem_d1 != 0l)))) {
-                jm_mouseClicked_3__hOII(l_graphicItem_d1, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
+                jm_mouseClicked_3__hOII__xMouseEvent_int_int(l_graphicItem_d1, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -961,25 +961,25 @@ return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_mouseEntered_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def CanvasJPanel__m_mouseEntered_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
-        jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO(this, l_mouseEvent))
+        jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_mouseExited_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def CanvasJPanel__m_mouseExited_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
-        jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO(this, l_mouseEvent))
+        jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_mousePressed_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def CanvasJPanel__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
-        jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_PRESSED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this, l_mouseEvent))))
+        jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_PRESSED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -988,7 +988,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_mousePressed_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
+            jm_mousePressed_3__hOII__xMouseEvent_int_int(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -1004,9 +1004,9 @@ return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_mouseReleased_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def CanvasJPanel__m_mouseReleased_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
-        jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_RELEASED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this, l_mouseEvent))))
+        jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_RELEASED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -1015,7 +1015,7 @@ return 0l
 return 0l
 }
         if (jt(jb((l_graphicItem != 0l)))) {
-            jm_mouseReleased_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
+            jm_mouseReleased_3__hOII__xMouseEvent_int_int(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -1031,9 +1031,9 @@ return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_mouseDragged_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def CanvasJPanel__m_mouseDragged_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
-        jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_DRAGGED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this, l_mouseEvent))))
+        jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_DRAGGED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -1042,7 +1042,7 @@ return 0l
 return 0l
 }
         if (jt(jb((l_graphicItem != 0l)))) {
-            jm_mouseDragged_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
+            jm_mouseDragged_3__hOII__xMouseEvent_int_int(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -1058,9 +1058,9 @@ return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_mouseMoved_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def CanvasJPanel__m_mouseMoved_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
-        jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_MOVED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this, l_mouseEvent))))
+        jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_MOVED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -1069,7 +1069,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_mouseMoved_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
+            jm_mouseMoved_3__hOII__xMouseEvent_int_int(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -1085,7 +1085,7 @@ return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_logMouseEvent_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def CanvasJPanel__m_logMouseEvent_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -1113,7 +1113,7 @@ return 0l
 }
         return jm_toString_0(l_stringBuffer)
 }
-def CanvasJPanel__m_keyPressed_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
         jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Key Pressed"))
         if ((jexc != 0l)) {
@@ -1198,7 +1198,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_keyPressed_1__hO(l_graphicItem, l_keyEvent)
+            jm_keyPressed_1__hO__xAwtKeyEvent(l_graphicItem, l_keyEvent)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -1215,15 +1215,15 @@ return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_keyReleased_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def CanvasJPanel__m_keyReleased_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
     return 0l
 }
-def CanvasJPanel__m_keyTyped_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def CanvasJPanel__m_keyTyped_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
     return 0l
 }
-def CanvasJPanel__m_delete_1__pO(var this : int64; var p_evt : int64) : int64 {
+def CanvasJPanel__m_delete_1__pO__xMyGraphicItemEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_remove_1__hU(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_evt))
         if ((jexc != 0l)) {
@@ -1243,7 +1243,7 @@ return 0l
 }
     return 0l
 }
-def CanvasJPanel__m_deselect_1__pO(var this : int64; var p_evt : int64) : int64 {
+def CanvasJPanel__m_deselect_1__pO__xMyGraphicItemEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         var l_graphicItemInterface : int64 = jm_get_1__hU(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_evt))
         if ((jexc != 0l)) {
@@ -1265,7 +1265,7 @@ return 0l
         }
     return 0l
 }
-def CanvasJPanel__m_highlight_1__pO(var this : int64; var p_evt : int64) : int64 {
+def CanvasJPanel__m_highlight_1__pO__xMyGraphicItemEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         var l_graphicItemInterface : int64 = jm_get_1__hU(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_evt))
         if ((jexc != 0l)) {
@@ -1318,18 +1318,18 @@ return 0l
 }
         return l_newCanvasJPanel
 }
-def CanvasJPanel__m_duplicate_1__pO(var this : int64; var p_event : int64) : int64 {
+def CanvasJPanel__m_duplicate_1__pO__xMyGraphicItemEvent(var this : int64; var p_event : int64) : int64 {
     var l_event : int64 = p_event
         var l_treeNode : int64 = jm_getTreeNode_0(l_event)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_graphicItem : int64 = jm_get_1__hO(jm_getGraphicItemHashMap_0(this), l_treeNode)
+        var l_graphicItem : int64 = jm_get_1__hO__xMutableTreeNode(jm_getGraphicItemHashMap_0(this), l_treeNode)
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_graphicItem != 0l)))) {
-            jm_duplicateGraphicItem_1__hO(this, l_graphicItem)
+            jm_duplicateGraphicItem_1__hO__xGraphicItemInterface(this, l_graphicItem)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -1348,13 +1348,13 @@ return 0l
         }
     return 0l
 }
-def CanvasJPanel__m_rotate_1__pO(var this : int64; var p_event : int64) : int64 {
+def CanvasJPanel__m_rotate_1__pO__xMyGraphicItemEvent(var this : int64; var p_event : int64) : int64 {
     var l_event : int64 = p_event
         var l_treeNode : int64 = jm_getTreeNode_0(l_event)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_graphicItem : int64 = jm_get_1__hO(jm_getGraphicItemHashMap_0(this), l_treeNode)
+        var l_graphicItem : int64 = jm_get_1__hO__xMutableTreeNode(jm_getGraphicItemHashMap_0(this), l_treeNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -1369,7 +1369,7 @@ return 0l
 def CanvasJPanel__m_getCanvasDimension_0(var this : int64) : int64 {
         return CanvasJPanel__uget_canvasDimension(this)
 }
-def CanvasJPanel__m_setCanvasDimension_1__pO(var this : int64; var p_canvasDimension : int64) : int64 {
+def CanvasJPanel__m_setCanvasDimension_1__pO__xIntegerDimension(var this : int64; var p_canvasDimension : int64) : int64 {
     var l_canvasDimension : int64 = p_canvasDimension
         CanvasJPanel__uset_canvasDimension(this, l_canvasDimension)
     return 0l

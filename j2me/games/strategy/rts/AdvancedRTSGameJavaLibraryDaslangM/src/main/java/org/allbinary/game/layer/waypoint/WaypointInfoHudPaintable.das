@@ -38,9 +38,9 @@ def WaypointInfoHudPaintable__new_0() : int64 {
     }
     return this
 }
-def WaypointInfoHudPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+        SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -70,7 +70,7 @@ return 0l
 }
     return 0l
 }
-def WaypointInfoHudPaintable__m_setRtsLayer_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         WaypointInfoHudPaintable__uset_rtsLayerP(this, l_rtsLayer)
     return 0l
@@ -78,13 +78,13 @@ def WaypointInfoHudPaintable__m_setRtsLayer_1__pO(var this : int64; var p_rtsLay
 def WaypointInfoHudPaintable__m_getRtsLayer_0(var this : int64) : int64 {
         return WaypointInfoHudPaintable__uget_rtsLayerP(this)
 }
-def WaypointInfoHudPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def WaypointInfoHudPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+        SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this))
+        jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this))
         if ((jexc != 0l)) {
 return 0l
 }

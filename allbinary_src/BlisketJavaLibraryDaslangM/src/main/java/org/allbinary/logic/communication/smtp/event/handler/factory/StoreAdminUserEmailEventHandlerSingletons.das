@@ -63,7 +63,7 @@ def StoreAdminUserEmailEventHandlerSingletons__new_0() : int64 {
     }
     return this
 }
-def StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO(var this : int64; var p_userEmailEventNameData : int64; var p_abeClientInformation : int64; var p_storeFrontInterface : int64) : int64 {
+def StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface(var this : int64; var p_userEmailEventNameData : int64; var p_abeClientInformation : int64; var p_storeFrontInterface : int64) : int64 {
     var l_userEmailEventNameData : int64 = p_userEmailEventNameData
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_storeFrontInterface : int64 = p_storeFrontInterface
@@ -73,7 +73,7 @@ def StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO(var this : 
 return 0l
 }
         }
-        var l_userEmailEventHandler : int64 = jm_get_1__hO(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData)
+        var l_userEmailEventHandler : int64 = jm_get_1__hO__xUserEmailEventNameData(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -84,15 +84,15 @@ return 0l
 return 0l
 }
             }
-            var l_userVector : int64 = jm_getStoreManagers_1__hO(UserEntityFactory__s_getInstance_0(), l_storeFrontInterface)
+            var l_userVector : int64 = jm_getStoreManagers_1__hO__xStoreFrontInterface(UserEntityFactory__s_getInstance_0(), l_storeFrontInterface)
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_newUserEmailEventHandler : int64 = jm_getEventHandler_3__hOOO(EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation, l_userEmailEventNameData, l_userVector)
+            var l_newUserEmailEventHandler : int64 = jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList(EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation, l_userEmailEventNameData, l_userVector)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_put_2__hOO(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData, l_newUserEmailEventHandler)
+            jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData, l_newUserEmailEventHandler)
             if ((jexc != 0l)) {
 return 0l
 }

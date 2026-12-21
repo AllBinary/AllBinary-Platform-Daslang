@@ -44,7 +44,7 @@ def ImageToRotationImageArrayUtil__new_0() : int64 {
     }
     return this
 }
-def ImageToRotationImageArrayUtil__m_generate_3__pOII(var this : int64; var p_image : int64; var p_angleIncrement : int64; var p_totalAngle : int64) : int64 {
+def ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int(var this : int64; var p_image : int64; var p_angleIncrement : int64; var p_totalAngle : int64) : int64 {
     var l_image : int64 = p_image
     var l_angleIncrement : int64 = p_angleIncrement
     var l_totalAngle : int64 = p_totalAngle
@@ -63,16 +63,16 @@ return 0l
 }
         {
             var l_index : int64 = 1l
-            var jfirst_N70842 : bool = true
+            var jfirst_N70883 : bool = true
             while (true) {
-                if ((!jfirst_N70842)) {
+                if ((!jfirst_N70883)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N70842 = false
+                jfirst_N70883 = false
                 if ((!jt(jb((l_index < l_totalFrames))))) {
                     break
                 }
-            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))))
+            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))))
             if ((jexc != 0l)) {
 break
 }

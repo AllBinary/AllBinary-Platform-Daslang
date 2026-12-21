@@ -269,7 +269,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_idOutData : int64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file)
+            var l_idOutData : int64 = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file)
             if ((jexc != 0l)) {
 break
 }

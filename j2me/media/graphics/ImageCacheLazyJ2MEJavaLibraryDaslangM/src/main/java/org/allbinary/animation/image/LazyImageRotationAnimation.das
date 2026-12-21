@@ -60,7 +60,7 @@ return 0l
 return 0l
 }
         
-        LazyImageRotationAnimation__uset_animation(this, ActualRotationAnimation__new_1(this))
+        LazyImageRotationAnimation__uset_animation(this, ActualRotationAnimation__initCaptured(ActualRotationAnimation__new_1(this), l_animationBehavior))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -86,7 +86,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_setState_1__hO(LazyImageRotationAnimation__uget_animation(this), l_animation)
+            jm_setState_1__hO__xIndexedAnimation(LazyImageRotationAnimation__uget_animation(this), l_animation)
             if ((jexc != 0l)) {
 break
 }
@@ -117,9 +117,9 @@ return 0l
 def LazyImageRotationAnimation__m_getAnimationBehavior_0(var this : int64) : int64 {
         return jm_getAnimationBehavior_0(LazyImageRotationAnimation__uget_animation(this))
 }
-def LazyImageRotationAnimation__m_set_1__pO(var this : int64; var p_gl : int64) : int64 {
+def LazyImageRotationAnimation__m_set_1__pO__xGL(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
-        jm_set_1__hO(LazyImageRotationAnimation__uget_animation(this), l_gl)
+        jm_set_1__hO__xGL(LazyImageRotationAnimation__uget_animation(this), l_gl)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -206,9 +206,9 @@ return 0l
 }
     return 0l
 }
-def LazyImageRotationAnimation__m_changeBasicColor_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
-        jm_changeBasicColor_1__hO(LazyImageRotationAnimation__uget_animation(this), l_basicColor)
+        jm_changeBasicColor_1__hO__xBasicColor(LazyImageRotationAnimation__uget_animation(this), l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -276,9 +276,9 @@ return 0l
 def LazyImageRotationAnimation__m_isLastFrame_0(var this : int64) : int64 {
         return jm_isLastFrame_0(LazyImageRotationAnimation__uget_animation(this))
 }
-def LazyImageRotationAnimation__m_setSequence_1__pA(var this : int64; var p_sequence : int64) : int64 {
+def LazyImageRotationAnimation__m_setSequence_1__pA__xintA(var this : int64; var p_sequence : int64) : int64 {
     var l_sequence : int64 = p_sequence
-        jm_setSequence_1__hA(LazyImageRotationAnimation__uget_animation(this), l_sequence)
+        jm_setSequence_1__hA__xintA(LazyImageRotationAnimation__uget_animation(this), l_sequence)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -290,12 +290,12 @@ def LazyImageRotationAnimation__m_getSequence_0(var this : int64) : int64 {
 def LazyImageRotationAnimation__m_getWidth_0(var this : int64) : int64 {
         return jm_getWidth_0(LazyImageRotationAnimation__uget_animation(this))
 }
-def LazyImageRotationAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
         while (true) {
-            jm_paintXY_3__hOII(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y)
+            jm_paintXY_3__hOII__xGraphics_int_int(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y)
             if ((jexc != 0l)) {
 break
 }
@@ -314,13 +314,13 @@ return 0l
 }
     return 0l
 }
-def LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
     var l_z : int64 = p_z
         while (true) {
-            jm_paintThreedXYZ_4__hOIII(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y, l_z)
+            jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y, l_z)
             if ((jexc != 0l)) {
 break
 }
@@ -351,7 +351,14 @@ return 0l
         return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), RotationAnimation__m_toString_0(this)), jgetf_SPACE(l_commonSeps)), jm_getName_0(l_image)), jgetf_SPACE(l_commonSeps)), ji(jm_getWidth_0(l_image))), jgetf_SPACE(l_commonSeps)), jm_getHeight_0(l_image)))
 }
 // jclass ActualRotationAnimation extends RotationAnimation
-// jfield ActualRotationAnimation lazyImageRotationAnimation index
+// jfield ActualRotationAnimation c_animationBehavior lazyImageRotationAnimation index
+def ActualRotationAnimation__initCaptured(var this : int64; var p_c_animationBehavior : int64) : int64 {
+    if ((this == 0l)) {
+        return 0l
+    }
+    ActualRotationAnimation__uset_c_animationBehavior(this, p_c_animationBehavior)
+    return this
+}
 // jouter ActualRotationAnimation LazyImageRotationAnimation
 var ActualRotationAnimation__sinit : int64 = 0l
 def ActualRotationAnimation__clinit() : int64 {
@@ -367,7 +374,7 @@ def ActualRotationAnimation__initFields(var this : int64) : int64 {
 }
 def ActualRotationAnimation__init_1(var this : int64; var p_lazyImageRotationAnimation : int64) : int64 {
     var l_lazyImageRotationAnimation : int64 = p_lazyImageRotationAnimation
-                RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4l), ActualRotationAnimation__uget_animationBehavior(this))
+                RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4l), ActualRotationAnimation__uget_c_animationBehavior(this))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -392,7 +399,7 @@ def ActualRotationAnimation__m_setFrame_1__pI(var this : int64; var p_index : in
 def ActualRotationAnimation__m_getFrame_0(var this : int64) : int64 {
                 return ActualRotationAnimation__uget_index(this)
 }
-def ActualRotationAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -421,7 +428,7 @@ return 0l
 }
     return 0l
 }
-def ActualRotationAnimation__m_paintThreedXYZ_4__pOIII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y

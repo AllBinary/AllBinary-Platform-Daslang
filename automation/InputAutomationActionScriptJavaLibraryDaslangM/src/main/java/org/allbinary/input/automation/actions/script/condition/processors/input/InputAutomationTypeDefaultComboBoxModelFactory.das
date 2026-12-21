@@ -55,7 +55,7 @@ return 0l
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            jm_addElement_1__hO(l_defaultComboBoxModel, jr_aget(l_nameArray, l_index))
+            jm_addElement_1__hO__xString(l_defaultComboBoxModel, jr_aget(l_nameArray, l_index))
             if ((jexc != 0l)) {
 break
 }

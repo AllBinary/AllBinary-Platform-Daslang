@@ -67,7 +67,7 @@ return 0l
         if (jt(jb((l_x > 550l)))) {
             l_x = 550l
         }
-        jm_setLayout_1__hO(jm_getContentPane_0(l_error), GridLayout__new_2(1l, 1l))
+        jm_setLayout_1__hO__xGridLayout(jm_getContentPane_0(l_error), GridLayout__new_2(1l, 1l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -77,7 +77,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JTextArea__new_1(l_msg)))
+            jm_add_1__hO__xJScrollPane(jm_getContentPane_0(l_error), JScrollPane__new_1(JTextArea__new_1(l_msg)))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -87,7 +87,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JLabel__new_1(l_msg)))
+            jm_add_1__hO__xJScrollPane(jm_getContentPane_0(l_error), JScrollPane__new_1(JLabel__new_1(l_msg)))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -98,19 +98,19 @@ return 0l
 }
     return 0l
 }
-def GuiLog__m_put_3__pSOS(var this : int64; var p_specialMessage : int64; var p_anyType : int64; var p_functionName : int64) : int64 {
+def GuiLog__m_put_3__pSOS__xString_Any_String(var this : int64; var p_specialMessage : int64; var p_anyType : int64; var p_functionName : int64) : int64 {
     var l_specialMessage : int64 = p_specialMessage
     var l_anyType : int64 = p_anyType
     var l_functionName : int64 = p_functionName
         return jm_put_4__hSOSN(this, l_specialMessage, l_anyType, l_functionName, 0l)
 }
-def GuiLog__m_put_4__pSOSO(var this : int64; var p_specialMessage : int64; var p_anyType : int64; var p_functionName : int64; var p_exception : int64) : int64 {
+def GuiLog__m_put_4__pSOSO__xString_Any_String_Exception(var this : int64; var p_specialMessage : int64; var p_anyType : int64; var p_functionName : int64; var p_exception : int64) : int64 {
     var l_specialMessage : int64 = p_specialMessage
     var l_anyType : int64 = p_anyType
     var l_functionName : int64 = p_functionName
     var l_exception : int64 = p_exception
         while (true) {
-            var l_data : int64 = jm_get_4__hSSSO(GuiLog__uget_logFormatUtil(this), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception)
+            var l_data : int64 = jm_get_4__hSSSO__xString_String_String_Exception(GuiLog__uget_logFormatUtil(this), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception)
             if ((jexc != 0l)) {
 break
 }
@@ -144,13 +144,13 @@ def GuiLog__m_put_3__pSSS(var this : int64; var p_specialMessage : int64; var p_
     var l_functionName : int64 = p_functionName
         return jm_put_4__hSSSN(this, l_specialMessage, l_className, l_functionName, 0l)
 }
-def GuiLog__m_put_4__pSSSO(var this : int64; var p_specialMessage : int64; var p_className : int64; var p_functionName : int64; var p_exception : int64) : int64 {
+def GuiLog__m_put_4__pSSSO__xString_String_String_Exception(var this : int64; var p_specialMessage : int64; var p_className : int64; var p_functionName : int64; var p_exception : int64) : int64 {
     var l_specialMessage : int64 = p_specialMessage
     var l_className : int64 = p_className
     var l_functionName : int64 = p_functionName
     var l_exception : int64 = p_exception
         while (true) {
-            var l_data : int64 = jm_get_4__hSSSO(GuiLog__uget_logFormatUtil(this), l_specialMessage, l_className, l_functionName, l_exception)
+            var l_data : int64 = jm_get_4__hSSSO__xString_String_String_Exception(GuiLog__uget_logFormatUtil(this), l_specialMessage, l_className, l_functionName, l_exception)
             if ((jexc != 0l)) {
 break
 }

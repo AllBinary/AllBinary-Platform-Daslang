@@ -93,7 +93,7 @@ def LogFormatUtil__new_0() : int64 {
     }
     return this
 }
-def LogFormatUtil__m_get_4__pSSSO(var this : int64; var p_className : int64; var p_functionName : int64; var p_specialMessage : int64; var p_exception : int64) : int64 {
+def LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(var this : int64; var p_className : int64; var p_functionName : int64; var p_specialMessage : int64; var p_exception : int64) : int64 {
     var l_className : int64 = p_className
     var l_functionName : int64 = p_functionName
     var l_specialMessage : int64 = p_specialMessage
@@ -102,7 +102,7 @@ def LogFormatUtil__m_get_4__pSSSO(var this : int64; var p_className : int64; var
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this, l_exception)))
+        jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -175,7 +175,7 @@ return 0l
 }
         return l_stringBuffer
 }
-def LogFormatUtil__m_getO_1__pO(var this : int64; var p_exception : int64) : int64 {
+def LogFormatUtil__m_getO_1__pO__xAny(var this : int64; var p_exception : int64) : int64 {
     var l_exception : int64 = p_exception
         if (jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))))) {
             var l_stringBuffer : int64 = StringMaker__new_0()
@@ -206,7 +206,7 @@ return 0l
 return 0l
 }
             if (jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))))) {
-                jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this), l_exception))
+                jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception))
                 if ((jexc != 0l)) {
 return 0l
 }

@@ -43,7 +43,7 @@ def TiledLayerUtil__s_getInstance_0() : int64 {
     TiledLayerUtil__clinit()
         return TiledLayerUtil__sget_instance()
 }
-def TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII(var this : int64; var p_terrainTiledLayer : int64; var p_x : int64; var p_width : int64; var p_mapBorderBufferWidth : int64) : int64 {
+def TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int(var this : int64; var p_terrainTiledLayer : int64; var p_x : int64; var p_width : int64; var p_mapBorderBufferWidth : int64) : int64 {
     var l_terrainTiledLayer : int64 = p_terrainTiledLayer
     var l_x : int64 = p_x
     var l_width : int64 = p_width
@@ -61,7 +61,7 @@ return 0l
         }
         return l_newX
 }
-def TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII(var this : int64; var p_terrainTiledLayer : int64; var p_y : int64; var p_height : int64; var p_mapBorderBufferHeight : int64) : int64 {
+def TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int(var this : int64; var p_terrainTiledLayer : int64; var p_y : int64; var p_height : int64; var p_mapBorderBufferHeight : int64) : int64 {
     var l_terrainTiledLayer : int64 = p_terrainTiledLayer
     var l_y : int64 = p_y
     var l_height : int64 = p_height
@@ -79,7 +79,7 @@ return 0l
         }
         return l_newY
 }
-def TiledLayerUtil__m_keepOnMapX_3__pOII(var this : int64; var p_terrainTiledLayer : int64; var p_x : int64; var p_width : int64) : int64 {
+def TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int(var this : int64; var p_terrainTiledLayer : int64; var p_x : int64; var p_width : int64) : int64 {
     var l_terrainTiledLayer : int64 = p_terrainTiledLayer
     var l_x : int64 = p_x
     var l_width : int64 = p_width
@@ -96,7 +96,7 @@ return 0l
         }
         return l_newX
 }
-def TiledLayerUtil__m_keepOnMapY_3__pOII(var this : int64; var p_terrainTiledLayer : int64; var p_y : int64; var p_height : int64) : int64 {
+def TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int(var this : int64; var p_terrainTiledLayer : int64; var p_y : int64; var p_height : int64) : int64 {
     var l_terrainTiledLayer : int64 = p_terrainTiledLayer
     var l_y : int64 = p_y
     var l_height : int64 = p_height

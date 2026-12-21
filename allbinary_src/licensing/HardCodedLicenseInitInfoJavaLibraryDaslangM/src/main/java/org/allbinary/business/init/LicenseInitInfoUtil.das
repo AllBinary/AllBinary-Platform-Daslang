@@ -65,7 +65,7 @@ def LicenseInitInfoUtil__new_0() : int64 {
     }
     return this
 }
-def LicenseInitInfoUtil__m_write_1__pO(var this : int64; var p_initData : int64) : int64 {
+def LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(var this : int64; var p_initData : int64) : int64 {
     var l_initData : int64 = p_initData
     return 0l
 }

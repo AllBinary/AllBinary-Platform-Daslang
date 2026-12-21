@@ -21,7 +21,7 @@ def ImageComparisonResultFrameCacheable__init_2(var this : int64; var p_imageCom
         return 0l
     }
     ImageComparisonResultFrameCacheable__initFields(this)
-        jm_setImageComparisonResult_1__hO(this, l_imageComparisonResult)
+        jm_setImageComparisonResult_1__hO__xImageComparisonResult(this, l_imageComparisonResult)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -43,7 +43,7 @@ def ImageComparisonResultFrameCacheable__m_getKey_0(var this : int64) : int64 {
 def ImageComparisonResultFrameCacheable__m_getFrame_0(var this : int64) : int64 {
         return ImageComparisonResultFrameCacheable__uget_frame(this)
 }
-def ImageComparisonResultFrameCacheable__m_setFrame_1__pO(var this : int64; var p_frame : int64) : int64 {
+def ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         ImageComparisonResultFrameCacheable__uset_frame(this, l_frame)
     return 0l
@@ -51,7 +51,7 @@ def ImageComparisonResultFrameCacheable__m_setFrame_1__pO(var this : int64; var 
 def ImageComparisonResultFrameCacheable__m_getImageComparisonResult_0(var this : int64) : int64 {
         return ImageComparisonResultFrameCacheable__uget_imageComparisonResult(this)
 }
-def ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO(var this : int64; var p_imageComparisonResult : int64) : int64 {
+def ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult(var this : int64; var p_imageComparisonResult : int64) : int64 {
     var l_imageComparisonResult : int64 = p_imageComparisonResult
         ImageComparisonResultFrameCacheable__uset_imageComparisonResult(this, l_imageComparisonResult)
     return 0l

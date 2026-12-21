@@ -32,9 +32,9 @@ def CategoriesView__new_1(var p_categoryInterface : int64) : int64 {
     }
     return this
 }
-def CategoriesView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def CategoriesView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = jm_toXmlNode_1__hO(CategoryView__new_1(CategoriesView__uget_categoryInterface(this)), l_document)
+        var l_node : int64 = jm_toXmlNode_1__hO__xDocument(CategoryView__new_1(CategoriesView__uget_categoryInterface(this)), l_document)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -58,11 +58,11 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_childCategoryNode : int64 = jm_toXmlNode_1__hO(CategoriesView__new_1(l_childCategoryInterface), l_document)
+            var l_childCategoryNode : int64 = jm_toXmlNode_1__hO__xDocument(CategoriesView__new_1(l_childCategoryInterface), l_document)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_node, l_childCategoryNode)
+            jm_appendChild_1__hO__xNode(l_node, l_childCategoryNode)
             if ((jexc != 0l)) {
 break
 }

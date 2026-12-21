@@ -70,19 +70,19 @@ def BasicPlayer__m_getControls_0(var this : int64) : int64 {
 def BasicPlayer__m_close_0(var this : int64) : int64 {
     return 0l
 }
-def BasicPlayer__m_addPlayerListener_1__pO(var this : int64; var p_playerListener : int64) : int64 {
+def BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener(var this : int64; var p_playerListener : int64) : int64 {
     var l_playerListener : int64 = p_playerListener
-        if (jt(jnot(jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)))) {
-            jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+        if (jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)))) {
+            jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def BasicPlayer__m_removePlayerListener_1__pO(var this : int64; var p_playerListener : int64) : int64 {
+def BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener(var this : int64; var p_playerListener : int64) : int64 {
     var l_playerListener : int64 = p_playerListener
-        jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+        jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
         if ((jexc != 0l)) {
 return 0l
 }

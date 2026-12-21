@@ -28,7 +28,7 @@ def RaceTracksPathPrinter__new_0() : int64 {
     }
     return this
 }
-def RaceTracksPathPrinter__m_printPath_1__pO(var this : int64; var p_list : int64) : int64 {
+def RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_size : int64 = jm_size_0(l_list)
         if ((jexc != 0l)) {
@@ -60,7 +60,7 @@ return 0l
 }
     return 0l
 }
-def RaceTracksPathPrinter__m_printPaths_1__pO(var this : int64; var p_list : int64) : int64 {
+def RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_size : int64 = jm_size_0(l_list)
         if ((jexc != 0l)) {
@@ -81,7 +81,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index))
+            jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index))
             if ((jexc != 0l)) {
 break
 }

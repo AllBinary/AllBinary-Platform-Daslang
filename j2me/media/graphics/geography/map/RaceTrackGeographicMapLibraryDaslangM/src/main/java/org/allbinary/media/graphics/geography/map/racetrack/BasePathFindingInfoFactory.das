@@ -33,36 +33,36 @@ def BasePathFindingInfoFactory__new_0() : int64 {
     }
     return this
 }
-def BasePathFindingInfoFactory__m_init_3__pOOA(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_mapArray : int64) : int64 {
+def BasePathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_mapArray : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_pathFindingInfo : int64 = p_pathFindingInfo
     var l_mapArray : int64 = p_mapArray
         
-        jm_visit_1__hO(jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface), RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray))
+        jm_visit_1__hO__xRaceTrackGeographicMapCellPositionFactoryInitVisitor(jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface), RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO(var this : int64; var p_pathFindingInfo : int64; var p_startGeographicMapCellPosition : int64) : int64 {
+def BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition(var this : int64; var p_pathFindingInfo : int64; var p_startGeographicMapCellPosition : int64) : int64 {
     var l_pathFindingInfo : int64 = p_pathFindingInfo
     var l_startGeographicMapCellPosition : int64 = p_startGeographicMapCellPosition
-        jm_addStartPathFindingNode_1__hO(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_startGeographicMapCellPosition))
+        jm_addStartPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_startGeographicMapCellPosition))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO(var this : int64; var p_pathFindingInfo : int64; var p_endGeographicMapCellPosition : int64) : int64 {
+def BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition(var this : int64; var p_pathFindingInfo : int64; var p_endGeographicMapCellPosition : int64) : int64 {
     var l_pathFindingInfo : int64 = p_pathFindingInfo
     var l_endGeographicMapCellPosition : int64 = p_endGeographicMapCellPosition
-        jm_addEndPathFindingNode_1__hO(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_endGeographicMapCellPosition))
+        jm_addEndPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_endGeographicMapCellPosition))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(var this : int64; var p_geographicMapInterface : int64; var p_graphArray : int64) : int64 {
+def BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(var this : int64; var p_geographicMapInterface : int64; var p_graphArray : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_graphArray : int64 = p_graphArray
         jthrow(RuntimeException__new_0())
@@ -123,7 +123,7 @@ def RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(var p_pathFindin
     }
     return this
 }
-def RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(var this : int64; var p_tiledLayer : int64; var p_cellPosition : int64) : int64 {
+def RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(var this : int64; var p_tiledLayer : int64; var p_cellPosition : int64) : int64 {
     var l_tiledLayer : int64 = p_tiledLayer
     var l_cellPosition : int64 = p_cellPosition
                 var l_row : int64 = jm_getRow_0(l_cellPosition)
@@ -171,7 +171,7 @@ break
 break
 }
                     if (jt(jm_isPath_1__hU(l_raceTrackGeographicMapCellTypeFactory, jm_get_1__hI(l_geographicMapCellTypeFactory, l_geographicCellType)))) {
-                        jm_track_1__hO(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition)
+                        jm_track_1__hO__xGeographicMapCellPosition(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition)
                         if ((jexc != 0l)) {
 break
 }

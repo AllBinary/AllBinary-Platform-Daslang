@@ -36,16 +36,16 @@ def DelayedConstantVelocityMovement__new_2(var p_basicDecimal : int64; var p_vel
     }
     return this
 }
-def DelayedConstantVelocityMovement__m_init_3__pOII(var this : int64; var p_speedBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
+def DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(var this : int64; var p_speedBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
     var l_speedBasicDecimal : int64 = p_speedBasicDecimal
     var l_angle : int64 = p_angle
     var l_otherAngle : int64 = p_otherAngle
     return 0l
 }
-def DelayedConstantVelocityMovement__m_process_1__pO(var this : int64; var p_layer : int64) : int64 {
+def DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(var this : int64; var p_layer : int64) : int64 {
     var l_layer : int64 = p_layer
         if (jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) {
-            BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+            BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
             if ((jexc != 0l)) {
 return 0l
 }

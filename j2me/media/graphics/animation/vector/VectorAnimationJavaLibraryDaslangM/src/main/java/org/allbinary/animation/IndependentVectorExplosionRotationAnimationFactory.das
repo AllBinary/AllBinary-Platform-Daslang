@@ -55,7 +55,7 @@ return 0l
 }
     return 0l
 }
-def IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         var l_frame : int64 = 0l
         if (jt(jb((l_animationInterface != 0l)))) {

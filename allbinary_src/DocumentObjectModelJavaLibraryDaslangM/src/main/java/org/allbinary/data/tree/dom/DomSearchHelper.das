@@ -66,7 +66,7 @@ def DomSearchHelper__s_getNode_2__pSO(var p_nodeName : int64; var p_nodeList : i
     DomSearchHelper__clinit()
     var l_nodeName : int64 = p_nodeName
     var l_nodeList : int64 = p_nodeList
-        var l_node : int64 = DomSearchHelper__s_getNodeNoThrow_2__hSO(l_nodeName, l_nodeList)
+        var l_node : int64 = DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(l_nodeName, l_nodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -84,7 +84,7 @@ def DomSearchHelper__s_getChildNodeList_2__pSO(var p_nodeName : int64; var p_nod
     DomSearchHelper__clinit()
     var l_nodeName : int64 = p_nodeName
     var l_nodeList : int64 = p_nodeList
-        var l_node : int64 = DomSearchHelper__s_getNode_2__hSO(l_nodeName, l_nodeList)
+        var l_node : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(l_nodeName, l_nodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -94,7 +94,7 @@ def DomSearchHelper__s_getAllNodes_2__pSO(var p_nodeName : int64; var p_nodeList
     DomSearchHelper__clinit()
     var l_nodeName : int64 = p_nodeName
     var l_nodeList : int64 = p_nodeList
-        var l_vector : int64 = DomSearchHelper__s_getAllNodesNoThrow_2__hSO(l_nodeName, l_nodeList)
+        var l_vector : int64 = DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList(l_nodeName, l_nodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -136,7 +136,7 @@ return 0l
 break
 }
             if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0l)))) {
-                jm_add_1__hO(l_nodeVector, l_node)
+                jm_add_1__hO__xNode(l_nodeVector, l_node)
                 if ((jexc != 0l)) {
 break
 }

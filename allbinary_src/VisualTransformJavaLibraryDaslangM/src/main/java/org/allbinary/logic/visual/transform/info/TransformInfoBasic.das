@@ -40,7 +40,7 @@ def TransformInfoBasic__m_getStoreName_0(var this : int64) : int64 {
 def TransformInfoBasic__m_log_0(var this : int64) : int64 {
         return jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this))
 }
-def TransformInfoBasic__m_override_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def TransformInfoBasic__m_override_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
     return 0l
 }
@@ -56,7 +56,7 @@ def TransformInfoBasic__m_getObject_0(var this : int64) : int64 {
 def TransformInfoBasic__m_getObjectConfigInterface_0(var this : int64) : int64 {
         return 0l
 }
-def TransformInfoBasic__m_setObjectConfigInterface_1__pO(var this : int64; var p_transformInfoObjectConfigInterface : int64) : int64 {
+def TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface(var this : int64; var p_transformInfoObjectConfigInterface : int64) : int64 {
     var l_transformInfoObjectConfigInterface : int64 = p_transformInfoObjectConfigInterface
     return 0l
 }
@@ -94,7 +94,7 @@ def TransformInfoBasic__m_setObjectFile_1__pS(var this : int64; var p_value : in
     var l_value : int64 = p_value
     return 0l
 }
-def TransformInfoBasic__m_setObject_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def TransformInfoBasic__m_setObject_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
     return 0l
 }

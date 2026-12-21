@@ -32,17 +32,17 @@ def AnimationCompositePaintable__new_1(var p_animationInterface : int64) : int64
     }
     return this
 }
-def AnimationCompositePaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AnimationCompositePaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paintXY_3__hOII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0l, 0l)
+        jm_paintXY_3__hOII__xGraphics_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def AnimationCompositePaintable__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paintThreedXYZ_4__hOIII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0l, 0l, 0l)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0l, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }

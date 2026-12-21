@@ -44,7 +44,7 @@ def AllBinaryCollisionManager__s_getInstance_0() : int64 {
     AllBinaryCollisionManager__clinit()
         return AllBinaryCollisionManager__sget_allBinaryCollisionManager()
 }
-def AllBinaryCollisionManager__m_process_3__pOOI(var this : int64; var p_layerManager : int64; var p_collidableInterfaceCompositeInterface : int64; var p_startIndex : int64) : int64 {
+def AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int(var this : int64; var p_layerManager : int64; var p_collidableInterfaceCompositeInterface : int64; var p_startIndex : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_collidableInterfaceCompositeInterface : int64 = p_collidableInterfaceCompositeInterface
     var l_startIndex : int64 = p_startIndex
@@ -54,12 +54,12 @@ return 0l
 }
         {
             var l_index : int64 = ji((l_startIndex + 1l))
-            var jfirst_N69978 : bool = true
+            var jfirst_N69984 : bool = true
             while (true) {
-                if ((!jfirst_N69978)) {
+                if ((!jfirst_N69984)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N69978 = false
+                jfirst_N69984 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -67,7 +67,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_collide_3__hOOO(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+            jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
             if ((jexc != 0l)) {
 break
 }
@@ -78,7 +78,7 @@ return 0l
 }
     return 0l
 }
-def AllBinaryCollisionManager__m_collide_3__pOOO(var this : int64; var p_layerManager : int64; var p_collidableInterfaceCompositeInterface : int64; var p_collidableInterfaceCompositeInterface2 : int64) : int64 {
+def AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(var this : int64; var p_layerManager : int64; var p_collidableInterfaceCompositeInterface : int64; var p_collidableInterfaceCompositeInterface2 : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_collidableInterfaceCompositeInterface : int64 = p_collidableInterfaceCompositeInterface
     var l_collidableInterfaceCompositeInterface2 : int64 = p_collidableInterfaceCompositeInterface2
@@ -90,13 +90,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface))) {
-            if (jt(jm_isCollisionInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))) {
-                jm_collideInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+        if (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface))) {
+            if (jt(jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))) {
+                jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_collideInterface_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
+                jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
                 if ((jexc != 0l)) {
 return 0l
 }

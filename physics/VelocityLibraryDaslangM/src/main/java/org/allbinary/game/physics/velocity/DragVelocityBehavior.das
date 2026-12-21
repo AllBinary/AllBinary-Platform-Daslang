@@ -39,7 +39,7 @@ def DragVelocityBehavior__new_0() : int64 {
     }
     return this
 }
-def DragVelocityBehavior__m_reduce_3__pOII(var this : int64; var p_velocityProperties : int64; var p_nominator : int64; var p_denominator : int64) : int64 {
+def DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int(var this : int64; var p_velocityProperties : int64; var p_nominator : int64; var p_denominator : int64) : int64 {
     var l_velocityProperties : int64 = p_velocityProperties
     var l_nominator : int64 = p_nominator
     var l_denominator : int64 = p_denominator
@@ -73,7 +73,7 @@ return 0l
         }
     return 0l
 }
-def DragVelocityBehavior__m_reduceX_3__pOII(var this : int64; var p_velocityProperties : int64; var p_nominator : int64; var p_denominator : int64) : int64 {
+def DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(var this : int64; var p_velocityProperties : int64; var p_nominator : int64; var p_denominator : int64) : int64 {
     var l_velocityProperties : int64 = p_velocityProperties
     var l_nominator : int64 = p_nominator
     var l_denominator : int64 = p_denominator
@@ -93,7 +93,7 @@ return 0l
         }
     return 0l
 }
-def DragVelocityBehavior__m_reduceY_3__pOII(var this : int64; var p_velocityProperties : int64; var p_nominator : int64; var p_denominator : int64) : int64 {
+def DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(var this : int64; var p_velocityProperties : int64; var p_nominator : int64; var p_denominator : int64) : int64 {
     var l_velocityProperties : int64 = p_velocityProperties
     var l_nominator : int64 = p_nominator
     var l_denominator : int64 = p_denominator

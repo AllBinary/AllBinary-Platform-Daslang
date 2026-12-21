@@ -54,8 +54,8 @@ return 0l
         var l_idsWithTypeList : int64 = 0l
         var l_key : int64 = 0l
         var l_basicPlatormGeographicMapCellType : int64 = 0l
-        while (jt(jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration))) {
-            l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)
+        while (jt(jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration))) {
+            l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)
             if ((jexc != 0l)) {
 break
 }
@@ -115,7 +115,7 @@ def BasicPlatormGeographicMapCellTypeFactory__m_getEndType_0(var this : int64) :
 def BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0(var this : int64) : int64 {
         return 0l
 }
-def BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO(var this : int64; var p_cellType : int64) : int64 {
+def BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(var this : int64; var p_cellType : int64) : int64 {
     var l_cellType : int64 = p_cellType
         if (jt(jb((jm_getType_0(l_cellType) == 0l)))) {
             return 1l

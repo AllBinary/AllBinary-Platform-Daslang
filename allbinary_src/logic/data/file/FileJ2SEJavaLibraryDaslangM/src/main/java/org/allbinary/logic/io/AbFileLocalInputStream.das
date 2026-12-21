@@ -14,7 +14,7 @@ def AbFileLocalInputStream__initFields(var this : int64) : int64 {
 }
 def AbFileLocalInputStream__init_1(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
-        AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
+        AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
         if ((jexc != 0l)) {
 return 0l
 }

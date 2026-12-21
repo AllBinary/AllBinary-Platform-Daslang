@@ -43,7 +43,7 @@ def NullOutputStream__m_write_1__pI(var this : int64; var p_b : int64) : int64 {
     var l_b : int64 = p_b
     return 0l
 }
-def NullOutputStream__m_write_3__pAII(var this : int64; var p_b : int64; var p_off : int64; var p_len : int64) : int64 {
+def NullOutputStream__m_write_3__pAII__xbyteA_int_int(var this : int64; var p_b : int64; var p_off : int64; var p_len : int64) : int64 {
     var l_b : int64 = p_b
     var l_off : int64 = p_off
     var l_len : int64 = p_len

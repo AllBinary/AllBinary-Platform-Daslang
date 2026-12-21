@@ -22,7 +22,7 @@ def GameScrollMenuPaintable__init_4(var this : int64; var p_mainDemoStatePaintab
 return 0l
 }
         GameScrollMenuPaintable__initFields(this)
-        jm_setColor_1__hO(this, l_basicColor)
+        jm_setColor_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -49,11 +49,11 @@ return 0l
 }
     return 0l
 }
-def GameScrollMenuPaintable__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     return 0l
 }
-def GameScrollMenuPaintable__m_setColor_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         var l_mainGameDemoStatePaintable : int64 = jm_getMainDemoStatePaintable_0(this)
         if ((jexc != 0l)) {
@@ -67,11 +67,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor)
+        jm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -97,7 +97,7 @@ break
 break
 }
             if (jt(jb((l_stringComponent != 0l)))) {
-                jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor)
+                jm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent, l_basicColor)
                 if ((jexc != 0l)) {
 break
 }

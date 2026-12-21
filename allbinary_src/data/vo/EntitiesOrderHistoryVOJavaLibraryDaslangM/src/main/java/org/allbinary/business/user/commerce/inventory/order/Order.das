@@ -168,7 +168,7 @@ def Order__m_viewOrder_1__pS(var this : int64; var p_paymentMethod : int64) : in
     var l_paymentMethod : int64 = p_paymentMethod
         return jr_str("Create your own Order.viewOrder")
 }
-def Order__m_emailOrder_3__pSSO(var this : int64; var p_userName : int64; var p_paymentMethod : int64; var p_storeFrontInterface : int64) : int64 {
+def Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface(var this : int64; var p_userName : int64; var p_paymentMethod : int64; var p_storeFrontInterface : int64) : int64 {
     var l_userName : int64 = p_userName
     var l_paymentMethod : int64 = p_paymentMethod
     var l_storeFrontInterface : int64 = p_storeFrontInterface
@@ -217,7 +217,7 @@ return 0l
 }
         return l_hashMap
 }
-def Order__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def Order__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_hashMap : int64 = jm_toHashMapOrder_0(this)
         if ((jexc != 0l)) {
@@ -259,7 +259,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if ((jexc != 0l)) {
 break
 }

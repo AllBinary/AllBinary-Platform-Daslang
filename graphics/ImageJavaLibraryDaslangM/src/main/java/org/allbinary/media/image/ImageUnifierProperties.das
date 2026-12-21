@@ -39,7 +39,7 @@ def ImageUnifierProperties__m_getHeight_0(var this : int64) : int64 {
 def ImageUnifierProperties__m_getRows_0(var this : int64) : int64 {
         return ImageUnifierProperties__uget_rows(this)
 }
-def ImageUnifierProperties__m_setRows_1__pO(var this : int64; var p_rows : int64) : int64 {
+def ImageUnifierProperties__m_setRows_1__pO__xInteger(var this : int64; var p_rows : int64) : int64 {
     var l_rows : int64 = p_rows
         ImageUnifierProperties__uset_rows(this, l_rows)
     return 0l
@@ -47,7 +47,7 @@ def ImageUnifierProperties__m_setRows_1__pO(var this : int64; var p_rows : int64
 def ImageUnifierProperties__m_getColumns_0(var this : int64) : int64 {
         return ImageUnifierProperties__uget_columns(this)
 }
-def ImageUnifierProperties__m_setColumns_1__pO(var this : int64; var p_columns : int64) : int64 {
+def ImageUnifierProperties__m_setColumns_1__pO__xInteger(var this : int64; var p_columns : int64) : int64 {
     var l_columns : int64 = p_columns
         ImageUnifierProperties__uset_columns(this, l_columns)
     return 0l
@@ -55,7 +55,7 @@ def ImageUnifierProperties__m_setColumns_1__pO(var this : int64; var p_columns :
 def ImageUnifierProperties__m_getImageUnifierCell_0(var this : int64) : int64 {
         return ImageUnifierProperties__uget_imageUnifierCell(this)
 }
-def ImageUnifierProperties__m_setImageUnifierCell_1__pO(var this : int64; var p_imageUnifierCell : int64) : int64 {
+def ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell(var this : int64; var p_imageUnifierCell : int64) : int64 {
     var l_imageUnifierCell : int64 = p_imageUnifierCell
         ImageUnifierProperties__uset_imageUnifierCell(this, l_imageUnifierCell)
     return 0l

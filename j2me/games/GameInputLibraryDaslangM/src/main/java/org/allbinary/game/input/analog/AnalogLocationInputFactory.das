@@ -63,7 +63,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_add_1__hO(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput)
+            jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput)
             if ((jexc != 0l)) {
 return 0l
 }

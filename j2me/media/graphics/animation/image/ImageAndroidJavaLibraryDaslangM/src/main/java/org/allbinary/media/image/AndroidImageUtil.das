@@ -43,7 +43,7 @@ def AndroidImageUtil__s_getInstance_0() : int64 {
     AndroidImageUtil__clinit()
         return AndroidImageUtil__sget_instance()
 }
-def AndroidImageUtil__m_paintBitmap_3__pOOO(var this : int64; var p_bitmap : int64; var p_originalBitmap : int64; var p_paint : int64) : int64 {
+def AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint(var this : int64; var p_bitmap : int64; var p_originalBitmap : int64; var p_paint : int64) : int64 {
     var l_bitmap : int64 = p_bitmap
     var l_originalBitmap : int64 = p_originalBitmap
     var l_paint : int64 = p_paint
@@ -55,17 +55,17 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBitmap_1__hO(l_canvas, l_bitmap)
+        jm_setBitmap_1__hO__xBitmap(l_canvas, l_bitmap)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_drawBitmap_4__hODDO(l_canvas, l_originalBitmap, jd(0.0lf), jd(0.0lf), l_paint)
+        jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint(l_canvas, l_originalBitmap, jd(0.0lf), jd(0.0lf), l_paint)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def AndroidImageUtil__m_paint_3__pOOO(var this : int64; var p_image : int64; var p_originalImage : int64; var p_paint : int64) : int64 {
+def AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint(var this : int64; var p_image : int64; var p_originalImage : int64; var p_paint : int64) : int64 {
     var l_image : int64 = p_image
     var l_originalImage : int64 = p_originalImage
     var l_paint : int64 = p_paint
@@ -85,7 +85,7 @@ return 0l
 }
     return 0l
 }
-def AndroidImageUtil__m_rotate_4__pOOOO(var this : int64; var p_image : int64; var p_originalImage : int64; var p_matrix : int64; var p_paint : int64) : int64 {
+def AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint(var this : int64; var p_image : int64; var p_originalImage : int64; var p_matrix : int64; var p_paint : int64) : int64 {
     var l_image : int64 = p_image
     var l_originalImage : int64 = p_originalImage
     var l_matrix : int64 = p_matrix
@@ -99,7 +99,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_concat_1__hO(l_canvas, l_matrix)
+        jm_concat_1__hO__xMatrix(l_canvas, l_matrix)
         if ((jexc != 0l)) {
 return 0l
 }

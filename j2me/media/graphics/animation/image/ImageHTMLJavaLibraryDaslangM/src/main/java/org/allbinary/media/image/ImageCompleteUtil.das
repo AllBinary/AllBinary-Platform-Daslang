@@ -52,7 +52,7 @@ def ImageCompleteUtil__s_getInstance_0() : int64 {
     ImageCompleteUtil__clinit()
         return ImageCompleteUtil__sget_instance()
 }
-def ImageCompleteUtil__m_waitForImage_2__pOS(var this : int64; var p_image : int64; var p_name : int64) : int64 {
+def ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(var this : int64; var p_image : int64; var p_name : int64) : int64 {
     var l_image : int64 = p_image
     var l_name : int64 = p_name
         jm_setStartTime_0(ImageCompleteUtil__uget_timeDelayHelper(this))
@@ -65,7 +65,7 @@ return 0l
 }
     return 0l
 }
-def ImageCompleteUtil__m_isReady_3__pOSO(var this : int64; var p_image : int64; var p_name : int64; var p_timeDelayHelper : int64) : int64 {
+def ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper(var this : int64; var p_image : int64; var p_name : int64; var p_timeDelayHelper : int64) : int64 {
     var l_image : int64 = p_image
     var l_name : int64 = p_name
     var l_timeDelayHelper : int64 = p_timeDelayHelper
@@ -81,7 +81,7 @@ return 0l
         }
         return 1l
 }
-def ImageCompleteUtil__m_waitForATime_3__pOSO(var this : int64; var p_image : int64; var p_name : int64; var p_timeDelayHelper : int64) : int64 {
+def ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper(var this : int64; var p_image : int64; var p_name : int64; var p_timeDelayHelper : int64) : int64 {
     var l_image : int64 = p_image
     var l_name : int64 = p_name
     var l_timeDelayHelper : int64 = p_timeDelayHelper
@@ -108,7 +108,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_objectArray : int64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+        var l_objectArray : int64 = jm_getKeysAsArray_1__hO__xHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -119,12 +119,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N72961 : bool = true
+            var jfirst_N73002 : bool = true
             while (true) {
-                if ((!jfirst_N72961)) {
+                if ((!jfirst_N73002)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N72961 = false
+                jfirst_N73002 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }

@@ -65,7 +65,7 @@ def AbBasicCrypt__m_init_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            Security__s_addProvider_1__hO(l_sunJce)
+            Security__s_addProvider_1__hO__xProvider(l_sunJce)
             if ((jexc != 0l)) {
 break
 }
@@ -77,7 +77,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbBasicCrypt__uset_secretKey(this, jm_generateSecret_1__hO(l_keyFactory, l_keySpec))
+            AbBasicCrypt__uset_secretKey(this, jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec))
             if ((jexc != 0l)) {
 break
 }
@@ -104,7 +104,7 @@ return 0l
 }
     return 0l
 }
-def AbBasicCrypt__m_encrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def AbBasicCrypt__m_encrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         while (true) {
             jm_init_2__hUO(AbBasicCrypt__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), AbBasicCrypt__uget_secretKey(this))
@@ -115,7 +115,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_encrypted : int64 = jm_doFinal_1__hA(AbBasicCrypt__uget_cipher(this), l_array)
+            var l_encrypted : int64 = jm_doFinal_1__hA__xbyteA(AbBasicCrypt__uget_cipher(this), l_array)
             if ((jexc != 0l)) {
 break
 }
@@ -183,7 +183,7 @@ return 0l
 }
     return 0l
 }
-def AbBasicCrypt__m_decrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def AbBasicCrypt__m_decrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         while (true) {
             jm_init_2__hUO(AbBasicCrypt__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), AbBasicCrypt__uget_secretKey(this))
@@ -242,7 +242,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_decrypted : int64 = jm_doFinal_1__hA(AbBasicCrypt__uget_cipher(this), l_result)
+            var l_decrypted : int64 = jm_doFinal_1__hA__xbyteA(AbBasicCrypt__uget_cipher(this), l_result)
             if ((jexc != 0l)) {
 break
 }

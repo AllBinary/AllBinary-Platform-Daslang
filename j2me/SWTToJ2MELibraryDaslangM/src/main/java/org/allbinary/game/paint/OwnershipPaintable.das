@@ -62,7 +62,7 @@ def OwnershipPaintable__new_0() : int64 {
     }
     return this
 }
-def OwnershipPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -82,7 +82,7 @@ return 0l
 }
     return 0l
 }
-def OwnershipPaintable__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         OwnershipPaintable__uset_basicColor(this, l_basicColor)
         OwnershipPaintable__uset_color(this, jm_intValue_0(l_basicColor))
@@ -94,9 +94,9 @@ return 0l
 def OwnershipPaintable__m_getBasicColorP_0(var this : int64) : int64 {
         return OwnershipPaintable__uget_basicColor(this)
 }
-def OwnershipPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def OwnershipPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(OwnershipPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

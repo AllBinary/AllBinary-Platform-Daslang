@@ -69,7 +69,7 @@ return 0l
 }
     return 0l
 }
-def TouchButtonFactory__m_toggle_2__pZO(var this : int64; var p_save : int64; var p_list : int64) : int64 {
+def TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList(var this : int64; var p_save : int64; var p_list : int64) : int64 {
     var l_save : int64 = p_save
     var l_list : int64 = p_list
         if (jt(jb((l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))))) {
@@ -92,7 +92,7 @@ def TouchButtonFactory__m_toggle_2__pZO(var this : int64; var p_save : int64; va
         }
     return 0l
 }
-def TouchButtonFactory__m_setList_1__pO(var this : int64; var p_list : int64) : int64 {
+def TouchButtonFactory__m_setList_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         if (jt(jb((l_list == 0l)))) {
             jthrow(Exception__new_1(jr_str("Null List")))

@@ -57,11 +57,11 @@ def VectorRotationGenerator__new_0() : int64 {
     }
     return this
 }
-def VectorRotationGenerator__m_getInstance_1__pO(var this : int64; var p_vectorRotationInfo : int64) : int64 {
+def VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo(var this : int64; var p_vectorRotationInfo : int64) : int64 {
     var l_vectorRotationInfo : int64 = p_vectorRotationInfo
         return jm_getInstanceFrames_4__hIIUI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo))
 }
-def VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(var this : int64; var p_width : int64; var p_height : int64; var p_points : int64; var p_frames : int64) : int64 {
+def VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int(var this : int64; var p_width : int64; var p_height : int64; var p_points : int64; var p_frames : int64) : int64 {
     var l_width : int64 = p_width
     var l_height : int64 = p_height
     var l_points : int64 = p_points
@@ -113,7 +113,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_newPoints : int64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
+            var l_newPoints : int64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
             if ((jexc != 0l)) {
 break
 }
@@ -137,7 +137,7 @@ return 0l
 }
     return 0l
 }
-def VectorRotationGenerator__m_getListAtAngle_4__pIIOO(var this : int64; var p_width : int64; var p_height : int64; var p_pointBasicArrayList : int64; var p_angle : int64) : int64 {
+def VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle(var this : int64; var p_width : int64; var p_height : int64; var p_pointBasicArrayList : int64; var p_angle : int64) : int64 {
     var l_width : int64 = p_width
     var l_height : int64 = p_height
     var l_pointBasicArrayList : int64 = p_pointBasicArrayList
@@ -154,7 +154,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle)
+        jm_rotateToAngle_1__hO__xAngle(l_graphicsPipe, l_angle)
         if ((jexc != 0l)) {
 return 0l
 }

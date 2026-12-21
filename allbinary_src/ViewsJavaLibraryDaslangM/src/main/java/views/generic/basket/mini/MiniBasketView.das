@@ -35,7 +35,7 @@ def MiniBasketView__new_1(var p_transformInfoInterface : int64) : int64 {
     }
     return this
 }
-def MiniBasketView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def MiniBasketView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_basketInterface : int64 = jm_getBasket_0(jm_getOrder_0(jm_getWeblisketSession_0(this)))
@@ -54,7 +54,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_totalNumberNode, l_totalNumberTextNode)
+            jm_appendChild_1__hO__xNode(l_totalNumberNode, l_totalNumberTextNode)
             if ((jexc != 0l)) {
 break
 }
@@ -66,7 +66,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_totalWeightNode, l_totalWeightTextNode)
+            jm_appendChild_1__hO__xNode(l_totalWeightNode, l_totalWeightTextNode)
             if ((jexc != 0l)) {
 break
 }
@@ -78,19 +78,19 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_subTotalNode, l_subTotalTextNode)
+            jm_appendChild_1__hO__xNode(l_subTotalNode, l_subTotalTextNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_basketNode, l_totalNumberNode)
+            jm_appendChild_1__hO__xNode(l_basketNode, l_totalNumberNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_basketNode, l_totalWeightNode)
+            jm_appendChild_1__hO__xNode(l_basketNode, l_totalWeightNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_basketNode, l_subTotalNode)
+            jm_appendChild_1__hO__xNode(l_basketNode, l_subTotalNode)
             if ((jexc != 0l)) {
 break
 }
@@ -116,7 +116,7 @@ return 0l
     return 0l
 }
 def MiniBasketView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

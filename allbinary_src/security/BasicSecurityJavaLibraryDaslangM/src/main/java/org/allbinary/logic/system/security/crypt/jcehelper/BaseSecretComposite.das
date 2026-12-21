@@ -39,11 +39,11 @@ def BaseSecretComposite__new_0() : int64 {
     }
     return this
 }
-def BaseSecretComposite__m_encrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def BaseSecretComposite__m_encrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
 }
-def BaseSecretComposite__m_decrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def BaseSecretComposite__m_decrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
 }

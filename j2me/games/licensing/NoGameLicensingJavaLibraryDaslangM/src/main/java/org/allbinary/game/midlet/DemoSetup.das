@@ -28,7 +28,7 @@ def DemoSetup__new_0() : int64 {
     }
     return this
 }
-def DemoSetup__m_init_1__pO(var this : int64; var p_gameMidlet : int64) : int64 {
+def DemoSetup__m_init_1__pO__xGameMidlet(var this : int64; var p_gameMidlet : int64) : int64 {
     var l_gameMidlet : int64 = p_gameMidlet
     return 0l
 }

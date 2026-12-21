@@ -41,20 +41,20 @@ return 0l
 }
     return 0l
 }
-def RTSLayerInfoPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def RTSLayerInfoPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO(var this : int64; var p_hudPaintable : int64) : int64 {
+def RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable(var this : int64; var p_hudPaintable : int64) : int64 {
     var l_hudPaintable : int64 = p_hudPaintable
         RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable)
     return 0l
 }
-def RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO(var this : int64; var p_hudPaintable : int64) : int64 {
+def RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable(var this : int64; var p_hudPaintable : int64) : int64 {
     var l_hudPaintable : int64 = p_hudPaintable
         jm_updateSelectionInfo_0(l_hudPaintable)
         if ((jexc != 0l)) {

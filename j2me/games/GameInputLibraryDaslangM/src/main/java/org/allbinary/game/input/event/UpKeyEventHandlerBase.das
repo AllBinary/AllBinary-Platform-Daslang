@@ -56,10 +56,10 @@ def UpKeyEventHandlerBase__new_0() : int64 {
     }
     return this
 }
-def UpKeyEventHandlerBase__m_addListener_1__pO(var this : int64; var p_playerGameInput : int64) : int64 {
+def UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput(var this : int64; var p_playerGameInput : int64) : int64 {
     var l_playerGameInput : int64 = p_playerGameInput
-        if (jt(jnot(jm_contains_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput)))) {
-            jm_add_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput)
+        if (jt(jnot(jm_contains_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput)))) {
+            jm_add_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -77,31 +77,31 @@ return 0l
 }
     return 0l
 }
-def UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(var this : int64; var p_eventListenerInterface : int64) : int64 {
+def UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(var this : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventListenerInterface : int64 = p_eventListenerInterface
-        jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+        jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+        BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def UpKeyEventHandlerBase__m_removeListener_1__pO(var this : int64; var p_eventListenerInterface : int64) : int64 {
+def UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface(var this : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventListenerInterface : int64 = p_eventListenerInterface
-        jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+        jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def UpKeyEventHandlerBase__m_fireEventForInteger_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         {
             var l_index : int64 = jm_size_0(UpKeyEventHandlerBase__uget_list(this))
@@ -116,7 +116,7 @@ def UpKeyEventHandlerBase__m_fireEventForInteger_1__pO(var this : int64; var p_e
                 if ((jexc != 0l)) {
 break
 }
-                jm_onUpKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+                jm_onUpKeyEvent_1__hO__xInteger(l_playerGameInput, l_eventObject)
                 if ((jexc != 0l)) {
 break
 }
@@ -146,7 +146,7 @@ return 0l
                 if ((jexc != 0l)) {
 break
 }
-                jm_processForInteger_2__hOO(this, l_eventObject, l_eventListenerInterface)
+                jm_processForInteger_2__hOO__xInteger_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
                 if ((jexc != 0l)) {
 break
 }
@@ -170,11 +170,11 @@ return 0l
 }
     return 0l
 }
-def UpKeyEventHandlerBase__m_processForInteger_2__pOO(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
+def UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     var l_eventListenerInterface : int64 = p_eventListenerInterface
         var l_upKeyEventListenerInterface : int64 = l_eventListenerInterface
-        jm_onUpKeyEvent_1__hO(l_upKeyEventListenerInterface, l_eventObject)
+        jm_onUpKeyEvent_1__hO__xInteger(l_upKeyEventListenerInterface, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }

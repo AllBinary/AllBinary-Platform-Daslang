@@ -39,7 +39,7 @@ def CategoryView__new_1(var p_categoryInterface : int64) : int64 {
 def CategoryView__m_getCategoryInterface_0(var this : int64) : int64 {
         return CategoryView__uget_categoryInterface(this)
 }
-def CategoryView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def CategoryView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0()))
         if ((jexc != 0l)) {
@@ -75,9 +75,9 @@ return 0l
 break
 }
             var l_categoryPropertiesInterface : int64 = 0l
-            if (jt(InterfaceUtil__s_isImplemented_2__hSO(jr_str("CategoryPropertiesInterface"), l_anyType))) {
+            if (jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str("CategoryPropertiesInterface"), l_anyType))) {
                 l_categoryPropertiesInterface = l_anyType
-            } elif (jt(InterfaceUtil__s_isImplemented_2__hSO(jr_str("CategoryInterface"), l_anyType))) {
+            } elif (jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str("CategoryInterface"), l_anyType))) {
                 var l_categoryInterface : int64 = l_anyType
                 l_categoryPropertiesInterface = jm_getProperties_0(l_categoryInterface)
                 if ((jexc != 0l)) {
@@ -93,11 +93,11 @@ break
 break
 }
             }
-            var l_childCategoryNode : int64 = jm_toXmlNode_1__hO(CategoryPropertiesView__new_1(l_categoryPropertiesInterface), l_document)
+            var l_childCategoryNode : int64 = jm_toXmlNode_1__hO__xDocument(CategoryPropertiesView__new_1(l_categoryPropertiesInterface), l_document)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_node, l_childCategoryNode)
+            jm_appendChild_1__hO__xNode(l_node, l_childCategoryNode)
             if ((jexc != 0l)) {
 break
 }

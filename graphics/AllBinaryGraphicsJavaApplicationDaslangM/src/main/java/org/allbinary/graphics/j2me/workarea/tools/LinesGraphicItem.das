@@ -197,7 +197,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_pointOneNode : int64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), jgetf_POINTONE(PointsDomUtil__s_getInstance_0()), l_pointNodes)
+            var l_pointOneNode : int64 = jm_searchNodeList_2__hSO__xString_BasicArrayList(DomHelper__s_getInstance_0(), jgetf_POINTONE(PointsDomUtil__s_getInstance_0()), l_pointNodes)
             if ((jexc != 0l)) {
 break
 }
@@ -206,7 +206,7 @@ break
 break
 }
             if (jt(jb((l_index == ji((l_numberOfLines - 1l)))))) {
-                var l_pointTwoNode : int64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), jgetf_POINTTWO(PointsDomUtil__s_getInstance_0()), l_pointNodes)
+                var l_pointTwoNode : int64 = jm_searchNodeList_2__hSO__xString_BasicArrayList(DomHelper__s_getInstance_0(), jgetf_POINTTWO(PointsDomUtil__s_getInstance_0()), l_pointNodes)
                 if ((jexc != 0l)) {
 break
 }
@@ -327,13 +327,13 @@ def LinesGraphicItem__s_getStaticName_0() : int64 {
     LinesGraphicItem__clinit()
         return LinesGraphicItem__sget_NAME()
 }
-def LinesGraphicItem__m_addPoint_1__pO(var this : int64; var p_pointNodes : int64) : int64 {
+def LinesGraphicItem__m_addPoint_1__pO__xNodeList(var this : int64; var p_pointNodes : int64) : int64 {
     var l_pointNodes : int64 = p_pointNodes
-        var l_list : int64 = jm_getWithoutTextNodes_1__hO(DomHelper__s_getInstance_0(), l_pointNodes)
+        var l_list : int64 = jm_getWithoutTextNodes_1__hO__xNodeList(DomHelper__s_getInstance_0(), l_pointNodes)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_xNode : int64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), jgetf_X(PositionStrings__s_getInstance_0()), l_list)
+        var l_xNode : int64 = jm_searchNodeList_2__hSO__xString_BasicArrayList(DomHelper__s_getInstance_0(), jgetf_X(PositionStrings__s_getInstance_0()), l_list)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -345,7 +345,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_yNode : int64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), jgetf_Y(PositionStrings__s_getInstance_0()), l_list)
+        var l_yNode : int64 = jm_searchNodeList_2__hSO__xString_BasicArrayList(DomHelper__s_getInstance_0(), jgetf_Y(PositionStrings__s_getInstance_0()), l_list)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -361,15 +361,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addPoint_1__hO(this, l_point)
+        jm_addPoint_1__hO__xGPoint(this, l_point)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def LinesGraphicItem__m_addPoint_1__pO(var this : int64; var p_point : int64) : int64 {
+def LinesGraphicItem__m_addPoint_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
-        jm_add_1__hO(jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_point)
+        jm_add_1__hO__xGPoint(jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_point)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -377,11 +377,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point)))
+        jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1l))))
+        jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1l))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -403,7 +403,7 @@ return 0l
 return 0l
 }
             if (jt(jb((l_index > 0l)))) {
-                jm_remove_1__hO(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), l_index))
+                jm_remove_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), l_index))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -426,7 +426,7 @@ def LinesGraphicItem__m_activate_0(var this : int64) : int64 {
         LinesGraphicItem__uset_active(this, 1l)
     return 0l
 }
-def LinesGraphicItem__m_duplicatePoints_1__pO(var this : int64; var p_list : int64) : int64 {
+def LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_size : int64 = jm_size_0(l_list)
         if ((jexc != 0l)) {
@@ -452,11 +452,11 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point)))
+                jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point)))
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1l))))
+                jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1l))))
                 if ((jexc != 0l)) {
 break
 }
@@ -486,12 +486,12 @@ return 0l
 def LinesGraphicItem__m_getAngle_0(var this : int64) : int64 {
         return Math__s_toDegrees_1(LinesGraphicItem__uget_theta(this))
 }
-def LinesGraphicItem__m_setFulcrumPoint_1__pO(var this : int64; var p_point : int64) : int64 {
+def LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         LinesGraphicItem__uset_fulcrumPoint(this, l_point)
     return 0l
 }
-def LinesGraphicItem__m_paint_5__pOOOII(var this : int64; var p_g : int64; var p_canvasAngle : int64; var p_dimension : int64; var p_x : int64; var p_y : int64) : int64 {
+def LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int(var this : int64; var p_g : int64; var p_canvasAngle : int64; var p_dimension : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_g : int64 = p_g
     var l_canvasAngle : int64 = p_canvasAngle
     var l_dimension : int64 = p_dimension
@@ -503,7 +503,7 @@ def LinesGraphicItem__m_paint_5__pOOOII(var this : int64; var p_g : int64; var p
             if ((jexc != 0l)) {
 break
 }
-            jm_setStroke_1__hO(l_graphics, BasicStroke__new_1(l_x))
+            jm_setStroke_1__hO__xBasicStroke(l_graphics, BasicStroke__new_1(l_x))
             if ((jexc != 0l)) {
 break
 }
@@ -574,7 +574,7 @@ return 0l
 }
     return 0l
 }
-def LinesGraphicItem__m_toDom_1__pO(var this : int64; var p_canvasDom : int64) : int64 {
+def LinesGraphicItem__m_toDom_1__pO__xCanvasDom(var this : int64; var p_canvasDom : int64) : int64 {
     var l_canvasDom : int64 = p_canvasDom
         return jm_toDom_2__hOU(PointsDomUtil__s_getInstance_0(), l_canvasDom, jm_getPoints_0(LinesGraphicItem__uget_points(this)))
 }
@@ -584,7 +584,7 @@ def LinesGraphicItem__m_isValid_0(var this : int64) : int64 {
 def LinesGraphicItem__m_getPointsInterface_0(var this : int64) : int64 {
         return LinesGraphicItem__uget_points(this)
 }
-def LinesGraphicItem__m_setPointsInterface_1__pO(var this : int64; var p_points : int64) : int64 {
+def LinesGraphicItem__m_setPointsInterface_1__pO__xPoints(var this : int64; var p_points : int64) : int64 {
     var l_points : int64 = p_points
         LinesGraphicItem__uset_points(this, l_points)
     return 0l
@@ -592,12 +592,12 @@ def LinesGraphicItem__m_setPointsInterface_1__pO(var this : int64; var p_points 
 def LinesGraphicItem__m_getColor_0(var this : int64) : int64 {
         return LinesGraphicItem__uget_color(this)
 }
-def LinesGraphicItem__m_setColor_1__pO(var this : int64; var p_color : int64) : int64 {
+def LinesGraphicItem__m_setColor_1__pO__xColor(var this : int64; var p_color : int64) : int64 {
     var l_color : int64 = p_color
         LinesGraphicItem__uset_color(this, l_color)
     return 0l
 }
-def LinesGraphicItem__m_mouseClicked_3__pOII(var this : int64; var p_mouseEvent : int64; var p_x : int64; var p_y : int64) : int64 {
+def LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int(var this : int64; var p_mouseEvent : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -615,7 +615,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_addPoint_1__hO(this, l_point)
+                jm_addPoint_1__hO__xGPoint(this, l_point)
                 if ((jexc != 0l)) {
 break
 }
@@ -645,33 +645,33 @@ return 0l
 }
     return 0l
 }
-def LinesGraphicItem__m_mouseEntered_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def LinesGraphicItem__m_mouseEntered_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     return 0l
 }
-def LinesGraphicItem__m_mouseExited_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def LinesGraphicItem__m_mouseExited_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     return 0l
 }
-def LinesGraphicItem__m_mousePressed_3__pOII(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
-    var l_mouseEvent : int64 = p_mouseEvent
-    var l_xPixelsPerCell : int64 = p_xPixelsPerCell
-    var l_yPixelsPerCell : int64 = p_yPixelsPerCell
-    return 0l
-}
-def LinesGraphicItem__m_mouseReleased_3__pOII(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
+def LinesGraphicItem__m_mousePressed_3__pOII__xMouseEvent_int_int(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     var l_xPixelsPerCell : int64 = p_xPixelsPerCell
     var l_yPixelsPerCell : int64 = p_yPixelsPerCell
     return 0l
 }
-def LinesGraphicItem__m_mouseDragged_3__pOII(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
+def LinesGraphicItem__m_mouseReleased_3__pOII__xMouseEvent_int_int(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     var l_xPixelsPerCell : int64 = p_xPixelsPerCell
     var l_yPixelsPerCell : int64 = p_yPixelsPerCell
     return 0l
 }
-def LinesGraphicItem__m_mouseMoved_3__pOII(var this : int64; var p_mouseEvent : int64; var p_x : int64; var p_y : int64) : int64 {
+def LinesGraphicItem__m_mouseDragged_3__pOII__xMouseEvent_int_int(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
+    var l_mouseEvent : int64 = p_mouseEvent
+    var l_xPixelsPerCell : int64 = p_xPixelsPerCell
+    var l_yPixelsPerCell : int64 = p_yPixelsPerCell
+    return 0l
+}
+def LinesGraphicItem__m_mouseMoved_3__pOII__xMouseEvent_int_int(var this : int64; var p_mouseEvent : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -700,7 +700,7 @@ return 0l
 }
     return 0l
 }
-def LinesGraphicItem__m_keyPressed_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
         while (true) {
             var l_keyCode : int64 = jm_getKeyCode_0(l_keyEvent)
@@ -752,11 +752,11 @@ return 0l
 }
     return 0l
 }
-def LinesGraphicItem__m_keyReleased_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def LinesGraphicItem__m_keyReleased_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
     return 0l
 }
-def LinesGraphicItem__m_keyTyped_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def LinesGraphicItem__m_keyTyped_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
     return 0l
 }

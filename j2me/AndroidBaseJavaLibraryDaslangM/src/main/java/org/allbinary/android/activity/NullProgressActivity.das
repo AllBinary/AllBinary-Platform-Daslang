@@ -39,7 +39,7 @@ def NullProgressActivity__new_0() : int64 {
     }
     return this
 }
-def NullProgressActivity__m_runOnUiThread_1__pO(var this : int64; var p_action : int64) : int64 {
+def NullProgressActivity__m_runOnUiThread_1__pO__xRunnable(var this : int64; var p_action : int64) : int64 {
     var l_action : int64 = p_action
     return 0l
 }

@@ -132,7 +132,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_write_1__hO(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo)
+                    jm_write_1__hO__xLicenseInitInfo(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo)
                     if ((jexc != 0l)) {
 break
 }

@@ -29,11 +29,11 @@ def HealLayer__new_0() : int64 {
     }
     return this
 }
-def HealLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def HealLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
-def HealLayer__m_visit_1__pO(var this : int64; var p_healthInterface : int64) : int64 {
+def HealLayer__m_visit_1__pO__xHealthInterface(var this : int64; var p_healthInterface : int64) : int64 {
     var l_healthInterface : int64 = p_healthInterface
         if (jt(jm_isAlive_0(l_healthInterface))) {
             jm_healMax_0(l_healthInterface)

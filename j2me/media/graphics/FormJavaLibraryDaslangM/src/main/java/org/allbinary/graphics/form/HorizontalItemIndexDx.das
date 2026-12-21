@@ -32,11 +32,11 @@ def HorizontalItemIndexDx__new_1(var p_scrollCurrentSelectionForm : int64) : int
     }
     return this
 }
-def HorizontalItemIndexDx__m_getDx_4__pIOII(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def HorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
-        return jm_getXHorizontalForm_4__hIOII(HorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy)
+        return jm_getXHorizontalForm_4__hIOII__xint_ABCustomItem_int_int(HorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy)
 }
 

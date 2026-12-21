@@ -56,7 +56,7 @@ def DrawVerticalStringUtil__s_getInstance_0() : int64 {
     DrawVerticalStringUtil__clinit()
         return DrawVerticalStringUtil__sget_instance()
 }
-def DrawVerticalStringUtil__m_updateMeasurement_2__pOS(var this : int64; var p_graphics : int64; var p_string : int64) : int64 {
+def DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(var this : int64; var p_graphics : int64; var p_string : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_string : int64 = p_string
         var l_openGLFeatureUtil : int64 = OpenGLFeatureUtil__s_getInstance_0()
@@ -119,7 +119,7 @@ return 0l
         DrawVerticalStringUtil__uset_offsetXArray(this, l_offsetXArray)
     return 0l
 }
-def DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(var this : int64; var p_graphics : int64; var p_string : int64; var p_x : int64; var p_y : int64; var p_anchor : int64) : int64 {
+def DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int(var this : int64; var p_graphics : int64; var p_string : int64; var p_x : int64; var p_y : int64; var p_anchor : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_string : int64 = p_string
     var l_x : int64 = p_x
@@ -156,7 +156,7 @@ return 0l
 }
     return 0l
 }
-def DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(var this : int64; var p_graphics : int64; var p_string : int64; var p_offset : int64; var p_length : int64; var p_x : int64; var p_y : int64) : int64 {
+def DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(var this : int64; var p_graphics : int64; var p_string : int64; var p_offset : int64; var p_length : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_string : int64 = p_string
     var l_offset : int64 = p_offset
@@ -187,7 +187,7 @@ return 0l
 }
     return 0l
 }
-def DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(var this : int64; var p_graphics : int64; var p_stringArray : int64; var p_maxWidth : int64; var p_x : int64; var p_y : int64) : int64 {
+def DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int(var this : int64; var p_graphics : int64; var p_stringArray : int64; var p_maxWidth : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_stringArray : int64 = p_stringArray
     var l_maxWidth : int64 = p_maxWidth
@@ -243,7 +243,7 @@ break
                             l_currentLength = l_linePortion
                         }
                     }
-                    jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + jr_postinc(l_extraLines)))) * DrawVerticalStringUtil__uget_charHeight(this)))))))
+                    jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + jr_postinc(l_extraLines)))) * DrawVerticalStringUtil__uget_charHeight(this)))))))
                     if ((jexc != 0l)) {
 break
 }

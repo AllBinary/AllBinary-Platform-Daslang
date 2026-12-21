@@ -29,7 +29,7 @@ def AllBinaryLayerCircularPool__new_0() : int64 {
     }
     return this
 }
-def AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(var this : int64; var p_allbinaryLayerFactoryInterface : int64; var p_total : int64) : int64 {
+def AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int(var this : int64; var p_allbinaryLayerFactoryInterface : int64; var p_total : int64) : int64 {
     var l_allbinaryLayerFactoryInterface : int64 = p_allbinaryLayerFactoryInterface
     var l_total : int64 = p_total
         AllBinaryLayerCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_total))
@@ -42,12 +42,12 @@ return 0l
 }
         {
             var l_localIndex : int64 = 0l
-            var jfirst_N66933 : bool = true
+            var jfirst_N66939 : bool = true
             while (true) {
-                if ((!jfirst_N66933)) {
+                if ((!jfirst_N66939)) {
                     l_localIndex = ji((l_localIndex + 1l))
                 }
-                jfirst_N66933 = false
+                jfirst_N66939 = false
                 if ((!jt(jb((l_localIndex < l_total))))) {
                     break
                 }

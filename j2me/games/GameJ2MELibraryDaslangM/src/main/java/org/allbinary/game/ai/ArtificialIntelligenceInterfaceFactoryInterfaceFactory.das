@@ -55,9 +55,9 @@ def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0() : 
     ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit()
         return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON()
 }
-def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(var this : int64; var p_hashtable : int64) : int64 {
+def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable(var this : int64; var p_hashtable : int64) : int64 {
     var l_hashtable : int64 = p_hashtable
-        var l_typeInteger : int64 = jm_get_1__hO(l_hashtable, BasicAI__sget_ID())
+        var l_typeInteger : int64 = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_ID())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -71,9 +71,9 @@ return 0l
 }
         return l_artificialIntelligenceInterfaceFactoryInterface
 }
-def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(var this : int64; var p_artificialIntelligenceInterfaceFactoryInterface : int64) : int64 {
+def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface(var this : int64; var p_artificialIntelligenceInterfaceFactoryInterface : int64) : int64 {
     var l_artificialIntelligenceInterfaceFactoryInterface : int64 = p_artificialIntelligenceInterfaceFactoryInterface
-        jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
+        jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }

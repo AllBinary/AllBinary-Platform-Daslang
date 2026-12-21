@@ -102,10 +102,10 @@ def PlayerGameNotificationHud__new_4(var p_location : int64; var p_direction : i
     }
     return this
 }
-def PlayerGameNotificationHud__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         while (true) {
-            GameNotificationHud__m_updateMeasurement_1__hO(this, l_graphics)
+            GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
             if ((jexc != 0l)) {
 break
 }
@@ -165,7 +165,7 @@ return 0l
 }
         return PlayerGameNotificationHud__uget_point(this)
 }
-def PlayerGameNotificationHud__m_add_4__pSOOO(var this : int64; var p_string : int64; var p_seconds : int64; var p_basicColor : int64; var p_permanent : int64) : int64 {
+def PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(var this : int64; var p_string : int64; var p_seconds : int64; var p_basicColor : int64; var p_permanent : int64) : int64 {
     var l_string : int64 = p_string
     var l_seconds : int64 = p_seconds
     var l_basicColor : int64 = p_basicColor
@@ -178,7 +178,7 @@ def PlayerGameNotificationHud__m_add_4__pSOOO(var this : int64; var p_string : i
 return 0l
 }
             }
-            jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor)
+            jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -187,7 +187,7 @@ return 0l
 return 0l
 }
         } else {
-            jm_add_3__hSOO(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor)
+            jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -254,7 +254,7 @@ return 0l
             l_iTime = 500l
         }
         jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this), l_iTime)
-        jm_setBasicColorP_1__hO(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0l))
+        jm_setBasicColorP_1__hO__xBasicColor(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -297,7 +297,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBasicColorP_1__hO(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index))
+        jm_setBasicColorP_1__hO__xBasicColor(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -318,13 +318,13 @@ return 0l
 }
     return 0l
 }
-def PlayerGameNotificationHud__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def PlayerGameNotificationHud__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        GameNotificationHud__m_paintString_2__hOS(this, l_graphics, PlayerGameNotificationHud__uget_string(this))
+        GameNotificationHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PlayerGameNotificationHud__uget_string(this))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -29,11 +29,11 @@ def LifeLayer__new_0() : int64 {
     }
     return this
 }
-def LifeLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def LifeLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
-def LifeLayer__m_visit_1__pO(var this : int64; var p_lifeInterface : int64) : int64 {
+def LifeLayer__m_visit_1__pO__xLife(var this : int64; var p_lifeInterface : int64) : int64 {
     var l_lifeInterface : int64 = p_lifeInterface
         jm_add_1__hI(l_lifeInterface, jr_i16(1l))
         if ((jexc != 0l)) {

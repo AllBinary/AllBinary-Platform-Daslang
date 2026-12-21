@@ -19,6 +19,8 @@ def PaymentTypeUtil__clinit() : int64 {
     PaymentTypeUtil__sinit = 1l
     Object__clinit()
     PaymentTypeUtil__sv_instance = PaymentTypeUtil__new_0()
+    {
+    }
     return 0l
 }
 def PaymentTypeUtil__initFields(var this : int64) : int64 {
@@ -129,9 +131,9 @@ def PaymentTypeUtil__new_0() : int64 {
     }
     return this
 }
-def PaymentTypeUtil__m_add_1__pO(var this : int64; var p_paymentType : int64) : int64 {
+def PaymentTypeUtil__m_add_1__pO__xPaymentType(var this : int64; var p_paymentType : int64) : int64 {
     var l_paymentType : int64 = p_paymentType
-        jm_add_1__hO(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)
+        jm_add_1__hO__xPaymentType(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -209,7 +211,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_data : int64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath)
+            var l_data : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -240,7 +242,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_defaultPaymentGatewayNodeValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_defaultPaymentGatewayNode)
+                var l_defaultPaymentGatewayNodeValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_defaultPaymentGatewayNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -282,11 +284,11 @@ return 0l
 }
     return 0l
 }
-def PaymentTypeUtil__m_isContain_1__pO(var this : int64; var p_paymentType : int64) : int64 {
+def PaymentTypeUtil__m_isContain_1__pO__xPaymentType(var this : int64; var p_paymentType : int64) : int64 {
     var l_paymentType : int64 = p_paymentType
-        return jm_contains_1__hO(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)
+        return jm_contains_1__hO__xPaymentType(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)
 }
-def PaymentTypeUtil__m_difference_1__pO(var this : int64; var p_a_PaymentTypeVector : int64) : int64 {
+def PaymentTypeUtil__m_difference_1__pO__xBasicArrayList(var this : int64; var p_a_PaymentTypeVector : int64) : int64 {
     var l_a_PaymentTypeVector : int64 = p_a_PaymentTypeVector
         var l_diff : int64 = BasicArrayListD__new_0()
         if ((jexc != 0l)) {
@@ -311,8 +313,8 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jnot(jm_contains_1__hO(l_a_PaymentTypeVector, l_paymentType)))) {
-                jm_add_1__hO(l_diff, l_paymentType)
+            if (jt(jnot(jm_contains_1__hO__xPaymentType(l_a_PaymentTypeVector, l_paymentType)))) {
+                jm_add_1__hO__xPaymentType(l_diff, l_paymentType)
             if ((jexc != 0l)) {
 break
 }

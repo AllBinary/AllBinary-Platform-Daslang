@@ -48,7 +48,7 @@ def SWTProcessor__s_getInstance_0() : int64 {
     SWTProcessor__clinit()
         return SWTProcessor__sget_instance()
 }
-def SWTProcessor__m_process_1__pO(var this : int64; var p_display : int64) : int64 {
+def SWTProcessor__m_process_1__pO__xEclipseDisplay(var this : int64; var p_display : int64) : int64 {
     var l_display : int64 = p_display
         jm_sleep_0(l_display)
         if ((jexc != 0l)) {

@@ -145,7 +145,7 @@ break
         {
             var jsave_N71595 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+            jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if ((jexc != 0l)) {
 return 0l
 }

@@ -44,7 +44,7 @@ def ByteUtil__new_0() : int64 {
     }
     return this
 }
-def ByteUtil__m_xor_2__pAI(var this : int64; var p_array : int64; var p_mask : int64) : int64 {
+def ByteUtil__m_xor_2__pAI__xbyteA_byte(var this : int64; var p_array : int64; var p_mask : int64) : int64 {
     var l_array : int64 = p_array
     var l_mask : int64 = p_mask
         var l_bytes : int64 = jr_newArray(jr_alen(l_array))
@@ -70,7 +70,7 @@ return 0l
 }
         return l_bytes
 }
-def ByteUtil__m_not_1__pA(var this : int64; var p_array : int64) : int64 {
+def ByteUtil__m_not_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         var l_bytes : int64 = jr_newArray(jr_alen(l_array))
         if ((jexc != 0l)) {
@@ -90,7 +90,7 @@ return 0l
 }
         return l_bytes
 }
-def ByteUtil__m_xorByte_2__pAI(var this : int64; var p_array : int64; var p_index : int64) : int64 {
+def ByteUtil__m_xorByte_2__pAI__xbyteA_int(var this : int64; var p_array : int64; var p_index : int64) : int64 {
     var l_array : int64 = p_array
     var l_index : int64 = p_index
         var l_mask : int64 = 0l
@@ -118,9 +118,9 @@ def ByteUtil__m_xorByte_2__pAI(var this : int64; var p_array : int64; var p_inde
         if (jt(jb((l_index == 7l)))) {
             l_mask = jr_i8(((-127l)))
         }
-        return jm_xor_2__hAI(this, l_array, l_mask)
+        return jm_xor_2__hAI__xbyteA_byte(this, l_array, l_mask)
 }
-def ByteUtil__m_compare_2__pAA(var this : int64; var p_newByteArray : int64; var p_oldByteArray : int64) : int64 {
+def ByteUtil__m_compare_2__pAA__xbyteA_byteA(var this : int64; var p_newByteArray : int64; var p_oldByteArray : int64) : int64 {
     var l_newByteArray : int64 = p_newByteArray
     var l_oldByteArray : int64 = p_oldByteArray
         if (jt(jb((jr_alen(l_newByteArray) != jr_alen(l_oldByteArray))))) {
@@ -149,7 +149,7 @@ return 0l
 }
         return 1l
 }
-def ByteUtil__m_compareWithStats_4__pAIAA(var this : int64; var p_newByteArray : int64; var p_newSize : int64; var p_oldByteArray : int64; var p_stats : int64) : int64 {
+def ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA(var this : int64; var p_newByteArray : int64; var p_newSize : int64; var p_oldByteArray : int64; var p_stats : int64) : int64 {
     var l_newByteArray : int64 = p_newByteArray
     var l_newSize : int64 = p_newSize
     var l_oldByteArray : int64 = p_oldByteArray

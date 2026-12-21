@@ -52,13 +52,13 @@ def DirectoryOrIncludeFileExtensionBooleanFileVisitor__new_2(var p_filterStringB
     }
     return this
 }
-def DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO(var this : int64; var p_file : int64) : int64 {
+def DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
         if (jt(jm_isDirectory_0(l_file))) {
             return 1l
         }
         if (jt(jb((jt(jb((DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this) == 0l))) || jt(jb((jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this)) >= 0l))))))) {
-            return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this, l_file)
+            return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file)
         } else {
             return 0l
         }

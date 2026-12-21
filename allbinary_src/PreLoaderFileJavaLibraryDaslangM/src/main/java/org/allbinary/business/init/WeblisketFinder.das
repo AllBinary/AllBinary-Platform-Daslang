@@ -97,7 +97,7 @@ return 0l
 }
     return 0l
 }
-def WeblisketFinder__m_getInstallationPath_1__pO(var this : int64; var p_file : int64) : int64 {
+def WeblisketFinder__m_getInstallationPath_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
         while (true) {
             var l_filePath : int64 = jm_getPath_0(l_file)

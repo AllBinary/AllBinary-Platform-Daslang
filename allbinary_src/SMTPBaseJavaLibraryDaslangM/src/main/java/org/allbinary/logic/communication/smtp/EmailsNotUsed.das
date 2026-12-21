@@ -42,7 +42,7 @@ def EmailsNotUsed__new_0() : int64 {
     }
     return this
 }
-def EmailsNotUsed__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def EmailsNotUsed__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -74,12 +74,12 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_emailNode : int64 = jm_toXmlNode_1__hO(l_email, l_document)
+                var l_emailNode : int64 = jm_toXmlNode_1__hO__xDocument(l_email, l_document)
                 if ((jexc != 0l)) {
 break
 }
                 if (jt(jb((l_emailNode != 0l)))) {
-                    jm_appendChild_1__hO(l_node, l_emailNode)
+                    jm_appendChild_1__hO__xNode(l_node, l_emailNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -107,7 +107,7 @@ return 0l
 }
             }
             var l_error : int64 = jr_str("Error Processing Order.  Please contact us if error persists.<p/>")
-            return BasicErrorNodeUtil__s_get_2__hOS(l_document, l_error)
+            return BasicErrorNodeUtil__s_get_2__hOS__xDocument_String(l_document, l_error)
         }
         if ((jexc != 0l)) {
 return 0l

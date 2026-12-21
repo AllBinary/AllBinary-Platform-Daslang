@@ -89,7 +89,7 @@ def ImageCopyUtil__new_0() : int64 {
     }
     return this
 }
-def ImageCopyUtil__m_createImageForRotation_1__pO(var this : int64; var p_originalImage : int64) : int64 {
+def ImageCopyUtil__m_createImageForRotation_1__pO__xImage(var this : int64; var p_originalImage : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
         if (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))))) {
             var l_image : int64 = l_originalImage
@@ -99,11 +99,11 @@ return 0l
 }
             return l_image
         } else {
-            return jm_createImage_1__hO(this, l_originalImage)
+            return jm_createImage_1__hO__xImage(this, l_originalImage)
         }
     return 0l
 }
-def ImageCopyUtil__m_createImage_1__pO(var this : int64; var p_originalImage : int64) : int64 {
+def ImageCopyUtil__m_createImage_1__pO__xImage(var this : int64; var p_originalImage : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
         if (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this)))))) {
             jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
@@ -115,11 +115,11 @@ return 0l
         var l_originalImage2 : int64 = l_originalImage
         if (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))))) {
             if (jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE())))) {
-                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
                 if ((jexc != 0l)) {
 return 0l
 }
-                l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage)
+                l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -145,7 +145,7 @@ return 0l
 }
         return l_image
 }
-def ImageCopyUtil__m_createImageWH_4__pOIIZ(var this : int64; var p_originalImage : int64; var p_width : int64; var p_height : int64; var p_mutable : int64) : int64 {
+def ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean(var this : int64; var p_originalImage : int64; var p_width : int64; var p_height : int64; var p_mutable : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_width : int64 = p_width
     var l_height : int64 = p_height
@@ -160,14 +160,14 @@ return 0l
         }
         if (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))))) {
             if (jt(SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage))) {
-                return jm_createImage2_4__hOIIZ(this, l_originalImage, l_width, l_height, l_mutable)
+                return jm_createImage2_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_width, l_height, l_mutable)
             }
             if (jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE())))) {
-                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
                 if ((jexc != 0l)) {
 return 0l
 }
-                l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage)
+                l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -185,7 +185,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -207,7 +207,7 @@ return 0l
                     if ((jexc != 0l)) {
 return 0l
 }
-                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData_d1))
+                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData_d1))
                     if ((jexc != 0l)) {
 return 0l
 }
@@ -234,7 +234,7 @@ return 0l
 }
         return l_image
 }
-def ImageCopyUtil__m_createImage2_4__pOIIZ(var this : int64; var p_originalImage : int64; var p_width : int64; var p_height : int64; var p_mutable : int64) : int64 {
+def ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean(var this : int64; var p_originalImage : int64; var p_width : int64; var p_height : int64; var p_mutable : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_width : int64 = p_width
     var l_height : int64 = p_height
@@ -254,7 +254,7 @@ return 0l
 return 0l
 }
             if (jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE())))) {
-                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -277,7 +277,7 @@ return 0l
                     jsetf_scaleX2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleX2(l_openGLESImageProperties)) + jf(jd2f(jd(jr_ddiv(jf(jd(1.0lf)), jf(jd2f(jl2d(l_openGLWidth)))))))))))
                     jsetf_scaleY2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleY2(l_openGLESImageProperties)) + jf(jd2f(jd(jr_ddiv(jf(jd(1.0lf)), jf(jd2f(jl2d(l_openGLHeight)))))))))))
                 }
-                l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage)
+                l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -334,7 +334,7 @@ return 0l
                         jsetf_scaleY(l_openGLESImageProperties_d1, jd(1.0lf))
                     }
                 }
-                l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage_d1)
+                l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage_d1)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -351,7 +351,7 @@ return 0l
                     if ((jexc != 0l)) {
 return 0l
 }
-                    l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+                    l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                     if ((jexc != 0l)) {
 return 0l
 }
@@ -372,7 +372,7 @@ return 0l
                     if ((jexc != 0l)) {
 return 0l
 }
-                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData_d1))
+                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData_d1))
                     if ((jexc != 0l)) {
 return 0l
 }
@@ -390,7 +390,7 @@ return 0l
         }
         return l_image
 }
-def ImageCopyUtil__m_createImageScale_3__pODZ(var this : int64; var p_originalImage : int64; var p_canvasScale : int64; var p_resize : int64) : int64 {
+def ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(var this : int64; var p_originalImage : int64; var p_canvasScale : int64; var p_resize : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_canvasScale : int64 = p_canvasScale
     var l_resize : int64 = p_resize
@@ -417,7 +417,7 @@ return 0l
                 l_newHeight = l_newWidth
             }
         }
-        var l_image : int64 = jm_createImageWH_4__hOIIZ(this, l_originalImage, l_newWidth, l_newHeight, 1l)
+        var l_image : int64 = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_newWidth, l_newHeight, 1l)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -453,16 +453,16 @@ return 0l
 }
             {
                 var l_i : int64 = 0l
-                var jfirst_N91669 : bool = true
+                var jfirst_N92385 : bool = true
                 while (true) {
-                    if ((!jfirst_N91669)) {
+                    if ((!jfirst_N92385)) {
                         l_i = ji((l_i + 1l))
                     }
-                    jfirst_N91669 = false
+                    jfirst_N92385 = false
                     if ((!jt(jb((l_i < l_height))))) {
                         break
                     }
-                jm_getPixels_5__hIIIAI(l_originalImageData, 0l, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))))
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData, 0l, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))))
                 if ((jexc != 0l)) {
 break
 }
@@ -473,23 +473,23 @@ return 0l
 }
             {
                 var l_index : int64 = l_halfWidthDelta
-                var jfirst_N91819 : bool = true
+                var jfirst_N92535 : bool = true
                 while (true) {
-                    if ((!jfirst_N91819)) {
+                    if ((!jfirst_N92535)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N91819 = false
+                    jfirst_N92535 = false
                     if ((!jt(jb((l_index < l_width))))) {
                         break
                     }
                 {
                     var l_index2 : int64 = l_halfHeightDelta
-                    var jfirst_N91827 : bool = true
+                    var jfirst_N92543 : bool = true
                     while (true) {
-                        if ((!jfirst_N91827)) {
+                        if ((!jfirst_N92543)) {
                             l_index2 = ji((l_index2 + 1l))
                         }
-                        jfirst_N91827 = false
+                        jfirst_N92543 = false
                         if ((!jt(jb((l_index2 < l_height))))) {
                             break
                         }
@@ -507,7 +507,7 @@ break
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0l, 0l, jm_getWidth_0(l_image), l_newPixelArray, 0l)
+            jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0l, 0l, jm_getWidth_0(l_image), l_newPixelArray, 0l)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -544,16 +544,16 @@ return 0l
 }
             {
                 var l_i_d1 : int64 = 0l
-                var jfirst_N90515 : bool = true
+                var jfirst_N91231 : bool = true
                 while (true) {
-                    if ((!jfirst_N90515)) {
+                    if ((!jfirst_N91231)) {
                         l_i_d1 = ji((l_i_d1 + 1l))
                     }
-                    jfirst_N90515 = false
+                    jfirst_N91231 = false
                     if ((!jt(jb((l_i_d1 < l_height_d1))))) {
                         break
                     }
-                jm_getPixels_5__hIIIAI(l_originalImageData_d1, 0l, l_i_d1, l_width_d1, l_originalPixelArray_d1, (ji((l_i_d1 * l_width_d1))))
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData_d1, 0l, l_i_d1, l_width_d1, l_originalPixelArray_d1, (ji((l_i_d1 * l_width_d1))))
                 if ((jexc != 0l)) {
 break
 }
@@ -564,23 +564,23 @@ return 0l
 }
             {
                 var l_index_d1 : int64 = l_halfWidthDelta_d1
-                var jfirst_N90665 : bool = true
+                var jfirst_N91381 : bool = true
                 while (true) {
-                    if ((!jfirst_N90665)) {
+                    if ((!jfirst_N91381)) {
                         l_index_d1 = ji((l_index_d1 + 1l))
                     }
-                    jfirst_N90665 = false
+                    jfirst_N91381 = false
                     if ((!jt(jb((l_index_d1 < l_width_d1))))) {
                         break
                     }
                 {
                     var l_index2_d1 : int64 = l_halfHeightDelta_d1
-                    var jfirst_N90673 : bool = true
+                    var jfirst_N91389 : bool = true
                     while (true) {
-                        if ((!jfirst_N90673)) {
+                        if ((!jfirst_N91389)) {
                             l_index2_d1 = ji((l_index2_d1 + 1l))
                         }
-                        jfirst_N90673 = false
+                        jfirst_N91389 = false
                         if ((!jt(jb((l_index2_d1 < l_height_d1))))) {
                             break
                         }
@@ -598,7 +598,7 @@ break
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0l, 0l, jm_getWidth_0(l_image), l_newPixelArray_d1, 0l)
+            jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0l, 0l, jm_getWidth_0(l_image), l_newPixelArray_d1, 0l)
             if ((jexc != 0l)) {
 return 0l
 }

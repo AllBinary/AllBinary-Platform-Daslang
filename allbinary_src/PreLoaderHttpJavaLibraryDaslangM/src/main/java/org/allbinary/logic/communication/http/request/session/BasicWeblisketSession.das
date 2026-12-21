@@ -40,9 +40,9 @@ def BasicWeblisketSession__new_1(var p_pageContext : int64) : int64 {
     }
     return this
 }
-def BasicWeblisketSession__m_setRole_1__pO(var this : int64; var p_aRole : int64) : int64 {
+def BasicWeblisketSession__m_setRole_1__pO__xBasicUserRole(var this : int64; var p_aRole : int64) : int64 {
     var l_aRole : int64 = p_aRole
-        jm_setAttribute_2__hSO(BasicWeblisketSession__uget_session(this), jm_toString_0(BasicUserRoleData__sget_NAME()), l_aRole)
+        jm_setAttribute_2__hSO__xString_BasicUserRole(BasicWeblisketSession__uget_session(this), jm_toString_0(BasicUserRoleData__sget_NAME()), l_aRole)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -82,9 +82,9 @@ return 0l
 }
     return 0l
 }
-def BasicWeblisketSession__m_setAttempts_1__pO(var this : int64; var p_value : int64) : int64 {
+def BasicWeblisketSession__m_setAttempts_1__pO__xInteger(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
-        jm_setAttribute_2__hSO(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value)
+        jm_setAttribute_2__hSO__xString_Integer(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value)
         if ((jexc != 0l)) {
 return 0l
 }

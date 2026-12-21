@@ -40,9 +40,9 @@ def SecretComposite__new_3(var p_secretKey : int64; var p_cipher : int64; var p_
     }
     return this
 }
-def SecretComposite__m_encrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def SecretComposite__m_encrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
-        l_array = jm_mutilate_1__hA(this, l_array)
+        l_array = jm_mutilate_1__hA__xbyteA(this, l_array)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -50,17 +50,17 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array)
+        return jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array)
 }
-def SecretComposite__m_decrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def SecretComposite__m_decrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_mutilate_1__hU(this, jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array))
+        return jm_mutilate_1__hU(this, jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array))
 }
-def SecretComposite__m_mutilate_1__pA(var this : int64; var p_array : int64) : int64 {
+def SecretComposite__m_mutilate_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         {
             var l_index : int64 = 0l
@@ -78,7 +78,7 @@ def SecretComposite__m_mutilate_1__pA(var this : int64; var p_array : int64) : i
 break
 }
             if (jt(jb((jt(jb((l_value < 8l))) && jt(jb((l_value > 0l))))))) {
-                l_array = jm_xorByte_2__hAI(SecretComposite__uget_byteUtil(this), l_array, l_value)
+                l_array = jm_xorByte_2__hAI__xbyteA_int(SecretComposite__uget_byteUtil(this), l_array, l_value)
                 if ((jexc != 0l)) {
 break
 }

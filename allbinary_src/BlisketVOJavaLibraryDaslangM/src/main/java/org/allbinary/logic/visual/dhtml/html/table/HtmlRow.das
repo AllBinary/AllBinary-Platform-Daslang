@@ -60,9 +60,9 @@ def HtmlRow__new_2(var p_before : int64; var p_after : int64) : int64 {
     }
     return this
 }
-def HtmlRow__m_addCell_1__pO(var this : int64; var p_htmlCell : int64) : int64 {
+def HtmlRow__m_addCell_1__pO__xHtmlCell(var this : int64; var p_htmlCell : int64) : int64 {
     var l_htmlCell : int64 = p_htmlCell
-        jm_add_1__hO(HtmlRow__uget_htmlCellsVector(this), l_htmlCell)
+        jm_add_1__hO__xHtmlCell(HtmlRow__uget_htmlCellsVector(this), l_htmlCell)
         if ((jexc != 0l)) {
 return 0l
 }

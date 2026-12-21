@@ -32,7 +32,7 @@ def LockableFormPaintableFactory__new_1(var p_lockedIndex : int64) : int64 {
     }
     return this
 }
-def LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(var this : int64; var p_paintableForm : int64) : int64 {
+def LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(var this : int64; var p_paintableForm : int64) : int64 {
     var l_paintableForm : int64 = p_paintableForm
         return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this))
 }

@@ -29,7 +29,7 @@ def CssPropertiesValidationFactory__new_0() : int64 {
     }
     return this
 }
-def CssPropertiesValidationFactory__s_getInstance_1__pO(var p_nodeList : int64) : int64 {
+def CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList(var p_nodeList : int64) : int64 {
     CssPropertiesValidationFactory__clinit()
     var l_nodeList : int64 = p_nodeList
         var l_propertiesVector : int64 = BasicArrayListD__new_0()
@@ -52,11 +52,11 @@ return 0l
 break
 }
             if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), jgetf_NAME(CssPropertyData__s_getInstance_0())) == 0l)))) {
-                var l_cssPropertyValidationInterface : int64 = CssPropertyValidationFactory__s_getInstance_1__hO(l_node)
+                var l_cssPropertyValidationInterface : int64 = CssPropertyValidationFactory__s_getInstance_1__hO__xNode(l_node)
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(l_propertiesVector, l_cssPropertyValidationInterface)
+                jm_add_1__hO__xValidationInterface(l_propertiesVector, l_cssPropertyValidationInterface)
                 if ((jexc != 0l)) {
 break
 }
@@ -68,7 +68,7 @@ return 0l
 }
         return l_propertiesVector
 }
-def CssPropertiesValidationFactory__s_getInstance_1__pO(var p_hashMap : int64) : int64 {
+def CssPropertiesValidationFactory__s_getInstance_1__pO__xHashMap(var p_hashMap : int64) : int64 {
     CssPropertiesValidationFactory__clinit()
     var l_hashMap : int64 = p_hashMap
         var l_styles : int64 = BasicArrayListD__new_0()

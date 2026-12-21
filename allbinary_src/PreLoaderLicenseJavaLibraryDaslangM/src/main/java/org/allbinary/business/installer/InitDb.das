@@ -72,7 +72,7 @@ def InitDb__new_1(var p_dbConnectionInfo : int64) : int64 {
     }
     return this
 }
-def InitDb__m_setHelper_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def InitDb__m_setHelper_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         InitDb__uset_anyType(this, l_anyType)
     return 0l

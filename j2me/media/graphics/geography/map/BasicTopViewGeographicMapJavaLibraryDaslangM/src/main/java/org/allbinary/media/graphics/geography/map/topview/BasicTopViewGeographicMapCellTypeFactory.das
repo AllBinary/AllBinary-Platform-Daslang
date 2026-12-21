@@ -60,7 +60,7 @@ return 0l
         var l_STAIRS_UP_CELL_TYPE : int64 = l_BLOCK_CELL_TYPE
         var l_STAIRS_DOWN_CELL_TYPE : int64 = l_BLOCK_CELL_TYPE
         var l_OTHER_CELL_TYPE : int64 = l_BLOCK_CELL_TYPE
-        var l_keyArray : int64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap)
+        var l_keyArray : int64 = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -178,9 +178,9 @@ def BasicTopViewGeographicMapCellTypeFactory__m_getEndType_0(var this : int64) :
 def BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0(var this : int64) : int64 {
         return jr_aget(jm_getTypes_0(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this)), 0l)
 }
-def BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(var this : int64; var p_cellType : int64) : int64 {
+def BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(var this : int64; var p_cellType : int64) : int64 {
     var l_cellType : int64 = p_cellType
-        if (jt(jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType))) {
+        if (jt(jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType))) {
             return 1l
         }
         return 0l

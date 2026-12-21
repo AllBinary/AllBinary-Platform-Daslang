@@ -30,7 +30,7 @@ def GeographicMapTopViewLayerBehavior__new_1(var p_maxGravityActionIndex : int64
     }
     return this
 }
-def GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_velocityProperties : int64; var p_layer : int64; var p_x : int64; var p_y : int64) : int64 {
+def GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_velocityProperties : int64; var p_layer : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_geographicMapCellTypeArray : int64 = p_geographicMapCellTypeArray
     var l_velocityProperties : int64 = p_velocityProperties
@@ -39,7 +39,7 @@ def GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidB
     var l_y : int64 = p_y
         return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
 }
-def GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_geographicMapCellPosition : int64; var p_velocityProperties : int64; var p_layer : int64) : int64 {
+def GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_geographicMapCellPosition : int64; var p_velocityProperties : int64; var p_layer : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_geographicMapCellTypeArray : int64 = p_geographicMapCellTypeArray
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
@@ -47,7 +47,7 @@ def GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidB
     var l_layer : int64 = p_layer
         return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
 }
-def GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_geographicMapCellPositionList : int64; var p_velocityProperties : int64; var p_layer : int64) : int64 {
+def GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_geographicMapCellPositionList : int64; var p_velocityProperties : int64; var p_layer : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_geographicMapCellTypeArray : int64 = p_geographicMapCellTypeArray
     var l_geographicMapCellPositionList : int64 = p_geographicMapCellPositionList
@@ -55,21 +55,21 @@ def GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfN
     var l_layer : int64 = p_layer
         return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
 }
-def GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO(var this : int64; var p_velocityProperties : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_geographicMapCellPosition : int64) : int64 {
+def GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(var this : int64; var p_velocityProperties : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_velocityProperties : int64 = p_velocityProperties
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_geographicMapCellTypeArray : int64 = p_geographicMapCellTypeArray
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
     return 0l
 }
-def GeographicMapTopViewLayerBehavior__m_left_4__pAAOO(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_velocityProperties : int64; var p_layer : int64) : int64 {
+def GeographicMapTopViewLayerBehavior__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_velocityProperties : int64; var p_layer : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_geographicMapCellTypeArray : int64 = p_geographicMapCellTypeArray
     var l_velocityProperties : int64 = p_velocityProperties
     var l_layer : int64 = p_layer
     return 0l
 }
-def GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_velocityProperties : int64; var p_layer : int64; var p_x : int64; var p_y : int64) : int64 {
+def GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_velocityProperties : int64; var p_layer : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_geographicMapCellTypeArray : int64 = p_geographicMapCellTypeArray
     var l_velocityProperties : int64 = p_velocityProperties
@@ -78,7 +78,7 @@ def GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII(var this : int64; var p
     var l_y : int64 = p_y
         return 0l
 }
-def GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_geographicMapCellPosition : int64; var p_velocityProperties : int64; var p_layer : int64; var p_x : int64; var p_y : int64) : int64 {
+def GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_geographicMapCellPosition : int64; var p_velocityProperties : int64; var p_layer : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_geographicMapCellTypeArray : int64 = p_geographicMapCellTypeArray
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
@@ -88,26 +88,26 @@ def GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII(var this : int6
     var l_y : int64 = p_y
     return 0l
 }
-def GeographicMapTopViewLayerBehavior__m_right_4__pAAOO(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_velocityProperties : int64; var p_layer : int64) : int64 {
+def GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_velocityProperties : int64; var p_layer : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_geographicMapCellTypeArray : int64 = p_geographicMapCellTypeArray
     var l_velocityProperties : int64 = p_velocityProperties
     var l_layer : int64 = p_layer
     return 0l
 }
-def GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64) : int64 {
+def GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_geographicMapCellTypeArray : int64 = p_geographicMapCellTypeArray
         var l_size : int64 = jr_alen(l_geographicMapInterfaceArray)
         var l_basicTopViewGeographicMapCellTypeFactory : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N72572 : bool = true
+            var jfirst_N72578 : bool = true
             while (true) {
-                if ((!jfirst_N72572)) {
+                if ((!jfirst_N72578)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N72572 = false
+                jfirst_N72578 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -125,19 +125,19 @@ return 0l
 }
         return 0l
 }
-def GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64) : int64 {
+def GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA(var this : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_geographicMapCellTypeArray : int64 = p_geographicMapCellTypeArray
         var l_size : int64 = jr_alen(l_geographicMapInterfaceArray)
         var l_basicTopViewGeographicMapCellTypeFactory : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N72937 : bool = true
+            var jfirst_N72943 : bool = true
             while (true) {
-                if ((!jfirst_N72937)) {
+                if ((!jfirst_N72943)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N72937 = false
+                jfirst_N72943 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }

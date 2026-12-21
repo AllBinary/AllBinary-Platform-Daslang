@@ -48,7 +48,7 @@ return 0l
 }
     return 0l
 }
-def RandomPatrolAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         BasePatrolAI__m_update_0(this)
         if ((jexc != 0l)) {

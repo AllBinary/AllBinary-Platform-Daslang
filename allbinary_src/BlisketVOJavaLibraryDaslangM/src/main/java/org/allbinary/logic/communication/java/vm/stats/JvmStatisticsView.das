@@ -29,13 +29,13 @@ def JvmStatisticsView__new_0() : int64 {
     }
     return this
 }
-def JvmStatisticsView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def JvmStatisticsView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_hashMap : int64 = jm_toHashMap_0(this)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, JvmStatisticsData__sget_NAME(), l_hashMap)
+        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, JvmStatisticsData__sget_NAME(), l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }

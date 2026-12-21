@@ -28,11 +28,11 @@ def ActivityFractureUtil__new_0() : int64 {
     }
     return this
 }
-def ActivityFractureUtil__m_process_1__pO(var this : int64; var p_activity : int64) : int64 {
+def ActivityFractureUtil__m_process_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
     return 0l
 }
-def ActivityFractureUtil__m_setFullScreen_1__pO(var this : int64; var p_activity : int64) : int64 {
+def ActivityFractureUtil__m_setFullScreen_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
     return 0l
 }

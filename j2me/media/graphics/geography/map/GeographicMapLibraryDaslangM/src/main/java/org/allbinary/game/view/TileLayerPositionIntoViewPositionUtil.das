@@ -44,7 +44,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer)
+        jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -43,7 +43,7 @@ def ItemIndexPaintable__s_getInstance_0() : int64 {
     ItemIndexPaintable__clinit()
         return ItemIndexPaintable__sget_instance()
 }
-def ItemIndexPaintable__m_paint_5__pOIOII(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_index : int64 = p_index
     var l_item : int64 = p_item

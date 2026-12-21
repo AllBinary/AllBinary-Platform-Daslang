@@ -65,7 +65,7 @@ def PooledImageArrayRotationAnimationFactory__init_7(var this : int64; var p_ima
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_imageArray : int64 = jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
+        var l_imageArray : int64 = jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -88,7 +88,7 @@ def PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI(var this : int
     var l_instanceId : int64 = p_instanceId
         return AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU(PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo(this), jm_getOrCreateInstance_0(PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this)))
 }
-def PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
     return 0l
 }

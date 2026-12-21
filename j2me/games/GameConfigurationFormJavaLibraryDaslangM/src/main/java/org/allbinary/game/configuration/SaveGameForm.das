@@ -66,7 +66,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -81,7 +81,7 @@ def SaveGameForm__new_4(var p_commandListener : int64; var p_title : int64; var 
     }
     return this
 }
-def SaveGameForm__m_initCommands_1__pO(var this : int64; var p_cmdListener : int64) : int64 {
+def SaveGameForm__m_initCommands_1__pO__xCommandListener(var this : int64; var p_cmdListener : int64) : int64 {
     var l_cmdListener : int64 = p_cmdListener
         var l_gameCommandsFactory : int64 = GameCommandsFactory__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -99,7 +99,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if ((jexc != 0l)) {
 return 0l
 }

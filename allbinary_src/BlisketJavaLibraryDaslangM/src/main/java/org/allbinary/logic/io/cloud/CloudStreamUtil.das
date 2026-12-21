@@ -48,9 +48,9 @@ def CloudStreamUtil__s_getInstance_0() : int64 {
     CloudStreamUtil__clinit()
         return CloudStreamUtil__sget_instance()
 }
-def CloudStreamUtil__m_getFile_1__pO(var this : int64; var p_file : int64) : int64 {
+def CloudStreamUtil__m_getFile_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
-        var l_inputStream : int64 = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+        var l_inputStream : int64 = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -68,7 +68,7 @@ return 0l
         }
         return l_inputStream
 }
-def CloudStreamUtil__m_getFileAnyWhere_1__pO(var this : int64; var p_file : int64) : int64 {
+def CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
         var l_inputStream : int64 = AbFileLocalInputStream__new_1(l_file)
         if ((jexc != 0l)) {
@@ -86,7 +86,7 @@ return 0l
 }
             }
         } else {
-            l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+            l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -105,7 +105,7 @@ return 0l
         }
         return l_inputStream
 }
-def CloudStreamUtil__m_getFileLocal_1__pO(var this : int64; var p_file : int64) : int64 {
+def CloudStreamUtil__m_getFileLocal_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
         var l_inputStream : int64 = AbFileLocalInputStream__new_1(l_file)
         if ((jexc != 0l)) {

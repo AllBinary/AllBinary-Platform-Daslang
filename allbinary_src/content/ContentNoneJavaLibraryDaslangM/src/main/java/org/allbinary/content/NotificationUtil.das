@@ -43,7 +43,7 @@ def NotificationUtil__s_getInstance_0() : int64 {
     NotificationUtil__clinit()
         return NotificationUtil__sget_SINGLETON()
 }
-def NotificationUtil__m_notify_3__pOSS(var this : int64; var p_command : int64; var p_resource : int64; var p_message : int64) : int64 {
+def NotificationUtil__m_notify_3__pOSS__xCommand_String_String(var this : int64; var p_command : int64; var p_resource : int64; var p_message : int64) : int64 {
     var l_command : int64 = p_command
     var l_resource : int64 = p_resource
     var l_message : int64 = p_message

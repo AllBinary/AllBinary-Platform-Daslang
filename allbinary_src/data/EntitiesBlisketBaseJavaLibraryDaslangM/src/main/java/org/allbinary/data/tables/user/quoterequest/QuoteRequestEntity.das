@@ -42,10 +42,10 @@ def QuoteRequestEntity__new_0() : int64 {
     }
     return this
 }
-def QuoteRequestEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def QuoteRequestEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         while (true) {
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -87,7 +87,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_quoteRequestHashMap : int64 = AbSqlBean__m_getRow_1__hO(this, l_row)
+        var l_quoteRequestHashMap : int64 = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_row)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -238,10 +238,10 @@ return 0l
 }
         return l_result
 }
-def QuoteRequestEntity__m_update_2__pSO(var this : int64; var p_userName : int64; var p_updatedValues : int64) : int64 {
+def QuoteRequestEntity__m_update_2__pSO__xString_HashMap(var this : int64; var p_userName : int64; var p_updatedValues : int64) : int64 {
     var l_userName : int64 = p_userName
     var l_updatedValues : int64 = p_updatedValues
-        AbSqlBean__m_updateWhere_3__hSSO(this, UserData__sget_USERNAME(), l_userName, l_updatedValues)
+        AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, UserData__sget_USERNAME(), l_userName, l_updatedValues)
         if ((jexc != 0l)) {
 return 0l
 }

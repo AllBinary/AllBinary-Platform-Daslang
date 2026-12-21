@@ -43,7 +43,7 @@ def OpenGLESImageDraw__s_getInstance_0() : int64 {
     OpenGLESImageDraw__clinit()
         return OpenGLESImageDraw__sget_instance()
 }
-def OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(var this : int64; var p_gl : int64; var p_viewHeight : int64; var p_x_src : int64; var p_y_src : int64; var p_width : int64; var p_height : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(var this : int64; var p_gl : int64; var p_viewHeight : int64; var p_x_src : int64; var p_y_src : int64; var p_width : int64; var p_height : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_viewHeight : int64 = p_viewHeight
     var l_x_src : int64 = p_x_src
@@ -55,7 +55,7 @@ def OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(var this : int64; var p_gl : i
     var l_z : int64 = p_z
     return 0l
 }
-def OpenGLESImageDraw__m_draw_4__pOIII(var this : int64; var p_gl : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int(var this : int64; var p_gl : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_x : int64 = p_x
     var l_y : int64 = p_y

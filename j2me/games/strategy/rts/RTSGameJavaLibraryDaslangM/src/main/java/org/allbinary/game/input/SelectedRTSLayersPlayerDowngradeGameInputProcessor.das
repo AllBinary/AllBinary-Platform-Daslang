@@ -30,7 +30,7 @@ def SelectedRTSLayersPlayerDowngradeGameInputProcessor__new_1(var p_selectedRTSL
     }
     return this
 }
-def SelectedRTSLayersPlayerDowngradeGameInputProcessor__m_processEvent_2__pOO(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def SelectedRTSLayersPlayerDowngradeGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
         jm_downgrade_0(SelectedRTSLayersPlayerDowngradeGameInputProcessor__uget_selectedRTSLayersPlayerGameInput(this))

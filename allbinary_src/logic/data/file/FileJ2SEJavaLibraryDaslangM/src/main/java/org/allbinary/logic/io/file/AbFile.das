@@ -143,20 +143,20 @@ return 0l
 def AbFile__m_list_0(var this : int64) : int64 {
         return jm_list_0(AbFile__uget_file(this))
 }
-def AbFile__m_listWithFilter_1__pO(var this : int64; var p_filter : int64) : int64 {
+def AbFile__m_listWithFilter_1__pO__xFilenameFilter(var this : int64; var p_filter : int64) : int64 {
     var l_filter : int64 = p_filter
-        return jm_list_1__hO(AbFile__uget_file(this), l_filter)
+        return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
 }
 def AbFile__m_listFiles_0(var this : int64) : int64 {
         return jm_listFiles_0(AbFile__uget_file(this))
 }
-def AbFile__m_listFilesFileNameFilter_1__pO(var this : int64; var p_filter : int64) : int64 {
+def AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter(var this : int64; var p_filter : int64) : int64 {
     var l_filter : int64 = p_filter
-        return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+        return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
 }
-def AbFile__m_listFilesFileFilter_1__pO(var this : int64; var p_filter : int64) : int64 {
+def AbFile__m_listFilesFileFilter_1__pO__xFileFilter(var this : int64; var p_filter : int64) : int64 {
     var l_filter : int64 = p_filter
-        return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+        return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter)
 }
 def AbFile__m_mkdir_0(var this : int64) : int64 {
         return jm_mkdir_0(AbFile__uget_file(this))
@@ -164,7 +164,7 @@ def AbFile__m_mkdir_0(var this : int64) : int64 {
 def AbFile__m_mkdirs_0(var this : int64) : int64 {
         return jm_mkdirs_0(AbFile__uget_file(this))
 }
-def AbFile__m_renameTo_1__pO(var this : int64; var p_dest : int64) : int64 {
+def AbFile__m_renameTo_1__pO__xAbFile(var this : int64; var p_dest : int64) : int64 {
     var l_dest : int64 = p_dest
         return jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest))
 }
@@ -214,11 +214,11 @@ def AbFile__m_getFreeSpace_0(var this : int64) : int64 {
 def AbFile__m_getUsableSpace_0(var this : int64) : int64 {
         return jm_getUsableSpace_0(AbFile__uget_file(this))
 }
-def AbFile__m_compareTo_1__pO(var this : int64; var p_pathname : int64) : int64 {
+def AbFile__m_compareTo_1__pO__xFile(var this : int64; var p_pathname : int64) : int64 {
     var l_pathname : int64 = p_pathname
-        return jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname)
+        return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname)
 }
-def AbFile__m_equals_1__pO(var this : int64; var p_obj : int64) : int64 {
+def AbFile__m_equals_1__pO__xAny(var this : int64; var p_obj : int64) : int64 {
     var l_obj : int64 = p_obj
         return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj)
 }

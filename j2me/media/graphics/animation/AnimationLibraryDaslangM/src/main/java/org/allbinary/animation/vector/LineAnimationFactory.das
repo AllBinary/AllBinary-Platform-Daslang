@@ -36,7 +36,7 @@ def LineAnimationFactory__m_getInstance_1__pI(var this : int64; var p_instanceId
     var l_instanceId : int64 = p_instanceId
         return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this))
 }
-def LineAnimationFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
     return 0l
 }

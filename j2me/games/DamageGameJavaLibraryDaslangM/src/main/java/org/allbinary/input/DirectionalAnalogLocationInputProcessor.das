@@ -106,7 +106,7 @@ def DirectionalAnalogLocationInputProcessor__new_1(var p_inputProcessorArray : i
     }
     return this
 }
-def DirectionalAnalogLocationInputProcessor__m_process_2__pOO(var this : int64; var p_allbinaryLayerManager : int64; var p_analogLocationInput : int64) : int64 {
+def DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(var this : int64; var p_allbinaryLayerManager : int64; var p_analogLocationInput : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_analogLocationInput : int64 = p_analogLocationInput
         while (true) {

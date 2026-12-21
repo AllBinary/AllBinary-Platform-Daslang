@@ -77,24 +77,24 @@ def FileUtil__new_0() : int64 {
     }
     return this
 }
-def FileUtil__m_write_2__pOO(var this : int64; var p_inputStream : int64; var p_file : int64) : int64 {
+def FileUtil__m_write_2__pOO__xInputStream_AbFile(var this : int64; var p_inputStream : int64; var p_file : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
     var l_file : int64 = p_file
-        var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file)
+        var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_write_2__hOO(this, l_inputStream, l_dataOutputStream)
+        jm_write_2__hOO__xInputStream_AbDataOutputStream(this, l_inputStream, l_dataOutputStream)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def FileUtil__m_write_2__pOO(var this : int64; var p_inputStream : int64; var p_dataOutputStream : int64) : int64 {
+def FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream(var this : int64; var p_inputStream : int64; var p_dataOutputStream : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
     var l_dataOutputStream : int64 = p_dataOutputStream
         while (true) {
-            l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384l))
+            l_dataOutputStream = jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384l))
             if ((jexc != 0l)) {
 break
 }
@@ -107,7 +107,7 @@ break
         {
             var jsave_N73412 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+            jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -120,12 +120,12 @@ return 0l
 }
     return 0l
 }
-def FileUtil__m_write_3__pOOA(var this : int64; var p_inputStream : int64; var p_dataOutputStream : int64; var p_buffer : int64) : int64 {
+def FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA(var this : int64; var p_inputStream : int64; var p_dataOutputStream : int64; var p_buffer : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
     var l_dataOutputStream : int64 = p_dataOutputStream
     var l_buffer : int64 = p_buffer
         while (true) {
-            l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer)
+            l_dataOutputStream = jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer)
             if ((jexc != 0l)) {
 break
 }
@@ -138,7 +138,7 @@ break
         {
             var jsave_N73653 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+            jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -151,11 +151,11 @@ return 0l
 }
     return 0l
 }
-def FileUtil__m_copy_2__pOO(var this : int64; var p_dataInputStream : int64; var p_dataOutputStream : int64) : int64 {
+def FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream(var this : int64; var p_dataInputStream : int64; var p_dataOutputStream : int64) : int64 {
     var l_dataInputStream : int64 = p_dataInputStream
     var l_dataOutputStream : int64 = p_dataOutputStream
         while (true) {
-            l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384l))
+            l_dataOutputStream = jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384l))
             if ((jexc != 0l)) {
 break
 }
@@ -168,11 +168,11 @@ break
         {
             var jsave_N73901 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+            jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataInputStream)
+            jm_close_1__hO__xAbFileInputStream(StreamUtil__s_getInstance_0(), l_dataInputStream)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -185,7 +185,7 @@ return 0l
 }
     return 0l
 }
-def FileUtil__m_fixPath_4__pOOOS(var this : int64; var p_file : int64; var p_path : int64; var p_realPath : int64; var p_cloud : int64) : int64 {
+def FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String(var this : int64; var p_file : int64; var p_path : int64; var p_realPath : int64; var p_cloud : int64) : int64 {
     var l_file : int64 = p_file
     var l_path : int64 = p_path
     var l_realPath : int64 = p_realPath
@@ -206,7 +206,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_create_1__hO(FileUtil__uget_directory(this), l_fixedPath)
+        jm_create_1__hO__xAbPath(FileUtil__uget_directory(this), l_fixedPath)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -226,18 +226,18 @@ return 0l
 }
         return l_outPath
 }
-def FileUtil__m_copyToCloud_4__pOOOS(var this : int64; var p_file : int64; var p_path : int64; var p_realPath : int64; var p_cloud : int64) : int64 {
+def FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String(var this : int64; var p_file : int64; var p_path : int64; var p_realPath : int64; var p_cloud : int64) : int64 {
     var l_file : int64 = p_file
     var l_path : int64 = p_path
     var l_realPath : int64 = p_realPath
     var l_cloud : int64 = p_cloud
-        jm_copyToCloud_6__hOOOSZZ(this, l_file, l_path, l_realPath, l_cloud, 0l, 0l)
+        jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(this, l_file, l_path, l_realPath, l_cloud, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def FileUtil__m_copyToCloud_6__pOOOSZZ(var this : int64; var p_file : int64; var p_path : int64; var p_realPath : int64; var p_cloud : int64; var p_overwriteNewer : int64; var p_overwriteAll : int64) : int64 {
+def FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(var this : int64; var p_file : int64; var p_path : int64; var p_realPath : int64; var p_cloud : int64; var p_overwriteNewer : int64; var p_overwriteAll : int64) : int64 {
     var l_file : int64 = p_file
     var l_path : int64 = p_path
     var l_realPath : int64 = p_realPath
@@ -245,15 +245,15 @@ def FileUtil__m_copyToCloud_6__pOOOSZZ(var this : int64; var p_file : int64; var
     var l_overwriteNewer : int64 = p_overwriteNewer
     var l_overwriteAll : int64 = p_overwriteAll
         while (true) {
-            var l_outPath : int64 = jm_fixPath_4__hOOOS(this, l_file, l_path, l_realPath, l_cloud)
+            var l_outPath : int64 = jm_fixPath_4__hOOOS__xAbFile_AbPath_AbPath_String(this, l_file, l_path, l_realPath, l_cloud)
             if ((jexc != 0l)) {
 break
 }
-            var l_outFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_outPath)
+            var l_outFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_outPath)
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jnot(jm_copyPrepare_4__hOOZZ(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll)))) {
+            if (jt(jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll)))) {
                 return 0l
             } else {
                 if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))))) {
@@ -287,7 +287,7 @@ break
 }
                 }
             }
-            var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_outFile)
+            var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_outFile)
             if ((jexc != 0l)) {
 break
 }
@@ -295,7 +295,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream)
+            jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this, l_fileInputStream, l_dataOutputStream)
             if ((jexc != 0l)) {
 break
 }
@@ -336,16 +336,16 @@ return 0l
 }
     return 0l
 }
-def FileUtil__m_copyToCloud_2__pOO(var this : int64; var p_file : int64; var p_outFile : int64) : int64 {
+def FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile(var this : int64; var p_file : int64; var p_outFile : int64) : int64 {
     var l_file : int64 = p_file
     var l_outFile : int64 = p_outFile
-        jm_copyToCloud_4__hOOZZ(this, l_file, l_outFile, 0l, 0l)
+        jm_copyToCloud_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_file, l_outFile, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def FileUtil__m_copyToCloud_4__pOOZZ(var this : int64; var p_file : int64; var p_outFile : int64; var p_overwriteNewer : int64; var p_overwriteAll : int64) : int64 {
+def FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean(var this : int64; var p_file : int64; var p_outFile : int64; var p_overwriteNewer : int64; var p_overwriteAll : int64) : int64 {
     var l_file : int64 = p_file
     var l_outFile : int64 = p_outFile
     var l_overwriteNewer : int64 = p_overwriteNewer
@@ -355,7 +355,7 @@ def FileUtil__m_copyToCloud_4__pOOZZ(var this : int64; var p_file : int64; var p
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jnot(jm_copyPrepare_4__hOOZZ(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll)))) {
+            if (jt(jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll)))) {
                 return 0l
             } else {
                 if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))))) {
@@ -389,7 +389,7 @@ break
 }
                 }
             }
-            var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_outFile)
+            var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_outFile)
             if ((jexc != 0l)) {
 break
 }
@@ -397,7 +397,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream)
+            jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this, l_fileInputStream, l_dataOutputStream)
             if ((jexc != 0l)) {
 break
 }
@@ -438,7 +438,7 @@ return 0l
 }
     return 0l
 }
-def FileUtil__m_copyPrepare_4__pOOZZ(var this : int64; var p_fromFile : int64; var p_toFile : int64; var p_overwriteNewer : int64; var p_overwriteAll : int64) : int64 {
+def FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean(var this : int64; var p_fromFile : int64; var p_toFile : int64; var p_overwriteNewer : int64; var p_overwriteAll : int64) : int64 {
     var l_fromFile : int64 = p_fromFile
     var l_toFile : int64 = p_toFile
     var l_overwriteNewer : int64 = p_overwriteNewer
@@ -558,16 +558,16 @@ return 0l
         }
         return 1l
 }
-def FileUtil__m_copyFile_2__pOO(var this : int64; var p_fromFile : int64; var p_toFile : int64) : int64 {
+def FileUtil__m_copyFile_2__pOO__xAbFile_AbFile(var this : int64; var p_fromFile : int64; var p_toFile : int64) : int64 {
     var l_fromFile : int64 = p_fromFile
     var l_toFile : int64 = p_toFile
-        jm_copyFile_4__hOOZZ(this, l_fromFile, l_toFile, 0l, 0l)
+        jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_fromFile, l_toFile, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def FileUtil__m_copyFile_4__pOOZZ(var this : int64; var p_fromFile : int64; var p_toFile : int64; var p_overwriteNewer : int64; var p_overwriteAll : int64) : int64 {
+def FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean(var this : int64; var p_fromFile : int64; var p_toFile : int64; var p_overwriteNewer : int64; var p_overwriteAll : int64) : int64 {
     var l_fromFile : int64 = p_fromFile
     var l_toFile : int64 = p_toFile
     var l_overwriteNewer : int64 = p_overwriteNewer
@@ -607,18 +607,18 @@ break
 break
 }
             }
-            if (jt(jnot(jm_copyPrepare_4__hOOZZ(this, l_fromFile, l_toFile, l_overwriteNewer, l_overwriteAll)))) {
+            if (jt(jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_fromFile, l_toFile, l_overwriteNewer, l_overwriteAll)))) {
                 return 0l
             }
-            var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_toFile)
+            var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_toFile)
             if ((jexc != 0l)) {
 break
 }
-            var l_fileInputStream : int64 = AbFileInputStream__s_createFromAbFile_1__hO(l_fromFile)
+            var l_fileInputStream : int64 = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_fromFile)
             if ((jexc != 0l)) {
 break
 }
-            jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream)
+            jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this, l_fileInputStream, l_dataOutputStream)
             if ((jexc != 0l)) {
 break
 }
@@ -696,14 +696,14 @@ return 0l
         }
         return jm_substring_2__hII(l_newDirectory, l_lastIndex, jm_length_0(l_newDirectory))
 }
-def FileUtil__m_copyDirectoryPortion_6__pOOZZII(var this : int64; var p_fromDirectoryAbPath : int64; var p_toDirectoryAbPath : int64; var p_overwriteNewer : int64; var p_overwriteAll : int64; var p_current : int64; var p_total : int64) : int64 {
+def FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int(var this : int64; var p_fromDirectoryAbPath : int64; var p_toDirectoryAbPath : int64; var p_overwriteNewer : int64; var p_overwriteAll : int64; var p_current : int64; var p_total : int64) : int64 {
     var l_fromDirectoryAbPath : int64 = p_fromDirectoryAbPath
     var l_toDirectoryAbPath : int64 = p_toDirectoryAbPath
     var l_overwriteNewer : int64 = p_overwriteNewer
     var l_overwriteAll : int64 = p_overwriteAll
     var l_current : int64 = p_current
     var l_total : int64 = p_total
-        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_fromDirectoryAbPath)
+        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromDirectoryAbPath)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -713,7 +713,7 @@ return 0l
 return 0l
 }
         }
-        var l_fileList : int64 = jm_search_2__hOZ(FileUtil__uget_directory(this), l_file, 1l)
+        var l_fileList : int64 = jm_search_2__hOZ__xAbFile_boolean(FileUtil__uget_directory(this), l_file, 1l)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -805,11 +805,11 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_toFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(l_newPath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
+                var l_toFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(l_newPath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
                 if ((jexc != 0l)) {
 break
 }
-                jm_copyFile_4__hOOZZ(this, l_nextFile, l_toFile, l_overwriteNewer, l_overwriteAll)
+                jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_nextFile, l_toFile, l_overwriteNewer, l_overwriteAll)
                 if ((jexc != 0l)) {
 break
 }
@@ -821,7 +821,7 @@ return 0l
 }
     return 0l
 }
-def FileUtil__m_copyDirectory_2__pOO(var this : int64; var p_fromFile : int64; var p_to : int64) : int64 {
+def FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile(var this : int64; var p_fromFile : int64; var p_to : int64) : int64 {
     var l_fromFile : int64 = p_fromFile
     var l_to : int64 = p_to
         while (true) {
@@ -851,7 +851,7 @@ break
 break
 }
             }
-            var l_newDirectory : int64 = FileUtil__s_getNewDirectory_1__hO(l_fromFile)
+            var l_newDirectory : int64 = FileUtil__s_getNewDirectory_1__hO__xAbFile(l_fromFile)
             if ((jexc != 0l)) {
 break
 }
@@ -859,7 +859,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jnot(jm_create_1__hO(FileUtil__uget_directory(this), l_newDirectoryAbPath)))) {
+            if (jt(jnot(jm_create_1__hO__xAbPath(FileUtil__uget_directory(this), l_newDirectoryAbPath)))) {
                 jthrow(Exception__new_1(jr_concat(jr_str("Failed to create directory: "), jr_strOf(l_newDirectoryAbPath))))
                 if ((jexc != 0l)) {
 break
@@ -926,7 +926,7 @@ break
 break
 }
                 } elif (jt(jm_isDirectory_0(l_file))) {
-                    jm_copyDirectory_2__hOU(this, l_file, AbFile__s_createAbFileFromAbPath_1__hO(l_newDirectoryAbPath))
+                    jm_copyDirectory_2__hOU(this, l_file, AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_newDirectoryAbPath))
                     if ((jexc != 0l)) {
 break
 }
@@ -982,7 +982,7 @@ return 0l
 }
     return 0l
 }
-def FileUtil__m_copy_2__pOO(var this : int64; var p_fromAbPath : int64; var p_to : int64) : int64 {
+def FileUtil__m_copy_2__pOO__xAbPath_AbPath(var this : int64; var p_fromAbPath : int64; var p_to : int64) : int64 {
     var l_fromAbPath : int64 = p_fromAbPath
     var l_to : int64 = p_to
         var l_COPY : int64 = jr_str("copy")
@@ -1025,21 +1025,21 @@ break
 break
 }
             }
-            var l_fromLocationFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_fromAbPath)
+            var l_fromLocationFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromAbPath)
             if ((jexc != 0l)) {
 break
 }
-            var l_toLocationFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_to)
+            var l_toLocationFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_to)
             if ((jexc != 0l)) {
 break
 }
             if (jt(jm_isFile_0(l_fromLocationFile))) {
                 if (jt(jm_isDirectory_0(l_toLocationFile))) {
-                    var l_file : int64 = AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile, jm_getName_0(l_fromLocationFile))
+                    var l_file : int64 = AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_fromLocationFile))
                     if ((jexc != 0l)) {
 break
 }
-                    jm_copyFile_2__hOO(this, l_fromLocationFile, l_file)
+                    jm_copyFile_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_file)
                     if ((jexc != 0l)) {
 break
 }
@@ -1078,7 +1078,7 @@ break
 }
                     }
                 } else {
-                    jm_copyFile_2__hOO(this, l_fromLocationFile, l_toLocationFile)
+                    jm_copyFile_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_toLocationFile)
                     if ((jexc != 0l)) {
 break
 }
@@ -1141,16 +1141,16 @@ break
 break
 }
                         if (jt(jm_isFile_0(l_file_d1))) {
-                            var l_aFile : int64 = AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile, jm_getName_0(l_file_d1))
+                            var l_aFile : int64 = AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_file_d1))
                             if ((jexc != 0l)) {
 break
 }
-                            jm_copyFile_2__hOO(this, l_file_d1, l_aFile)
+                            jm_copyFile_2__hOO__xAbFile_AbFile(this, l_file_d1, l_aFile)
                             if ((jexc != 0l)) {
 break
 }
                         } elif (jt(jm_isDirectory_0(l_file_d1))) {
-                            jm_copyDirectory_2__hOO(this, l_file_d1, l_toLocationFile)
+                            jm_copyDirectory_2__hOO__xAbFile_AbFile(this, l_file_d1, l_toLocationFile)
                             if ((jexc != 0l)) {
 break
 }
@@ -1178,7 +1178,7 @@ break
 break
 }
                     }
-                    jm_copyDirectory_2__hOO(this, l_fromLocationFile, l_toLocationFile)
+                    jm_copyDirectory_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_toLocationFile)
                     if ((jexc != 0l)) {
 break
 }
@@ -1231,7 +1231,7 @@ return 0l
 }
     return 0l
 }
-def FileUtil__m_shouldSkip_2__pOA(var this : int64; var p_file : int64; var p_skipFiles : int64) : int64 {
+def FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA(var this : int64; var p_file : int64; var p_skipFiles : int64) : int64 {
     var l_file : int64 = p_file
     var l_skipFiles : int64 = p_skipFiles
         var l_size : int64 = jr_alen(l_skipFiles)
@@ -1295,7 +1295,7 @@ break
         {
             var jsave_N87095 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+            jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -1308,10 +1308,10 @@ return 0l
 }
     return 0l
 }
-def FileUtil__m_loadFileAsList_3__pOIA(var this : int64; var p_file : int64; var p_max : int64; var p_byteArray1 : int64) : int64 {
+def FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA(var this : int64; var p_file : int64; var p_max : int64; var p_byteArray1 : int64) : int64 {
     var l_file : int64 = p_file
     var l_max : int64 = p_max
     var l_byteArray1 : int64 = p_byteArray1
-        return jm_loadFileAsList_3__hOIA(FileUtil2__s_getInstance_0(), l_file, l_max, l_byteArray1)
+        return jm_loadFileAsList_3__hOIA__xAbFile_int_byteA(FileUtil2__s_getInstance_0(), l_file, l_max, l_byteArray1)
 }
 

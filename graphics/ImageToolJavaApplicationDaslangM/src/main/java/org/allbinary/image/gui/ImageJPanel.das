@@ -56,7 +56,7 @@ def ImageJPanel__new_1(var p_bufferedImage : int64) : int64 {
     }
     return this
 }
-def ImageJPanel__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ImageJPanel__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         if (jt(jnot(ImageJPanel__uget_isDrawn(this)))) {
             jm_putF_3__hSOS(ImageJPanel__uget_logUtil(this), jgetf_START(ImageJPanel__uget_commonStrings(this)), this, jgetf_PAINT(ImageJPanel__uget_canvasStrings(this)))
@@ -76,7 +76,7 @@ def ImageJPanel__m_initComponents_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(this, l_layout)
+        jm_setLayout_1__hO__xGroupLayout(this, l_layout)
         if ((jexc != 0l)) {
 return 0l
 }

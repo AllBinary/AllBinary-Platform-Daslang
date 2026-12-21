@@ -43,12 +43,12 @@ def XmlRpcClient__m_setBasicAuthentication_2__pSS(var this : int64; var p_user :
     var l_password : int64 = p_password
     return 0l
 }
-def XmlRpcClient__m_execute_2__pSO(var this : int64; var p_method : int64; var p_params : int64) : int64 {
+def XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList(var this : int64; var p_method : int64; var p_params : int64) : int64 {
     var l_method : int64 = p_method
     var l_params : int64 = p_params
         return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
 }
-def XmlRpcClient__m_executeWithCrypt_3__pSOO(var this : int64; var p_method : int64; var p_params : int64; var p_cryptInterface : int64) : int64 {
+def XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface(var this : int64; var p_method : int64; var p_params : int64; var p_cryptInterface : int64) : int64 {
     var l_method : int64 = p_method
     var l_params : int64 = p_params
     var l_cryptInterface : int64 = p_cryptInterface

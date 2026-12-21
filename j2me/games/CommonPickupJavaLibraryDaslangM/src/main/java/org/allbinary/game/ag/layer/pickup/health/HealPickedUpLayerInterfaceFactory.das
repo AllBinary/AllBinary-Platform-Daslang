@@ -60,9 +60,9 @@ def HealPickedUpLayerInterfaceFactory__s_getInstance_0() : int64 {
     HealPickedUpLayerInterfaceFactory__clinit()
         return HealPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
 }
-def HealPickedUpLayerInterfaceFactory__m_process_1__pO(var this : int64; var p_sourceLayerInterface : int64) : int64 {
+def HealPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(var this : int64; var p_sourceLayerInterface : int64) : int64 {
     var l_sourceLayerInterface : int64 = p_sourceLayerInterface
-        jm_visit_1__hO(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
+        jm_visit_1__hO__xAllBinaryLayer(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -64,7 +64,7 @@ def AbSqlTableUtil__s_getInstance_0() : int64 {
     AbSqlTableUtil__clinit()
         return AbSqlTableUtil__sget_instance()
 }
-def AbSqlTableUtil__m_backupTable_1__pO(var this : int64; var p_abSqlTable : int64) : int64 {
+def AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable(var this : int64; var p_abSqlTable : int64) : int64 {
     var l_abSqlTable : int64 = p_abSqlTable
         var l_tableName : int64 = jm_getTableName_0(l_abSqlTable)
         if ((jexc != 0l)) {
@@ -72,7 +72,7 @@ return 0l
 }
         return jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(this), l_tableName), jr_str(" Backup Failed"))
 }
-def AbSqlTableUtil__m_restoreTable_2__pOO(var this : int64; var p_abSqlTable : int64; var p_portion : int64) : int64 {
+def AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion(var this : int64; var p_abSqlTable : int64; var p_portion : int64) : int64 {
     var l_abSqlTable : int64 = p_abSqlTable
     var l_portion : int64 = p_portion
         var l_tableName : int64 = jm_getTableName_0(l_abSqlTable)

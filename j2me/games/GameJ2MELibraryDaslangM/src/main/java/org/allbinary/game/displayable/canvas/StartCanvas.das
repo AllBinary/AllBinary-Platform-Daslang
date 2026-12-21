@@ -183,7 +183,7 @@ return 0l
 }
         StartCanvas__uset_overlayPaintable(this, l_overlayPaintable)
         StartCanvas__uset_highScoresFactoryInterface(this, l_highScoresFactoryInterface)
-        jm_setDefaultPaintableInterface_1__hO(this, l_paintable)
+        jm_setDefaultPaintableInterface_1__hO__xPaintable(this, l_paintable)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -218,7 +218,7 @@ def StartCanvas__new_7(var p_abeClientInformation : int64; var p_commandListener
     }
     return this
 }
-def StartCanvas__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -226,7 +226,7 @@ return 0l
 }
     return 0l
 }
-def StartCanvas__m_onDisplayChangeEvent_1__pO(var this : int64; var p_displayChangeEvent : int64) : int64 {
+def StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(var this : int64; var p_displayChangeEvent : int64) : int64 {
     var l_displayChangeEvent : int64 = p_displayChangeEvent
         while (true) {
             var l_scrollSelectionForm : int64 = jm_getMenuForm_0(this)
@@ -242,7 +242,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+                jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
                 if ((jexc != 0l)) {
 break
 }
@@ -295,7 +295,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                if (jt(jb((jt(jb((jm_size_0(l_list) > 0l))) && jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0l)))))))) {
+                if (jt(jb((jt(jb((jm_size_0(l_list) > 0l))) && jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0l)))))))) {
                     jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory))
                     if ((jexc != 0l)) {
 return 0l
@@ -351,7 +351,7 @@ return 0l
         }
     return 0l
 }
-def StartCanvas__m_initCommands_1__pO(var this : int64; var p_cmdListener : int64) : int64 {
+def StartCanvas__m_initCommands_1__pO__xCommandListener(var this : int64; var p_cmdListener : int64) : int64 {
     var l_cmdListener : int64 = p_cmdListener
         jm_removeAllCommands_0(this)
         if ((jexc != 0l)) {
@@ -364,16 +364,16 @@ return 0l
         var l_size : int64 = jr_alen(l_commandArray)
         {
             var l_index : int64 = 0l
-            var jfirst_N100342 : bool = true
+            var jfirst_N100746 : bool = true
             while (true) {
-                if ((!jfirst_N100342)) {
+                if ((!jfirst_N100746)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N100342 = false
+                jfirst_N100746 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index))
+            jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index))
             if ((jexc != 0l)) {
 break
 }
@@ -386,7 +386,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -402,7 +402,7 @@ return 0l
 }
     return 0l
 }
-def StartCanvas__m_itemStateChanged_1__pO(var this : int64; var p_item : int64) : int64 {
+def StartCanvas__m_itemStateChanged_1__pO__xLcduiItem(var this : int64; var p_item : int64) : int64 {
     var l_item : int64 = p_item
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(StartCanvas__uget_commonStrings(this)), this)
         if ((jexc != 0l)) {
@@ -512,7 +512,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
                 if ((jexc != 0l)) {
 break
 }
@@ -550,7 +550,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
                 if ((jexc != 0l)) {
 break
 }
@@ -612,7 +612,7 @@ return 0l
 }
         return 0l
 }
-def StartCanvas__m_setLoadStateHashtable_1__pO(var this : int64; var p_hashtable : int64) : int64 {
+def StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(var this : int64; var p_hashtable : int64) : int64 {
     var l_hashtable : int64 = p_hashtable
         jm_putF_3__hSOS(StartCanvas__uget_logUtil(this), jr_str("Trying to continue a demo lol - only continue a game canvas not the demo"), this, jr_str("setLoadStateHashtable"))
         if ((jexc != 0l)) {
@@ -638,41 +638,41 @@ def StartCanvas__m_setHighScoreSubmitted_1__pZ(var this : int64; var p_isNotUsed
     var l_isNotUsed : int64 = p_isNotUsed
     return 0l
 }
-def StartCanvas__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def StartCanvas__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paint_1__hO(StartCanvas__uget_paintableInterface(this), l_graphics)
+        jm_paint_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintXY_3__hOII(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0l, 0l)
+        jm_paintXY_3__hOII__xGraphics_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(StartCanvas__uget_highScoresPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(StartCanvas__uget_highScoresPaintable(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this), l_graphics)
+        jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(StartCanvas__uget_overlayPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(StartCanvas__uget_overlayPaintable(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(StartCanvas__uget_progressPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(StartCanvas__uget_progressPaintable(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def StartCanvas__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def StartCanvas__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paintThreed_1__hO(StartCanvas__uget_paintableInterface(this), l_graphics)
+        jm_paintThreed_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintThreedXYZ_4__hOIII(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0l, 0l, 0l)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0l, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -700,7 +700,7 @@ return 0l
                 if (jt(jb((l_highScores == NullHighScoresSingletonFactory__s_getInstance_0())))) {
                     l_newState = 0l
                 } else {
-                    jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this), l_highScores)
+                    jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this), l_highScores)
                     if ((jexc != 0l)) {
 return 0l
 }
@@ -1016,7 +1016,7 @@ return 0l
 }
     return 0l
 }
-def StartCanvas__m_setGameState_1__pO(var this : int64; var p_gameState : int64) : int64 {
+def StartCanvas__m_setGameState_1__pO__xGameState(var this : int64; var p_gameState : int64) : int64 {
     var l_gameState : int64 = p_gameState
     return 0l
 }
@@ -1041,7 +1041,7 @@ return 0l
 def StartCanvas__m_getRealHighScoresPaintable_0(var this : int64) : int64 {
         return StartCanvas__uget_realHighScoresPaintable(this)
 }
-def StartCanvas__m_setSpecialAnimationInterface_1__pO(var this : int64; var p_specialAnimationInterface : int64) : int64 {
+def StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(var this : int64; var p_specialAnimationInterface : int64) : int64 {
     var l_specialAnimationInterface : int64 = p_specialAnimationInterface
         jm_setFrame_1__hI(l_specialAnimationInterface, 0l)
         if ((jexc != 0l)) {
@@ -1053,7 +1053,7 @@ return 0l
 def StartCanvas__m_getSpecialAnimationInterface_0(var this : int64) : int64 {
         return StartCanvas__uget_specialAnimationInterface(this)
 }
-def StartCanvas__m_setPaintableInterface_1__pO(var this : int64; var p_paintableInterface : int64) : int64 {
+def StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(var this : int64; var p_paintableInterface : int64) : int64 {
     var l_paintableInterface : int64 = p_paintableInterface
         StartCanvas__uset_paintableInterface(this, l_paintableInterface)
     return 0l
@@ -1061,7 +1061,7 @@ def StartCanvas__m_setPaintableInterface_1__pO(var this : int64; var p_paintable
 def StartCanvas__m_getPaintableInterface_0(var this : int64) : int64 {
         return StartCanvas__uget_paintableInterface(this)
 }
-def StartCanvas__m_setDefaultPaintableInterface_1__pO(var this : int64; var p_defaultPaintableInterface : int64) : int64 {
+def StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(var this : int64; var p_defaultPaintableInterface : int64) : int64 {
     var l_defaultPaintableInterface : int64 = p_defaultPaintableInterface
         StartCanvas__uset_defaultPaintableInterface(this, l_defaultPaintableInterface)
     return 0l
@@ -1072,7 +1072,7 @@ def StartCanvas__m_getDefaultPaintableInterface_0(var this : int64) : int64 {
 def StartCanvas__m_getHighScoresFactoryInterface_0(var this : int64) : int64 {
         return StartCanvas__uget_highScoresFactoryInterface(this)
 }
-def StartCanvas__m_setMenuInputProcessor_1__pO(var this : int64; var p_menuInputProcessor : int64) : int64 {
+def StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(var this : int64; var p_menuInputProcessor : int64) : int64 {
     var l_menuInputProcessor : int64 = p_menuInputProcessor
         StartCanvas__uset_menuInputProcessor(this, l_menuInputProcessor)
     return 0l
@@ -1083,7 +1083,7 @@ def StartCanvas__m_getMenuInputProcessor_0(var this : int64) : int64 {
 def StartCanvas__m_getMenuForm_0(var this : int64) : int64 {
         return StartCanvas__uget_menuForm(this)
 }
-def StartCanvas__m_setMenuForm_1__pO(var this : int64; var p_menuForm : int64) : int64 {
+def StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(var this : int64; var p_menuForm : int64) : int64 {
     var l_menuForm : int64 = p_menuForm
         StartCanvas__uset_menuForm(this, l_menuForm)
     return 0l
@@ -1094,7 +1094,7 @@ def StartCanvas__m_isInitialized_0(var this : int64) : int64 {
 def StartCanvas__m_getOverlayPaintable_0(var this : int64) : int64 {
         return StartCanvas__uget_overlayPaintable(this)
 }
-def StartCanvas__m_setBasicGameDemoPaintable_1__pO(var this : int64; var p_basicGameDemoPaintable : int64) : int64 {
+def StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(var this : int64; var p_basicGameDemoPaintable : int64) : int64 {
     var l_basicGameDemoPaintable : int64 = p_basicGameDemoPaintable
         StartCanvas__uset_basicGameDemoPaintable(this, l_basicGameDemoPaintable)
     return 0l

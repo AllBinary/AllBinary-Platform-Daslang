@@ -93,11 +93,11 @@ def DirectionUtil__new_0() : int64 {
     }
     return this
 }
-def DirectionUtil__m_getAngle_1__pO(var this : int64; var p_direction : int64) : int64 {
+def DirectionUtil__m_getAngle_1__pO__xDirection(var this : int64; var p_direction : int64) : int64 {
     var l_direction : int64 = p_direction
         return jr_aget(DirectionUtil__uget_directionArray2(this), jm_getValue_0(l_direction))
 }
-def DirectionUtil__m_getFrameAngle_1__pO(var this : int64; var p_direction : int64) : int64 {
+def DirectionUtil__m_getFrameAngle_1__pO__xDirection(var this : int64; var p_direction : int64) : int64 {
     var l_direction : int64 = p_direction
         return jr_aget(DirectionUtil__uget_directionArray(this), jm_getValue_0(l_direction))
 }

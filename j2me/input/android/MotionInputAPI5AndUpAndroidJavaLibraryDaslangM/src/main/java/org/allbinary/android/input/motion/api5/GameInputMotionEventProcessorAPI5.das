@@ -102,7 +102,7 @@ return 0l
         }
     return 0l
 }
-def GameInputMotionEventProcessorAPI5__m_process_1__pO(var this : int64; var p_motionEvent : int64) : int64 {
+def GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent(var this : int64; var p_motionEvent : int64) : int64 {
     var l_motionEvent : int64 = p_motionEvent
         while (true) {
             var l_action : int64 = jm_getAction_0(l_motionEvent)

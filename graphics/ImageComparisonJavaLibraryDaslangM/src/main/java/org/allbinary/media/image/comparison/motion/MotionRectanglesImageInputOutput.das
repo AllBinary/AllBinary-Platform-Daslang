@@ -38,13 +38,13 @@ def MotionRectanglesImageInputOutput__new_0() : int64 {
     }
     return this
 }
-def MotionRectanglesImageInputOutput__m_save_1__pO(var this : int64; var p_frame : int64) : int64 {
+def MotionRectanglesImageInputOutput__m_save_1__pO__xLong(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_motionRectanglesResultsFrameCacheable : int64 = jm_get_1__hO((AllMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
+        var l_motionRectanglesResultsFrameCacheable : int64 = jm_get_1__hO__xLong((AllMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -53,23 +53,11 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_save_2__hOO(this, l_motionRectangles, l_frame)
+            jm_save_2__hOO__xMotionRectangles_Long(this, l_motionRectangles, l_frame)
             if ((jexc != 0l)) {
 return 0l
 }
-            l_motionRectanglesResultsFrameCacheable = jm_get_1__hO((ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
-            if ((jexc != 0l)) {
-return 0l
-}
-            l_motionRectangles = jm_getMotionRectangles_0(l_motionRectanglesResultsFrameCacheable)
-            if ((jexc != 0l)) {
-return 0l
-}
-            jm_save_2__hOO(this, l_motionRectangles, l_frame)
-            if ((jexc != 0l)) {
-return 0l
-}
-            l_motionRectanglesResultsFrameCacheable = jm_get_1__hO((ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
+            l_motionRectanglesResultsFrameCacheable = jm_get_1__hO__xLong((ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -77,7 +65,19 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_save_2__hOO(this, l_motionRectangles, l_frame)
+            jm_save_2__hOO__xMotionRectangles_Long(this, l_motionRectangles, l_frame)
+            if ((jexc != 0l)) {
+return 0l
+}
+            l_motionRectanglesResultsFrameCacheable = jm_get_1__hO__xLong((ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
+            if ((jexc != 0l)) {
+return 0l
+}
+            l_motionRectangles = jm_getMotionRectangles_0(l_motionRectanglesResultsFrameCacheable)
+            if ((jexc != 0l)) {
+return 0l
+}
+            jm_save_2__hOO__xMotionRectangles_Long(this, l_motionRectangles, l_frame)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -89,7 +89,7 @@ return 0l
         }
     return 0l
 }
-def MotionRectanglesImageInputOutput__m_save_2__pOO(var this : int64; var p_motionRectangles : int64; var p_frame : int64) : int64 {
+def MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long(var this : int64; var p_motionRectangles : int64; var p_frame : int64) : int64 {
     var l_motionRectangles : int64 = p_motionRectangles
     var l_frame : int64 = p_frame
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
@@ -203,7 +203,7 @@ return 0l
                 if ((!jt(jb((l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this)))))) {
                     break
                 }
-            jr_aset(l_bufferedImageCacheables, l_index, jm_remove_1__hO(l_poolInterface, l_bufferedImageInfo))
+            jr_aset(l_bufferedImageCacheables, l_index, jm_remove_1__hO__xBufferedImageInfo(l_poolInterface, l_bufferedImageInfo))
             if ((jexc != 0l)) {
 break
 }

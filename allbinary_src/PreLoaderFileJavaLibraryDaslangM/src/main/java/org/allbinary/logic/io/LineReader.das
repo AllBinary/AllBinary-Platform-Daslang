@@ -42,7 +42,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_read_1__hA(LineReader__uget_idFile(this), l_bytes)
+            jm_read_1__hA__xbyteA(LineReader__uget_idFile(this), l_bytes)
             if ((jexc != 0l)) {
 break
 }

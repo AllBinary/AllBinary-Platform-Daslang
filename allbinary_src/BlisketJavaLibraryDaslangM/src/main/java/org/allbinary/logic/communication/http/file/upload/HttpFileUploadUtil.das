@@ -49,13 +49,13 @@ def HttpFileUploadUtil__new_0() : int64 {
     }
     return this
 }
-def HttpFileUploadUtil__m_isValid_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def HttpFileUploadUtil__m_isValid_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         if (jt(jb((jt(jb((l_anyType != 0l))) && jt(jnot((jb(jisa(jclass(l_anyType), jcid_String))))))))) {
             if (jt(jb(jisa(jclass(l_anyType), jcid_FileItem)))) {
                 return 1l
             } else {
-                jthrow(Exception__new_1(jr_concat(jr_str("Object Not Instance Of FileItem but is: "), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))))
+                jthrow(Exception__new_1(jr_concat(jr_str("Object Not Instance Of FileItem but is: "), ClassUtil__s_viewAll_2__hOS__xAny_String(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -63,7 +63,7 @@ return 0l
         }
         return 0l
 }
-def HttpFileUploadUtil__s_log_1__pO(var p_fileItem : int64) : int64 {
+def HttpFileUploadUtil__s_log_1__pO__xFileItemStream(var p_fileItem : int64) : int64 {
     HttpFileUploadUtil__clinit()
     var l_fileItem : int64 = p_fileItem
         var l_logUtil : int64 = LogUtil__s_getInstance_0()
@@ -138,7 +138,7 @@ return 0l
         }
     return 0l
 }
-def HttpFileUploadUtil__s_log_1__pO(var p_fileItem : int64) : int64 {
+def HttpFileUploadUtil__s_log_1__pO__xFileItem(var p_fileItem : int64) : int64 {
     HttpFileUploadUtil__clinit()
     var l_fileItem : int64 = p_fileItem
         var l_logUtil : int64 = LogUtil__s_getInstance_0()

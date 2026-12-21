@@ -66,11 +66,11 @@ def BlisketBackupFactory__m_getFileBasicArrayList_1__pS(var this : int64; var p_
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_path)
+        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path)
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_search_2__hOZ(BlisketBackupFactory__uget_directory(this), l_file, 1l)
+        return jm_search_2__hOZ__xAbFile_boolean(BlisketBackupFactory__uget_directory(this), l_file, 1l)
 }
 def BlisketBackupFactory__m_backup_0(var this : int64) : int64 {
         while (true) {
@@ -102,7 +102,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_backup_2__hOS(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backup.zip")))
+            jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backup.zip")))
             if ((jexc != 0l)) {
 break
 }
@@ -233,7 +233,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_backup_2__hOS(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupViews.zip")))
+            jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupViews.zip")))
             if ((jexc != 0l)) {
 break
 }
@@ -369,7 +369,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_backup_2__hOS(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupResources.zip")))
+            jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupResources.zip")))
             if ((jexc != 0l)) {
 break
 }
@@ -471,7 +471,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_backup_2__hOS(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupJsps.zip")))
+            jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupJsps.zip")))
             if ((jexc != 0l)) {
 break
 }
@@ -490,7 +490,7 @@ return 0l
 }
     return 0l
 }
-def BlisketBackupFactory__m_backup_2__pOS(var this : int64; var p_fileBasicArrayList : int64; var p_zipFile : int64) : int64 {
+def BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String(var this : int64; var p_fileBasicArrayList : int64; var p_zipFile : int64) : int64 {
     var l_fileBasicArrayList : int64 = p_fileBasicArrayList
     var l_zipFile : int64 = p_zipFile
         while (true) {
@@ -522,7 +522,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_create_2__hSO(ZipFileUtil__s_getInstance_0(), l_zipFile, l_fileBasicArrayList)
+            jm_create_2__hSO__xString_BasicArrayList(ZipFileUtil__s_getInstance_0(), l_zipFile, l_fileBasicArrayList)
             if ((jexc != 0l)) {
 break
 }

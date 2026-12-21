@@ -48,13 +48,13 @@ def GameLevelDisplayChangeEventListenersFactory__s_getInstance_0() : int64 {
     GameLevelDisplayChangeEventListenersFactory__clinit()
         return GameLevelDisplayChangeEventListenersFactory__sget_instance()
 }
-def GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(var this : int64; var p_displayChangeEventListener : int64) : int64 {
+def GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener(var this : int64; var p_displayChangeEventListener : int64) : int64 {
     var l_displayChangeEventListener : int64 = p_displayChangeEventListener
-        jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
+        jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
+        jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -78,7 +78,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener)
+            jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener)
             if ((jexc != 0l)) {
 break
 }

@@ -39,14 +39,14 @@ def NullClip__new_0() : int64 {
     }
     return this
 }
-def NullClip__m_open_4__pOAII(var this : int64; var p_format : int64; var p_data : int64; var p_offset : int64; var p_bufferSize : int64) : int64 {
+def NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(var this : int64; var p_format : int64; var p_data : int64; var p_offset : int64; var p_bufferSize : int64) : int64 {
     var l_format : int64 = p_format
     var l_data : int64 = p_data
     var l_offset : int64 = p_offset
     var l_bufferSize : int64 = p_bufferSize
     return 0l
 }
-def NullClip__m_open_1__pO(var this : int64; var p_stream : int64) : int64 {
+def NullClip__m_open_1__pO__xAudioInputStream(var this : int64; var p_stream : int64) : int64 {
     var l_stream : int64 = p_stream
     return 0l
 }
@@ -127,19 +127,19 @@ def NullClip__m_isOpen_0(var this : int64) : int64 {
 def NullClip__m_getControls_0(var this : int64) : int64 {
         return jr_newArray(0l)
 }
-def NullClip__m_isControlSupported_1__pO(var this : int64; var p_control : int64) : int64 {
+def NullClip__m_isControlSupported_1__pO__xType(var this : int64; var p_control : int64) : int64 {
     var l_control : int64 = p_control
         return 0l
 }
-def NullClip__m_getControl_1__pO(var this : int64; var p_control : int64) : int64 {
+def NullClip__m_getControl_1__pO__xType(var this : int64; var p_control : int64) : int64 {
     var l_control : int64 = p_control
         return NullClip__sget_NULL_CONTROL()
 }
-def NullClip__m_addLineListener_1__pO(var this : int64; var p_listener : int64) : int64 {
+def NullClip__m_addLineListener_1__pO__xLineListener(var this : int64; var p_listener : int64) : int64 {
     var l_listener : int64 = p_listener
     return 0l
 }
-def NullClip__m_removeLineListener_1__pO(var this : int64; var p_listener : int64) : int64 {
+def NullClip__m_removeLineListener_1__pO__xLineListener(var this : int64; var p_listener : int64) : int64 {
     var l_listener : int64 = p_listener
     return 0l
 }

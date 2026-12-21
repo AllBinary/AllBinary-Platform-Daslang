@@ -37,12 +37,12 @@ def CloudImageServlet__new_0() : int64 {
     }
     return this
 }
-def CloudImageServlet__m_processRequest_2__pOO(var this : int64; var p_request : int64; var p_response : int64) : int64 {
+def CloudImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(var this : int64; var p_request : int64; var p_response : int64) : int64 {
     var l_request : int64 = p_request
     var l_response : int64 = p_response
         var l_inputStream : int64 = 0l
         while (true) {
-            jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request)
+            jm_init_1__hO__xHttpServletRequest(BlisketServletUtil__s_getInstance_0(), l_request)
             if ((jexc != 0l)) {
 break
 }
@@ -54,7 +54,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_inputStream = jm_getFile_1__hO(CloudStreamUtil__s_getInstance_0(), l_file)
+            l_inputStream = jm_getFile_1__hO__xAbFile(CloudStreamUtil__s_getInstance_0(), l_file)
             if ((jexc != 0l)) {
 break
 }
@@ -62,7 +62,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_byteArray : int64 = jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384l))
+            var l_byteArray : int64 = jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384l))
             if ((jexc != 0l)) {
 break
 }
@@ -70,7 +70,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_write_1__hA(jm_getOutputStream_0(l_response), l_byteArray)
+            jm_write_1__hA__xbyteA(jm_getOutputStream_0(l_response), l_byteArray)
             if ((jexc != 0l)) {
 break
 }
@@ -93,7 +93,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            if (jt(jnot(jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream)))) {
+            if (jt(jnot(jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream)))) {
                 jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND())
                 if ((jexc != 0l)) {
 return 0l
@@ -108,19 +108,19 @@ return 0l
 }
     return 0l
 }
-def CloudImageServlet__m_doGet_2__pOO(var this : int64; var p_request : int64; var p_response : int64) : int64 {
+def CloudImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(var this : int64; var p_request : int64; var p_response : int64) : int64 {
     var l_request : int64 = p_request
     var l_response : int64 = p_response
-        jm_processRequest_2__hOO(this, l_request, l_response)
+        jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def CloudImageServlet__m_doPost_2__pOO(var this : int64; var p_request : int64; var p_response : int64) : int64 {
+def CloudImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(var this : int64; var p_request : int64; var p_response : int64) : int64 {
     var l_request : int64 = p_request
     var l_response : int64 = p_response
-        jm_processRequest_2__hOO(this, l_request, l_response)
+        jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response)
         if ((jexc != 0l)) {
 return 0l
 }

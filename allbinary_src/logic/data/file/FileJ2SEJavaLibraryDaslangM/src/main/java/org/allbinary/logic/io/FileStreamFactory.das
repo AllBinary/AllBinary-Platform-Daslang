@@ -57,11 +57,11 @@ def FileStreamFactory__m_getFileInputStreamInstance_2__pSS(var this : int64; var
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
         if ((jexc != 0l)) {
 return 0l
 }
-        return AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+        return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
 }
 def FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(var this : int64; var p_path : int64; var p_fileName : int64) : int64 {
     var l_path : int64 = p_path
@@ -70,7 +70,7 @@ def FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(var this : int64; va
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -84,7 +84,7 @@ return 0l
 return 0l
 }
         }
-        return AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+        return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
 }
 def FileStreamFactory__m_delete_2__pSS(var this : int64; var p_path : int64; var p_fileName : int64) : int64 {
     var l_path : int64 = p_path
@@ -93,7 +93,7 @@ def FileStreamFactory__m_delete_2__pSS(var this : int64; var p_path : int64; var
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
         if ((jexc != 0l)) {
 return 0l
 }

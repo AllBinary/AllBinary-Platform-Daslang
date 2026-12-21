@@ -25,7 +25,7 @@ def InputAutomationModuleConfigurations__init_2(var this : int64; var p_abeClien
         return 0l
     }
     InputAutomationModuleConfigurations__initFields(this)
-        jm_setHashMap_1__hO(this, HashMap__new_0())
+        jm_setHashMap_1__hO__xHashMap(this, HashMap__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -37,7 +37,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_length : int64 = jm_read_1__hA(l_idFile, l_bytes)
+        var l_length : int64 = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -81,7 +81,7 @@ return 0l
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node))
+                jm_add_1__hO__xInputAutomationModuleConfiguration(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node))
                 if ((jexc != 0l)) {
 break
 }
@@ -110,7 +110,7 @@ def InputAutomationModuleConfigurations__init_b_2(var this : int64; var p_abeCli
         return 0l
     }
     InputAutomationModuleConfigurations__initFields(this)
-        jm_setHashMap_1__hO(this, HashMap__new_0())
+        jm_setHashMap_1__hO__xHashMap(this, HashMap__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -137,7 +137,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node))
+            jm_add_1__hO__xInputAutomationModuleConfiguration(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node))
             if ((jexc != 0l)) {
 break
 }
@@ -164,7 +164,7 @@ def InputAutomationModuleConfigurations__init_1(var this : int64; var p_inputAut
         return 0l
     }
     InputAutomationModuleConfigurations__initFields(this)
-        jm_setHashMap_1__hO(this, HashMap__new_0())
+        jm_setHashMap_1__hO__xHashMap(this, HashMap__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -188,7 +188,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(this, l_inputAutomationModuleConfiguration)
+            jm_add_1__hO__xInputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration)
             if ((jexc != 0l)) {
 break
 }
@@ -214,7 +214,7 @@ def InputAutomationModuleConfigurations__init_0(var this : int64) : int64 {
         return 0l
     }
     InputAutomationModuleConfigurations__initFields(this)
-        jm_setHashMap_1__hO(this, HashMap__new_0())
+        jm_setHashMap_1__hO__xHashMap(this, HashMap__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -229,15 +229,15 @@ def InputAutomationModuleConfigurations__new_0() : int64 {
     }
     return this
 }
-def InputAutomationModuleConfigurations__m_add_1__pO(var this : int64; var p_inputAutomationModuleConfiguration : int64) : int64 {
+def InputAutomationModuleConfigurations__m_add_1__pO__xInputAutomationModuleConfiguration(var this : int64; var p_inputAutomationModuleConfiguration : int64) : int64 {
     var l_inputAutomationModuleConfiguration : int64 = p_inputAutomationModuleConfiguration
-        jm_put_2__hSO(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleConfiguration)
+        jm_put_2__hSO__xString_InputAutomationModuleConfiguration(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleConfiguration)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputAutomationModuleConfigurations__m_remove_1__pO(var this : int64; var p_inputAutomationModuleConfiguration : int64) : int64 {
+def InputAutomationModuleConfigurations__m_remove_1__pO__xInputAutomationModuleConfiguration(var this : int64; var p_inputAutomationModuleConfiguration : int64) : int64 {
     var l_inputAutomationModuleConfiguration : int64 = p_inputAutomationModuleConfiguration
         jm_remove_1__hS(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration))
         if ((jexc != 0l)) {
@@ -248,7 +248,7 @@ return 0l
 def InputAutomationModuleConfigurations__m_getHashMap_0(var this : int64) : int64 {
         return InputAutomationModuleConfigurations__uget_hashMap(this)
 }
-def InputAutomationModuleConfigurations__m_setHashMap_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def InputAutomationModuleConfigurations__m_setHashMap_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         InputAutomationModuleConfigurations__uset_hashMap(this, l_hashMap)
     return 0l

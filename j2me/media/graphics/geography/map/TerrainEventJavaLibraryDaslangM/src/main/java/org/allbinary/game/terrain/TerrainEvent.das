@@ -61,12 +61,12 @@ return 0l
 def TerrainEvent__m_getBasicTerrainInfo_0(var this : int64) : int64 {
         return TerrainEvent__uget_basicTerrainInfo(this)
 }
-def TerrainEvent__m_setBasicTerrainInfo_1__pO(var this : int64; var p_basicTerrainInfo : int64) : int64 {
+def TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo(var this : int64; var p_basicTerrainInfo : int64) : int64 {
     var l_basicTerrainInfo : int64 = p_basicTerrainInfo
         TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo)
     return 0l
 }
-def TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO(var this : int64; var p_basicTerrainInfo : int64) : int64 {
+def TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo(var this : int64; var p_basicTerrainInfo : int64) : int64 {
     var l_basicTerrainInfo : int64 = p_basicTerrainInfo
         TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo)
     return 0l

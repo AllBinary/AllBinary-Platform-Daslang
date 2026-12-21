@@ -48,12 +48,12 @@ def InitInfo2__s_getInstance_0() : int64 {
     InitInfo2__clinit()
         return InitInfo2__sget_instance()
 }
-def InitInfo2__m_isTestHtmlPathValid_1__pO(var this : int64; var p_value : int64) : int64 {
+def InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
-        return jm_create_1__hO(InitInfo2__uget_directory(this), l_value)
+        return jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this), l_value)
 }
-def InitInfo2__m_isMainPathValid_1__pO(var this : int64; var p_value : int64) : int64 {
+def InitInfo2__m_isMainPathValid_1__pO__xAbPath(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
-        return jm_create_1__hO(InitInfo2__uget_directory(this), l_value)
+        return jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this), l_value)
 }
 

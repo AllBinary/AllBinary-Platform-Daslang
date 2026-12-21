@@ -43,13 +43,13 @@ def SetColorProcessor__s_getInstance_0() : int64 {
     SetColorProcessor__clinit()
         return SetColorProcessor__sget_instanceC()
 }
-def SetColorProcessor__m_updateColor_5__pOOOIO(var this : int64; var p_imageModifierUtil : int64; var p_originalImage : int64; var p_imageToShow : int64; var p_index : int64; var p_basicColor : int64) : int64 {
+def SetColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(var this : int64; var p_imageModifierUtil : int64; var p_originalImage : int64; var p_imageToShow : int64; var p_index : int64; var p_basicColor : int64) : int64 {
     var l_imageModifierUtil : int64 = p_imageModifierUtil
     var l_originalImage : int64 = p_originalImage
     var l_imageToShow : int64 = p_imageToShow
     var l_index : int64 = p_index
     var l_basicColor : int64 = p_basicColor
-        jm_setColor_4__hOOIO(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor)
+        jm_setColor_4__hOOIO__xImage_Image_int_BasicColor(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }

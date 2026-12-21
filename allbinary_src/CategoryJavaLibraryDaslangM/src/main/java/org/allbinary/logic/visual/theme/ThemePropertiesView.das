@@ -32,7 +32,7 @@ def ThemePropertiesView__new_1(var p_themeInterface : int64) : int64 {
     }
     return this
 }
-def ThemePropertiesView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ThemePropertiesView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(ThemePropertiesView__uget_themeInterface(this)))
         if ((jexc != 0l)) {

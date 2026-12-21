@@ -30,7 +30,7 @@ def RectangleLayerBounds__new_1(var p_rectangle : int64) : int64 {
     }
     return this
 }
-def RectangleLayerBounds__m_visit_1__pO(var this : int64; var p_boundsVisitorInterface : int64) : int64 {
+def RectangleLayerBounds__m_visit_1__pO__xBoundsVisitorInterface(var this : int64; var p_boundsVisitorInterface : int64) : int64 {
     var l_boundsVisitorInterface : int64 = p_boundsVisitorInterface
         if (jt(jb((jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(RectangleLayerBounds__uget_rectangle(this)))))) {
             jm_maxX_0(l_boundsVisitorInterface)

@@ -48,7 +48,7 @@ return 0l
 }
         return l_anyType
 }
-def BaseCircularPool__m_init_1__pO(var this : int64; var p_allBinaryObjectFactoryInterface : int64) : int64 {
+def BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface(var this : int64; var p_allBinaryObjectFactoryInterface : int64) : int64 {
     var l_allBinaryObjectFactoryInterface : int64 = p_allBinaryObjectFactoryInterface
         jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this), 0l)
         if ((jexc != 0l)) {

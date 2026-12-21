@@ -93,7 +93,7 @@ def AllBinaryGameLayerManager__m_init_0(var this : int64) : int64 {
 def AllBinaryGameLayerManager__m_getBackgroundBasicColor_0(var this : int64) : int64 {
         return AllBinaryGameLayerManager__uget_backgroundBasicColor(this)
 }
-def AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO(var this : int64; var p_backgroundBasicColor : int64) : int64 {
+def AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor(var this : int64; var p_backgroundBasicColor : int64) : int64 {
     var l_backgroundBasicColor : int64 = p_backgroundBasicColor
         AllBinaryGameLayerManager__uset_backgroundBasicColor(this, l_backgroundBasicColor)
         jsetf_INVERT_PAINT(ItemColorFactory__s_getInstance_0(), jm_intValue_0(AllBinaryGameLayerManager__uget_backgroundBasicColor(this)))
@@ -105,7 +105,7 @@ return 0l
 def AllBinaryGameLayerManager__m_getForegroundBasicColor_0(var this : int64) : int64 {
         return AllBinaryGameLayerManager__uget_foregroundBasicColor(this)
 }
-def AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO(var this : int64; var p_foregroundBasicColor : int64) : int64 {
+def AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor(var this : int64; var p_foregroundBasicColor : int64) : int64 {
     var l_foregroundBasicColor : int64 = p_foregroundBasicColor
         AllBinaryGameLayerManager__uset_foregroundBasicColor(this, l_foregroundBasicColor)
         jsetf_PAINT(ItemColorFactory__s_getInstance_0(), jm_intValue_0(AllBinaryGameLayerManager__uget_foregroundBasicColor(this)))
@@ -117,12 +117,12 @@ return 0l
 def AllBinaryGameLayerManager__m_getGameInfo_0(var this : int64) : int64 {
         return AllBinaryGameLayerManager__uget_gameInfo(this)
 }
-def AllBinaryGameLayerManager__m_setGameInfo_1__pO(var this : int64; var p_gameInfo : int64) : int64 {
+def AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo(var this : int64; var p_gameInfo : int64) : int64 {
     var l_gameInfo : int64 = p_gameInfo
         AllBinaryGameLayerManager__uset_gameInfo(this, l_gameInfo)
     return 0l
 }
-def AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO(var this : int64; var p_list : int64) : int64 {
+def AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_layerProcessorInterfaceArray : int64 = jr_newArray(jm_size_0(l_list))
         if ((jexc != 0l)) {
@@ -149,13 +149,13 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayerProcessorArray_1__hA(this, l_layerProcessorInterfaceArray)
+        jm_setLayerProcessorArray_1__hA__xLayerProcessorA(this, l_layerProcessorInterfaceArray)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO(var this : int64; var p_playerGameInputCompositeInterface : int64) : int64 {
+def AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface(var this : int64; var p_playerGameInputCompositeInterface : int64) : int64 {
     var l_playerGameInputCompositeInterface : int64 = p_playerGameInputCompositeInterface
         AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface(this, l_playerGameInputCompositeInterface)
     return 0l

@@ -56,11 +56,11 @@ def ImageModifierUtil__s_getInstanceOrCreate_0() : int64 {
     ImageModifierUtil__clinit()
         return ImageModifierUtil__sget_instance()
 }
-def ImageModifierUtil__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
     return 0l
 }
-def ImageModifierUtil__m_setColor_4__pOOIO(var this : int64; var p_unusedOriginalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_basicColor : int64) : int64 {
+def ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(var this : int64; var p_unusedOriginalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_basicColor : int64) : int64 {
     var l_unusedOriginalImage : int64 = p_unusedOriginalImage
     var l_image : int64 = p_image
     var l_imageIndex : int64 = p_imageIndex
@@ -101,23 +101,23 @@ return 0l
             var l_index3 : int64 = 0l
             {
                 var l_index : int64 = 0l
-                var jfirst_N74832 : bool = true
+                var jfirst_N75098 : bool = true
                 while (true) {
-                    if ((!jfirst_N74832)) {
+                    if ((!jfirst_N75098)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N74832 = false
+                    jfirst_N75098 = false
                     if ((!jt(jb((l_index < l_width))))) {
                         break
                     }
                 {
                     var l_index2 : int64 = 0l
-                    var jfirst_N74840 : bool = true
+                    var jfirst_N75106 : bool = true
                     while (true) {
-                        if ((!jfirst_N74840)) {
+                        if ((!jfirst_N75106)) {
                             l_index2 = ji((l_index2 + 1l))
                         }
-                        jfirst_N74840 = false
+                        jfirst_N75106 = false
                         if ((!jt(jb((l_index2 < l_height))))) {
                             break
                         }
@@ -161,14 +161,14 @@ return 0l
         }
     return 0l
 }
-def ImageModifierUtil__m_changeColor_4__pOOIO(var this : int64; var p_unusedOriginalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_basicColor : int64) : int64 {
+def ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(var this : int64; var p_unusedOriginalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_basicColor : int64) : int64 {
     var l_unusedOriginalImage : int64 = p_unusedOriginalImage
     var l_image : int64 = p_image
     var l_imageIndex : int64 = p_imageIndex
     var l_basicColor : int64 = p_basicColor
         if (jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) {
             if (jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE())))) {
-                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -220,12 +220,12 @@ return 0l
             var l_size : int64 = jr_alen(jgetf_data(l_imageData))
             {
                 var l_index : int64 = 0l
-                var jfirst_N76827 : bool = true
+                var jfirst_N77093 : bool = true
                 while (true) {
-                    if ((!jfirst_N76827)) {
+                    if ((!jfirst_N77093)) {
                         l_index = ji((l_index + 4l))
                     }
-                    jfirst_N76827 = false
+                    jfirst_N77093 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }
@@ -264,14 +264,14 @@ return 0l
         }
     return 0l
 }
-def ImageModifierUtil__m_setAlpha_4__pOOII(var this : int64; var p_unusedOriginalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_alphaInt : int64) : int64 {
+def ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(var this : int64; var p_unusedOriginalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_alphaInt : int64) : int64 {
     var l_unusedOriginalImage : int64 = p_unusedOriginalImage
     var l_image : int64 = p_image
     var l_imageIndex : int64 = p_imageIndex
     var l_alphaInt : int64 = p_alphaInt
         if (jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) {
             if (jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE())))) {
-                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -283,13 +283,13 @@ return 0l
                 return 0l
             }
         }
-        jm_setAlphaSWT_2__hOI(this, l_image, l_alphaInt)
+        jm_setAlphaSWT_2__hOI__xImage_int(this, l_image, l_alphaInt)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ImageModifierUtil__m_setAlphaSWT_2__pOI(var this : int64; var p_image : int64; var p_alphaInt : int64) : int64 {
+def ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int(var this : int64; var p_image : int64; var p_alphaInt : int64) : int64 {
     var l_image : int64 = p_image
     var l_alphaInt : int64 = p_alphaInt
         var l_alpha : int64 = jr_i8(l_alphaInt)
@@ -313,7 +313,7 @@ return 0l
 }
     return 0l
 }
-def ImageModifierUtil__m_getImageArray_1__pA(var this : int64; var p_originalImageArray : int64) : int64 {
+def ImageModifierUtil__m_getImageArray_1__pA__xImageA(var this : int64; var p_originalImageArray : int64) : int64 {
     var l_originalImageArray : int64 = p_originalImageArray
         while (true) {
             var l_newImageArray : int64 = jr_newArray(jr_alen(l_originalImageArray))
@@ -324,12 +324,12 @@ break
             var l_originalImage : int64 = 0l
             {
                 var l_index : int64 = 0l
-                var jfirst_N78590 : bool = true
+                var jfirst_N78856 : bool = true
                 while (true) {
-                    if ((!jfirst_N78590)) {
+                    if ((!jfirst_N78856)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N78590 = false
+                    jfirst_N78856 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }
@@ -337,7 +337,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_image : int64 = jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage)
+                var l_image : int64 = jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage)
                 if ((jexc != 0l)) {
 break
 }
@@ -370,7 +370,7 @@ return 0l
 }
     return 0l
 }
-def ImageModifierUtil__m_handleImage_3__pAIO(var this : int64; var p_imageArray : int64; var p_index : int64; var p_image : int64) : int64 {
+def ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(var this : int64; var p_imageArray : int64; var p_index : int64; var p_image : int64) : int64 {
     var l_imageArray : int64 = p_imageArray
     var l_index : int64 = p_index
     var l_image : int64 = p_image

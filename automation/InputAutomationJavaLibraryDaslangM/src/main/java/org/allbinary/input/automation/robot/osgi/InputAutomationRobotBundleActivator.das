@@ -49,7 +49,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationRobotBundleActivator__m_registerAsService_1__pO(var this : int64; var p_bundleContext : int64) : int64 {
+def InputAutomationRobotBundleActivator__m_registerAsService_1__pO__xBundleContext(var this : int64; var p_bundleContext : int64) : int64 {
     var l_bundleContext : int64 = p_bundleContext
         OSGIActivatorUtil__s_registerAsService_3__hOOS(l_bundleContext, InputAutomationRobotBundleActivator__u_getServiceFactory_0(this), jm_getName_0(jr_str("InputAutomationRobotServiceInterface")))
         if ((jexc != 0l)) {
@@ -57,14 +57,14 @@ return 0l
 }
     return 0l
 }
-def InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO(var this : int64; var p_context : int64) : int64 {
+def InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO__xBundleContext(var this : int64; var p_context : int64) : int64 {
     var l_context : int64 = p_context
         var l_serviceReference : int64 = jm_getServiceReference_1__hS(l_context, jm_getName_0(jr_str("InputAutomationRobotChangeListener")))
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_serviceReference != 0l)))) {
-            var l_inputAutomationRobotChangeListener : int64 = jm_getService_1__hO(l_context, l_serviceReference)
+            var l_inputAutomationRobotChangeListener : int64 = jm_getService_1__hO__xServiceReference(l_context, l_serviceReference)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -84,14 +84,14 @@ return 0l
         }
     return 0l
 }
-def InputAutomationRobotBundleActivator__m_addRobots_1__pO(var this : int64; var p_context : int64) : int64 {
+def InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext(var this : int64; var p_context : int64) : int64 {
     var l_context : int64 = p_context
         while (true) {
             jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jr_str("addRobots"))
             if ((jexc != 0l)) {
 break
 }
-            var l_inputAutomationRobotChangeListener : int64 = jm_getInputAutomationRobotChangeListener_1__hO(this, l_context)
+            var l_inputAutomationRobotChangeListener : int64 = jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext(this, l_context)
             if ((jexc != 0l)) {
 break
 }
@@ -111,7 +111,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_onAdd_1__hO(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent)
+                    jm_onAdd_1__hO__xInputAutomationRobotChangeEvent(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent)
                     if ((jexc != 0l)) {
 break
 }
@@ -136,14 +136,14 @@ return 0l
 }
     return 0l
 }
-def InputAutomationRobotBundleActivator__m_removeRobots_1__pO(var this : int64; var p_context : int64) : int64 {
+def InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext(var this : int64; var p_context : int64) : int64 {
     var l_context : int64 = p_context
         while (true) {
             jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jr_str("removeRobots"))
             if ((jexc != 0l)) {
 break
 }
-            var l_inputAutomationRobotChangeListener : int64 = jm_getInputAutomationRobotChangeListener_1__hO(this, l_context)
+            var l_inputAutomationRobotChangeListener : int64 = jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext(this, l_context)
             if ((jexc != 0l)) {
 break
 }
@@ -163,7 +163,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_onRemove_1__hO(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent)
+                    jm_onRemove_1__hO__xInputAutomationRobotChangeEvent(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent)
                     if ((jexc != 0l)) {
 break
 }
@@ -188,29 +188,29 @@ return 0l
 }
     return 0l
 }
-def InputAutomationRobotBundleActivator__m_start_1__pO(var this : int64; var p_context : int64) : int64 {
+def InputAutomationRobotBundleActivator__m_start_1__pO__xBundleContext(var this : int64; var p_context : int64) : int64 {
     var l_context : int64 = p_context
         jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addRobots_1__hO(this, l_context)
+        jm_addRobots_1__hO__xBundleContext(this, l_context)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_registerAsService_1__hO(this, l_context)
+        jm_registerAsService_1__hO__xBundleContext(this, l_context)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputAutomationRobotBundleActivator__m_stop_1__pO(var this : int64; var p_context : int64) : int64 {
+def InputAutomationRobotBundleActivator__m_stop_1__pO__xBundleContext(var this : int64; var p_context : int64) : int64 {
     var l_context : int64 = p_context
         jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this), jr_str("Stop"), this, jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_removeRobots_1__hO(this, l_context)
+        jm_removeRobots_1__hO__xBundleContext(this, l_context)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -219,7 +219,7 @@ return 0l
 def InputAutomationRobotBundleActivator__m_getServiceFactory_0(var this : int64) : int64 {
         return InputAutomationRobotBundleActivator__uget_serviceFactory(this)
 }
-def InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO(var this : int64; var p_serviceObject : int64) : int64 {
+def InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO__xServiceFactory(var this : int64; var p_serviceObject : int64) : int64 {
     var l_serviceObject : int64 = p_serviceObject
         InputAutomationRobotBundleActivator__uset_serviceFactory(this, l_serviceObject)
     return 0l
@@ -227,7 +227,7 @@ def InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO(var this : in
 def InputAutomationRobotBundleActivator__m_getInputRobotInterface_0(var this : int64) : int64 {
         return InputAutomationRobotBundleActivator__uget_inputRobotInterface(this)
 }
-def InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA(var this : int64; var p_inputRobotInterface : int64) : int64 {
+def InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA__xInputRobotInterfaceA(var this : int64; var p_inputRobotInterface : int64) : int64 {
     var l_inputRobotInterface : int64 = p_inputRobotInterface
         InputAutomationRobotBundleActivator__uset_inputRobotInterface(this, l_inputRobotInterface)
     return 0l

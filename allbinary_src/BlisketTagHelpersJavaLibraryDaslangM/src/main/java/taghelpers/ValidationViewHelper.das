@@ -112,10 +112,10 @@ return 0l
 }
     return 0l
 }
-def ValidationViewHelper__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ValidationViewHelper__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
-            return jm_toValidationInfoNode_1__hO(ValidationViewHelper__uget_viewInterface(this), l_document)
+            return jm_toValidationInfoNode_1__hO__xDocument(ValidationViewHelper__uget_viewInterface(this), l_document)
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc

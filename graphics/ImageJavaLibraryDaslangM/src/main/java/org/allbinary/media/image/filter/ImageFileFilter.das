@@ -28,7 +28,7 @@ def ImageFileFilter__new_0() : int64 {
     }
     return this
 }
-def ImageFileFilter__m_accept_1__pO(var this : int64; var p_f : int64) : int64 {
+def ImageFileFilter__m_accept_1__pO__xFile(var this : int64; var p_f : int64) : int64 {
     var l_f : int64 = p_f
         if (jt(jm_isDirectory_0(l_f))) {
             return 1l

@@ -100,7 +100,7 @@ def AbSqlRow__m_getValue_1__pS(var this : int64; var p_value : int64) : int64 {
         }
     return 0l
 }
-def AbSqlRow__m_updateWhere_3__pSSO(var this : int64; var p_key : int64; var p_value : int64; var p_updatedKeyValuePairs : int64) : int64 {
+def AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap(var this : int64; var p_key : int64; var p_value : int64; var p_updatedKeyValuePairs : int64) : int64 {
     var l_key : int64 = p_key
     var l_value : int64 = p_value
     var l_updatedKeyValuePairs : int64 = p_updatedKeyValuePairs
@@ -235,7 +235,7 @@ return 0l
 }
     return 0l
 }
-def AbSqlRow__m_updateWhere_2__pOO(var this : int64; var p_whereKeyValuePairs : int64; var p_updatedKeyValuePairs : int64) : int64 {
+def AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap(var this : int64; var p_whereKeyValuePairs : int64; var p_updatedKeyValuePairs : int64) : int64 {
     var l_whereKeyValuePairs : int64 = p_whereKeyValuePairs
     var l_updatedKeyValuePairs : int64 = p_updatedKeyValuePairs
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -491,7 +491,7 @@ return 0l
 }
     return 0l
 }
-def AbSqlRow__m_deleteWhere_1__pO(var this : int64; var p_keysAndValues : int64) : int64 {
+def AbSqlRow__m_deleteWhere_1__pO__xHashMap(var this : int64; var p_keysAndValues : int64) : int64 {
     var l_keysAndValues : int64 = p_keysAndValues
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -600,7 +600,7 @@ return 0l
 }
     return 0l
 }
-def AbSqlRow__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def AbSqlRow__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -630,7 +630,7 @@ return 0l
                     if ((!jt(jb((l_i < ji((jm_size_0(l_values) - 1l))))))) {
                         break
                     }
-                var l_value : int64 = jm_getValue_1__hO(this, jm_get_1__hI(l_values, l_i))
+                var l_value : int64 = jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, l_i))
                 if ((jexc != 0l)) {
 break
 }
@@ -651,7 +651,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_value_d1 : int64 = jm_getValue_1__hO(this, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1l))))
+            var l_value_d1 : int64 = jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1l))))
             if ((jexc != 0l)) {
 break
 }
@@ -698,7 +698,7 @@ return 0l
 }
     return 0l
 }
-def AbSqlRow__m_getRow_1__pO(var this : int64; var p_keysAndValues : int64) : int64 {
+def AbSqlRow__m_getRow_1__pO__xHashMap(var this : int64; var p_keysAndValues : int64) : int64 {
     var l_keysAndValues : int64 = p_keysAndValues
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -863,11 +863,11 @@ return 0l
 }
     return 0l
 }
-def AbSqlRow__m_getRows_1__pO(var this : int64; var p_keysAndValues : int64) : int64 {
+def AbSqlRow__m_getRows_1__pO__xHashMap(var this : int64; var p_keysAndValues : int64) : int64 {
     var l_keysAndValues : int64 = p_keysAndValues
-        return jm_getRows_2__hOS(this, l_keysAndValues, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        return jm_getRows_2__hOS__xHashMap_String(this, l_keysAndValues, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
 }
-def AbSqlRow__m_getRows_2__pOS(var this : int64; var p_keysAndValues : int64; var p_more : int64) : int64 {
+def AbSqlRow__m_getRows_2__pOS__xHashMap_String(var this : int64; var p_keysAndValues : int64; var p_more : int64) : int64 {
     var l_keysAndValues : int64 = p_keysAndValues
     var l_more : int64 = p_more
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -1015,7 +1015,7 @@ break
 break
 }
                 }
-                jm_add_1__hO(l_rows, l_result)
+                jm_add_1__hO__xHashMap(l_rows, l_result)
                 if ((jexc != 0l)) {
 break
 }
@@ -1120,7 +1120,7 @@ break
 break
 }
                 }
-                jm_add_1__hO(l_rows, l_result)
+                jm_add_1__hO__xHashMap(l_rows, l_result)
                 if ((jexc != 0l)) {
 break
 }
@@ -1146,7 +1146,7 @@ return 0l
 }
     return 0l
 }
-def AbSqlRow__m_getRowsWhereBetween_4__pOSSS(var this : int64; var p_whereKeyValuePairs : int64; var p_betweenColumn : int64; var p_smallest : int64; var p_largest : int64) : int64 {
+def AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String(var this : int64; var p_whereKeyValuePairs : int64; var p_betweenColumn : int64; var p_smallest : int64; var p_largest : int64) : int64 {
     var l_whereKeyValuePairs : int64 = p_whereKeyValuePairs
     var l_betweenColumn : int64 = p_betweenColumn
     var l_smallest : int64 = p_smallest
@@ -1333,7 +1333,7 @@ break
 break
 }
                 }
-                jm_add_1__hO(l_rows, l_result)
+                jm_add_1__hO__xHashMap(l_rows, l_result)
                 if ((jexc != 0l)) {
 break
 }
@@ -1490,7 +1490,7 @@ break
 break
 }
                 }
-                jm_add_1__hO(l_rows, l_result)
+                jm_add_1__hO__xHashMap(l_rows, l_result)
                 if ((jexc != 0l)) {
 break
 }

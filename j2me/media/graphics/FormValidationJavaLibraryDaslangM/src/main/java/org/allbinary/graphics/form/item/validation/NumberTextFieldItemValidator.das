@@ -38,11 +38,11 @@ def NumberTextFieldItemValidator__new_4(var p_textFieldItem : int64; var p_maxCh
     }
     return this
 }
-def NumberTextFieldItemValidator__m_isNumberValid_1__pO(var this : int64; var p_value : int64) : int64 {
+def NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         return jgetf_TRUE(BooleanFactory__s_getInstance_0())
 }
-def NumberTextFieldItemValidator__m_toNumberVector_1__pO(var this : int64; var p_value : int64) : int64 {
+def NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         return BasicArrayListD__new_0()
 }

@@ -30,22 +30,22 @@ def CollidableWaypointBehavior__new_1(var p_collidable : int64) : int64 {
     }
     return this
 }
-def CollidableWaypointBehavior__m_isCollision_2__pOO(var this : int64; var p_ownerLayer : int64; var p_collisionLayer : int64) : int64 {
+def CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(var this : int64; var p_ownerLayer : int64; var p_collisionLayer : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     var l_collisionLayer : int64 = p_collisionLayer
         return 0l
 }
-def CollidableWaypointBehavior__m_collide_2__pOO(var this : int64; var p_ownerLayer : int64; var p_collisionLayer : int64) : int64 {
+def CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(var this : int64; var p_ownerLayer : int64; var p_collisionLayer : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     var l_collisionLayer : int64 = p_collisionLayer
     return 0l
 }
-def CollidableWaypointBehavior__m_isCollisionInterface_2__pOO(var this : int64; var p_ownerLayer : int64; var p_collidableInterface : int64) : int64 {
+def CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(var this : int64; var p_ownerLayer : int64; var p_collidableInterface : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     var l_collidableInterface : int64 = p_collidableInterface
         return 0l
 }
-def CollidableWaypointBehavior__m_collideInterface_2__pOO(var this : int64; var p_ownerLayer : int64; var p_collidableInterface : int64) : int64 {
+def CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(var this : int64; var p_ownerLayer : int64; var p_collidableInterface : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     var l_collidableInterface : int64 = p_collidableInterface
     return 0l

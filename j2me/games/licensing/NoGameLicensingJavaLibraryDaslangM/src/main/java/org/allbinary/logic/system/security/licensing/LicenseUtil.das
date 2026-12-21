@@ -53,7 +53,7 @@ def LicenseUtil__m_setRunning_1__pZ(var this : int64; var p_running : int64) : i
     var l_running : int64 = p_running
     return 0l
 }
-def LicenseUtil__m_shouldWait_1__pO(var this : int64; var p_commandListener : int64) : int64 {
+def LicenseUtil__m_shouldWait_1__pO__xCommandListener(var this : int64; var p_commandListener : int64) : int64 {
     var l_commandListener : int64 = p_commandListener
         return jm_isRunning_0(this)
 }

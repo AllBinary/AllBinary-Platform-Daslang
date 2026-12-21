@@ -48,11 +48,11 @@ def FixedPoint__s_getInstance_0() : int64 {
     FixedPoint__clinit()
         return FixedPoint__sget_instance()
 }
-def FixedPoint__m_toFixed_1__pD(var this : int64; var p_val : int64) : int64 {
+def FixedPoint__m_toFixed_1__pD__xdouble(var this : int64; var p_val : int64) : int64 {
     var l_val : int64 = p_val
         return jr_d2i((jd((jf(l_val) * jf(jd(65536.0lf))))))
 }
-def FixedPoint__m_toFixed_1__pD(var this : int64; var p_val : int64) : int64 {
+def FixedPoint__m_toFixed_1__pD__xfloat(var this : int64; var p_val : int64) : int64 {
     var l_val : int64 = p_val
         return jr_d2i((jd2f(jd((jf(l_val) * jf(jd(65536.0lf)))))))
 }

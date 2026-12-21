@@ -136,20 +136,23 @@ return 0l
 def AllBinaryLayer__m_isVisible_0(var this : int64) : int64 {
         return Layer__m_isVisible_0(this)
 }
-def AllBinaryLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AllBinaryLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        Layer__m_paint_1__hO(this, l_graphics)
+        Layer__m_paint_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def AllBinaryLayer__m_onChangeEvent_1__pO(var this : int64; var p_layerManagerEvent : int64) : int64 {
+def AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(var this : int64; var p_layerManagerEvent : int64) : int64 {
     var l_layerManagerEvent : int64 = p_layerManagerEvent
     return 0l
 }
-def AllBinaryLayer__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AllBinaryLayer__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
+    return 0l
+}
+def AllBinaryLayer__m_release_0(var this : int64) : int64 {
     return 0l
 }
 def AllBinaryLayer__m_getX2_0(var this : int64) : int64 {
@@ -186,7 +189,7 @@ def AllBinaryLayer__m_getHalfDepth_0(var this : int64) : int64 {
 def AllBinaryLayer__m_getViewPosition_0(var this : int64) : int64 {
         return AllBinaryLayer__uget_viewPosition(this)
 }
-def AllBinaryLayer__m_setViewPosition_1__pO(var this : int64; var p_viewPosition : int64) : int64 {
+def AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase(var this : int64; var p_viewPosition : int64) : int64 {
     var l_viewPosition : int64 = p_viewPosition
         AllBinaryLayer__uset_viewPosition(this, l_viewPosition)
     return 0l
@@ -215,7 +218,7 @@ def AllBinaryLayer__m_getType_0(var this : int64) : int64 {
 def AllBinaryLayer__m_getMultiPlayerType_0(var this : int64) : int64 {
         return ((-1l))
 }
-def AllBinaryLayer__m_toStringAppend_1__pO(var this : int64; var p_stringBuffer : int64) : int64 {
+def AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(var this : int64; var p_stringBuffer : int64) : int64 {
     var l_stringBuffer : int64 = p_stringBuffer
         var l_commonSeps : int64 = CommonSeps__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -312,7 +315,7 @@ def AllBinaryLayer__m_toString_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_toStringAppend_1__hO(this, l_stringBuffer)
+        jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
         if ((jexc != 0l)) {
 return 0l
 }

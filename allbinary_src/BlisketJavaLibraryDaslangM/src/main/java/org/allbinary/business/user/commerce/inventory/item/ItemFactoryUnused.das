@@ -29,12 +29,12 @@ def ItemFactoryUnused__new_0() : int64 {
     }
     return this
 }
-def ItemFactoryUnused__s_getInstance_1__pO(var p_hashMap : int64) : int64 {
+def ItemFactoryUnused__s_getInstance_1__pO__xHashMap(var p_hashMap : int64) : int64 {
     ItemFactoryUnused__clinit()
     var l_hashMap : int64 = p_hashMap
         return Item__new_1(l_hashMap)
 }
-def ItemFactoryUnused__s_getInstance_1__pO(var p_request : int64) : int64 {
+def ItemFactoryUnused__s_getInstance_1__pO__xHttpServletRequest(var p_request : int64) : int64 {
     ItemFactoryUnused__clinit()
     var l_request : int64 = p_request
         return Item__new_1(jm_toHashMap_0(RequestParams__new_1(l_request)))

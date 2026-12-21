@@ -36,7 +36,7 @@ def OnDemandLoader__new_3(var p_onDemandResourcesFactory : int64; var p_gameLaye
     }
     return this
 }
-def OnDemandLoader__m_init_3__pOIS(var this : int64; var p_imageCache : int64; var p_level : int64; var p_loadingString : int64) : int64 {
+def OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(var this : int64; var p_imageCache : int64; var p_level : int64; var p_loadingString : int64) : int64 {
     var l_imageCache : int64 = p_imageCache
     var l_level : int64 = p_level
     var l_loadingString : int64 = p_loadingString
@@ -48,7 +48,7 @@ return 0l
             if (jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this)))) {
                 return 0l
             }
-            jm_initAll_2__hOS(this, l_imageCache, l_loadingString)
+            jm_initAll_2__hOS__xImageCache_String(this, l_imageCache, l_loadingString)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -57,14 +57,14 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
+            jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def OnDemandLoader__m_initAll_2__pOS(var this : int64; var p_imageCache : int64; var p_loadingString : int64) : int64 {
+def OnDemandLoader__m_initAll_2__pOS__xImageCache_String(var this : int64; var p_imageCache : int64; var p_loadingString : int64) : int64 {
     var l_imageCache : int64 = p_imageCache
     var l_loadingString : int64 = p_loadingString
         var l_index : int64 = 0l
@@ -95,7 +95,7 @@ return 0l
 }
     return 0l
 }
-def OnDemandLoader__m_initLevel_4__pOOIS(var this : int64; var p_layerPlacementInterfaceBasicArrayListFactoryInterface : int64; var p_imageCache : int64; var p_level : int64; var p_loadingString : int64) : int64 {
+def OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(var this : int64; var p_layerPlacementInterfaceBasicArrayListFactoryInterface : int64; var p_imageCache : int64; var p_level : int64; var p_loadingString : int64) : int64 {
     var l_layerPlacementInterfaceBasicArrayListFactoryInterface : int64 = p_layerPlacementInterfaceBasicArrayListFactoryInterface
     var l_imageCache : int64 = p_imageCache
     var l_level : int64 = p_level

@@ -36,7 +36,7 @@ def ConstrainedMotionRectangles__init_2(var this : int64; var p_motionRectangleC
 return 0l
 }
         ConstrainedMotionRectangles__initFields(this)
-        jm_setMotionRectangleConstraintsInterface_1__hO(this, l_motionRectangleConstraintsInterface)
+        jm_setMotionRectangleConstraintsInterface_1__hO__xMotionRectangleConstraintsInterface(this, l_motionRectangleConstraintsInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -51,7 +51,7 @@ def ConstrainedMotionRectangles__new_2(var p_motionRectangleConstraintsInterface
     }
     return this
 }
-def ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(var this : int64; var p_motionRectangles : int64) : int64 {
+def ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles(var this : int64; var p_motionRectangles : int64) : int64 {
     var l_motionRectangles : int64 = p_motionRectangles
         jm_putF_3__hSOS(ConstrainedMotionRectangles__uget_logUtil(this), jr_concat(jr_str("Start - Size Before: "), jr_strOfLong(jm_size_0(jm_getVector_0(l_motionRectangles)))), this, jr_str("applyMotionRectangleConstraints"))
         if ((jexc != 0l)) {
@@ -96,21 +96,21 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_isTooSmall : int64 = jm_isTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
+            var l_isTooSmall : int64 = jm_isTooSmall_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
             if ((jexc != 0l)) {
 break
 }
             if (jt(l_isTooSmall)) {
                 continue
             }
-            var l_isAreaTooSmall : int64 = jm_isAreaTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
+            var l_isAreaTooSmall : int64 = jm_isAreaTooSmall_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
             if ((jexc != 0l)) {
 break
 }
             if (jt(l_isAreaTooSmall)) {
                 continue
             }
-            var l_isTooBig : int64 = jm_isTooBig_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
+            var l_isTooBig : int64 = jm_isTooBig_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
             if ((jexc != 0l)) {
 break
 }
@@ -125,7 +125,7 @@ break
                 continue
             }
             if (jt(jb((jt(jb((jt(jb((jt(jnot(l_isTooSmall)) && jt(jnot(l_isAreaTooSmall))))) && jt(jnot(l_isTooBig))))) && jt(l_isValid))))) {
-                jm_add_1__hO(l_vector, l_motionRectangle)
+                jm_add_1__hO__xMotionRectangle(l_vector, l_motionRectangle)
             if ((jexc != 0l)) {
 break
 }
@@ -135,7 +135,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setVector_1__hO(this, l_vector)
+        jm_setVector_1__hO__xBasicArrayList(this, l_vector)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -144,7 +144,7 @@ return 0l
 def ConstrainedMotionRectangles__m_getMotionRectangleConstraintsInterface_0(var this : int64) : int64 {
         return ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface(this)
 }
-def ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO(var this : int64; var p_motionRectangleConstraintsInterface : int64) : int64 {
+def ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO__xMotionRectangleConstraintsInterface(var this : int64; var p_motionRectangleConstraintsInterface : int64) : int64 {
     var l_motionRectangleConstraintsInterface : int64 = p_motionRectangleConstraintsInterface
         ConstrainedMotionRectangles__uset_motionRectangleConstraintsInterface(this, l_motionRectangleConstraintsInterface)
     return 0l

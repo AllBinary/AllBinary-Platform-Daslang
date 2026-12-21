@@ -40,7 +40,7 @@ def BoundBounceAI__new_4(var p_ownerLayerInterface : int64; var p_gameInput : in
     }
     return this
 }
-def BoundBounceAI__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def BoundBounceAI__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_rectange : int64 = jm_getRectangleP_0(BoundBounceAI__uget_layerBounds(this))
         if ((jexc != 0l)) {
@@ -52,7 +52,7 @@ return 0l
 }
     return 0l
 }
-def BoundBounceAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         jm_visit_1__hO(BoundBounceAI__uget_layerBounds(this), BoundBounceAI__uget_boundsVisitorInterface(this))
         if ((jexc != 0l)) {

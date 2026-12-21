@@ -45,9 +45,9 @@ def SaveMotionRectanglesResultsWorker__new_0() : int64 {
 def SaveMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0(var this : int64) : int64 {
         return SaveMotionRectanglesResultsWorker__uget_motionRectanglesVector(this)
 }
-def SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO(var this : int64; var p_motionRectanglesResultsEvent : int64) : int64 {
+def SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent(var this : int64; var p_motionRectanglesResultsEvent : int64) : int64 {
     var l_motionRectanglesResultsEvent : int64 = p_motionRectanglesResultsEvent
-        jm_add_1__hO(jm_getMotionRectanglesVector_0(this), l_motionRectanglesResultsEvent)
+        jm_add_1__hO__xMotionRectanglesResultsEvent(jm_getMotionRectanglesVector_0(this), l_motionRectanglesResultsEvent)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -57,9 +57,9 @@ return 0l
 }
     return 0l
 }
-def SaveMotionRectanglesResultsWorker__m_onEvent_1__pO(var this : int64; var p_allBinaryEventObject : int64) : int64 {
+def SaveMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_allBinaryEventObject : int64) : int64 {
     var l_allBinaryEventObject : int64 = p_allBinaryEventObject
-        jm_onMotionRectanglesImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject)
+        jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent(this, l_allBinaryEventObject)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -103,7 +103,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_remove_1__hO(jm_getMotionRectanglesVector_0(this), l_motionRectangles)
+            jm_remove_1__hO__xMotionRectangles(jm_getMotionRectanglesVector_0(this), l_motionRectangles)
             if ((jexc != 0l)) {
 break
 }

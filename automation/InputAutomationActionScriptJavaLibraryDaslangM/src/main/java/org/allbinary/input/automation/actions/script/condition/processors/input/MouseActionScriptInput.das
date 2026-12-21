@@ -68,7 +68,7 @@ return 0l
 break
 }
                 if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_BUTTONS()) == 0l)))) {
-                    var l_buttons : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_buttons : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -81,7 +81,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    var l_mouseXString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseXNode)
+                    var l_mouseXString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_mouseXNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -93,7 +93,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    var l_mouseYString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseYNode)
+                    var l_mouseYString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_mouseYNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -105,7 +105,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_setPoint_1__hO(this, l_newPoint)
+                    jm_setPoint_1__hO__xPoint(this, l_newPoint)
                     if ((jexc != 0l)) {
 break
 }
@@ -174,7 +174,7 @@ def MouseActionScriptInput__new_0() : int64 {
     }
     return this
 }
-def MouseActionScriptInput__m_setPoint_1__pO(var this : int64; var p_point : int64) : int64 {
+def MouseActionScriptInput__m_setPoint_1__pO__xPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         MouseActionScriptInput__uset_point(this, l_point)
     return 0l
@@ -212,9 +212,9 @@ return 0l
 }
         return l_hashMap
 }
-def MouseActionScriptInput__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def MouseActionScriptInput__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = BasicProfileActionScriptInput__m_toXmlNode_1__hO(this, l_document)
+        var l_node : int64 = BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this, l_document)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -222,7 +222,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_node, l_mouseNode)
+        jm_appendChild_1__hO__xNode(l_node, l_mouseNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -238,13 +238,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap))
+        jm_appendChild_1__hU(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap))
         if ((jexc != 0l)) {
 return 0l
 }
         return l_node
 }
-def MouseActionScriptInput__m_process_1__pO(var this : int64; var p_frame : int64) : int64 {
+def MouseActionScriptInput__m_process_1__pO__xLong(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         MouseInputAutomationProcessor__s_process_1__hO(this)
         if ((jexc != 0l)) {

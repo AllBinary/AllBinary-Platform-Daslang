@@ -61,20 +61,20 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_createAnimation_1__hA(this, l_animationInterfaceArray)
+        return jm_createAnimation_1__hA__xAnimationA(this, l_animationInterfaceArray)
 }
 def CompoundAnimationInterfaceFactory__m_createArray_1__pI(var this : int64; var p_size : int64) : int64 {
     var l_size : int64 = p_size
         return jgetf_EMPTY_ARRAY(NullAnimationFactory__s_getFactoryInstance_0())
 }
-def CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(var this : int64; var p_animationInterfaceArray : int64) : int64 {
+def CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(var this : int64; var p_animationInterfaceArray : int64) : int64 {
     var l_animationInterfaceArray : int64 = p_animationInterfaceArray
         return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0l)
 }
 def CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0(var this : int64) : int64 {
         return CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this)
 }
-def CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
         var l_size : int64 = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this))
         {
@@ -88,7 +88,7 @@ def CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(var this : int64;
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
+            jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
             if ((jexc != 0l)) {
 break
 }

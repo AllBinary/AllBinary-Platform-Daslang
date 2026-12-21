@@ -33,9 +33,9 @@ def NoCacheWaypoint__new_2(var p_ownerLayer : int64; var p_sound : int64) : int6
     }
     return this
 }
-def NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
+def NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
     var l_allBinaryGameLayerManager : int64 = p_allBinaryGameLayerManager
-        WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+        WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -44,33 +44,33 @@ return 0l
 def NoCacheWaypoint__m_releaseCachedPaths_0(var this : int64) : int64 {
     return 0l
 }
-def NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
 }
-def NoCacheWaypoint__m_getPathsListRunnable_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
-        return jm_createPaths_1__hO(this, l_geographicMapCellPosition)
+        return jm_createPaths_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
 }
-def NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(var this : int64; var p_startGeographicMapCellPosition : int64) : int64 {
+def NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(var this : int64; var p_startGeographicMapCellPosition : int64) : int64 {
     var l_startGeographicMapCellPosition : int64 = p_startGeographicMapCellPosition
         var l_endList : int64 = jm_getEndGeographicMapCellPositionList_0(NoCacheWaypoint__uget_ownerLayer(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_endGeographicMapCellPosition : int64 = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_endList)
+        var l_endGeographicMapCellPosition : int64 = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_endList)
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_startGeographicMapCellPosition == l_endGeographicMapCellPosition)))) {
             {
                 var l_index : int64 = ji((jm_size_0(l_endList) - 1l))
-                var jfirst_N79733 : bool = true
+                var jfirst_N79739 : bool = true
                 while (true) {
-                    if ((!jfirst_N79733)) {
+                    if ((!jfirst_N79739)) {
                         l_index = ji((l_index - 1l))
                     }
-                    jfirst_N79733 = false
+                    jfirst_N79739 = false
                     if ((!jt(jb((l_index >= 0l))))) {
                         break
                     }
@@ -89,9 +89,9 @@ return 0l
         }
         return l_endGeographicMapCellPosition
 }
-def NoCacheWaypoint__m_createPaths_1__pO(var this : int64; var p_startGeographicMapCellPosition : int64) : int64 {
+def NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition(var this : int64; var p_startGeographicMapCellPosition : int64) : int64 {
     var l_startGeographicMapCellPosition : int64 = p_startGeographicMapCellPosition
-        var l_endGeographicMapCellPosition : int64 = jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition)
+        var l_endGeographicMapCellPosition : int64 = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this, l_startGeographicMapCellPosition)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -138,11 +138,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_pathFindingInfo : int64 = jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
+        var l_pathFindingInfo : int64 = jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_list : int64 = jm_getInstanceNoCache_3__hOOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2l)
+        var l_list : int64 = jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2l)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -154,7 +154,7 @@ return 0l
         }
         return l_list
 }
-def NoCacheWaypoint__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -162,7 +162,7 @@ return 0l
 }
     return 0l
 }
-def NoCacheWaypoint__m_onBuildingEvent_1__pO(var this : int64; var p_event : int64) : int64 {
+def NoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent(var this : int64; var p_event : int64) : int64 {
     var l_event : int64 = p_event
     return 0l
 }
@@ -173,7 +173,7 @@ return 0l
 }
     return 0l
 }
-def NoCacheWaypoint__m_visit_1__pO(var this : int64; var p_unitLayer : int64) : int64 {
+def NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface(var this : int64; var p_unitLayer : int64) : int64 {
     var l_unitLayer : int64 = p_unitLayer
         if (jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0l) != jr_aget(jm_getGroupInterface_0(NoCacheWaypoint__uget_ownerLayer(this)), 0l))))) {
             return 0l
@@ -193,7 +193,7 @@ return 0l
 break
 }
                 if (jt(jm_isDestroyed_0(l_rtsLayer))) {
-                    jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer)
+                    jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer)
                     if ((jexc != 0l)) {
 break
 }
@@ -202,7 +202,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0l, l_rtsLayer)
+                    jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0l, l_rtsLayer)
                     if ((jexc != 0l)) {
 break
 }

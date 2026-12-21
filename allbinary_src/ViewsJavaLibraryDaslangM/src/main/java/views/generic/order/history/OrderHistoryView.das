@@ -59,7 +59,7 @@ def OrderHistoryView__new_1(var p_transformInfoInterface : int64) : int64 {
     }
     return this
 }
-def OrderHistoryView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def OrderHistoryView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_node : int64 = jm_createElement_1__hS(l_document, OrderData__sget_ORDERS())
@@ -93,7 +93,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_orderHistoryNode : int64 = jm_toXmlNode_1__hO(l_orderHistory, l_document)
+                var l_orderHistoryNode : int64 = jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document)
                 if ((jexc != 0l)) {
 break
 }
@@ -101,7 +101,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document))
+                jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document))
                 if ((jexc != 0l)) {
 break
 }
@@ -116,23 +116,23 @@ break
 break
 }
             }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
             if ((jexc != 0l)) {
 break
 }
@@ -162,7 +162,7 @@ return 0l
     return 0l
 }
 def OrderHistoryView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

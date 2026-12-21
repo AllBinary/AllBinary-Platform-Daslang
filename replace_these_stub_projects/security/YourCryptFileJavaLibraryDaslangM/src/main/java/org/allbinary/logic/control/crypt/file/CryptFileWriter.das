@@ -31,7 +31,7 @@ def CryptFileWriter__new_2(var p_decryptedExtension : int64; var p_encryptedExte
     }
     return this
 }
-def CryptFileWriter__m_write_2__pOO(var this : int64; var p_fileAbPath : int64; var p_document : int64) : int64 {
+def CryptFileWriter__m_write_2__pOO__xAbPath_Document(var this : int64; var p_fileAbPath : int64; var p_document : int64) : int64 {
     var l_fileAbPath : int64 = p_fileAbPath
     var l_document : int64 = p_document
     return 0l

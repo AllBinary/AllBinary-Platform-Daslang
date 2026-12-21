@@ -44,7 +44,7 @@ def JTreeInterfaceFactory__s_getInstance_0() : int64 {
     JTreeInterfaceFactory__clinit()
         return JTreeInterfaceFactory__sget_instance()
 }
-def JTreeInterfaceFactory__m_set_1__pO(var this : int64; var p_jTreeInterface : int64) : int64 {
+def JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface(var this : int64; var p_jTreeInterface : int64) : int64 {
     var l_jTreeInterface : int64 = p_jTreeInterface
         JTreeInterfaceFactory__uset_jTreeInterface(this, l_jTreeInterface)
     return 0l

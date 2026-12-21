@@ -20,7 +20,7 @@ def FtpConfigurationView__init_1(var this : int64; var p_node : int64) : int64 {
         return 0l
     }
     FtpConfigurationView__initFields(this)
-        jm_setFtpConfigurationInterface_1__hO(this, FtpConfiguration__new_0())
+        jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface(this, FtpConfiguration__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -28,7 +28,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_server : int64 = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_SERVER(), l_chileNodeList)
+        var l_server : int64 = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_SERVER(), l_chileNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -36,7 +36,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_userName : int64 = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_USERNAME(), l_chileNodeList)
+        var l_userName : int64 = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_USERNAME(), l_chileNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -44,7 +44,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_password : int64 = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_PASSWORD(), l_chileNodeList)
+        var l_password : int64 = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_PASSWORD(), l_chileNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -52,7 +52,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_path : int64 = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_PATH(), l_chileNodeList)
+        var l_path : int64 = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_PATH(), l_chileNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -78,7 +78,7 @@ def FtpConfigurationView__init_b_1(var this : int64; var p_ftpConfigurationInter
         return 0l
     }
     FtpConfigurationView__initFields(this)
-        jm_setFtpConfigurationInterface_1__hO(this, l_ftpConfigurationInterface)
+        jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface(this, l_ftpConfigurationInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -93,7 +93,7 @@ def FtpConfigurationView__new_b_1(var p_ftpConfigurationInterface : int64) : int
     }
     return this
 }
-def FtpConfigurationView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def FtpConfigurationView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_ftpConfigurationMapping : int64 = FtpConfigurationMapping__new_1(jm_getFtpConfigurationInterface_0(this))
         if ((jexc != 0l)) {
@@ -103,7 +103,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, FtpConfigurationData__sget_NAME(), l_hashMap)
+        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, FtpConfigurationData__sget_NAME(), l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -112,7 +112,7 @@ return 0l
 def FtpConfigurationView__m_getFtpConfigurationInterface_0(var this : int64) : int64 {
         return FtpConfigurationView__uget_ftpConfigurationInterface(this)
 }
-def FtpConfigurationView__m_setFtpConfigurationInterface_1__pO(var this : int64; var p_ftpConfigurationInterface : int64) : int64 {
+def FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface(var this : int64; var p_ftpConfigurationInterface : int64) : int64 {
     var l_ftpConfigurationInterface : int64 = p_ftpConfigurationInterface
         FtpConfigurationView__uset_ftpConfigurationInterface(this, l_ftpConfigurationInterface)
     return 0l

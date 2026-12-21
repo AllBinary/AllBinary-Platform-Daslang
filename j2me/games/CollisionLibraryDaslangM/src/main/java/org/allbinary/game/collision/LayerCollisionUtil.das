@@ -64,9 +64,9 @@ def LayerCollisionUtil__new_0() : int64 {
     }
     return this
 }
-def LayerCollisionUtil__m_isCollision_2__pOO(var this : int64; var p_myLayer : int64; var p_myLayer2 : int64) : int64 {
+def LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(var this : int64; var p_myLayer : int64; var p_myLayer2 : int64) : int64 {
     var l_myLayer : int64 = p_myLayer
     var l_myLayer2 : int64 = p_myLayer2
-        return jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2)
+        return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2)
 }
 

@@ -40,7 +40,7 @@ def UserConfigurationInterfaceFactory__new_0() : int64 {
     }
     return this
 }
-def UserConfigurationInterfaceFactory__s_getInstance_1__pO(var p_document : int64) : int64 {
+def UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument(var p_document : int64) : int64 {
     UserConfigurationInterfaceFactory__clinit()
     var l_document : int64 = p_document
         var l_configurationNode : int64 = DomSearchHelper__s_getNode_2__hSU(UserConfigurationData__sget_NAME(), jm_getChildNodes_0(l_document))
@@ -49,14 +49,14 @@ return 0l
 }
         return jm_getUserConfigurationInterface_0(UserConfigurationView__new_1(l_configurationNode))
 }
-def UserConfigurationInterfaceFactory__s_getInstance_1__pO(var p_userRole : int64) : int64 {
+def UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole(var p_userRole : int64) : int64 {
     UserConfigurationInterfaceFactory__clinit()
     var l_userRole : int64 = p_userRole
         var l_abPath : int64 = AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_USERCONFIGURATIONPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jr_concat(jr_concat(jr_concat(UserConfigurationInterfaceFactory__sget_configurationName(), jm_toString_0(l_userRole)), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), UserConfigurationData__sget_UNCRYPTED_EXTENSION()))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_documentString : int64 = jm_get_1__hO(CryptFileReader__new_2(UserConfigurationData__sget_UNCRYPTED_EXTENSION(), UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath)
+        var l_documentString : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(UserConfigurationData__sget_UNCRYPTED_EXTENSION(), UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -64,7 +64,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return UserConfigurationInterfaceFactory__s_getInstance_1__hO(l_document)
+        return UserConfigurationInterfaceFactory__s_getInstance_1__hO__xDocument(l_document)
 }
 def UserConfigurationInterfaceFactory__s_getInstance_0() : int64 {
     UserConfigurationInterfaceFactory__clinit()

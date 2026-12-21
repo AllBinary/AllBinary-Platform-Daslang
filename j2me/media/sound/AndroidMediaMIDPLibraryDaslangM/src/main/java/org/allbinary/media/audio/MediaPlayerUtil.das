@@ -48,7 +48,7 @@ def MediaPlayerUtil__s_getInstance_0() : int64 {
     MediaPlayerUtil__clinit()
         return MediaPlayerUtil__sget_instance()
 }
-def MediaPlayerUtil__m_waitForMediaPlayer_1__pO(var this : int64; var p_mediaPlayer : int64) : int64 {
+def MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer(var this : int64; var p_mediaPlayer : int64) : int64 {
     var l_mediaPlayer : int64 = p_mediaPlayer
         var l_MESSAGE : int64 = jr_str("Not Stopped Waiting")
         var l_METHOD_NAME : int64 = jr_str("wait")

@@ -41,7 +41,7 @@ def BasicInputMappingHelpPaintable__new_2(var p_gameInputMappingArray : int64; v
     }
     return this
 }
-def BasicInputMappingHelpPaintable__m_update_2__pOO(var this : int64; var p_selectedGameKey : int64; var p_selectedInput : int64) : int64 {
+def BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(var this : int64; var p_selectedGameKey : int64; var p_selectedInput : int64) : int64 {
     var l_selectedGameKey : int64 = p_selectedGameKey
     var l_selectedInput : int64 = p_selectedInput
         var l_gameKeyMapping : int64 = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
@@ -80,7 +80,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+            l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
             if ((jexc != 0l)) {
 break
 }
@@ -88,7 +88,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO(this, l_list)))))
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))))
             if ((jexc != 0l)) {
 break
 }
@@ -97,13 +97,13 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+        HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicInputMappingHelpPaintable__m_get_1__pO(var this : int64; var p_keyList : int64) : int64 {
+def BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(var this : int64; var p_keyList : int64) : int64 {
     var l_keyList : int64 = p_keyList
         var l_commonSeps : int64 = CommonSeps__s_getInstance_0()
         if ((jexc != 0l)) {

@@ -49,7 +49,7 @@ def NewWorkFlowFactory__new_0() : int64 {
     }
     return this
 }
-def NewWorkFlowFactory__m_getInstance_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_hashMap : int64; var p_pageContext : int64) : int64 {
+def NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext(var this : int64; var p_abeClientInformation : int64; var p_hashMap : int64; var p_pageContext : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_hashMap : int64 = p_hashMap
     var l_pageContext : int64 = p_pageContext
@@ -70,7 +70,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jr_aset(l_classes, 1l, jm_getClass_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str("javax.servlet.jsp.PageContext")))
+            jr_aset(l_classes, 1l, jm_getClass_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str("javax.servlet.jsp.PageContext")))
             if ((jexc != 0l)) {
 break
 }
@@ -82,7 +82,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_anyType : int64 = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params)
+            var l_anyType : int64 = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params)
             if ((jexc != 0l)) {
 break
 }
@@ -128,7 +128,7 @@ return 0l
 }
     return 0l
 }
-def NewWorkFlowFactory__m_getInstance_2__pOS(var this : int64; var p_abeClientInformation : int64; var p_className : int64) : int64 {
+def NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String(var this : int64; var p_abeClientInformation : int64; var p_className : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_className : int64 = p_className
         while (true) {

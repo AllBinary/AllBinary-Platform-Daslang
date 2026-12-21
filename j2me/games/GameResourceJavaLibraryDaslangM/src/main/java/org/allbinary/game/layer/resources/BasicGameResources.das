@@ -53,7 +53,7 @@ def BasicGameResources__new_0() : int64 {
     }
     return this
 }
-def BasicGameResources__m_init_2__pSA(var this : int64; var p_ROOT : int64; var p_SIZE : int64) : int64 {
+def BasicGameResources__m_init_2__pSA__xString_StringA(var this : int64; var p_ROOT : int64; var p_SIZE : int64) : int64 {
     var l_ROOT : int64 = p_ROOT
     var l_SIZE : int64 = p_SIZE
         while (true) {

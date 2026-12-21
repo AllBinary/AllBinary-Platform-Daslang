@@ -22,7 +22,7 @@ def MotionRectanglesResultsFrameCacheable__init_2(var this : int64; var p_motion
     }
     MotionRectanglesResultsFrameCacheable__initFields(this)
         MotionRectanglesResultsFrameCacheable__uset_frame(this, l_frame)
-        jm_setMotionRectangles_1__hO(this, l_motionRectangles)
+        jm_setMotionRectangles_1__hO__xMotionRectangles(this, l_motionRectangles)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -43,7 +43,7 @@ def MotionRectanglesResultsFrameCacheable__m_getKey_0(var this : int64) : int64 
 def MotionRectanglesResultsFrameCacheable__m_getMotionRectangles_0(var this : int64) : int64 {
         return MotionRectanglesResultsFrameCacheable__uget_motionRectangles(this)
 }
-def MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO(var this : int64; var p_motionRectangles : int64) : int64 {
+def MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles(var this : int64; var p_motionRectangles : int64) : int64 {
     var l_motionRectangles : int64 = p_motionRectangles
         MotionRectanglesResultsFrameCacheable__uset_motionRectangles(this, l_motionRectangles)
     return 0l

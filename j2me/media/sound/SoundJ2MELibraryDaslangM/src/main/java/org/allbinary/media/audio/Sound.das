@@ -42,7 +42,7 @@ def Sound__m_getResource_0(var this : int64) : int64 {
 def Sound__m_getPlayerP_0(var this : int64) : int64 {
         return Sound__uget_player(this)
 }
-def Sound__m_setPlayerP_1__pO(var this : int64; var p_player : int64) : int64 {
+def Sound__m_setPlayerP_1__pO__xPlayer(var this : int64; var p_player : int64) : int64 {
     var l_player : int64 = p_player
         Sound__uset_player(this, l_player)
     return 0l

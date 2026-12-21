@@ -28,7 +28,7 @@ def ArtificialIntelligenceFactory__new_0() : int64 {
     }
     return this
 }
-def ArtificialIntelligenceFactory__m_getInstance_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

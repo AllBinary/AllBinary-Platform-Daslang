@@ -60,13 +60,13 @@ def LayerManager__new_1(var p_layerManagerLogging : int64) : int64 {
     }
     return this
 }
-def LayerManager__m_contains_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def LayerManager__m_contains_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
-        return jm_contains_1__hO(LayerManager__uget_list(this), l_layerInterface)
+        return jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
 }
-def LayerManager__m_update_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def LayerManager__m_update_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
-        var l_had : int64 = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface)
+        var l_had : int64 = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -78,12 +78,12 @@ return 0l
 }
             {
                 var l_index : int64 = 0l
-                var jfirst_N71528 : bool = true
+                var jfirst_N71534 : bool = true
                 while (true) {
-                    if ((!jfirst_N71528)) {
+                    if ((!jfirst_N71534)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N71528 = false
+                    jfirst_N71534 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }
@@ -92,7 +92,7 @@ return 0l
 break
 }
                 if (jt(jb((jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface))))) {
-                    jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface)
+                    jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this), l_index, l_layerInterface)
                     if ((jexc != 0l)) {
 break
 }
@@ -103,14 +103,14 @@ break
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface)
+            jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def LayerManager__m_insert_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def LayerManager__m_insert_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         var l_nextLayerInterface : int64 = 0l
         var l_size : int64 = jm_size_0(LayerManager__uget_list(this))
@@ -119,12 +119,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N71930 : bool = true
+            var jfirst_N71936 : bool = true
             while (true) {
-                if ((!jfirst_N71930)) {
+                if ((!jfirst_N71936)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N71930 = false
+                jfirst_N71936 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -133,7 +133,7 @@ return 0l
 break
 }
             if (jt(jb((jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface))))) {
-                jm_appendAt_2__hOI(this, l_layerInterface, l_index)
+                jm_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index)
                 if ((jexc != 0l)) {
 break
 }
@@ -144,45 +144,45 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_append_1__hO(this, l_layerInterface)
+        jm_append_1__hO__xAllBinaryLayer(this, l_layerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def LayerManager__m_append_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def LayerManager__m_append_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
-        jm_append_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
+        jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface)
+        jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def LayerManager__m_appendAt_2__pOI(var this : int64; var p_layerInterface : int64; var p_index : int64) : int64 {
+def LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(var this : int64; var p_layerInterface : int64; var p_index : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
     var l_index : int64 = p_index
-        jm_appendAt_2__hOI(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index)
+        jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface)
+        jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this), l_index, l_layerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def LayerManager__m_remove_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def LayerManager__m_remove_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         {
-            jm_remove_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
+            jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_result : int64 = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface)
+            var l_result : int64 = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -221,7 +221,7 @@ return 0l
         }
     return 0l
 }
-def LayerManager__m_paint_3__pOII(var this : int64; var p_g : int64; var p_x : int64; var p_y : int64) : int64 {
+def LayerManager__m_paint_3__pOII__xGraphics_int_int(var this : int64; var p_g : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_g : int64 = p_g
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -229,9 +229,9 @@ def LayerManager__m_paint_3__pOII(var this : int64; var p_g : int64; var p_x : i
             var l_comp : int64 = 0l
             {
                 var l_index : int64 = jm_size_0(LayerManager__uget_list(this))
-                var jfirst_N73101 : bool = true
+                var jfirst_N73107 : bool = true
                 while (true) {
-                    jfirst_N73101 = false
+                    jfirst_N73107 = false
                     if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                         break
                     }
@@ -240,7 +240,7 @@ def LayerManager__m_paint_3__pOII(var this : int64; var p_g : int64; var p_x : i
 break
 }
                 if (jt(jb((jt(jb((l_comp != 0l))) && jt(jm_isVisible_0(l_comp)))))) {
-                    jm_paint_1__hO(l_comp, l_g)
+                    jm_paint_1__hO__xGraphics(l_comp, l_g)
                     if ((jexc != 0l)) {
 break
 }

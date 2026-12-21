@@ -88,7 +88,7 @@ def InitSql__init_1(var this : int64; var p_databaseConnectionInfoInterface : in
         return 0l
     }
     InitSql__initFields(this)
-        jm_setDatabaseConnectionInfoInterface_1__hO(this, l_databaseConnectionInfoInterface)
+        jm_setDatabaseConnectionInfoInterface_1__hO__xDbConnectionInfo(this, l_databaseConnectionInfoInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -108,7 +108,7 @@ def InitSql__m_setTable_1__pS(var this : int64; var p_tableName : int64) : int64
         InitSql__uset_tableName(this, l_tableName)
     return 0l
 }
-def InitSql__m_setDatabaseConnectionInfoInterface_1__pO(var this : int64; var p_databaseConnectionInfoInterface : int64) : int64 {
+def InitSql__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo(var this : int64; var p_databaseConnectionInfoInterface : int64) : int64 {
     var l_databaseConnectionInfoInterface : int64 = p_databaseConnectionInfoInterface
         InitSql__uset_databaseConnectionInfoInterface(this, l_databaseConnectionInfoInterface)
     return 0l
@@ -179,7 +179,7 @@ return 0l
 }
     return 0l
 }
-def InitSql__m_getRow_1__pO(var this : int64; var p_keysAndValues : int64) : int64 {
+def InitSql__m_getRow_1__pO__xHashMap(var this : int64; var p_keysAndValues : int64) : int64 {
     var l_keysAndValues : int64 = p_keysAndValues
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -344,7 +344,7 @@ return 0l
 }
     return 0l
 }
-def InitSql__m_updateWhere_3__pSSO(var this : int64; var p_key : int64; var p_value : int64; var p_updatedKeyValuePairs : int64) : int64 {
+def InitSql__m_updateWhere_3__pSSO__xString_String_HashMap(var this : int64; var p_key : int64; var p_value : int64; var p_updatedKeyValuePairs : int64) : int64 {
     var l_key : int64 = p_key
     var l_value : int64 = p_value
     var l_updatedKeyValuePairs : int64 = p_updatedKeyValuePairs
@@ -475,7 +475,7 @@ return 0l
 }
     return 0l
 }
-def InitSql__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def InitSql__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -509,7 +509,7 @@ break
                     if ((!jt(jb((l_i < ji((l_size - 1l))))))) {
                         break
                     }
-                var l_value : int64 = jm_getValue_1__hO(this, jm_get_1__hI(l_values, l_i))
+                var l_value : int64 = jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, l_i))
                 if ((jexc != 0l)) {
 break
 }
@@ -526,7 +526,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_value_d1 : int64 = jm_getValue_1__hO(this, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1l))))
+            var l_value_d1 : int64 = jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1l))))
             if ((jexc != 0l)) {
 break
 }

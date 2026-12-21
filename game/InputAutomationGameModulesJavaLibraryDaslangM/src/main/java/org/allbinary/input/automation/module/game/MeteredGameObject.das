@@ -43,19 +43,19 @@ def MeteredGameObject__init_4(var this : int64; var p_bufferedImage : int64; var
         return 0l
     }
     MeteredGameObject__initFields(this)
-        jm_setRatios_1__hA(this, jr_newArray(jr_alen(l_bufferedImage)))
+        jm_setRatios_1__hA__xDoubleA(this, jr_newArray(jr_alen(l_bufferedImage)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMinX_1__hO(this, l_minX)
+        jm_setMinX_1__hO__xInteger(this, l_minX)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMaxX_1__hO(this, l_maxX)
+        jm_setMaxX_1__hO__xInteger(this, l_maxX)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setY_1__hO(this, l_y)
+        jm_setY_1__hO__xInteger(this, l_y)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -208,7 +208,7 @@ return 0l
 }
         return jm_toString_0(l_stringBuffer)
 }
-def MeteredGameObject__m_setRatios_1__pA(var this : int64; var p_ratios : int64) : int64 {
+def MeteredGameObject__m_setRatios_1__pA__xDoubleA(var this : int64; var p_ratios : int64) : int64 {
     var l_ratios : int64 = p_ratios
         MeteredGameObject__uset_ratios(this, l_ratios)
     return 0l
@@ -216,7 +216,7 @@ def MeteredGameObject__m_setRatios_1__pA(var this : int64; var p_ratios : int64)
 def MeteredGameObject__m_getMinX_0(var this : int64) : int64 {
         return MeteredGameObject__uget_minX(this)
 }
-def MeteredGameObject__m_setMinX_1__pO(var this : int64; var p_minX : int64) : int64 {
+def MeteredGameObject__m_setMinX_1__pO__xInteger(var this : int64; var p_minX : int64) : int64 {
     var l_minX : int64 = p_minX
         MeteredGameObject__uset_minX(this, l_minX)
     return 0l
@@ -224,7 +224,7 @@ def MeteredGameObject__m_setMinX_1__pO(var this : int64; var p_minX : int64) : i
 def MeteredGameObject__m_getMaxX_0(var this : int64) : int64 {
         return MeteredGameObject__uget_maxX(this)
 }
-def MeteredGameObject__m_setMaxX_1__pO(var this : int64; var p_maxX : int64) : int64 {
+def MeteredGameObject__m_setMaxX_1__pO__xInteger(var this : int64; var p_maxX : int64) : int64 {
     var l_maxX : int64 = p_maxX
         MeteredGameObject__uset_maxX(this, l_maxX)
     return 0l
@@ -232,7 +232,7 @@ def MeteredGameObject__m_setMaxX_1__pO(var this : int64; var p_maxX : int64) : i
 def MeteredGameObject__m_getY_0(var this : int64) : int64 {
         return MeteredGameObject__uget_y(this)
 }
-def MeteredGameObject__m_setY_1__pO(var this : int64; var p_y : int64) : int64 {
+def MeteredGameObject__m_setY_1__pO__xInteger(var this : int64; var p_y : int64) : int64 {
     var l_y : int64 = p_y
         MeteredGameObject__uset_y(this, l_y)
     return 0l
@@ -240,7 +240,7 @@ def MeteredGameObject__m_setY_1__pO(var this : int64; var p_y : int64) : int64 {
 def MeteredGameObject__m_getSize_0(var this : int64) : int64 {
         return MeteredGameObject__uget_size(this)
 }
-def MeteredGameObject__m_setSize_1__pO(var this : int64; var p_size : int64) : int64 {
+def MeteredGameObject__m_setSize_1__pO__xInteger(var this : int64; var p_size : int64) : int64 {
     var l_size : int64 = p_size
         MeteredGameObject__uset_size(this, l_size)
     return 0l

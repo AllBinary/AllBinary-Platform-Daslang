@@ -38,7 +38,7 @@ def UpsShippingModule__new_0() : int64 {
     }
     return this
 }
-def UpsShippingModule__m_getCost_1__pO(var this : int64; var p_order : int64) : int64 {
+def UpsShippingModule__m_getCost_1__pO__xOrderInterface(var this : int64; var p_order : int64) : int64 {
     var l_order : int64 = p_order
         return Money__new_0()
 }

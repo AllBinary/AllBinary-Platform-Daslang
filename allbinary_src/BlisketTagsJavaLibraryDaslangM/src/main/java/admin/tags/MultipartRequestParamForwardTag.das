@@ -39,7 +39,7 @@ def MultipartRequestParamForwardTag__m_setCommand_1__pS(var this : int64; var p_
         MultipartRequestParamForwardTag__uset_command(this, l_command)
     return 0l
 }
-def MultipartRequestParamForwardTag__m_setParamVector_1__pO(var this : int64; var p_paramVector : int64) : int64 {
+def MultipartRequestParamForwardTag__m_setParamVector_1__pO__xBasicArrayList(var this : int64; var p_paramVector : int64) : int64 {
     var l_paramVector : int64 = p_paramVector
         MultipartRequestParamForwardTag__uset_paramVector(this, l_paramVector)
     return 0l
@@ -58,7 +58,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_put_2__hSO(l_hashMap, AbTagData__sget_PARENT(), l_parentTag)
+            jm_put_2__hSO__xString_HelperTag(l_hashMap, AbTagData__sget_PARENT(), l_parentTag)
             if ((jexc != 0l)) {
 break
 }

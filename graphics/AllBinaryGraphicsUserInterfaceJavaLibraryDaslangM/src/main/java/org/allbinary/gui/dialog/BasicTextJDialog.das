@@ -49,7 +49,7 @@ return 0l
 }
     return 0l
 }
-def BasicTextJDialog__m_addCloseListener_1__pO(var this : int64; var p_closeListenerInterface : int64) : int64 {
+def BasicTextJDialog__m_addCloseListener_1__pO__xCloseJDialogListenerInterface(var this : int64; var p_closeListenerInterface : int64) : int64 {
     var l_closeListenerInterface : int64 = p_closeListenerInterface
         BasicTextJDialog__uset_closeListenerInterface(this, l_closeListenerInterface)
     return 0l
@@ -97,7 +97,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(BasicTextJDialog__uget_jButton1(this), BasicTextJDialog_1__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(BasicTextJDialog__uget_jButton1(this), BasicTextJDialog_1__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -109,15 +109,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(BasicTextJDialog__u_getContentPane_0(this), l_layout)
+        jm_setLayout_1__hO__xGroupLayout(BasicTextJDialog__u_getContentPane_0(this), l_layout)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 80l, 80l, 80l), BasicTextJDialog__uget_jButton1(this))), jm_addComponent_4__hOUII(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), BasicTextJDialog__uget_textJLabel(this), GroupLayout__sget_DEFAULT_SIZE(), 184l, Short__sget_MAX_VALUE()))))))
+        jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 80l, 80l, 80l), BasicTextJDialog__uget_jButton1(this))), jm_addComponent_4__hOUII(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), BasicTextJDialog__uget_textJLabel(this), GroupLayout__sget_DEFAULT_SIZE(), 184l, Short__sget_MAX_VALUE()))))))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 20l, 20l, 20l), BasicTextJDialog__uget_textJLabel(this), GroupLayout__sget_PREFERRED_SIZE(), 20l, GroupLayout__sget_PREFERRED_SIZE()), 30l, 30l, 30l), BasicTextJDialog__uget_jButton1(this))))
+        jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 20l, 20l, 20l), BasicTextJDialog__uget_textJLabel(this), GroupLayout__sget_PREFERRED_SIZE(), 20l, GroupLayout__sget_PREFERRED_SIZE()), 30l, 30l, 30l), BasicTextJDialog__uget_jButton1(this))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -127,7 +127,7 @@ return 0l
 }
     return 0l
 }
-def BasicTextJDialog__m_jButton1ActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def BasicTextJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_setVisible_1__hZ(this, 0l)
         if ((jexc != 0l)) {
@@ -144,7 +144,7 @@ return 0l
 def BasicTextJDialog__s_main_1__pA(var p_args : int64) : int64 {
     BasicTextJDialog__clinit()
     var l_args : int64 = p_args
-        EventQueue__s_invokeLater_1__hO(BasicTextJDialog_2__new_1(0l))
+        EventQueue__s_invokeLater_1__hO__xARunnable(BasicTextJDialog_2__new_1(0l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -172,9 +172,9 @@ def BasicTextJDialog_1__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def BasicTextJDialog_1__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def BasicTextJDialog_1__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU(this, l_evt)
+                BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }

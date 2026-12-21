@@ -33,7 +33,7 @@ def NumberOnOwnGroupSequenceAIFactory__new_0() : int64 {
     }
     return this
 }
-def NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(var this : int64; var p_hashtable : int64; var p_artificialIntelligenceInterface : int64; var p_ownerLayerInterface : int64; var p_gameInput : int64) : int64 {
+def NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(var this : int64; var p_hashtable : int64; var p_artificialIntelligenceInterface : int64; var p_ownerLayerInterface : int64; var p_gameInput : int64) : int64 {
     var l_hashtable : int64 = p_hashtable
     var l_artificialIntelligenceInterface : int64 = p_artificialIntelligenceInterface
     var l_ownerLayerInterface : int64 = p_ownerLayerInterface
@@ -48,23 +48,23 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N71278 : bool = true
+            var jfirst_N71284 : bool = true
             while (true) {
-                if ((!jfirst_N71278)) {
+                if ((!jfirst_N71284)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N71278 = false
+                jfirst_N71284 = false
                 if ((!jt(jb((l_index < jr_alen(l_integerArray)))))) {
                     break
                 }
-            var l_integerCanBeNull : int64 = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index))
+            var l_integerCanBeNull : int64 = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
             if ((jexc != 0l)) {
 break
 }
             if (jt(jb((l_integerCanBeNull == 0l)))) {
                 break
             }
-            jm_add_1__hO(l_list, l_integerCanBeNull)
+            jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
             if ((jexc != 0l)) {
 break
 }
@@ -123,12 +123,12 @@ return 0l
 }
         {
             var l_index_d1 : int64 = 0l
-            var jfirst_N72042 : bool = true
+            var jfirst_N72048 : bool = true
             while (true) {
-                if ((!jfirst_N72042)) {
+                if ((!jfirst_N72048)) {
                     l_index_d1 = ji((l_index_d1 + 1l))
                 }
-                jfirst_N72042 = false
+                jfirst_N72048 = false
                 if ((!jt(jb((l_index_d1 < jr_alen(l_numberOnSameTeam)))))) {
                     break
                 }

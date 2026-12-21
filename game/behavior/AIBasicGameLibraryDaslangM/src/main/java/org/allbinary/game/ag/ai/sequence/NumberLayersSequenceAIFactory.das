@@ -28,7 +28,7 @@ def NumberLayersSequenceAIFactory__new_0() : int64 {
     }
     return this
 }
-def NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO(var this : int64; var p_numberOfEnemiesLeft : int64; var p_artificialIntelligenceInterface : int64; var p_ownerLayerInterface : int64; var p_gameInput : int64) : int64 {
+def NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(var this : int64; var p_numberOfEnemiesLeft : int64; var p_artificialIntelligenceInterface : int64; var p_ownerLayerInterface : int64; var p_gameInput : int64) : int64 {
     var l_numberOfEnemiesLeft : int64 = p_numberOfEnemiesLeft
     var l_artificialIntelligenceInterface : int64 = p_artificialIntelligenceInterface
     var l_ownerLayerInterface : int64 = p_ownerLayerInterface

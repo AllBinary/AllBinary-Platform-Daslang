@@ -44,7 +44,7 @@ def ImageComparisonSearchWorker__new_1(var p_imageSearchConstraintsInterface : i
     }
     return this
 }
-def ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO(var this : int64; var p_imageComparisonResultsEvent : int64) : int64 {
+def ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent(var this : int64; var p_imageComparisonResultsEvent : int64) : int64 {
     var l_imageComparisonResultsEvent : int64 = p_imageComparisonResultsEvent
         jm_add_1__hU(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), jm_getImageComparisonResult_0(l_imageComparisonResultsEvent))
         if ((jexc != 0l)) {
@@ -56,9 +56,9 @@ return 0l
 }
     return 0l
 }
-def ImageComparisonSearchWorker__m_onEvent_1__pO(var this : int64; var p_allBinaryEventObject : int64) : int64 {
+def ImageComparisonSearchWorker__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_allBinaryEventObject : int64) : int64 {
     var l_allBinaryEventObject : int64 = p_allBinaryEventObject
-        jm_onImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject)
+        jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent(this, l_allBinaryEventObject)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -102,7 +102,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_remove_1__hO(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo)
+            jm_remove_1__hO__xImageComparisonResult(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo)
             if ((jexc != 0l)) {
 break
 }

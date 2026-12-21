@@ -38,7 +38,7 @@ def Intermission__new_0() : int64 {
     }
     return this
 }
-def Intermission__m_setListener_1__pO(var this : int64; var p_enableListener : int64) : int64 {
+def Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface(var this : int64; var p_enableListener : int64) : int64 {
     var l_enableListener : int64 = p_enableListener
         Intermission__uset_intermissionEnableListener(this, l_enableListener)
     return 0l

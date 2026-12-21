@@ -24,7 +24,7 @@ def ColorFillBasePaintable__init_1(var this : int64; var p_basicColor : int64) :
         return 0l
     }
     ColorFillBasePaintable__initFields(this)
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -39,7 +39,7 @@ def ColorFillBasePaintable__new_1(var p_basicColor : int64) : int64 {
     }
     return this
 }
-def ColorFillBasePaintable__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         ColorFillBasePaintable__uset_basicColor(this, l_basicColor)
         jm_setColor_1__hI(this, jm_intValue_0(jm_getBasicColorP_0(this)))
@@ -59,7 +59,7 @@ def ColorFillBasePaintable__m_setColor_1__pI(var this : int64; var p_color : int
         ColorFillBasePaintable__uset_colorP(this, l_color)
     return 0l
 }
-def ColorFillBasePaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ColorFillBasePaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

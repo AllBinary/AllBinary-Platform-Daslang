@@ -79,7 +79,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface)
+        AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -130,12 +130,12 @@ return 0l
             var l_androidMediaPlayerWrapper : int64 = 0l
             {
                 var l_i : int64 = 0l
-                var jfirst_N76307 : bool = true
+                var jfirst_N76318 : bool = true
                 while (true) {
-                    if ((!jfirst_N76307)) {
+                    if ((!jfirst_N76318)) {
                         l_i = ji((l_i + 1l))
                     }
-                    jfirst_N76307 = false
+                    jfirst_N76318 = false
                     if ((!jt(jb((l_i < jr_alen(l_soundInterfaceArray)))))) {
                         break
                     }

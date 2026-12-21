@@ -53,11 +53,11 @@ def AbeFactory__new_0() : int64 {
     }
     return this
 }
-def AbeFactory__m_getInstance_2__pOS(var this : int64; var p_abeClientInformation : int64; var p_className : int64) : int64 {
+def AbeFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String(var this : int64; var p_abeClientInformation : int64; var p_className : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_className : int64 = p_className
         while (true) {
-            return jm_newInstance_0(jm_getClass_2__hOS(this, l_abeClientInformation, l_className))
+            return jm_newInstance_0(jm_getClass_2__hOS__xAbeClientInformationInterface_String(this, l_abeClientInformation, l_className))
         }
         if (((jexc != 0l) && (jr_catch(jcid_LicensingException)))) {
             var l_e : int64 = jexc
@@ -88,7 +88,7 @@ return 0l
 }
     return 0l
 }
-def AbeFactory__m_getInstance_4__pOSAA(var this : int64; var p_abeClientInformation : int64; var p_className : int64; var p_classes : int64; var p_params : int64) : int64 {
+def AbeFactory__m_getInstance_4__pOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(var this : int64; var p_abeClientInformation : int64; var p_className : int64; var p_classes : int64; var p_params : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_className : int64 = p_className
     var l_classes : int64 = p_classes
@@ -100,7 +100,7 @@ def AbeFactory__m_getInstance_4__pOSAA(var this : int64; var p_abeClientInformat
 break
 }
             if (jt(AbeFactory__uget_useCustomLoader(this))) {
-                var l_loader : int64 = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className))
+                var l_loader : int64 = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className))
                 if ((jexc != 0l)) {
 break
 }
@@ -108,21 +108,21 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                l_constructor = jm_getConstructor_1__hA(l_myClass, l_classes)
+                l_constructor = jm_getConstructor_1__hA__xClassA(l_myClass, l_classes)
                 if ((jexc != 0l)) {
 break
 }
-                return jm_newInstance_1__hA(l_constructor, l_params)
+                return jm_newInstance_1__hA__xAnyA(l_constructor, l_params)
             } else {
                 var l_myClass_d1 : int64 = jm_loadClass_1__hS(l_parent, l_className)
                 if ((jexc != 0l)) {
 break
 }
-                l_constructor = jm_getConstructor_1__hA(l_myClass_d1, l_classes)
+                l_constructor = jm_getConstructor_1__hA__xClassA(l_myClass_d1, l_classes)
                 if ((jexc != 0l)) {
 break
 }
-                return jm_newInstance_1__hA(l_constructor, l_params)
+                return jm_newInstance_1__hA__xAnyA(l_constructor, l_params)
             }
             break
         }
@@ -146,7 +146,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))
+                jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS__xConstructor_String(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -179,7 +179,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_append_1__hS(l_stringBuffer_d1, ConstructorUtil__s_view_2__hOS(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))
+                jm_append_1__hS(l_stringBuffer_d1, ConstructorUtil__s_view_2__hOS__xConstructor_String(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -195,7 +195,7 @@ return 0l
 }
     return 0l
 }
-def AbeFactory__m_getClass_2__pOS(var this : int64; var p_abeClientInformation : int64; var p_className : int64) : int64 {
+def AbeFactory__m_getClass_2__pOS__xAbeClientInformationInterface_String(var this : int64; var p_abeClientInformation : int64; var p_className : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_className : int64 = p_className
         while (true) {
@@ -204,7 +204,7 @@ def AbeFactory__m_getClass_2__pOS(var this : int64; var p_abeClientInformation :
 break
 }
             if (jt(AbeFactory__uget_useCustomLoader(this))) {
-                var l_loader : int64 = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className))
+                var l_loader : int64 = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className))
                 if ((jexc != 0l)) {
 break
 }

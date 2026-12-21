@@ -42,7 +42,7 @@ def XmlRpcRemoteHighScoresClient__new_3(var p_clientInfo : int64; var p_page : i
     }
     return this
 }
-def XmlRpcRemoteHighScoresClient__m_get_2__pOO(var this : int64; var p_anyType : int64; var p_cryptInterface : int64) : int64 {
+def XmlRpcRemoteHighScoresClient__m_get_2__pOO__xAny_CryptInterface(var this : int64; var p_anyType : int64; var p_cryptInterface : int64) : int64 {
     var l_anyType : int64 = p_anyType
     var l_cryptInterface : int64 = p_cryptInterface
         while (true) {
@@ -90,7 +90,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_setClient_1__hO(this, l_xmlRpcClient)
+            jm_setClient_1__hO__xXmlRpcClient(this, l_xmlRpcClient)
             if ((jexc != 0l)) {
 break
 }
@@ -103,7 +103,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_param, l_hashtable)
+            jm_add_1__hO__xABHashtable(l_param, l_hashtable)
             if ((jexc != 0l)) {
 break
 }
@@ -126,7 +126,7 @@ break
 return 0l
 }
             if (jt(jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED(this))))) {
-                return jm_tryAnother_1__hO(this, l_anyType)
+                return jm_tryAnother_1__hO__xAny(this, l_anyType)
             } else {
                 jthrow(Exception__new_1(XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED_MSG(this)))
                 if ((jexc != 0l)) {
@@ -140,7 +140,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            return jm_tryAnother_1__hO(this, l_anyType)
+            return jm_tryAnother_1__hO__xAny(this, l_anyType)
         } elif (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e_d2 : int64 = jexc
             jexc = 0l
@@ -148,7 +148,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            return jm_tryAnother_1__hO(this, l_anyType)
+            return jm_tryAnother_1__hO__xAny(this, l_anyType)
         }
         if ((jexc != 0l)) {
 return 0l

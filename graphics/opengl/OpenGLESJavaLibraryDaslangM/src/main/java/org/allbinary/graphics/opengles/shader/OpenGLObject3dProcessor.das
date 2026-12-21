@@ -33,12 +33,12 @@ def OpenGLObject3dProcessor__new_0() : int64 {
     }
     return this
 }
-def OpenGLObject3dProcessor__m_process_2__pOO(var this : int64; var p_gl : int64; var p_object3d : int64) : int64 {
+def OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any(var this : int64; var p_gl : int64; var p_object3d : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_object3d : int64 = p_object3d
     return 0l
 }
-def OpenGLObject3dProcessor__m_process_3__pOOI(var this : int64; var p_gl : int64; var p_object3d : int64; var p_index : int64) : int64 {
+def OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int(var this : int64; var p_gl : int64; var p_object3d : int64; var p_index : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_object3d : int64 = p_object3d
     var l_index : int64 = p_index

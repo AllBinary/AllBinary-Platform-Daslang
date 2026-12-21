@@ -34,7 +34,7 @@ def RealTimeStoreFrontStatisticsView__new_2(var p_storeFrontStatisticsInterface 
     }
     return this
 }
-def RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, jgetf_NAME(StoreFrontStatisticsData__s_getInstance_0()))
         if ((jexc != 0l)) {
@@ -48,7 +48,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -60,7 +60,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontInventoryStatisticsDomNodeInterface, l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontInventoryStatisticsDomNodeInterface, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -72,7 +72,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -85,7 +85,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontUsersStatisticsDomNodeInterface, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontUsersStatisticsDomNodeInterface, l_document))
             if ((jexc != 0l)) {
 return 0l
 }

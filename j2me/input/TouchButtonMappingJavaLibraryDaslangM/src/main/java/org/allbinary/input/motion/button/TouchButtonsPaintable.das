@@ -44,7 +44,7 @@ def TouchButtonsPaintable__new_1(var p_basicColor : int64) : int64 {
     }
     return this
 }
-def TouchButtonsPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def TouchButtonsPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_list : int64 = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this))
         if ((jexc != 0l)) {
@@ -67,7 +67,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_paint_1__hO(l_touchButton, l_graphics)
+            jm_paint_1__hO__xGraphics(l_touchButton, l_graphics)
             if ((jexc != 0l)) {
 break
 }
@@ -88,7 +88,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_paintHint_1__hO(l_touchButton, l_graphics)
+            jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics)
             if ((jexc != 0l)) {
 break
 }

@@ -56,7 +56,7 @@ def ActivityFractureUtilAPI5__s_getInstance_0() : int64 {
     ActivityFractureUtilAPI5__clinit()
         return ActivityFractureUtilAPI5__sget_instance5()
 }
-def ActivityFractureUtilAPI5__m_process_1__pO(var this : int64; var p_activity : int64) : int64 {
+def ActivityFractureUtilAPI5__m_process_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
         var l_touchScreenFactory : int64 = TouchScreenFactory__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -66,19 +66,19 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTouch_1__hZ(l_touchScreenFactory, jm_isTouch_1__hO(this, l_activity))
+        jm_setTouch_1__hZ(l_touchScreenFactory, jm_isTouch_1__hO__xActivity(this, l_activity))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMultiTouch_1__hZ(l_touchScreenFactory, jm_isMultiTouch_1__hO(this, l_activity))
+        jm_setMultiTouch_1__hZ(l_touchScreenFactory, jm_isMultiTouch_1__hO__xActivity(this, l_activity))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMultiTouchDistinct_1__hZ(l_touchScreenFactory, jm_isMultiTouchDistinct_1__hO(this, l_activity))
+        jm_setMultiTouchDistinct_1__hZ(l_touchScreenFactory, jm_isMultiTouchDistinct_1__hO__xActivity(this, l_activity))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_update_1__hO(l_touchScreenTypeFactory, l_activity)
+        jm_update_1__hO__xActivity(l_touchScreenTypeFactory, l_activity)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -92,19 +92,19 @@ return 0l
 }
     return 0l
 }
-def ActivityFractureUtilAPI5__m_isTouch_1__pO(var this : int64; var p_activity : int64) : int64 {
+def ActivityFractureUtilAPI5__m_isTouch_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
-        return jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN(this))
+        return jm_isFeature_2__hOS__xActivity_String(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN(this))
 }
-def ActivityFractureUtilAPI5__m_isMultiTouch_1__pO(var this : int64; var p_activity : int64) : int64 {
+def ActivityFractureUtilAPI5__m_isMultiTouch_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
-        return jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH(this))
+        return jm_isFeature_2__hOS__xActivity_String(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH(this))
 }
-def ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO(var this : int64; var p_activity : int64) : int64 {
+def ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
-        return jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT(this))
+        return jm_isFeature_2__hOS__xActivity_String(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT(this))
 }
-def ActivityFractureUtilAPI5__m_isFeature_2__pOS(var this : int64; var p_activity : int64; var p_property : int64) : int64 {
+def ActivityFractureUtilAPI5__m_isFeature_2__pOS__xActivity_String(var this : int64; var p_activity : int64; var p_property : int64) : int64 {
     var l_activity : int64 = p_activity
     var l_property : int64 = p_property
         return jm_hasSystemFeature_1__hS(jm_getPackageManager_0(l_activity), l_property)

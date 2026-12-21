@@ -39,7 +39,7 @@ def NullEventListener__new_0() : int64 {
     }
     return this
 }
-def NullEventListener__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     return 0l
 }

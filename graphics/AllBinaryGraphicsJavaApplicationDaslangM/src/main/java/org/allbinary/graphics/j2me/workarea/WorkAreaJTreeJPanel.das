@@ -59,9 +59,9 @@ def WorkAreaJTreeJPanel__new_1(var p_workAreaName : int64) : int64 {
     }
     return this
 }
-def WorkAreaJTreeJPanel__m_add_1__pO(var this : int64; var p_treeNode : int64) : int64 {
+def WorkAreaJTreeJPanel__m_add_1__pO__xMutableTreeNode(var this : int64; var p_treeNode : int64) : int64 {
     var l_treeNode : int64 = p_treeNode
-        jm_add_1__hO(WorkAreaJTreeJPanel__uget_rootTreeNode(this), l_treeNode)
+        jm_add_1__hO__xMutableTreeNode(WorkAreaJTreeJPanel__uget_rootTreeNode(this), l_treeNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -72,7 +72,7 @@ def WorkAreaJTreeJPanel__m_updateTree_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_workAreaJTree(this), WorkAreaJTreeJPanel_1__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(WorkAreaJTreeJPanel__uget_workAreaJTree(this), WorkAreaJTreeJPanel_1__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -86,7 +86,7 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_getNode_1__pA(var this : int64; var p_treePathArray : int64) : int64 {
+def WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA(var this : int64; var p_treePathArray : int64) : int64 {
     var l_treePathArray : int64 = p_treePathArray
         var l_basicArrayList : int64 = BasicArrayListD__new_0()
         if ((jexc != 0l)) {
@@ -116,7 +116,7 @@ return 0l
         }
         return l_basicArrayList
 }
-def WorkAreaJTreeJPanel__m_getNode_1__pO(var this : int64; var p_treePath : int64) : int64 {
+def WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath(var this : int64; var p_treePath : int64) : int64 {
     var l_treePath : int64 = p_treePath
         if (jt(jb((l_treePath != 0l)))) {
             var l_obj : int64 = jm_getPath_0(l_treePath)
@@ -157,7 +157,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            MyGraphicItemEventService__s_fire_1__hO(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DESELECT(), l_node)))
+            MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DESELECT(), l_node)))
             if ((jexc != 0l)) {
 break
 }
@@ -172,48 +172,48 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO(var this : int64; var p_node : int64) : int64 {
+def WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode(var this : int64; var p_node : int64) : int64 {
     var l_node : int64 = p_node
-        jm_add_1__hO(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this), l_node)
+        jm_add_1__hO__xDefaultMutableTreeNode(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this), l_node)
         if ((jexc != 0l)) {
 return 0l
 }
-        MyGraphicItemEventService__s_fire_1__hO(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_SELECT(), l_node)))
+        MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_SELECT(), l_node)))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO(var this : int64; var p_node : int64) : int64 {
+def WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode(var this : int64; var p_node : int64) : int64 {
     var l_node : int64 = p_node
-        MyGraphicItemEventService__s_fire_1__hO(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DELETE(), l_node)))
+        MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DELETE(), l_node)))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_removeCanvas_1__pO(var this : int64; var p_node : int64) : int64 {
+def WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode(var this : int64; var p_node : int64) : int64 {
     var l_node : int64 = p_node
-        MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_DELETE(), l_node)))
+        MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_DELETE(), l_node)))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_remove_1__pO(var this : int64; var p_treePath : int64) : int64 {
+def WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath(var this : int64; var p_treePath : int64) : int64 {
     var l_treePath : int64 = p_treePath
-        var l_node : int64 = jm_getNode_1__hO(this, l_treePath)
+        var l_node : int64 = jm_getNode_1__hO__xTreePath(this, l_treePath)
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_node != 0l)))) {
             if (jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel)))) {
-                jm_removeCanvas_1__hO(this, l_node)
+                jm_removeCanvas_1__hO__xDefaultMutableTreeNode(this, l_node)
                 if ((jexc != 0l)) {
 return 0l
 }
             } else {
-                jm_removeGraphicItem_1__hO(this, l_node)
+                jm_removeGraphicItem_1__hO__xDefaultMutableTreeNode(this, l_node)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -223,7 +223,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_remove_1__hO(l_parent, l_node)
+        jm_remove_1__hO__xDefaultMutableTreeNode(l_parent, l_node)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -234,7 +234,7 @@ def WorkAreaJTreeJPanel__m_copy_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_copy_1__hO(this, l_treePath)
+        jm_copy_1__hO__xTreePath(this, l_treePath)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -252,20 +252,20 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_copy_1__pO(var this : int64; var p_treePath : int64) : int64 {
+def WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath(var this : int64; var p_treePath : int64) : int64 {
     var l_treePath : int64 = p_treePath
-        var l_node : int64 = jm_getNode_1__hO(this, l_treePath)
+        var l_node : int64 = jm_getNode_1__hO__xTreePath(this, l_treePath)
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_node != 0l)))) {
             if (jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel)))) {
-                MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_DUPLICATE(), l_node)))
+                MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_DUPLICATE(), l_node)))
                 if ((jexc != 0l)) {
 return 0l
 }
             } else {
-                MyGraphicItemEventService__s_fire_1__hO(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DUPLICATE(), l_node)))
+                MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DUPLICATE(), l_node)))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -273,21 +273,21 @@ return 0l
         }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_rotate_2__pOD(var this : int64; var p_treePath : int64; var p_angle : int64) : int64 {
+def WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double(var this : int64; var p_treePath : int64; var p_angle : int64) : int64 {
     var l_treePath : int64 = p_treePath
     var l_angle : int64 = p_angle
-        var l_node : int64 = jm_getNode_1__hO(this, l_treePath)
+        var l_node : int64 = jm_getNode_1__hO__xTreePath(this, l_treePath)
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_node != 0l)))) {
             if (jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel)))) {
-                MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_3(MyCanvasEventService__sget_ROTATE(), l_angle, l_node)))
+                MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_3(MyCanvasEventService__sget_ROTATE(), l_angle, l_node)))
                 if ((jexc != 0l)) {
 return 0l
 }
             } else {
-                MyGraphicItemEventService__s_fire_1__hO(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_3(MyGraphicItemEventService__sget_ROTATE(), l_angle, l_node)))
+                MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_3(MyGraphicItemEventService__sget_ROTATE(), l_angle, l_node)))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -309,9 +309,9 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_expand_1__pO(var this : int64; var p_treePath : int64) : int64 {
+def WorkAreaJTreeJPanel__m_expand_1__pO__xTreePath(var this : int64; var p_treePath : int64) : int64 {
     var l_treePath : int64 = p_treePath
-        jm_expandPath_1__hO(WorkAreaJTreeJPanel__uget_workAreaJTree(this), l_treePath)
+        jm_expandPath_1__hO__xTreePath(WorkAreaJTreeJPanel__uget_workAreaJTree(this), l_treePath)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -342,7 +342,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addPopupMenuListener_1__hO(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), WorkAreaJTreeJPanel_2__new_1(this))
+        jm_addPopupMenuListener_1__hO__xPopupMenuListener(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), WorkAreaJTreeJPanel_2__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -350,7 +350,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_deleteJMenuItem(this), WorkAreaJTreeJPanel_3__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(WorkAreaJTreeJPanel__uget_deleteJMenuItem(this), WorkAreaJTreeJPanel_3__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -362,7 +362,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_copyJMenuItem(this), WorkAreaJTreeJPanel_4__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(WorkAreaJTreeJPanel__uget_copyJMenuItem(this), WorkAreaJTreeJPanel_4__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -374,7 +374,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_rotateJMenuItem(this), WorkAreaJTreeJPanel_5__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(WorkAreaJTreeJPanel__uget_rotateJMenuItem(this), WorkAreaJTreeJPanel_5__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -382,15 +382,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        WorkAreaJTreeJPanel__u_setLayout_1__hO(this, GridLayout__new_2(1l, 1l))
+        WorkAreaJTreeJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_2(1l, 1l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this), WorkAreaJTreeJPanel_6__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this), WorkAreaJTreeJPanel_6__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this), GridLayout__new_2(1l, 0l))
+        jm_setLayout_1__hO__xGridLayout(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this), GridLayout__new_2(1l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -404,14 +404,14 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
             var l_treePath : int64 = jm_getSelectionPath_0(WorkAreaJTreeJPanel__uget_workAreaJTree(this))
             if ((jexc != 0l)) {
 break
 }
-            jm_rotate_2__hOI(this, l_treePath, 45l)
+            jm_rotate_2__hOI__xTreePath_int(this, l_treePath, 45l)
             if ((jexc != 0l)) {
 break
 }
@@ -442,14 +442,14 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
             var l_selectedTreePathArray : int64 = jm_getSelectionPaths_0(WorkAreaJTreeJPanel__uget_workAreaJTree(this))
             if ((jexc != 0l)) {
 break
 }
-            var l_list : int64 = jm_getNode_1__hA(this, l_selectedTreePathArray)
+            var l_list : int64 = jm_getNode_1__hA__xTreePathA(this, l_selectedTreePathArray)
             if ((jexc != 0l)) {
 break
 }
@@ -508,12 +508,12 @@ break
 break
 }
                         if (jt(jb(jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode_d1)), jcid_CanvasTreeLabel)))) {
-                            MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_SELECT(), l_defaultMutableTreeNode_d1)))
+                            MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_SELECT(), l_defaultMutableTreeNode_d1)))
                             if ((jexc != 0l)) {
 break
 }
                         } else {
-                            jm_selectGraphicItem_1__hO(this, l_defaultMutableTreeNode_d1)
+                            jm_selectGraphicItem_1__hO__xDefaultMutableTreeNode(this, l_defaultMutableTreeNode_d1)
                             if ((jexc != 0l)) {
 break
 }
@@ -540,15 +540,15 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO__xPopupMenuEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
             jm_copy_0(this)
@@ -570,7 +570,7 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
             var l_selectedTreePathArray : int64 = jm_getSelectionPaths_0(WorkAreaJTreeJPanel__uget_workAreaJTree(this))
@@ -592,7 +592,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_remove_1__hO(this, l_treePath)
+                jm_remove_1__hO__xTreePath(this, l_treePath)
                 if ((jexc != 0l)) {
 break
 }
@@ -628,7 +628,7 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
@@ -654,9 +654,9 @@ def WorkAreaJTreeJPanel_1__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def WorkAreaJTreeJPanel_1__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel_1__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU__xMouseEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -684,21 +684,21 @@ def WorkAreaJTreeJPanel_2__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO__xPopupMenuEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU__xMouseEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO__xPopupMenuEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU__xMouseEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -726,9 +726,9 @@ def WorkAreaJTreeJPanel_3__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def WorkAreaJTreeJPanel_3__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel_3__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU__xMouseEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -756,9 +756,9 @@ def WorkAreaJTreeJPanel_4__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def WorkAreaJTreeJPanel_4__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel_4__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU__xMouseEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -786,9 +786,9 @@ def WorkAreaJTreeJPanel_5__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def WorkAreaJTreeJPanel_5__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel_5__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU__xMouseEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -816,9 +816,9 @@ def WorkAreaJTreeJPanel_6__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def WorkAreaJTreeJPanel_6__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJTreeJPanel_6__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU__xMouseEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }

@@ -59,10 +59,10 @@ def ScrollCurrentSelectionForm__new_8(var p_title : int64; var p_items : int64; 
     }
     return this
 }
-def ScrollCurrentSelectionForm__m_init_2__pOO(var this : int64; var p_rectangle : int64; var p_formType : int64) : int64 {
+def ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType(var this : int64; var p_rectangle : int64; var p_formType : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
     var l_formType : int64 = p_formType
-        ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType)
+        ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -107,7 +107,7 @@ return 0l
         ScrollCurrentSelectionForm__uset_myFontProcessor(this, ScrollCurrentSelectionForm__uget_updateMyFontProcessor(this))
     return 0l
 }
-def ScrollCurrentSelectionForm__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         ScrollCurrentSelectionForm__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
         if ((jexc != 0l)) {
@@ -227,28 +227,28 @@ return 0l
         }
     return 0l
 }
-def ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
-        return jm_getDiffX_1__hO(this, l_item)
+        return jm_getDiffX_1__hO__xABCustomItem(this, l_item)
 }
-def ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
         return 0l
 }
-def ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
-        return ji((jm_getDiffX_1__hO(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)))
+        return ji((jm_getDiffX_1__hO__xABCustomItem(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)))
 }
-def ScrollCurrentSelectionForm__m_getDiffX_1__pO(var this : int64; var p_item : int64) : int64 {
+def ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem(var this : int64; var p_item : int64) : int64 {
     var l_item : int64 = p_item
         return (jishr((ji((ScrollCurrentSelectionForm__uget_maxWidth(this) - jm_getMinimumWidth_0(l_item)))), 1l))
 }
@@ -258,7 +258,7 @@ def ScrollCurrentSelectionForm__m_getDx_0(var this : int64) : int64 {
 def ScrollCurrentSelectionForm__m_getDy_0(var this : int64) : int64 {
         return ScrollCurrentSelectionForm__uget_dy(this)
 }
-def ScrollCurrentSelectionForm__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         while (true) {
             jm_process_0(ScrollCurrentSelectionForm__uget_processor(this))
@@ -298,25 +298,25 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_diffX : int64 = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
+                var l_diffX : int64 = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
                 if ((jexc != 0l)) {
 break
 }
                 if (jt(jb((l_index == jm_getSelectedIndex_0(this))))) {
-                    l_delta = jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
+                    l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
+                    jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
                     if ((jexc != 0l)) {
 break
 }
                 } else {
-                    l_delta = jm_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
+                    l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
+                    jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
                     if ((jexc != 0l)) {
 break
 }

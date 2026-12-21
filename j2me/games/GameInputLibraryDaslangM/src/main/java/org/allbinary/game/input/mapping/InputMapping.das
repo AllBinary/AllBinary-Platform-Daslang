@@ -66,7 +66,7 @@ return 0l
 }
     return 0l
 }
-def InputMapping__m_remove_2__pOO(var this : int64; var p_input : int64; var p_mappedToInput : int64) : int64 {
+def InputMapping__m_remove_2__pOO__xInput_Input(var this : int64; var p_input : int64; var p_mappedToInput : int64) : int64 {
     var l_input : int64 = p_input
     var l_mappedToInput : int64 = p_mappedToInput
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -81,7 +81,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -89,7 +89,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -97,16 +97,16 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_list : int64 = jm_getMappedInput_1__hO(this, l_input)
+        var l_list : int64 = jm_getMappedInput_1__hO__xInput(this, l_input)
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(jm_contains_1__hO(l_list, l_mappedToInput))) {
-            jm_remove_1__hO(l_list, l_mappedToInput)
+        if (jt(jm_contains_1__hO__xInput(l_list, l_mappedToInput))) {
+            jm_remove_1__hO__xInput(l_list, l_mappedToInput)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput)
+            jm_remove_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -118,7 +118,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -126,7 +126,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -143,7 +143,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -151,7 +151,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -162,7 +162,7 @@ return 0l
         }
     return 0l
 }
-def InputMapping__m_addMapping_1__pO(var this : int64; var p_inputToGameKeyMapping : int64) : int64 {
+def InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping(var this : int64; var p_inputToGameKeyMapping : int64) : int64 {
     var l_inputToGameKeyMapping : int64 = p_inputToGameKeyMapping
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(InputMapping__uget_commonStrings(this))))
         if ((jexc != 0l)) {
@@ -170,32 +170,32 @@ return 0l
 }
     return 0l
 }
-def InputMapping__m_add_2__pOO(var this : int64; var p_input : int64; var p_mappedToInput : int64) : int64 {
+def InputMapping__m_add_2__pOO__xInput_Input(var this : int64; var p_input : int64; var p_mappedToInput : int64) : int64 {
     var l_input : int64 = p_input
     var l_mappedToInput : int64 = p_mappedToInput
-        var l_list : int64 = jm_getMappedInput_1__hO(this, l_input)
+        var l_list : int64 = jm_getMappedInput_1__hO__xInput(this, l_input)
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(jnot(jm_contains_1__hO(l_list, l_mappedToInput)))) {
-            jm_add_1__hO(l_list, l_mappedToInput)
+        if (jt(jnot(jm_contains_1__hO__xInput(l_list, l_mappedToInput)))) {
+            jm_add_1__hO__xInput(l_list, l_mappedToInput)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput)
+            jm_add_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def InputMapping__m_isMapped_1__pO(var this : int64; var p_input : int64) : int64 {
+def InputMapping__m_isMapped_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
-        return jm_contains_1__hO(InputMapping__uget_mappedList(this), l_input)
+        return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input)
 }
-def InputMapping__m_getMappedInput_1__pO(var this : int64; var p_id : int64) : int64 {
+def InputMapping__m_getMappedInput_1__pO__xInput(var this : int64; var p_id : int64) : int64 {
     var l_id : int64 = p_id
-        var l_mappingInputCanBeNullList : int64 = jm_get_1__hO(InputMapping__uget_hashtable(this), l_id)
+        var l_mappingInputCanBeNullList : int64 = jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -204,7 +204,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_put_2__hOO(InputMapping__uget_hashtable(this), l_id, l_list)
+            jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(this), l_id, l_list)
             if ((jexc != 0l)) {
 return 0l
 }

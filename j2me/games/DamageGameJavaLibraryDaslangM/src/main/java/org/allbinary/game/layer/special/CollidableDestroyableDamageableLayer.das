@@ -115,9 +115,9 @@ def CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(var this : i
         CollidableDestroyableDamageableLayer__uset_initZ(this, l_z)
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        CollidableCompositeLayer__m_paint_1__hO(this, l_graphics)
+        CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -150,12 +150,12 @@ return 0l
 def CollidableDestroyableDamageableLayer__m_getGroupInterface_0(var this : int64) : int64 {
         return CollidableDestroyableDamageableLayer__uget_groupInterface(this)
 }
-def CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA(var this : int64; var p_teamInterface : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA(var this : int64; var p_teamInterface : int64) : int64 {
     var l_teamInterface : int64 = p_teamInterface
         CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_teamInterface)
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
     var l_allBinaryGameLayerManager : int64 = p_allBinaryGameLayerManager
         CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
         if (jt(jb((CollidableDestroyableDamageableLayer__uget_allBinaryGameLayerManagerP(this) == 0l)))) {
@@ -204,32 +204,32 @@ def CollidableDestroyableDamageableLayer__m_strafeLeft_0(var this : int64) : int
 def CollidableDestroyableDamageableLayer__m_strafeRight_0(var this : int64) : int64 {
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_fire_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_special1_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_special2_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_special3_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_special4_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_special5_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
@@ -250,35 +250,35 @@ def CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI(var this : int64; v
     var l_xAnalogValue : int64 = p_xAnalogValue
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64; var p_xAnalogValue : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64; var p_xAnalogValue : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     var l_xAnalogValue : int64 = p_xAnalogValue
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64; var p_xAnalogValue : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64; var p_xAnalogValue : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     var l_xAnalogValue : int64 = p_xAnalogValue
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO(var this : int64; var p_destroyedEvent : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent(var this : int64; var p_destroyedEvent : int64) : int64 {
     var l_destroyedEvent : int64 = p_destroyedEvent
     return 0l
 }
 def CollidableDestroyableDamageableLayer__m_getPickupBehavior_0(var this : int64) : int64 {
         return CollidableDestroyableDamageableLayer__uget_pickupBehavior(this)
 }
-def CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO(var this : int64; var p_pickupBehavior : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior(var this : int64; var p_pickupBehavior : int64) : int64 {
     var l_pickupBehavior : int64 = p_pickupBehavior
         CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, l_pickupBehavior)
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_addPart_1__pO(var this : int64; var p_pickedUpLayerInterfaceFactoryInterface : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface(var this : int64; var p_pickedUpLayerInterfaceFactoryInterface : int64) : int64 {
     var l_pickedUpLayerInterfaceFactoryInterface : int64 = p_pickedUpLayerInterfaceFactoryInterface
     return 0l
 }
-def CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(var this : int64; var p_partInterfaceArray : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA(var this : int64; var p_partInterfaceArray : int64) : int64 {
     var l_partInterfaceArray : int64 = p_partInterfaceArray
         CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(this, l_partInterfaceArray)
     return 0l
@@ -286,7 +286,7 @@ def CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(var this
 def CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(var this : int64) : int64 {
         return CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(this)
 }
-def CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(var this : int64; var p_stringBuffer : int64) : int64 {
+def CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker(var this : int64; var p_stringBuffer : int64) : int64 {
     var l_stringBuffer : int64 = p_stringBuffer
         var l_commonSeps : int64 = CommonSeps__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -296,7 +296,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+        CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -311,12 +311,12 @@ return 0l
         var l_size : int64 = jr_alen(l_groupInterfaceArray)
         {
             var l_index : int64 = 0l
-            var jfirst_N82082 : bool = true
+            var jfirst_N82088 : bool = true
             while (true) {
-                if ((!jfirst_N82082)) {
+                if ((!jfirst_N82088)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N82082 = false
+                jfirst_N82088 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -402,7 +402,7 @@ def CollidableDestroyableDamageableLayer__m_toString_0(var this : int64) : int64
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_toStringAppend_1__hO(this, l_stringBuffer)
+        jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
         if ((jexc != 0l)) {
 return 0l
 }

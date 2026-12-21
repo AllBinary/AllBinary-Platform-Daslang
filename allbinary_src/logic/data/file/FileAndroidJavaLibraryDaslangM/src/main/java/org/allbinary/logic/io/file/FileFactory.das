@@ -73,9 +73,9 @@ def FileFactory__m_getFile_1__pS(var this : int64; var p_filePath : int64) : int
     var l_filePath : int64 = p_filePath
         return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)
 }
-def FileFactory__m_getInstance_2__pOS(var this : int64; var p_file : int64; var p_childFilePath : int64) : int64 {
+def FileFactory__m_getInstance_2__pOS__xAbFile_String(var this : int64; var p_file : int64; var p_childFilePath : int64) : int64 {
     var l_file : int64 = p_file
     var l_childFilePath : int64 = p_childFilePath
-        return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
+        return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath)
 }
 

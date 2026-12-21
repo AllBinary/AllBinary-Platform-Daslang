@@ -63,14 +63,14 @@ def HttpComponentView__m_getTypeId_0(var this : int64) : int64 {
 def HttpComponentView__m_getTransformDocumentInterface_0(var this : int64) : int64 {
         return HttpComponentView__uget_transformDocumentInterface(this)
 }
-def HttpComponentView__m_setTransformDocumentInterface_1__pO(var this : int64; var p_transformDocumentInterface : int64) : int64 {
+def HttpComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(var this : int64; var p_transformDocumentInterface : int64) : int64 {
     var l_transformDocumentInterface : int64 = p_transformDocumentInterface
         HttpComponentView__uset_transformDocumentInterface(this, l_transformDocumentInterface)
     return 0l
 }
-def HttpComponentView__m_addDomNodeInterface_1__pO(var this : int64; var p_domNodeInterface : int64) : int64 {
+def HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface(var this : int64; var p_domNodeInterface : int64) : int64 {
     var l_domNodeInterface : int64 = p_domNodeInterface
-        jm_add_1__hO(HttpComponentView__uget_domNodeInterfaceVector(this), l_domNodeInterface)
+        jm_add_1__hO__xDomNodeInterface(HttpComponentView__uget_domNodeInterfaceVector(this), l_domNodeInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -132,17 +132,17 @@ def HttpComponentView__m_getDoc_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_node : int64 = DomNodeHelper__s_getFirstChildElement_1__hO(l_document)
+        var l_node : int64 = DomNodeHelper__s_getFirstChildElement_1__hO__xDocument(l_document)
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_node != 0l)))) {
-            var l_dataNode : int64 = jm_importNode_2__hOZ(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), l_node, 1l)
+            var l_dataNode : int64 = jm_importNode_2__hOZ__xNode_boolean(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), l_node, 1l)
             if ((jexc != 0l)) {
 return 0l
 }
             if (jt(jb((l_dataNode != 0l)))) {
-                jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode)
+                jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode)
                 if ((jexc != 0l)) {
 return 0l
 }

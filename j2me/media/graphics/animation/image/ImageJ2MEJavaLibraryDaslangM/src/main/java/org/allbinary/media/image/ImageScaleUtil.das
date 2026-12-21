@@ -44,7 +44,7 @@ def ImageScaleUtil__new_0() : int64 {
     }
     return this
 }
-def ImageScaleUtil__m_createImage2_7__pOODDDDZ(var this : int64; var p_imageCache : int64; var p_originalImage : int64; var p_scaleNominatorX : int64; var p_scaleDenominatorX : int64; var p_scaleNominatorY : int64; var p_scaleDenominatorY : int64; var p_cached : int64) : int64 {
+def ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(var this : int64; var p_imageCache : int64; var p_originalImage : int64; var p_scaleNominatorX : int64; var p_scaleDenominatorX : int64; var p_scaleNominatorY : int64; var p_scaleDenominatorY : int64; var p_cached : int64) : int64 {
     var l_imageCache : int64 = p_imageCache
     var l_originalImage : int64 = p_originalImage
     var l_scaleNominatorX : int64 = p_scaleNominatorX
@@ -52,9 +52,9 @@ def ImageScaleUtil__m_createImage2_7__pOODDDDZ(var this : int64; var p_imageCach
     var l_scaleNominatorY : int64 = p_scaleNominatorY
     var l_scaleDenominatorY : int64 = p_scaleDenominatorY
     var l_cached : int64 = p_cached
-        return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1l)
+        return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1l)
 }
-def ImageScaleUtil__m_createImage3_8__pOODDDDZZ(var this : int64; var p_imageCache : int64; var p_originalImage : int64; var p_scaleNominatorX : int64; var p_scaleDenominatorX : int64; var p_scaleNominatorY : int64; var p_scaleDenominatorY : int64; var p_cached : int64; var p_mutable : int64) : int64 {
+def ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(var this : int64; var p_imageCache : int64; var p_originalImage : int64; var p_scaleNominatorX : int64; var p_scaleDenominatorX : int64; var p_scaleNominatorY : int64; var p_scaleDenominatorY : int64; var p_cached : int64; var p_mutable : int64) : int64 {
     var l_imageCache : int64 = p_imageCache
     var l_originalImage : int64 = p_originalImage
     var l_scaleNominatorX : int64 = p_scaleNominatorX

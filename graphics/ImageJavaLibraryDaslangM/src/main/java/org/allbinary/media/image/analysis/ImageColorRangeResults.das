@@ -19,7 +19,7 @@ def ImageColorRangeResults__init_0(var this : int64) : int64 {
         return 0l
     }
     ImageColorRangeResults__initFields(this)
-        jm_setColorRangeInterface_1__hO(this, ColorRange__new_0())
+        jm_setColorRangeInterface_1__hO__xColorRangeInterface(this, ColorRange__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -37,7 +37,7 @@ def ImageColorRangeResults__new_0() : int64 {
 def ImageColorRangeResults__m_getColorRangeInterface_0(var this : int64) : int64 {
         return ImageColorRangeResults__uget_colorRangeInterface(this)
 }
-def ImageColorRangeResults__m_setColorRangeInterface_1__pO(var this : int64; var p_colorRangeInterface : int64) : int64 {
+def ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface(var this : int64; var p_colorRangeInterface : int64) : int64 {
     var l_colorRangeInterface : int64 = p_colorRangeInterface
         ImageColorRangeResults__uset_colorRangeInterface(this, l_colorRangeInterface)
     return 0l

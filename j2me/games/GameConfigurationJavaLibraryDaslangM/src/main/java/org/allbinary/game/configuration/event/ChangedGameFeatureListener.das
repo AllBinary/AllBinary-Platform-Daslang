@@ -43,8 +43,8 @@ def ChangedGameFeatureListener__s_getInstance_0() : int64 {
     ChangedGameFeatureListener__clinit()
         return ChangedGameFeatureListener__sget_gameFeatureListener()
 }
-def ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(var this : int64; var p_gameConfiguration : int64) : int64 {
+def ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration(var this : int64; var p_gameConfiguration : int64) : int64 {
     var l_gameConfiguration : int64 = p_gameConfiguration
-        return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
+        return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
 }
 

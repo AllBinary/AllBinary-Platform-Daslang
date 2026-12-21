@@ -49,7 +49,7 @@ def FileLockUtil__new_0() : int64 {
     }
     return this
 }
-def FileLockUtil__m_getAll_2__pOZ(var this : int64; var p_vector : int64; var p_isReturnOnFailure : int64) : int64 {
+def FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean(var this : int64; var p_vector : int64; var p_isReturnOnFailure : int64) : int64 {
     var l_vector : int64 = p_vector
     var l_isReturnOnFailure : int64 = p_isReturnOnFailure
         var l_fileLockVector : int64 = BasicArrayListD__new_0()
@@ -75,7 +75,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_fileLock : int64 = jm_getLock_1__hO(this, l_file)
+            var l_fileLock : int64 = jm_getLock_1__hO__xAbFile(this, l_file)
             if ((jexc != 0l)) {
 break
 }
@@ -84,7 +84,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(l_fileLockVector, l_fileLock)
+                jm_add_1__hO__xFileLock(l_fileLockVector, l_fileLock)
                 if ((jexc != 0l)) {
 break
 }
@@ -106,13 +106,13 @@ return 0l
 }
         return l_fileLockVector
 }
-def FileLockUtil__m_getAllPossible_1__pO(var this : int64; var p_vector : int64) : int64 {
+def FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList(var this : int64; var p_vector : int64) : int64 {
     var l_vector : int64 = p_vector
-        return jm_getAll_2__hOZ(this, l_vector, 0l)
+        return jm_getAll_2__hOZ__xBasicArrayList_boolean(this, l_vector, 0l)
 }
-def FileLockUtil__m_getAllOrNone_1__pO(var this : int64; var p_vector : int64) : int64 {
+def FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList(var this : int64; var p_vector : int64) : int64 {
     var l_vector : int64 = p_vector
-        var l_fileLockVector : int64 = jm_getAll_2__hOZ(this, l_vector, 1l)
+        var l_fileLockVector : int64 = jm_getAll_2__hOZ__xBasicArrayList_boolean(this, l_vector, 1l)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -123,10 +123,10 @@ return 0l
         }
     return 0l
 }
-def FileLockUtil__m_getLock_1__pO(var this : int64; var p_file : int64) : int64 {
+def FileLockUtil__m_getLock_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
         while (true) {
-            return jm_getLock_1__hU(this, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ(l_file, 1l))
+            return jm_getLock_1__hU(this, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ__xAbFile_boolean(l_file, 1l))
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc
@@ -149,7 +149,7 @@ return 0l
 }
     return 0l
 }
-def FileLockUtil__m_getLock_1__pO(var this : int64; var p_fileOutputStream : int64) : int64 {
+def FileLockUtil__m_getLock_1__pO__xAbFileOutputStream(var this : int64; var p_fileOutputStream : int64) : int64 {
     var l_fileOutputStream : int64 = p_fileOutputStream
         while (true) {
             var l_fileLock : int64 = jm_getLock_1__hU(this, jm_getChannel_0(l_fileOutputStream))
@@ -174,7 +174,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+            jm_close_1__hO__xAbFileOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -187,7 +187,7 @@ return 0l
 }
     return 0l
 }
-def FileLockUtil__m_getLock_1__pO(var this : int64; var p_fileChannel : int64) : int64 {
+def FileLockUtil__m_getLock_1__pO__xFileChannel(var this : int64; var p_fileChannel : int64) : int64 {
     var l_fileChannel : int64 = p_fileChannel
         while (true) {
             var l_fileLock : int64 = jm_tryLock_0(l_fileChannel)

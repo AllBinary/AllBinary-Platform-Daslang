@@ -52,7 +52,7 @@ def GameNotification__new_0() : int64 {
     }
     return this
 }
-def GameNotification__m_add_3__pSOO(var this : int64; var p_string : int64; var p_seconds : int64; var p_basicColor : int64) : int64 {
+def GameNotification__m_add_3__pSOO__xString_Integer_BasicColor(var this : int64; var p_string : int64; var p_seconds : int64; var p_basicColor : int64) : int64 {
     var l_string : int64 = p_string
     var l_seconds : int64 = p_seconds
     var l_basicColor : int64 = p_basicColor
@@ -61,11 +61,11 @@ def GameNotification__m_add_3__pSOO(var this : int64; var p_string : int64; var 
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_add_1__hO(GameNotification__uget_timeList(this), l_seconds)
+            jm_add_1__hO__xInteger(GameNotification__uget_timeList(this), l_seconds)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_add_1__hO(GameNotification__uget_colorList(this), l_basicColor)
+            jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this), l_basicColor)
             if ((jexc != 0l)) {
 return 0l
 }

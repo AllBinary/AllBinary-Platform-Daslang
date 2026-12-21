@@ -48,7 +48,7 @@ def AuthenticationHelperUtil__s_getInstance_0() : int64 {
     AuthenticationHelperUtil__clinit()
         return AuthenticationHelperUtil__sget_instance()
 }
-def AuthenticationHelperUtil__m_isAuthorized_2__pOS(var this : int64; var p_authenticationHelper : int64; var p_filePath : int64) : int64 {
+def AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String(var this : int64; var p_authenticationHelper : int64; var p_filePath : int64) : int64 {
     var l_authenticationHelper : int64 = p_authenticationHelper
     var l_filePath : int64 = p_filePath
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -81,7 +81,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(jm_contains_1__hO(l_userRoles, l_basicUserRole))) {
+        if (jt(jm_contains_1__hO__xBasicUserRole(l_userRoles, l_basicUserRole))) {
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
                 jm_putF_3__hSOS(AuthenticationHelperUtil__uget_logUtil(this), jr_str("Authorized"), this, jr_str("isAuthorized()"))
                 if ((jexc != 0l)) {

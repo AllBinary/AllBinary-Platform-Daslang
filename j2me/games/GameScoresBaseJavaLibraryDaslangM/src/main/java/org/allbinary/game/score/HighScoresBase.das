@@ -34,7 +34,7 @@ def HighScoresBase__new_0() : int64 {
     }
     return this
 }
-def HighScoresBase__m_fetchHighScores_2__pOO(var this : int64; var p_gameInfo : int64; var p_highScoresResultsListener : int64) : int64 {
+def HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(var this : int64; var p_gameInfo : int64; var p_highScoresResultsListener : int64) : int64 {
     var l_gameInfo : int64 = p_gameInfo
     var l_highScoresResultsListener : int64 = p_highScoresResultsListener
         jthrow(RuntimeException__new_0())
@@ -43,7 +43,7 @@ return 0l
 }
     return 0l
 }
-def HighScoresBase__m_fetchHighScoresPreload_3__pOOZ(var this : int64; var p_gameInfo : int64; var p_highScoresResultsListener : int64; var p_preload : int64) : int64 {
+def HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(var this : int64; var p_gameInfo : int64; var p_highScoresResultsListener : int64; var p_preload : int64) : int64 {
     var l_gameInfo : int64 = p_gameInfo
     var l_highScoresResultsListener : int64 = p_highScoresResultsListener
     var l_preload : int64 = p_preload

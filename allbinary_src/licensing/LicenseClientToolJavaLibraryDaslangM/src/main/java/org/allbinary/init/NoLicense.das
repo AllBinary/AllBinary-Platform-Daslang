@@ -33,7 +33,7 @@ def NoLicense__s_init_2__pOS(var p_classLoader : int64; var p_pathString : int64
     NoLicense__clinit()
     var l_classLoader : int64 = p_classLoader
     var l_pathString : int64 = p_pathString
-        Globals__s_init_2__hOS(l_classLoader, l_pathString)
+        Globals__s_init_2__hOS__xClassLoader_String(l_classLoader, l_pathString)
         if ((jexc != 0l)) {
 return 0l
 }

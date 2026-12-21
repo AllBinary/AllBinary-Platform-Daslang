@@ -73,7 +73,7 @@ def LicenseInitInfoUtil__m_setFilePath_1__pS(var this : int64; var p_filePath : 
         LicenseInitInfoUtil__uset_filePath(this, l_filePath)
     return 0l
 }
-def LicenseInitInfoUtil__m_write_1__pO(var this : int64; var p_initData : int64) : int64 {
+def LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(var this : int64; var p_initData : int64) : int64 {
     var l_initData : int64 = p_initData
         if (jt(jb((LicenseInitInfoUtil__uget_filePath(this) == jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this)))))) {
             LicenseInitInfoUtil__uset_filePath(this, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
@@ -94,7 +94,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseIdCrypted))
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_licenseIdCrypted))
             if ((jexc != 0l)) {
 break
 }
@@ -122,7 +122,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseServerCrypted))
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_licenseServerCrypted))
                 if ((jexc != 0l)) {
 break
 }

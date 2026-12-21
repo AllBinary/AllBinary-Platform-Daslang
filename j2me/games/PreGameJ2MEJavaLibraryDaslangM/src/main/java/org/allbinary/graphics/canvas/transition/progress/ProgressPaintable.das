@@ -32,9 +32,9 @@ def ProgressPaintable__new_1(var p_progressCanvas : int64) : int64 {
     }
     return this
 }
-def ProgressPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ProgressPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paint2_1__hO(ProgressPaintable__uget_progressCanvas(this), l_graphics)
+        jm_paint2_1__hO__xGraphics(ProgressPaintable__uget_progressCanvas(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

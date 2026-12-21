@@ -25,7 +25,7 @@ return 0l
 }
         TrackingEvent__initFields(this)
         if (jt(jb((l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0())))) {
-            jm_setLayerInterface_1__hO(this, l_allBinaryLayerInterface)
+            jm_setLayerInterface_1__hO__xAllBinaryLayer(this, l_allBinaryLayerInterface)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -41,9 +41,9 @@ def TrackingEvent__new_1(var p_allBinaryLayerInterface : int64) : int64 {
     }
     return this
 }
-def TrackingEvent__m_init_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def TrackingEvent__m_init_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
-        jm_setSource_1__hO(this, l_anyType)
+        jm_setSource_1__hO__xAny(this, l_anyType)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -52,12 +52,12 @@ return 0l
 def TrackingEvent__m_getLayerInterface_0(var this : int64) : int64 {
         return TrackingEvent__uget_layerInterface(this)
 }
-def TrackingEvent__m_setLayerInterface_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         TrackingEvent__uset_layerInterface(this, l_layerInterface)
     return 0l
 }
-def TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         TrackingEvent__uset_layerInterface(this, l_layerInterface)
     return 0l

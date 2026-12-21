@@ -68,9 +68,9 @@ def GameKeyEvent__new_6(var p_anyType : int64; var p_sourceId : int64; var p_ori
     }
     return this
 }
-def GameKeyEvent__m_init_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def GameKeyEvent__m_init_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
-        jm_setSource_1__hO(this, l_anyType)
+        jm_setSource_1__hO__xAny(this, l_anyType)
         if ((jexc != 0l)) {
 return 0l
 }

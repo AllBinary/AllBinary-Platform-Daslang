@@ -52,7 +52,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addDomNodeInterface_1__hO(this, l_paymentProcessorInterface)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, l_paymentProcessorInterface)
         if ((jexc != 0l)) {
 return 0l
 }

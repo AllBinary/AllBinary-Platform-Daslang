@@ -44,7 +44,7 @@ def ImageRotationUtil__new_0() : int64 {
     }
     return this
 }
-def ImageRotationUtil__m_rotateImage_3__pOOI(var this : int64; var p_originalImage : int64; var p_image : int64; var p_totalAngle : int64) : int64 {
+def ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(var this : int64; var p_originalImage : int64; var p_image : int64; var p_totalAngle : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_image : int64 = p_image
     var l_totalAngle : int64 = p_totalAngle
@@ -54,7 +54,7 @@ def ImageRotationUtil__m_rotateImage_3__pOOI(var this : int64; var p_originalIma
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_canvasSurface : int64 = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage)
+            var l_canvasSurface : int64 = jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -62,11 +62,11 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_image2 : int64 = jm_rotateImageCanvasSurface_4__hOOOI(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle)
+            var l_image2 : int64 = jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_drawImage_3__hOOO(this, l_originalImage, l_image, l_canvasSurface)
+            jm_drawImage_3__hOOO__xImage_Image_CanvasSurface(this, l_originalImage, l_image, l_canvasSurface)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -76,7 +76,7 @@ return 0l
         }
     return 0l
 }
-def ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI(var this : int64; var p_originalImage : int64; var p_image : int64; var p_canvasSurface : int64; var p_totalAngle : int64) : int64 {
+def ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_CanvasSurface_int(var this : int64; var p_originalImage : int64; var p_image : int64; var p_canvasSurface : int64; var p_totalAngle : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_image : int64 = p_image
     var l_canvasSurface : int64 = p_canvasSurface
@@ -94,13 +94,13 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            return jm_rotateImageCanvasSurface_4__hOOOI(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle)
+            return jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle)
         } else {
             return 0l
         }
     return 0l
 }
-def ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI(var this : int64; var p_originalImage : int64; var p_image : int64; var p_canvasSurface : int64; var p_totalAngle : int64) : int64 {
+def ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_CanvasSurface_int(var this : int64; var p_originalImage : int64; var p_image : int64; var p_canvasSurface : int64; var p_totalAngle : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_image : int64 = p_image
     var l_canvasSurface : int64 = p_canvasSurface
@@ -116,7 +116,7 @@ return 0l
         }
     return 0l
 }
-def ImageRotationUtil__m_drawImage_3__pOOO(var this : int64; var p_originalImage : int64; var p_image : int64; var p_canvasSurface : int64) : int64 {
+def ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CanvasSurface(var this : int64; var p_originalImage : int64; var p_image : int64; var p_canvasSurface : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_image : int64 = p_image
     var l_canvasSurface : int64 = p_canvasSurface
@@ -134,20 +134,20 @@ return 0l
 return 0l
 }
         }
-        jm_drawImage_3__hOII(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0l - jm_getWidth_0(l_originalImage))), 2l), jidiv(ji((0l - jm_getHeight_0(l_originalImage))), 2l))
+        jm_drawImage_3__hOII__xImage_int_int(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0l - jm_getWidth_0(l_originalImage))), 2l), jidiv(ji((0l - jm_getHeight_0(l_originalImage))), 2l))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ImageRotationUtil__m_createRotatedImage_2__pOI(var this : int64; var p_originalImage : int64; var p_rotationInDegrees : int64) : int64 {
+def ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(var this : int64; var p_originalImage : int64; var p_rotationInDegrees : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_rotationInDegrees : int64 = p_rotationInDegrees
         var l_image : int64 = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_rotatedImage : int64 = jm_rotateImage_3__hOOI(this, l_originalImage, l_image, l_rotationInDegrees)
+        var l_rotatedImage : int64 = jm_rotateImage_3__hOOI__xImage_Image_int(this, l_originalImage, l_image, l_rotationInDegrees)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -35,9 +35,9 @@ def InputPersistance__new_1(var p_name : int64) : int64 {
     }
     return this
 }
-def InputPersistance__m_loadAll_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
-        var l_recordStore : int64 = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1l)
+        var l_recordStore : int64 = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1l)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -72,7 +72,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(InputPersistance__uget_valueList(this), l_hashtable)
+            jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable)
             if ((jexc != 0l)) {
 break
 }
@@ -90,21 +90,21 @@ return 0l
 }
     return 0l
 }
-def InputPersistance__m_save_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_hashtable : int64) : int64 {
+def InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(var this : int64; var p_abeClientInformation : int64; var p_hashtable : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_hashtable : int64 = p_hashtable
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_recordStore : int64 = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1l)
+        var l_recordStore : int64 = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1l)
         if ((jexc != 0l)) {
 return 0l
 }
         var l_gameActionInput : int64 = 0l
         var l_list : int64 = 0l
         var l_input : int64 = 0l
-        var l_inputObjectArray : int64 = jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(this), l_hashtable)
+        var l_inputObjectArray : int64 = jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(this), l_hashtable)
         if ((jexc != 0l)) {
 return 0l
 }

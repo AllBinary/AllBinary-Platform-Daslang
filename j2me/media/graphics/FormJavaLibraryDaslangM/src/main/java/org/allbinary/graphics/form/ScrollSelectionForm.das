@@ -104,7 +104,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_putF_3__hSOS(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings))
+                jm_putF_3__hSOS__xString_LogUtil_String(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings))
                 if ((jexc != 0l)) {
 break
 }
@@ -186,10 +186,10 @@ def ScrollSelectionForm__new_7(var p_title : int64; var p_items : int64; var p_f
     }
     return this
 }
-def ScrollSelectionForm__m_init_2__pOO(var this : int64; var p_rectangle : int64; var p_formType : int64) : int64 {
+def ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType(var this : int64; var p_rectangle : int64; var p_formType : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
     var l_formType : int64 = p_formType
-        PaintableForm__m_init_2__hOO(this, l_rectangle, l_formType)
+        PaintableForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -233,7 +233,7 @@ return 0l
         }
     return 0l
 }
-def ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
+def ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_index : int64 = p_index
     var l_item : int64 = p_item
@@ -245,7 +245,7 @@ return 0l
 }
         return ji((ji((l_x + l_width)) + ScrollSelectionForm__uget_border(this)))
 }
-def ScrollSelectionForm__m_paintItemVertical_5__pOIOII(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
+def ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_index : int64 = p_index
     var l_item : int64 = p_item
@@ -257,7 +257,7 @@ return 0l
 }
         return ji((ji((l_y + l_height)) + ScrollSelectionForm__uget_border(this)))
 }
-def ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
+def ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_index : int64 = p_index
     var l_item : int64 = p_item
@@ -265,34 +265,34 @@ def ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(var this : int64; v
     var l_y : int64 = p_y
         return 0l
 }
-def ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
         return ji((l_dx - ScrollSelectionForm__uget_halfBorder(this)))
 }
-def ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
-        return ji((l_dx + jm_getDiffX_1__hO(this, l_item)))
+        return ji((l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item)))
 }
-def ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
-        return ji((l_dx + jm_getDiffX_1__hO(this, l_item)))
+        return ji((l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item)))
 }
-def ScrollSelectionForm__m_append_1__pO(var this : int64; var p_item : int64) : int64 {
+def ScrollSelectionForm__m_append_1__pO__xABCustomItem(var this : int64; var p_item : int64) : int64 {
     var l_item : int64 = p_item
-        return PaintableForm__m_append_1__hO(this, l_item)
+        return PaintableForm__m_append_1__hO__xABCustomItem(this, l_item)
 }
-def ScrollSelectionForm__m_getSelectedItem_1__pO(var this : int64; var p_point : int64) : int64 {
+def ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
-        var l_index : int64 = jm_getSelectedIndexForPoint_1__hO(this, l_point)
+        var l_index : int64 = jm_getSelectedIndexForPoint_1__hO__xGPoint(this, l_point)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -303,7 +303,7 @@ return 0l
         }
     return 0l
 }
-def ScrollSelectionForm__m_getItemIndex_1__pO(var this : int64; var p_item : int64) : int64 {
+def ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(var this : int64; var p_item : int64) : int64 {
     var l_item : int64 = p_item
         var l_nextItem : int64 = 0l
         var l_size : int64 = jm_size_0(this)
@@ -338,7 +338,7 @@ return 0l
 def ScrollSelectionForm__m_getStartIndex_0(var this : int64) : int64 {
         return 0l
 }
-def ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(var this : int64; var p_point : int64) : int64 {
+def ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         var l_start : int64 = jm_getStartIndex_0(this)
         if ((jexc != 0l)) {
@@ -419,7 +419,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_diffX = jm_getDx_4__hIOII(ScrollSelectionForm__uget_formTypeItemIndexDx(this), l_index, l_item, l_dx, l_dy)
+            l_diffX = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionForm__uget_formTypeItemIndexDx(this), l_index, l_item, l_dx, l_dy)
             if ((jexc != 0l)) {
 break
 }
@@ -532,10 +532,10 @@ return 0l
         }
         return ((-1l))
 }
-def ScrollSelectionForm__m_isInForm_1__pO(var this : int64; var p_point : int64) : int64 {
+def ScrollSelectionForm__m_isInForm_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         if (jt(jm_isInside_6__hUUIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), ji((ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this))), ji((jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), ji((jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), jm_getX_0(l_point), jm_getY_0(l_point)))) {
-            jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM())
+            jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM())
             if ((jexc != 0l)) {
 return 0l
 }
@@ -543,13 +543,13 @@ return 0l
         }
         return 0l
 }
-def ScrollSelectionForm__m_paintItem_5__pOIOII(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
+def ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        jm_paintXY_3__hOII(l_item, l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(l_item, l_graphics, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -570,9 +570,9 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
+        return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
 }
-def ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
+def ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_index : int64 = p_index
     var l_item : int64 = p_item
@@ -582,13 +582,13 @@ def ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(var this : int64; var p
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintUnselected_3__hOII(l_item, l_graphics, l_x, l_y)
+        jm_paintUnselected_3__hOII__xGraphics_int_int(l_item, l_graphics, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
+        return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y)
 }
-def ScrollSelectionForm__m_getDiffX_1__pO(var this : int64; var p_item : int64) : int64 {
+def ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem(var this : int64; var p_item : int64) : int64 {
     var l_item : int64 = p_item
         return 0l
 }
@@ -598,7 +598,7 @@ def ScrollSelectionForm__m_getDx_0(var this : int64) : int64 {
 def ScrollSelectionForm__m_getDy_0(var this : int64) : int64 {
         return ScrollSelectionForm__uget_y(this)
 }
-def ScrollSelectionForm__m_setButtonBasicColor_1__pO(var this : int64; var p_buttonBasicColor : int64) : int64 {
+def ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor(var this : int64; var p_buttonBasicColor : int64) : int64 {
     var l_buttonBasicColor : int64 = p_buttonBasicColor
         ScrollSelectionForm__uset_buttonBasicColor(this, l_buttonBasicColor)
     return 0l

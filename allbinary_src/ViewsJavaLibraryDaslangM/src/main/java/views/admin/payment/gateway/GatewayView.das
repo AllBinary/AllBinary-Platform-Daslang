@@ -35,9 +35,9 @@ def GatewayView__new_1(var p_transformInfoInterface : int64) : int64 {
     }
     return this
 }
-def GatewayView__m_getFormData_1__pO(var this : int64; var p_request : int64) : int64 {
+def GatewayView__m_getFormData_1__pO__xHttpServletRequest(var this : int64; var p_request : int64) : int64 {
     var l_request : int64 = p_request
-        PaymentGatewayViewAbstract__m_getFormData_1__hO(this, l_request)
+        PaymentGatewayViewAbstract__m_getFormData_1__hO__xHttpServletRequest(this, l_request)
         if ((jexc != 0l)) {
 return 0l
 }

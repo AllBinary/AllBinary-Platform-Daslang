@@ -96,7 +96,7 @@ def OpenGLCapabilities__new_0() : int64 {
 def OpenGLCapabilities__m_isInitialized_0(var this : int64) : int64 {
         return 1l
 }
-def OpenGLCapabilities__m_initCapabilities_1__pO(var this : int64; var p_gl : int64) : int64 {
+def OpenGLCapabilities__m_initCapabilities_1__pO__xAny(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
     return 0l
 }

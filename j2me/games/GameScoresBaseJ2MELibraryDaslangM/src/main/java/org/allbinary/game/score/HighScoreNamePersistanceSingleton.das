@@ -79,7 +79,7 @@ return 0l
 }
     return 0l
 }
-def HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_gameInfo : int64) : int64 {
+def HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo(var this : int64; var p_abeClientInformation : int64; var p_gameInfo : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_gameInfo : int64 = p_gameInfo
         var l_size : int64 = jm_size_0(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this))
@@ -101,7 +101,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_delete_3__hOOI(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer))
+            jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer))
             if ((jexc != 0l)) {
 break
 }
@@ -116,11 +116,11 @@ return 0l
 }
     return 0l
 }
-def HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
-        return jm_getRecordId_2__hOS(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this))
+        return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this))
 }
-def HighScoreNamePersistanceSingleton__m_delete_3__pOOI(var this : int64; var p_abeClientInformation : int64; var p_gameInfo : int64; var p_deleteId : int64) : int64 {
+def HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int(var this : int64; var p_abeClientInformation : int64; var p_gameInfo : int64; var p_deleteId : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_gameInfo : int64 = p_gameInfo
     var l_deleteId : int64 = p_deleteId
@@ -130,7 +130,7 @@ def HighScoreNamePersistanceSingleton__m_delete_3__pOOI(var this : int64; var p_
             if ((jexc != 0l)) {
 break
 }
-            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1l)
+            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1l)
             if ((jexc != 0l)) {
 break
 }
@@ -173,14 +173,14 @@ return 0l
 def HighScoreNamePersistanceSingleton__m_getIds_0(var this : int64) : int64 {
         return HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this)
 }
-def HighScoreNamePersistanceSingleton__m_load_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_gameInfo : int64) : int64 {
+def HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo(var this : int64; var p_abeClientInformation : int64; var p_gameInfo : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_gameInfo : int64 = p_gameInfo
         var l_recordStore : int64 = NullRecordStore__sget_NULL_RECORD_STORE()
         while (true) {
             if (jt(jb((HighScoreNamePersistanceSingleton__uget_name(this) == jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) {
                 var l_LOADING_ID : int64 = jr_str("Loading id: ")
-                l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1l)
+                l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1l)
                 if ((jexc != 0l)) {
 break
 }
@@ -204,7 +204,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    l_recordAsBytes = jm_getRecord_2__hOI(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id)
+                    l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id)
                     if ((jexc != 0l)) {
 break
 }
@@ -239,7 +239,7 @@ break
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc
             jexc = 0l
-            jm_save_3__hOOS(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this))
+            jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -284,7 +284,7 @@ return 0l
 }
         return HighScoreNamePersistanceSingleton__uget_name(this)
 }
-def HighScoreNamePersistanceSingleton__m_save_3__pOOS(var this : int64; var p_abeClientInformation : int64; var p_gameInfo : int64; var p_name : int64) : int64 {
+def HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String(var this : int64; var p_abeClientInformation : int64; var p_gameInfo : int64; var p_name : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_gameInfo : int64 = p_gameInfo
     var l_name : int64 = p_name
@@ -294,7 +294,7 @@ def HighScoreNamePersistanceSingleton__m_save_3__pOOS(var this : int64; var p_ab
             if ((jexc != 0l)) {
 break
 }
-            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1l)
+            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1l)
             if ((jexc != 0l)) {
 break
 }
@@ -314,7 +314,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0l, jr_alen(l_savedGameBytes))
+            jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0l, jr_alen(l_savedGameBytes))
             if ((jexc != 0l)) {
 break
 }

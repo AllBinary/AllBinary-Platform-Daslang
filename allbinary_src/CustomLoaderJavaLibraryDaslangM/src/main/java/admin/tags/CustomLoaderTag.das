@@ -59,11 +59,11 @@ break
 break
 }
             var l_methodArgs : int64 = jr_arrayOf([CustomLoaderTag__uget_webappPath(this)])
-            var l_setMethod : int64 = jm_getMethod_2__hSA(l_helperClass, jr_str("setWebappPath"), l_methodParams)
+            var l_setMethod : int64 = jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str("setWebappPath"), l_methodParams)
             if ((jexc != 0l)) {
 break
 }
-            jm_invoke_2__hOA(l_setMethod, l_anyType, l_methodArgs)
+            jm_invoke_2__hOA__xAny_AnyA(l_setMethod, l_anyType, l_methodArgs)
             if ((jexc != 0l)) {
 break
 }

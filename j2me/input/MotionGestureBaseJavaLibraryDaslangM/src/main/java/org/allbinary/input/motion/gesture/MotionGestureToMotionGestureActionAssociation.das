@@ -37,7 +37,7 @@ def MotionGestureToMotionGestureActionAssociation__new_2(var p_list : int64; var
 def MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(var this : int64) : int64 {
         return MotionGestureToMotionGestureActionAssociation__uget_list(this)
 }
-def MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(var this : int64; var p_list : int64) : int64 {
+def MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         MotionGestureToMotionGestureActionAssociation__uset_list(this, l_list)
     return 0l
@@ -45,12 +45,12 @@ def MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(var
 def MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(var this : int64) : int64 {
         return MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction(this)
 }
-def MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(var this : int64; var p_commandAction : int64) : int64 {
+def MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(var this : int64; var p_commandAction : int64) : int64 {
     var l_commandAction : int64 = p_commandAction
         MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction)
     return 0l
 }
-def MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(var this : int64; var p_aList : int64) : int64 {
+def MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(var this : int64; var p_aList : int64) : int64 {
     var l_aList : int64 = p_aList
         var l_size : int64 = jm_size_0(l_aList)
         if ((jexc != 0l)) {

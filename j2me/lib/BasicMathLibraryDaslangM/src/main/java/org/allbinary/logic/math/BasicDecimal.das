@@ -78,7 +78,7 @@ return 0l
 }
     return 0l
 }
-def BasicDecimal__m_set_1__pO(var this : int64; var p_bigDecimal : int64) : int64 {
+def BasicDecimal__m_set_1__pO__xBasicDecimal(var this : int64; var p_bigDecimal : int64) : int64 {
     var l_bigDecimal : int64 = p_bigDecimal
         BasicDecimal__uset_units(this, jm_getUnscaled_0(l_bigDecimal))
         if ((jexc != 0l)) {
@@ -108,7 +108,7 @@ return 0l
 }
     return 0l
 }
-def BasicDecimal__m_add_1__pO(var this : int64; var p_bigDecimal : int64) : int64 {
+def BasicDecimal__m_add_1__pO__xBasicDecimal(var this : int64; var p_bigDecimal : int64) : int64 {
     var l_bigDecimal : int64 = p_bigDecimal
         BasicDecimal__uset_units(this, jladd(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
         if ((jexc != 0l)) {
@@ -138,7 +138,7 @@ return 0l
 }
     return 0l
 }
-def BasicDecimal__m_subtract_1__pO(var this : int64; var p_bigDecimal : int64) : int64 {
+def BasicDecimal__m_subtract_1__pO__xBasicDecimal(var this : int64; var p_bigDecimal : int64) : int64 {
     var l_bigDecimal : int64 = p_bigDecimal
         BasicDecimal__uset_units(this, jlsub(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
         if ((jexc != 0l)) {
@@ -168,7 +168,7 @@ return 0l
 }
     return 0l
 }
-def BasicDecimal__m_multiply_1__pO(var this : int64; var p_bigDecimal : int64) : int64 {
+def BasicDecimal__m_multiply_1__pO__xBasicDecimal(var this : int64; var p_bigDecimal : int64) : int64 {
     var l_bigDecimal : int64 = p_bigDecimal
         BasicDecimal__uset_units(this, jlmul(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
         if ((jexc != 0l)) {
@@ -198,7 +198,7 @@ return 0l
 }
     return 0l
 }
-def BasicDecimal__m_divide_1__pO(var this : int64; var p_bigDecimal : int64) : int64 {
+def BasicDecimal__m_divide_1__pO__xBasicDecimal(var this : int64; var p_bigDecimal : int64) : int64 {
     var l_bigDecimal : int64 = p_bigDecimal
         BasicDecimal__uset_units(this, jldiv(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
         if ((jexc != 0l)) {

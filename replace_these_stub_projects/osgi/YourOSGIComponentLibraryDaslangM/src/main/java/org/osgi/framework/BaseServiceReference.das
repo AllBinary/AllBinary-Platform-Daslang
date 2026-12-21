@@ -43,7 +43,7 @@ return 0l
 }
     return 0l
 }
-def BaseServiceReference__m_compareTo_1__pO(var this : int64; var p_o : int64) : int64 {
+def BaseServiceReference__m_compareTo_1__pO__xAny(var this : int64; var p_o : int64) : int64 {
     var l_o : int64 = p_o
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

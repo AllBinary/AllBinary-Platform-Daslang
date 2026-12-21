@@ -45,7 +45,7 @@ def IconLayer__new_3(var p_animationInterface : int64; var p_width : int64; var 
     }
     return this
 }
-def IconLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def IconLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this))
         if ((jexc != 0l)) {
@@ -53,7 +53,7 @@ return 0l
 }
     return 0l
 }
-def IconLayer__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def IconLayer__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this))
         if ((jexc != 0l)) {

@@ -33,7 +33,7 @@ def InventoryRequestHelper__init_2(var this : int64; var p_propertiesHashMap : i
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_itemView : int64 = jm_getInventoryItemView_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_inventoryTag)
+        var l_itemView : int64 = jm_getInventoryItemView_1__hO__xHelperTag(InventoryItemViewParentTagHelper__s_getInstance_0(), l_inventoryTag)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -62,7 +62,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_insert_1__hO(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), l_values)
+            jm_insert_1__hO__xBasicArrayList(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), l_values)
             if ((jexc != 0l)) {
 break
 }

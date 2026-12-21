@@ -41,7 +41,7 @@ def CategoryLoader__new_1(var p_categoryFactoryInterface : int64) : int64 {
     }
     return this
 }
-def CategoryLoader__m_getDoc_1__pO(var this : int64; var p_categoryInterface : int64) : int64 {
+def CategoryLoader__m_getDoc_1__pO__xCategoryInterface(var this : int64; var p_categoryInterface : int64) : int64 {
     var l_categoryInterface : int64 = p_categoryInterface
         while (true) {
             if (jt(jb((jm_getPath_1__hU(jm_getProperties_0(l_categoryInterface), jm_getHierarchy_0(l_categoryInterface)) != 0l)))) {
@@ -61,7 +61,7 @@ break
 break
 }
                         }
-                        jm_save_1__hO(this, l_categoryInterface)
+                        jm_save_1__hO__xCategoryInterface(this, l_categoryInterface)
                         if ((jexc != 0l)) {
 break
 }
@@ -75,7 +75,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_document : int64 = DomDocumentHelper__s_create_1__hU(jm_get_1__hO(l_cryptFileReader, l_fileAbPath))
+                var l_document : int64 = DomDocumentHelper__s_create_1__hU(jm_get_1__hO__xAbPath(l_cryptFileReader, l_fileAbPath))
                 if ((jexc != 0l)) {
 break
 }
@@ -122,10 +122,10 @@ return 0l
 }
     return 0l
 }
-def CategoryLoader__m_get_1__pO(var this : int64; var p_categoryInterface : int64) : int64 {
+def CategoryLoader__m_get_1__pO__xCategoryInterface(var this : int64; var p_categoryInterface : int64) : int64 {
     var l_categoryInterface : int64 = p_categoryInterface
         while (true) {
-            var l_document : int64 = jm_getDoc_1__hO(this, l_categoryInterface)
+            var l_document : int64 = jm_getDoc_1__hO__xCategoryInterface(this, l_categoryInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -151,14 +151,14 @@ return 0l
 }
     return 0l
 }
-def CategoryLoader__m_get_1__pO(var this : int64; var p_document : int64) : int64 {
+def CategoryLoader__m_get_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_categoryNode : int64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document))
             if ((jexc != 0l)) {
 break
 }
-            var l_loadedCategoryInterface : int64 = jm_getRootInstanceFromNode_1__hO(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode)
+            var l_loadedCategoryInterface : int64 = jm_getRootInstanceFromNode_1__hO__xNode(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode)
             if ((jexc != 0l)) {
 break
 }
@@ -180,14 +180,14 @@ return 0l
 }
     return 0l
 }
-def CategoryLoader__m_getAll_1__pO(var this : int64; var p_categoryInterface : int64) : int64 {
+def CategoryLoader__m_getAll_1__pO__xCategoryInterface(var this : int64; var p_categoryInterface : int64) : int64 {
     var l_categoryInterface : int64 = p_categoryInterface
         while (true) {
-            var l_document : int64 = jm_getDoc_1__hO(this, l_categoryInterface)
+            var l_document : int64 = jm_getDoc_1__hO__xCategoryInterface(this, l_categoryInterface)
             if ((jexc != 0l)) {
 break
 }
-            return jm_getAll_1__hO(this, l_document)
+            return jm_getAll_1__hO__xDocument(this, l_document)
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc
@@ -205,14 +205,14 @@ return 0l
 }
     return 0l
 }
-def CategoryLoader__m_getAll_1__pO(var this : int64; var p_document : int64) : int64 {
+def CategoryLoader__m_getAll_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_categoryNode : int64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document))
             if ((jexc != 0l)) {
 break
 }
-            var l_loadedCategoryInterface : int64 = jm_getRootInstanceFromNode_1__hO(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode)
+            var l_loadedCategoryInterface : int64 = jm_getRootInstanceFromNode_1__hO__xNode(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode)
             if ((jexc != 0l)) {
 break
 }
@@ -234,7 +234,7 @@ return 0l
 }
     return 0l
 }
-def CategoryLoader__m_getAll_2__pOO(var this : int64; var p_parentCategoryInterface : int64; var p_categoryNodeList : int64) : int64 {
+def CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList(var this : int64; var p_parentCategoryInterface : int64; var p_categoryNodeList : int64) : int64 {
     var l_parentCategoryInterface : int64 = p_parentCategoryInterface
     var l_categoryNodeList : int64 = p_categoryNodeList
         while (true) {
@@ -259,7 +259,7 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        jm_addChild_1__hO(l_parentCategoryInterface, l_categoryInterface)
+                        jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_categoryInterface)
                         if ((jexc != 0l)) {
 break
 }
@@ -288,7 +288,7 @@ return 0l
 }
     return 0l
 }
-def CategoryLoader__m_addProperties_2__pOO(var this : int64; var p_loadedCategoryInterface : int64; var p_categoryNodeList : int64) : int64 {
+def CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList(var this : int64; var p_loadedCategoryInterface : int64; var p_categoryNodeList : int64) : int64 {
     var l_loadedCategoryInterface : int64 = p_loadedCategoryInterface
     var l_categoryNodeList : int64 = p_categoryNodeList
         while (true) {
@@ -313,7 +313,7 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        jm_addChildProperty_1__hO(l_loadedCategoryInterface, l_categoryPropertiesInterface)
+                        jm_addChildProperty_1__hO__xCategoryPropertiesInterface(l_loadedCategoryInterface, l_categoryPropertiesInterface)
                         if ((jexc != 0l)) {
 break
 }

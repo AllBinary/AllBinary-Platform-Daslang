@@ -94,7 +94,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_templateNameOverride : int64 = jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0())))
+        var l_templateNameOverride : int64 = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0())))
         if ((jexc != 0l)) {
 return 0l
 }

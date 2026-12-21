@@ -57,12 +57,12 @@ def ImageJ2SERotationUtil__new_0() : int64 {
     }
     return this
 }
-def ImageJ2SERotationUtil__m_getRotatedImage_2__pOI(var this : int64; var p_bufferedImage : int64; var p_totalAngle : int64) : int64 {
+def ImageJ2SERotationUtil__m_getRotatedImage_2__pOI__xImage_int(var this : int64; var p_bufferedImage : int64; var p_totalAngle : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_totalAngle : int64 = p_totalAngle
-        return jm_getRotatedImageRadians_2__hOD(this, l_bufferedImage, jd(jr_ddiv(jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))), jf(jd(360.0lf)))))
+        return jm_getRotatedImageRadians_2__hOD__xImage_double(this, l_bufferedImage, jd(jr_ddiv(jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))), jf(jd(360.0lf)))))
 }
-def ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD(var this : int64; var p_bufferedImage : int64; var p_radians : int64) : int64 {
+def ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double(var this : int64; var p_bufferedImage : int64; var p_radians : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_radians : int64 = p_radians
         var l_newBufferedImage : int64 = jm_create_2__hUU(ImageJ2SERotationUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0l), jm_getHeight_1__hN(l_bufferedImage, 0l))
@@ -71,7 +71,7 @@ return 0l
 }
         return jm_drawRotatedImageRadians_4__hOOUD(this, l_bufferedImage, l_newBufferedImage, jm_createGraphics_0(l_newBufferedImage), l_radians)
 }
-def ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD(var this : int64; var p_bufferedImage : int64; var p_newBufferedImage : int64; var p_g : int64; var p_radians : int64) : int64 {
+def ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_Graphics2D_double(var this : int64; var p_bufferedImage : int64; var p_newBufferedImage : int64; var p_g : int64; var p_radians : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_newBufferedImage : int64 = p_newBufferedImage
     var l_g : int64 = p_g
@@ -90,7 +90,7 @@ return 0l
 }
         return l_newBufferedImage
 }
-def ImageJ2SERotationUtil__m_rotateImage_3__pOOI(var this : int64; var p_bufferedImage : int64; var p_newBufferedImage : int64; var p_totalAngle : int64) : int64 {
+def ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int(var this : int64; var p_bufferedImage : int64; var p_newBufferedImage : int64; var p_totalAngle : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_newBufferedImage : int64 = p_newBufferedImage
     var l_totalAngle : int64 = p_totalAngle
@@ -106,9 +106,9 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_drawRotatedImageRadians_4__hOOOD(this, l_bufferedImage, l_newBufferedImage, l_g, jd(jr_ddiv(jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))), jf(jd(360.0lf)))))
+        return jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double(this, l_bufferedImage, l_newBufferedImage, l_g, jd(jr_ddiv(jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))), jf(jd(360.0lf)))))
 }
-def ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI(var this : int64; var p_bufferedImage : int64; var p_newBufferedImage : int64; var p_totalAngle : int64) : int64 {
+def ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int(var this : int64; var p_bufferedImage : int64; var p_newBufferedImage : int64; var p_totalAngle : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_newBufferedImage : int64 = p_newBufferedImage
     var l_totalAngle : int64 = p_totalAngle
@@ -116,9 +116,9 @@ def ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI(var this : int64; var p_
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_drawRotatedImageRadians_4__hOOOD(this, l_bufferedImage, l_newBufferedImage, l_g, jd(jr_ddiv(jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))), jf(jd(360.0lf)))))
+        return jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double(this, l_bufferedImage, l_newBufferedImage, l_g, jd(jr_ddiv(jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))), jf(jd(360.0lf)))))
 }
-def ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(var this : int64; var p_bufferedImage : int64; var p_numberOfFrames : int64; var p_totalAngle : int64) : int64 {
+def ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int(var this : int64; var p_bufferedImage : int64; var p_numberOfFrames : int64; var p_totalAngle : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_numberOfFrames : int64 = p_numberOfFrames
     var l_totalAngle : int64 = p_totalAngle
@@ -130,17 +130,17 @@ return 0l
         var l_size : int64 = jr_alen(l_bufferedImageArray)
         {
             var l_index : int64 = 0l
-            var jfirst_N72932 : bool = true
+            var jfirst_N72973 : bool = true
             while (true) {
-                if ((!jfirst_N72932)) {
+                if ((!jfirst_N72973)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N72932 = false
+                jfirst_N72973 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
             var l_radians : int64 = jd((jf((jd(jr_ddiv(jf(l_arc), jf(jl2d(l_size)))))) * jf(jl2d(l_index))))
-            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImageRadians_2__hOD(this, l_bufferedImage, l_radians))
+            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImageRadians_2__hOD__xImage_double(this, l_bufferedImage, l_radians))
             if ((jexc != 0l)) {
 break
 }
@@ -151,7 +151,7 @@ return 0l
 }
         return l_bufferedImageArray
 }
-def ImageJ2SERotationUtil__m_createSpriteImage_1__pA(var this : int64; var p_bufferedImageArray : int64) : int64 {
+def ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA(var this : int64; var p_bufferedImageArray : int64) : int64 {
     var l_bufferedImageArray : int64 = p_bufferedImageArray
         var l_columns : int64 = 9l
         var l_rows : int64 = 0l
@@ -180,12 +180,12 @@ return 0l
         var l_nextBufferedImage : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N73819 : bool = true
+            var jfirst_N73860 : bool = true
             while (true) {
-                if ((!jfirst_N73819)) {
+                if ((!jfirst_N73860)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N73819 = false
+                jfirst_N73860 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }

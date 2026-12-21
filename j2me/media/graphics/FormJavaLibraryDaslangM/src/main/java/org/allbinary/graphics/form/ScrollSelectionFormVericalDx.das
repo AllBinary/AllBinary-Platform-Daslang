@@ -32,11 +32,11 @@ def ScrollSelectionFormVericalDx__new_1(var p_scrollSelectionForm : int64) : int
     }
     return this
 }
-def ScrollSelectionFormVericalDx__m_getDx_4__pIOII(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def ScrollSelectionFormVericalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
-        return jm_getSelectedIndexForPointVerticalDx_4__hIOII(ScrollSelectionFormVericalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy)
+        return jm_getSelectedIndexForPointVerticalDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionFormVericalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy)
 }
 

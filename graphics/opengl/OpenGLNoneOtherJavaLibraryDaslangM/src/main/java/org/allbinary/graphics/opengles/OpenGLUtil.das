@@ -43,14 +43,14 @@ def OpenGLUtil__s_getInstance_0() : int64 {
     OpenGLUtil__clinit()
         return OpenGLUtil__sget_instance()
 }
-def OpenGLUtil__m_addImage_1__pO(var this : int64; var p_image : int64) : int64 {
+def OpenGLUtil__m_addImage_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         return l_image
 }
 def OpenGLUtil__m_clear_0(var this : int64) : int64 {
     return 0l
 }
-def OpenGLUtil__m_addRunnable_1__pO(var this : int64; var p_runnable : int64) : int64 {
+def OpenGLUtil__m_addRunnable_1__pO__xRunnable(var this : int64; var p_runnable : int64) : int64 {
     var l_runnable : int64 = p_runnable
     return 0l
 }

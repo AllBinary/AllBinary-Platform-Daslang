@@ -53,7 +53,7 @@ def HardwareFactory__new_0() : int64 {
     }
     return this
 }
-def HardwareFactory__m_getInstance_1__pO(var this : int64; var p_os : int64) : int64 {
+def HardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(var this : int64; var p_os : int64) : int64 {
     var l_os : int64 = p_os
         while (true) {
             var l_operatingSystems : int64 = OperatingSystems__s_getInstance_0()

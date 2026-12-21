@@ -34,7 +34,7 @@ def TerrainPatrolAI__init_3(var this : int64; var p_hashtable : int64; var p_own
 return 0l
 }
         TerrainPatrolAI__initFields(this)
-        jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
+        jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -75,12 +75,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N71651 : bool = true
+            var jfirst_N71657 : bool = true
             while (true) {
-                if ((!jfirst_N71651)) {
+                if ((!jfirst_N71657)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N71651 = false
+                jfirst_N71657 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }

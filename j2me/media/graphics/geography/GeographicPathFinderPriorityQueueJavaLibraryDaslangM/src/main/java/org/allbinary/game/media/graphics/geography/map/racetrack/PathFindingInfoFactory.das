@@ -70,7 +70,7 @@ def PathFindingInfoFactory__new_0() : int64 {
     }
     return this
 }
-def PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(var this : int64; var p_geographicMapInterface : int64; var p_mapArray : int64) : int64 {
+def PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(var this : int64; var p_geographicMapInterface : int64; var p_mapArray : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_mapArray : int64 = p_mapArray
         var l_pathFindingInfo : int64 = PathFindingInfo__new_3(jm_getPathFindingNodeCostInfoFactoryInterface_0(PathFindingInfoFactory__uget_pathFindingInfo(this)), BasicArrayListS__new_1(1l), BasicArrayListS__new_1(1l))
@@ -81,11 +81,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+        jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_1__hO(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface)
+        jm_init_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -95,28 +95,28 @@ return 0l
 }
         return l_pathFindingInfo
 }
-def PathFindingInfoFactory__m_init_3__pOOA(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_mapArray : int64) : int64 {
+def PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_mapArray : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_pathFindingInfo : int64 = p_pathFindingInfo
     var l_mapArray : int64 = p_mapArray
-        BasePathFindingInfoFactory__m_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+        BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_buildPathFindingNodes_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+        jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_mapArray : int64; var p_cellPosition : int64) : int64 {
+def PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_mapArray : int64; var p_cellPosition : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_pathFindingInfo : int64 = p_pathFindingInfo
     var l_mapArray : int64 = p_mapArray
     var l_cellPosition : int64 = p_cellPosition
     return 0l
 }
-def PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_mapArray : int64) : int64 {
+def PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_mapArray : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_pathFindingInfo : int64 = p_pathFindingInfo
     var l_mapArray : int64 = p_mapArray

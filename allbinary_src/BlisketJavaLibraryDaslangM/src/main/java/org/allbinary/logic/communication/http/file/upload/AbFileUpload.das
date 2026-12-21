@@ -30,8 +30,8 @@ def AbFileUpload__new_1(var p_fileItemFactory : int64) : int64 {
     }
     return this
 }
-def AbFileUpload__m_getItemIterator_1__pO(var this : int64; var p_request : int64) : int64 {
+def AbFileUpload__m_getItemIterator_1__pO__xHttpServletRequest(var this : int64; var p_request : int64) : int64 {
     var l_request : int64 = p_request
-        return FileUpload__m_getItemIterator_1__hO(this, ServletRequestContext__new_1(l_request))
+        return FileUpload__m_getItemIterator_1__hO__xServletRequestContext(this, ServletRequestContext__new_1(l_request))
 }
 

@@ -62,16 +62,16 @@ def ABCustomForm__m_delete_1__pI(var this : int64; var p_itemNum : int64) : int6
     var l_itemNum : int64 = p_itemNum
     return 0l
 }
-def ABCustomForm__m_append_1__pO(var this : int64; var p_item : int64) : int64 {
+def ABCustomForm__m_append_1__pO__xABCustomItem(var this : int64; var p_item : int64) : int64 {
     var l_item : int64 = p_item
         return ((-1l))
 }
-def ABCustomForm__m_insert_2__pIO(var this : int64; var p_itemNum : int64; var p_item : int64) : int64 {
+def ABCustomForm__m_insert_2__pIO__xint_ABCustomItem(var this : int64; var p_itemNum : int64; var p_item : int64) : int64 {
     var l_itemNum : int64 = p_itemNum
     var l_item : int64 = p_item
     return 0l
 }
-def ABCustomForm__m_set_2__pIO(var this : int64; var p_itemNum : int64; var p_item : int64) : int64 {
+def ABCustomForm__m_set_2__pIO__xint_ABCustomItem(var this : int64; var p_itemNum : int64; var p_item : int64) : int64 {
     var l_itemNum : int64 = p_itemNum
     var l_item : int64 = p_item
     return 0l
@@ -87,7 +87,7 @@ return 0l
 }
     return 0l
 }
-def ABCustomForm__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ABCustomForm__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

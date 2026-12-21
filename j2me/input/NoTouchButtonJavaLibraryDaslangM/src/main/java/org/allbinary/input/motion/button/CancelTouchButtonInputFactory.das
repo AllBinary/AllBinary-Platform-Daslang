@@ -95,7 +95,7 @@ def CancelTouchButtonInputFactory__new_0() : int64 {
     }
     return this
 }
-def CancelTouchButtonInputFactory__m_getCancel_1__pO(var this : int64; var p_touchButtonInput : int64) : int64 {
+def CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput(var this : int64; var p_touchButtonInput : int64) : int64 {
     var l_touchButtonInput : int64 = p_touchButtonInput
         return jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getId_0(l_touchButtonInput))
 }

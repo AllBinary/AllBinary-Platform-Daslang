@@ -38,7 +38,7 @@ return 0l
 return 0l
 }
         while (true) {
-            jm_setMotionGestureInput_1__hO(this, l_motionGestureInput)
+            jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput)
             if ((jexc != 0l)) {
 break
 }
@@ -78,7 +78,7 @@ def CompleteMotionGestureInputEvent__m_setName_1__pS(var this : int64; var p_nam
 def CompleteMotionGestureInputEvent__m_getName_0(var this : int64) : int64 {
         return CompleteMotionGestureInputEvent__uget_name(this)
 }
-def CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(var this : int64; var p_motionGestureInput : int64) : int64 {
+def CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput(var this : int64; var p_motionGestureInput : int64) : int64 {
     var l_motionGestureInput : int64 = p_motionGestureInput
         CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput)
     return 0l

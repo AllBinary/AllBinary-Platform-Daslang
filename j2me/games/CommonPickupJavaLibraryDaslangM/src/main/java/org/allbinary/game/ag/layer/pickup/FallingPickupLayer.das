@@ -41,7 +41,7 @@ def FallingPickupLayer__new_1(var p_remoteInfo : int64) : int64 {
     }
     return this
 }
-def FallingPickupLayer__m_processTick_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         jm_setPosition_3__hUUU(this, FallingPickupLayer__uget_x(this), ji((FallingPickupLayer__uget_y(this) + 1l)), FallingPickupLayer__uget_z(this))
         if ((jexc != 0l)) {

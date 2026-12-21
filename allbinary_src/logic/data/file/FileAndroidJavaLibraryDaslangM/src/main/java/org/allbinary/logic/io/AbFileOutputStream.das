@@ -16,7 +16,7 @@ def AbFileOutputStream__initFields(var this : int64) : int64 {
 def AbFileOutputStream__s_createFromAbFile_1__pO(var p_file : int64) : int64 {
     AbFileOutputStream__clinit()
     var l_file : int64 = p_file
-        return AbFileOutputStream__new_1(FileOutputStream__new_1(AbFileNativeUtil__s_get_1__hO(l_file)))
+        return AbFileOutputStream__new_1(FileOutputStream__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
 }
 def AbFileOutputStream__s_createFromAbFileAppend_2__pOZ(var p_file : int64; var p_append : int64) : int64 {
     AbFileOutputStream__clinit()
@@ -64,19 +64,19 @@ return 0l
 def AbFileOutputStream__m_getChannel_0(var this : int64) : int64 {
         return jm_getChannel_0(AbFileOutputStream__uget_fileOutputStream(this))
 }
-def AbFileOutputStream__m_write_1__pA(var this : int64; var p_buffer : int64) : int64 {
+def AbFileOutputStream__m_write_1__pA__xbyteA(var this : int64; var p_buffer : int64) : int64 {
     var l_buffer : int64 = p_buffer
-        jm_write_1__hA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer)
+        jm_write_1__hA__xbyteA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def AbFileOutputStream__m_write_3__pAII(var this : int64; var p_buffer : int64; var p_offset : int64; var p_count : int64) : int64 {
+def AbFileOutputStream__m_write_3__pAII__xbyteA_int_int(var this : int64; var p_buffer : int64; var p_offset : int64; var p_count : int64) : int64 {
     var l_buffer : int64 = p_buffer
     var l_offset : int64 = p_offset
     var l_count : int64 = p_count
-        jm_write_3__hAII(AbFileOutputStream__uget_fileOutputStream(this), l_buffer, l_offset, l_count)
+        jm_write_3__hAII__xbyteA_int_int(AbFileOutputStream__uget_fileOutputStream(this), l_buffer, l_offset, l_count)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -53,19 +53,19 @@ def PathUtil__new_0() : int64 {
     }
     return this
 }
-def PathUtil__m_getExtensionWithAbFilePath_1__pO(var this : int64; var p_abFilePath : int64) : int64 {
+def PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath(var this : int64; var p_abFilePath : int64) : int64 {
     var l_abFilePath : int64 = p_abFilePath
         return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abFilePath))
 }
-def PathUtil__m_getExtensionWithAbPath_1__pO(var this : int64; var p_abPath : int64) : int64 {
+def PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath(var this : int64; var p_abPath : int64) : int64 {
     var l_abPath : int64 = p_abPath
         return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abPath))
 }
-def PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO(var this : int64; var p_abFilePath : int64) : int64 {
+def PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath(var this : int64; var p_abFilePath : int64) : int64 {
     var l_abFilePath : int64 = p_abFilePath
         return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath))
 }
-def PathUtil__m_getWithoutExtensionWithAbPath_1__pO(var this : int64; var p_abPath : int64) : int64 {
+def PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath(var this : int64; var p_abPath : int64) : int64 {
     var l_abPath : int64 = p_abPath
         return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath))
 }

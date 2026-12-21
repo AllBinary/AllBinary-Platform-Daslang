@@ -216,7 +216,7 @@ def UploadMediaSingleton__m_isWriterMedia_2__pSS(var this : int64; var p_mediaFi
     var l_aMediaType : int64 = p_aMediaType
         return jm_isMedia_3__hSSO(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_writerFileTypesHashMap(this))
 }
-def UploadMediaSingleton__m_isMedia_3__pSSO(var this : int64; var p_mediaFileType : int64; var p_aMediaType : int64; var p_hashMap : int64) : int64 {
+def UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap(var this : int64; var p_mediaFileType : int64; var p_aMediaType : int64; var p_hashMap : int64) : int64 {
     var l_mediaFileType : int64 = p_mediaFileType
     var l_aMediaType : int64 = p_aMediaType
     var l_hashMap : int64 = p_hashMap

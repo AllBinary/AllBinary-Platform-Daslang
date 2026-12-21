@@ -46,16 +46,16 @@ def SpriteIndexedAnimation__new_4(var p_sprite : int64; var p_image : int64; var
 def SpriteIndexedAnimation__m_getAnimationSize_0(var this : int64) : int64 {
         return jm_getSize_0(this)
 }
-def SpriteIndexedAnimation__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         {
             var l_index : int64 = 0l
-            var jfirst_N73789 : bool = true
+            var jfirst_N73830 : bool = true
             while (true) {
-                if ((!jfirst_N73789)) {
+                if ((!jfirst_N73830)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N73789 = false
+                jfirst_N73830 = false
                 if ((!jt(jb((l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))))) {
                     break
                 }
@@ -81,7 +81,7 @@ def SpriteIndexedAnimation__m_getBasicColorP_0(var this : int64) : int64 {
         }
     return 0l
 }
-def SpriteIndexedAnimation__m_paintFrame_4__pOIII(var this : int64; var p_graphics : int64; var p_frame : int64; var p_x : int64; var p_y : int64) : int64 {
+def SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(var this : int64; var p_graphics : int64; var p_frame : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_frame : int64 = p_frame
     var l_x : int64 = p_x
@@ -94,13 +94,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def SpriteIndexedAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -108,15 +108,15 @@ def SpriteIndexedAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics :
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def SpriteIndexedAnimation__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def SpriteIndexedAnimation__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -161,7 +161,7 @@ def SpriteIndexedAnimation__m_isLastFrame_0(var this : int64) : int64 {
 def SpriteIndexedAnimation__m_getLastFrame_0(var this : int64) : int64 {
         return jm_getSize_0(this)
 }
-def SpriteIndexedAnimation__m_setSequence_1__pA(var this : int64; var p_sequence : int64) : int64 {
+def SpriteIndexedAnimation__m_setSequence_1__pA__xintA(var this : int64; var p_sequence : int64) : int64 {
     var l_sequence : int64 = p_sequence
     return 0l
 }

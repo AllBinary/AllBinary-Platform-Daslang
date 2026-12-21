@@ -56,7 +56,7 @@ def ScaleProcessor__s_getInstance_0() : int64 {
     ScaleProcessor__clinit()
         return ScaleProcessor__sget_instanceC()
 }
-def ScaleProcessor__m_update_8__pOAAIDDDD(var this : int64; var p_originalImage : int64; var p_originalImageArray : int64; var p_ximageToShowArray : int64; var p_unused : int64; var p_scaleX : int64; var p_scaleY : int64; var p_maxScaleX : int64; var p_maxScaleY : int64) : int64 {
+def ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(var this : int64; var p_originalImage : int64; var p_originalImageArray : int64; var p_ximageToShowArray : int64; var p_unused : int64; var p_scaleX : int64; var p_scaleY : int64; var p_maxScaleX : int64; var p_maxScaleY : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_originalImageArray : int64 = p_originalImageArray
     var l_ximageToShowArray : int64 = p_ximageToShowArray
@@ -66,7 +66,7 @@ def ScaleProcessor__m_update_8__pOAAIDDDD(var this : int64; var p_originalImage 
     var l_maxScaleX : int64 = p_maxScaleX
     var l_maxScaleY : int64 = p_maxScaleY
         while (true) {
-            jm_scale2_8__hOAAIDDDD(ScaleProcessor__uget_imageScaleUtil(this), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY)
+            jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(ScaleProcessor__uget_imageScaleUtil(this), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY)
             if ((jexc != 0l)) {
 break
 }

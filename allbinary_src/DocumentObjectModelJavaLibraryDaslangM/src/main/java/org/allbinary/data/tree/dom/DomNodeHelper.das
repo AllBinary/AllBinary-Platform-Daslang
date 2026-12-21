@@ -85,11 +85,11 @@ def DomNodeHelper__s_getTextNodeValue_2__pSO(var p_nodeName : int64; var p_nodeL
     DomNodeHelper__clinit()
     var l_nodeName : int64 = p_nodeName
     var l_nodeList : int64 = p_nodeList
-        var l_node : int64 = DomSearchHelper__s_getNode_2__hSO(l_nodeName, l_nodeList)
+        var l_node : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(l_nodeName, l_nodeList)
         if ((jexc != 0l)) {
 return 0l
 }
-        return DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
+        return DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)
 }
 def DomNodeHelper__s_getTextNodesValue_1__pO(var p_node : int64) : int64 {
     DomNodeHelper__clinit()

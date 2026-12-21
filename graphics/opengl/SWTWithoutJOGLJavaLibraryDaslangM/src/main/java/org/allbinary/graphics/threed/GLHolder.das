@@ -34,17 +34,17 @@ def GLHolder__new_0() : int64 {
     }
     return this
 }
-def GLHolder__m_runOnSurfaceCreated_1__pO(var this : int64; var p_renderer : int64) : int64 {
+def GLHolder__m_runOnSurfaceCreated_1__pO__xAny(var this : int64; var p_renderer : int64) : int64 {
     var l_renderer : int64 = p_renderer
     return 0l
 }
-def GLHolder__m_runOnSurfaceChanged_3__pOII(var this : int64; var p_renderer : int64; var p_width : int64; var p_height : int64) : int64 {
+def GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int(var this : int64; var p_renderer : int64; var p_width : int64; var p_height : int64) : int64 {
     var l_renderer : int64 = p_renderer
     var l_width : int64 = p_width
     var l_height : int64 = p_height
     return 0l
 }
-def GLHolder__m_run_1__pO(var this : int64; var p_renderer : int64) : int64 {
+def GLHolder__m_run_1__pO__xAny(var this : int64; var p_renderer : int64) : int64 {
     var l_renderer : int64 = p_renderer
     return 0l
 }

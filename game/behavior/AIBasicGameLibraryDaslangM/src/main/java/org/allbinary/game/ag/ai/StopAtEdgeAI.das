@@ -31,7 +31,7 @@ def StopAtEdgeAI__new_2(var p_ownerLayerInterface : int64; var p_gameInput : int
     }
     return this
 }
-def StopAtEdgeAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def StopAtEdgeAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         var l_ownerLayerInterface : int64 = jm_getOwnerLayerInterface_0(this)
         if ((jexc != 0l)) {

@@ -37,7 +37,7 @@ def ShakeAnimationListener__m_onMediumShakeEvent_0(var this : int64) : int64 {
 def ShakeAnimationListener__m_onLargeShakeEvent_0(var this : int64) : int64 {
     return 0l
 }
-def ShakeAnimationListener__m_onShakeEvent_1__pO(var this : int64; var p_shakeEvent : int64) : int64 {
+def ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent(var this : int64; var p_shakeEvent : int64) : int64 {
     var l_shakeEvent : int64 = p_shakeEvent
     return 0l
 }

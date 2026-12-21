@@ -28,7 +28,7 @@ def TransformInfoPropertiesDocument__init_1(var this : int64; var p_filePath : i
         if ((jexc != 0l)) {
 return 0l
 }
-        TransformInfoPropertiesDocument__uset_document(this, DomDocumentFileHelper__s_createDocument_1__hO(l_xmlFile))
+        TransformInfoPropertiesDocument__uset_document(this, DomDocumentFileHelper__s_createDocument_1__hO__xAbFile(l_xmlFile))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -57,7 +57,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_transformInfoNodeVector : int64 = DomSearchHelper__s_getAllNodes_2__hSO(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList)
+            var l_transformInfoNodeVector : int64 = DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList)
             if ((jexc != 0l)) {
 break
 }
@@ -88,11 +88,11 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                l_transformInfoProperties = jm_getInstance_1__hO(TransformInfoPropertiesFactory__s_getInstance_0(), l_node)
+                l_transformInfoProperties = jm_getInstance_1__hO__xNode(TransformInfoPropertiesFactory__s_getInstance_0(), l_node)
                 if ((jexc != 0l)) {
 break
 }
-                jm_put_2__hSO(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties)
+                jm_put_2__hSO__xString_TransformInfoProperties(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties)
                 if ((jexc != 0l)) {
 break
 }

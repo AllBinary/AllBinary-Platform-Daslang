@@ -18,11 +18,11 @@ def XmlOptionItemsTag__init_0(var this : int64) : int64 {
         return 0l
     }
     XmlOptionItemsTag__initFields(this)
-        jm_setTagHelperFactory_1__hO(this, XmlOptionItemsHelperFactory__new_0())
+        jm_setTagHelperFactory_1__hO__xXmlOptionItemsHelperFactory(this, XmlOptionItemsHelperFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTagRequestHelperFactory_1__hO(this, XmlOptionItemsRequestHelperFactory__new_0())
+        jm_setTagRequestHelperFactory_1__hO__xXmlOptionItemsRequestHelperFactory(this, XmlOptionItemsRequestHelperFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }

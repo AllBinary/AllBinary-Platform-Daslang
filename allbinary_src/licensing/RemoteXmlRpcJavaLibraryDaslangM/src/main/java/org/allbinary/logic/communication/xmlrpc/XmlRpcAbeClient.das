@@ -148,7 +148,7 @@ def XmlRpcAbeClient__new_2(var p_clientInfo : int64; var p_remoteMethod : int64)
     }
     return this
 }
-def XmlRpcAbeClient__m_get_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def XmlRpcAbeClient__m_get_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(XmlRpcAbeClient__uget_commonStrings(this)), this)
         if ((jexc != 0l)) {
@@ -156,7 +156,7 @@ return 0l
 }
         return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
 }
-def XmlRpcAbeClient__m_tryAnother_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def XmlRpcAbeClient__m_tryAnother_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         if (jt(jb((XmlRpcAbeClient__u_getServer_0(this) < XmlRpcAbeClient__u_getMaxServers_0(this))))) {
             jm_setServer_1__hI(this, ji((XmlRpcAbeClient__u_getServer_0(this) + 1l)))
@@ -170,7 +170,7 @@ return 0l
 }
         }
         if (jt(jb((jt(jb((XmlRpcAbeClient__u_getServer_0(this) != XmlRpcAbeClient__u_getStart_0(this)))) && jt(jnot(XmlRpcAbeClient__u_isIsDone_0(this))))))) {
-            return jm_get_1__hO(this, l_anyType)
+            return jm_get_1__hO__xAny(this, l_anyType)
         } else {
             jm_setIsDone_1__hZ(this, 1l)
             if ((jexc != 0l)) {
@@ -189,7 +189,7 @@ def XmlRpcAbeClient__m_getClientInfo_0(var this : int64) : int64 {
 def XmlRpcAbeClient__m_getClient_0(var this : int64) : int64 {
         return XmlRpcAbeClient__uget_client(this)
 }
-def XmlRpcAbeClient__m_setClient_1__pO(var this : int64; var p_client : int64) : int64 {
+def XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient(var this : int64; var p_client : int64) : int64 {
     var l_client : int64 = p_client
         XmlRpcAbeClient__uset_client(this, l_client)
     return 0l

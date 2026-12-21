@@ -32,9 +32,9 @@ def AdvertisementCampaigns__new_1(var p_vector : int64) : int64 {
     }
     return this
 }
-def AdvertisementCampaigns__m_add_1__pO(var this : int64; var p_advertisementInterface : int64) : int64 {
+def AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface(var this : int64; var p_advertisementInterface : int64) : int64 {
     var l_advertisementInterface : int64 = p_advertisementInterface
-        jm_add_1__hO(AdvertisementCampaigns__uget_advertisementsVector(this), l_advertisementInterface)
+        jm_add_1__hO__xAdvertisementInterface(AdvertisementCampaigns__uget_advertisementsVector(this), l_advertisementInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -50,7 +50,7 @@ def AdvertisementCampaigns__m_size_0(var this : int64) : int64 {
 def AdvertisementCampaigns__m_isEnabled_0(var this : int64) : int64 {
         return 1l
 }
-def AdvertisementCampaigns__m_search_1__pO(var this : int64; var p_advertisementSearchInterface : int64) : int64 {
+def AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface(var this : int64; var p_advertisementSearchInterface : int64) : int64 {
     var l_advertisementSearchInterface : int64 = p_advertisementSearchInterface
         return 0l
 }

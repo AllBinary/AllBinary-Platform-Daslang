@@ -83,11 +83,11 @@ return 0l
 return 0l
 }
         if (jt(jb((l_cpu != 0l)))) {
-            jm_add_1__hO(LinuxHardware__uget_cpuInterfaceVector(this), l_cpu)
+            jm_add_1__hO__xCpu(LinuxHardware__uget_cpuInterfaceVector(this), l_cpu)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_add_1__hO(LinuxHardware__uget_componentInterfaceVector(this), l_cpu)
+            jm_add_1__hO__xCpu(LinuxHardware__uget_componentInterfaceVector(this), l_cpu)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -113,7 +113,7 @@ def LinuxHardware__m_init_1__pS(var this : int64; var p_filePath : int64) : int6
     var l_filePath : int64 = p_filePath
         var l_lineNumberReader : int64 = 0l
         while (true) {
-            jm_init_2__hOS(this, l_lineNumberReader, l_filePath)
+            jm_init_2__hOS__xLineNumberReader_String(this, l_lineNumberReader, l_filePath)
             if ((jexc != 0l)) {
 break
 }
@@ -138,7 +138,7 @@ return 0l
 }
     return 0l
 }
-def LinuxHardware__m_init_2__pOS(var this : int64; var p_lineNumberReader : int64; var p_filePath : int64) : int64 {
+def LinuxHardware__m_init_2__pOS__xLineNumberReader_String(var this : int64; var p_lineNumberReader : int64; var p_filePath : int64) : int64 {
     var l_lineNumberReader : int64 = p_lineNumberReader
     var l_filePath : int64 = p_filePath
         while (true) {
@@ -295,7 +295,7 @@ break
 break
 }
                     if (jt(jb((l_componentInterface != 0l)))) {
-                        jm_add_1__hO(LinuxHardware__uget_componentInterfaceVector(this), l_componentInterface)
+                        jm_add_1__hO__xHardwareComponentInterface(LinuxHardware__uget_componentInterfaceVector(this), l_componentInterface)
                         if ((jexc != 0l)) {
 break
 }
@@ -435,11 +435,11 @@ return 0l
 }
         return jm_toString_0(l_hardwareBuffer)
 }
-def LinuxHardware__m_compareTo_1__pO(var this : int64; var p_hardwareInterface : int64) : int64 {
+def LinuxHardware__m_compareTo_1__pO__xHardwareInterface(var this : int64; var p_hardwareInterface : int64) : int64 {
     var l_hardwareInterface : int64 = p_hardwareInterface
         return 1l
 }
-def LinuxHardware__m_difference_1__pO(var this : int64; var p_hardwareInterface : int64) : int64 {
+def LinuxHardware__m_difference_1__pO__xHardwareInterface(var this : int64; var p_hardwareInterface : int64) : int64 {
     var l_hardwareInterface : int64 = p_hardwareInterface
         return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
 }

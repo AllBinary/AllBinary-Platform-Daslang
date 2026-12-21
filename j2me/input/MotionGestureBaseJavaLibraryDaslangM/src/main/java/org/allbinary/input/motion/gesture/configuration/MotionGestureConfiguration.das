@@ -62,10 +62,10 @@ def MotionGestureConfiguration__new_0() : int64 {
     }
     return this
 }
-def MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(var this : int64; var p_list : int64; var p_commandAction : int64) : int64 {
+def MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent(var this : int64; var p_list : int64; var p_commandAction : int64) : int64 {
     var l_list : int64 = p_list
     var l_commandAction : int64 = p_commandAction
-        jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
+        jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -124,7 +124,7 @@ def MotionGestureConfiguration__m_setButton_1__pS(var this : int64; var p_button
 def MotionGestureConfiguration__m_getColor_0(var this : int64) : int64 {
         return MotionGestureConfiguration__uget_color(this)
 }
-def MotionGestureConfiguration__m_setColor_1__pO(var this : int64; var p_color : int64) : int64 {
+def MotionGestureConfiguration__m_setColor_1__pO__xBasicColor(var this : int64; var p_color : int64) : int64 {
     var l_color : int64 = p_color
         MotionGestureConfiguration__uset_color(this, l_color)
     return 0l

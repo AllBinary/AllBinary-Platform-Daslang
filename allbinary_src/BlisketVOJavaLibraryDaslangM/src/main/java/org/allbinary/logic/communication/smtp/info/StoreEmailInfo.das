@@ -61,7 +61,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setEmailServerConfigurationInterface_1__hO(this, l_emailServerConfigurationInterface)
+        jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this, l_emailServerConfigurationInterface)
         if ((jexc != 0l)) {
 return 0l
 }

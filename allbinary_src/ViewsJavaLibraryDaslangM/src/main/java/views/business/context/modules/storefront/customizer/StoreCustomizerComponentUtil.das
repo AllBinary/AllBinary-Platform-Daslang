@@ -49,7 +49,7 @@ def StoreCustomizerComponentUtil__new_0() : int64 {
     }
     return this
 }
-def StoreCustomizerComponentUtil__m_generate_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64) : int64 {
+def StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -62,7 +62,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_allCustomizedViews : int64 = jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO(l_customizerUtil, l_transformInfoInterface)
+        var l_allCustomizedViews : int64 = jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface(l_customizerUtil, l_transformInfoInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -85,7 +85,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_allViewsToBeModified : int64 = jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface)
+            var l_allViewsToBeModified : int64 = jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -95,7 +95,7 @@ break
 break
 }
             }
-            jm_generate_3__hOOO(this, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified)
+            jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(this, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified)
             if ((jexc != 0l)) {
 break
 }
@@ -106,7 +106,7 @@ return 0l
 }
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
 }
-def StoreCustomizerComponentUtil__m_generate_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_allViewsToBeModifiedVector : int64) : int64 {
+def StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_allViewsToBeModifiedVector : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
     var l_allViewsToBeModifiedVector : int64 = p_allViewsToBeModifiedVector
@@ -133,7 +133,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_specifiedTransformInfoInterface : int64 = jm_getTransformInfoInterfaceToCustomize_2__hOO(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface)
+            var l_specifiedTransformInfoInterface : int64 = jm_getTransformInfoInterfaceToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -143,7 +143,7 @@ break
 break
 }
             }
-            jm_generate_3__hOOO(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface)
+            jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfo_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface)
             if ((jexc != 0l)) {
 break
 }

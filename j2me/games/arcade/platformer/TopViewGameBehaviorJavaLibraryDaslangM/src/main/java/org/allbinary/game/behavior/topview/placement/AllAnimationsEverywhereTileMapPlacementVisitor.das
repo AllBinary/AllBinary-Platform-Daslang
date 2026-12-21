@@ -28,7 +28,7 @@ def AllAnimationsEverywhereTileMapPlacementVisitor__new_0() : int64 {
     }
     return this
 }
-def AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(var this : int64; var p_lastMap : int64; var p_mapData : int64) : int64 {
+def AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(var this : int64; var p_lastMap : int64; var p_mapData : int64) : int64 {
     var l_lastMap : int64 = p_lastMap
     var l_mapData : int64 = p_mapData
         var l_size : int64 = jr_alen(l_mapData)

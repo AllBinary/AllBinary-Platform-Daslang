@@ -24,7 +24,7 @@ def AbstractInputRobot__init_1(var this : int64; var p_helpSet : int64) : int64 
         return 0l
     }
     AbstractInputRobot__initFields(this)
-        jm_setHelpSet_1__hO(this, l_helpSet)
+        jm_setHelpSet_1__hO__xHelpSet(this, l_helpSet)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -42,7 +42,7 @@ def AbstractInputRobot__new_1(var p_helpSet : int64) : int64 {
 def AbstractInputRobot__m_getHelpSet_0(var this : int64) : int64 {
         return AbstractInputRobot__uget_helpSet(this)
 }
-def AbstractInputRobot__m_mouseMove_1__pO(var this : int64; var p_point : int64) : int64 {
+def AbstractInputRobot__m_mouseMove_1__pO__xPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point))
         if ((jexc != 0l)) {
@@ -54,11 +54,11 @@ return 0l
 }
     return 0l
 }
-def AbstractInputRobot__m_mouseMoveToTarget_3__pOOO(var this : int64; var p_rectangle : int64; var p_x : int64; var p_y : int64) : int64 {
+def AbstractInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer(var this : int64; var p_rectangle : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        var l_point : int64 = PointHelper__s_getCenterPoint_1__hO(l_rectangle)
+        var l_point : int64 = PointHelper__s_getCenterPoint_1__hO__xRectangle(l_rectangle)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -72,15 +72,15 @@ return 0l
 }
     return 0l
 }
-def AbstractInputRobot__m_mouseMoveToTarget_1__pO(var this : int64; var p_rectangle : int64) : int64 {
+def AbstractInputRobot__m_mouseMoveToTarget_1__pO__xRectangle(var this : int64; var p_rectangle : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
-        jm_mouseMoveToTarget_3__hOII(this, l_rectangle, 0l, 0l)
+        jm_mouseMoveToTarget_3__hOII__xRectangle_int_int(this, l_rectangle, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def AbstractInputRobot__m_mouseMove_2__pOO(var this : int64; var p_x : int64; var p_y : int64) : int64 {
+def AbstractInputRobot__m_mouseMove_2__pOO__xInteger_Integer(var this : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_x : int64 = p_x
     var l_y : int64 = p_y
         jthrow(RuntimeException__new_0())
@@ -89,7 +89,7 @@ return 0l
 }
     return 0l
 }
-def AbstractInputRobot__m_setHelpSet_1__pO(var this : int64; var p_helpSet : int64) : int64 {
+def AbstractInputRobot__m_setHelpSet_1__pO__xHelpSet(var this : int64; var p_helpSet : int64) : int64 {
     var l_helpSet : int64 = p_helpSet
         AbstractInputRobot__uset_helpSet(this, l_helpSet)
     return 0l

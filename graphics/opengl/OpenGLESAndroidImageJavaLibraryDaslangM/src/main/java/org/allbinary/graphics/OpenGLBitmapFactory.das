@@ -48,17 +48,17 @@ def OpenGLBitmapFactory__s_getInstance_0() : int64 {
     OpenGLBitmapFactory__clinit()
         return OpenGLBitmapFactory__sget_instance()
 }
-def OpenGLBitmapFactory__m_createBitmap_3__pIIO(var this : int64; var p_width : int64; var p_height : int64; var p_config : int64) : int64 {
+def OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig(var this : int64; var p_width : int64; var p_height : int64; var p_config : int64) : int64 {
     var l_width : int64 = p_width
     var l_height : int64 = p_height
     var l_config : int64 = p_config
         return OpenGLBitmap__new_1(Bitmap__s_createBitmap_3__hIIU(l_width, l_height, jgetf_bitmapConfig(l_config)))
 }
-def OpenGLBitmapFactory__m_decodeStream_1__pO(var this : int64; var p_inputStream : int64) : int64 {
+def OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream(var this : int64; var p_inputStream : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
-        return OpenGLBitmap__new_1(BitmapFactory__s_decodeStream_1__hO(l_inputStream))
+        return OpenGLBitmap__new_1(BitmapFactory__s_decodeStream_1__hO__xInputStream(l_inputStream))
 }
-def OpenGLBitmapFactory__m_createBitmap_1__pO(var this : int64; var p_image : int64) : int64 {
+def OpenGLBitmapFactory__m_createBitmap_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         return OpenGLBitmap__new_1(jm_getBitmap_0((l_image)))
 }

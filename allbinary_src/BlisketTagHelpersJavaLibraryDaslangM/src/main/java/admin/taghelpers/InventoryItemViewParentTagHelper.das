@@ -43,7 +43,7 @@ def InventoryItemViewParentTagHelper__s_getInstance_0() : int64 {
     InventoryItemViewParentTagHelper__clinit()
         return InventoryItemViewParentTagHelper__sget_instance()
 }
-def InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(var this : int64; var p_inventoryTag : int64) : int64 {
+def InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag(var this : int64; var p_inventoryTag : int64) : int64 {
     var l_inventoryTag : int64 = p_inventoryTag
         if (jt(jb((l_inventoryTag != 0l)))) {
             jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag))
@@ -89,7 +89,7 @@ return 0l
         }
     return 0l
 }
-def InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO(var this : int64; var p_inventoryTag : int64) : int64 {
+def InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag(var this : int64; var p_inventoryTag : int64) : int64 {
     var l_inventoryTag : int64 = p_inventoryTag
         if (jt(jb((l_inventoryTag != 0l)))) {
             jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag))
@@ -135,7 +135,7 @@ return 0l
         }
     return 0l
 }
-def InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(var this : int64; var p_inventoryTag : int64) : int64 {
+def InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag(var this : int64; var p_inventoryTag : int64) : int64 {
     var l_inventoryTag : int64 = p_inventoryTag
         if (jt(jb((l_inventoryTag != 0l)))) {
             jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag))
@@ -181,7 +181,7 @@ return 0l
         }
     return 0l
 }
-def InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO(var this : int64; var p_helperObject : int64) : int64 {
+def InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny(var this : int64; var p_helperObject : int64) : int64 {
     var l_helperObject : int64 = p_helperObject
         if (jt(jnot((jb(jisa(jclass(l_helperObject), jcid_ValidationViewHelper)))))) {
             var l_stringBuffer : int64 = StringMaker__new_0()

@@ -51,7 +51,7 @@ def OnDemandResources__m_waitFor_0(var this : int64) : int64 {
 def OnDemandResources__m_init_0(var this : int64) : int64 {
     return 0l
 }
-def OnDemandResources__m_initAt_5__pOOISI(var this : int64; var p_imageCache : int64; var p_resourceAnimationInterfaceFactoryInterfaceFactory : int64; var p_portion : int64; var p_loadingString : int64; var p_index : int64) : int64 {
+def OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int(var this : int64; var p_imageCache : int64; var p_resourceAnimationInterfaceFactoryInterfaceFactory : int64; var p_portion : int64; var p_loadingString : int64; var p_index : int64) : int64 {
     var l_imageCache : int64 = p_imageCache
     var l_resourceAnimationInterfaceFactoryInterfaceFactory : int64 = p_resourceAnimationInterfaceFactoryInterfaceFactory
     var l_portion : int64 = p_portion

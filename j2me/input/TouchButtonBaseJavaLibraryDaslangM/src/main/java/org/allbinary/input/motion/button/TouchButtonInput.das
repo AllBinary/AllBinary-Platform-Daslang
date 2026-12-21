@@ -56,7 +56,7 @@ def TouchButtonInput__new_2(var p_id : int64; var p_name : int64) : int64 {
     }
     return this
 }
-def TouchButtonInput__m_update_1__pO(var this : int64; var p_inputToGameKeyMapping : int64) : int64 {
+def TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping(var this : int64; var p_inputToGameKeyMapping : int64) : int64 {
     var l_inputToGameKeyMapping : int64 = p_inputToGameKeyMapping
         while (true) {
             var l_gameKey : int64 = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(this))

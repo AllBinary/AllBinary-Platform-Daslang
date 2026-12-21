@@ -80,7 +80,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_scaledImage : int64 = jm_createImage_5__hOIIII(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_canvasImage, jgetf_width(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this)))
+        var l_scaledImage : int64 = jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_canvasImage, jgetf_width(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -88,11 +88,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage)
+        l_scaledImage = jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_copyOfScaledImage : int64 = jm_createImageForRotation_1__hO(l_imageCopyUtil, l_scaledImage)
+        var l_copyOfScaledImage : int64 = jm_createImageForRotation_1__hO__xImage(l_imageCopyUtil, l_scaledImage)
         if ((jexc != 0l)) {
 return 0l
 }

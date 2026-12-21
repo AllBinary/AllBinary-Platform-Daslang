@@ -31,7 +31,7 @@ def CompositeSound__new_1(var p_resource : int64) : int64 {
     return this
 }
 def CompositeSound__m_init_0(var this : int64) : int64 {
-        jm_setPlayerP_1__hO(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570l))
+        jm_setPlayerP_1__hO__xPlayerComposite(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570l))
         if ((jexc != 0l)) {
 return 0l
 }

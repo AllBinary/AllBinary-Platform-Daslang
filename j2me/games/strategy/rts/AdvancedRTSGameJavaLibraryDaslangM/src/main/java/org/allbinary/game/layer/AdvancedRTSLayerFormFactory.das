@@ -34,7 +34,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items)
+            l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA(l_label, l_items)
             if ((jexc != 0l)) {
 break
 }
@@ -67,7 +67,7 @@ def AdvancedRTSLayerFormFactory__new_2(var p_label : int64; var p_itemArrayFacto
     }
     return this
 }
-def AdvancedRTSLayerFormFactory__m_getInstance_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this)
 }

@@ -29,11 +29,11 @@ def WaypointEventHandler__new_0() : int64 {
     }
     return this
 }
-def WaypointEventHandler__m_process_2__pOO(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
+def WaypointEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     var l_eventListenerInterface : int64 = p_eventListenerInterface
         var l_waypointEventListenerInterface : int64 = (l_eventListenerInterface)
-        jm_onWaypointEvent_1__hO(l_waypointEventListenerInterface, l_eventObject)
+        jm_onWaypointEvent_1__hO__xRTSLayerEvent(l_waypointEventListenerInterface, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }

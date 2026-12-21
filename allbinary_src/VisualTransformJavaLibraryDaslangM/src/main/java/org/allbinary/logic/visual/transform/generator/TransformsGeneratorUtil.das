@@ -49,7 +49,7 @@ def TransformsGeneratorUtil__new_0() : int64 {
     }
     return this
 }
-def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_group : int64) : int64 {
+def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClientInformationInterface_TransformInfoInterface_String(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_group : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
     var l_group : int64 = p_group
@@ -63,7 +63,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_result : int64 = jm_generateComponentsFromObjectConfig_4__hOOOS(this, l_abeClientInformation, l_transformInfoObjectConfigInterface, l_transformInfoInterface, l_group)
+        var l_result : int64 = jm_generateComponentsFromObjectConfig_4__hOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String(this, l_abeClientInformation, l_transformInfoObjectConfigInterface, l_transformInfoInterface, l_group)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -75,7 +75,7 @@ return 0l
         }
         return l_result
 }
-def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(var this : int64; var p_abeClientInformation : int64; var p_transformInfoObjectConfigInterface : int64; var p_transformInfoInterface : int64; var p_group : int64) : int64 {
+def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String(var this : int64; var p_abeClientInformation : int64; var p_transformInfoObjectConfigInterface : int64; var p_transformInfoInterface : int64; var p_group : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoObjectConfigInterface : int64 = p_transformInfoObjectConfigInterface
     var l_transformInfoInterface : int64 = p_transformInfoInterface
@@ -141,7 +141,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_generate_3__hOOO(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_transformInfoObjectConfigComponent, l_transformInfoInterface)
+            jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_transformInfoObjectConfigComponent, l_transformInfoInterface)
             if ((jexc != 0l)) {
 break
 }

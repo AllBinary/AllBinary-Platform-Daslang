@@ -228,7 +228,7 @@ return 0l
 }
     return 0l
 }
-def NullVehicleLayer__m_setRotationAnimationInterface_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -278,7 +278,7 @@ return 0l
 }
     return 0l
 }
-def NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA(var this : int64; var p_geographicMapCellHistory : int64) : int64 {
+def NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA(var this : int64; var p_geographicMapCellHistory : int64) : int64 {
     var l_geographicMapCellHistory : int64 = p_geographicMapCellHistory
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -286,11 +286,11 @@ return 0l
 }
     return 0l
 }
-def NullVehicleLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def NullVehicleLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
-def NullVehicleLayer__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def NullVehicleLayer__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

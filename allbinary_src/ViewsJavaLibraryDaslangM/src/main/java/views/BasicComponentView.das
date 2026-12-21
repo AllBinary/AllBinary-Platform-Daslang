@@ -42,7 +42,7 @@ def BasicComponentView__init_1(var this : int64; var p_transformInfoInterface : 
 return 0l
 }
         }
-        jm_setTransformInfoInterface_1__hO(this, l_transformInfoInterface)
+        jm_setTransformInfoInterface_1__hO__xTransformInfoInterface(this, l_transformInfoInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -67,7 +67,7 @@ def BasicComponentView__m_getTypeId_0(var this : int64) : int64 {
 def BasicComponentView__m_getTransformDocumentInterface_0(var this : int64) : int64 {
         return BasicComponentView__uget_transformDocumentInterface(this)
 }
-def BasicComponentView__m_setTransformDocumentInterface_1__pO(var this : int64; var p_transformDocumentInterface : int64) : int64 {
+def BasicComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(var this : int64; var p_transformDocumentInterface : int64) : int64 {
     var l_transformDocumentInterface : int64 = p_transformDocumentInterface
         BasicComponentView__uset_transformDocumentInterface(this, l_transformDocumentInterface)
     return 0l
@@ -75,7 +75,7 @@ def BasicComponentView__m_setTransformDocumentInterface_1__pO(var this : int64; 
 def BasicComponentView__m_getTransformInfoInterface_0(var this : int64) : int64 {
         return BasicComponentView__uget_transformInfoInterface(this)
 }
-def BasicComponentView__m_setTransformInfoInterface_1__pO(var this : int64; var p_transformInfoInterface : int64) : int64 {
+def BasicComponentView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface(var this : int64; var p_transformInfoInterface : int64) : int64 {
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         BasicComponentView__uset_transformInfoInterface(this, l_transformInfoInterface)
     return 0l
@@ -93,7 +93,7 @@ return 0l
 return 0l
 }
         if (jt(jb((l_dataNode != 0l)))) {
-            jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode)
+            jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode)
             if ((jexc != 0l)) {
 return 0l
 }

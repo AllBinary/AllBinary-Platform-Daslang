@@ -43,7 +43,7 @@ def DecalAnimationInterfaceFactory__s_getInstance_0() : int64 {
     DecalAnimationInterfaceFactory__clinit()
         return DecalAnimationInterfaceFactory__sget_instance()
 }
-def DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(var this : int64; var p_basicGameResources : int64; var p_basicColor : int64) : int64 {
+def DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor(var this : int64; var p_basicGameResources : int64; var p_basicColor : int64) : int64 {
     var l_basicGameResources : int64 = p_basicGameResources
     var l_basicColor : int64 = p_basicColor
         var l_animationInterfaceFactoryInterface : int64 = 0l

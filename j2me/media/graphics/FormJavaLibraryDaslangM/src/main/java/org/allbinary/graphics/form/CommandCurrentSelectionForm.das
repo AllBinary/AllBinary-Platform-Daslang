@@ -37,7 +37,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addAll_1__hA(this, l_items)
+        jm_addAll_1__hA__xABCustomItemA(this, l_items)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -52,13 +52,13 @@ def CommandCurrentSelectionForm__new_6(var p_title : int64; var p_items : int64;
     }
     return this
 }
-def CommandCurrentSelectionForm__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics)
+        ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -105,7 +105,7 @@ return 0l
 }
     return 0l
 }
-def CommandCurrentSelectionForm__m_addAll_1__pA(var this : int64; var p_items : int64) : int64 {
+def CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(var this : int64; var p_items : int64) : int64 {
     var l_items : int64 = p_items
         {
             var l_index : int64 = jr_alen(l_items)
@@ -126,7 +126,7 @@ return 0l
 }
     return 0l
 }
-def CommandCurrentSelectionForm__m_addAt_2__pIO(var this : int64; var p_index : int64; var p_item : int64) : int64 {
+def CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(var this : int64; var p_index : int64; var p_item : int64) : int64 {
     var l_index : int64 = p_index
     var l_item : int64 = p_item
         var l_basicColorFactory : int64 = BasicColorFactory__s_getInstance_0()
@@ -172,7 +172,7 @@ return 0l
         }
     return 0l
 }
-def CommandCurrentSelectionForm__m_updateAll_2__pOA(var this : int64; var p_graphics : int64; var p_items : int64) : int64 {
+def CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(var this : int64; var p_graphics : int64; var p_items : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_items : int64 = p_items
         {
@@ -183,7 +183,7 @@ def CommandCurrentSelectionForm__m_updateAll_2__pOA(var this : int64; var p_grap
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
-            jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics)
+            jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics)
             if ((jexc != 0l)) {
 break
 }
@@ -198,7 +198,7 @@ return 0l
 }
     return 0l
 }
-def CommandCurrentSelectionForm__m_updateAt_2__pIO(var this : int64; var p_index : int64; var p_item : int64) : int64 {
+def CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(var this : int64; var p_index : int64; var p_item : int64) : int64 {
     var l_index : int64 = p_index
     var l_item : int64 = p_item
         var l_basicColorFactory : int64 = BasicColorFactory__s_getInstance_0()
@@ -240,7 +240,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+            jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -265,7 +265,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d1, l_selectedButtonColor)
+            jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation_d1, l_selectedButtonColor)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -292,7 +292,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d2, l_buttonColor)
+            jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation_d2, l_buttonColor)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -317,7 +317,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d3, l_buttonColor)
+            jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation_d3, l_buttonColor)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -335,13 +335,13 @@ return 0l
 }
         return jm_getCommand_0(l_commandTextItem)
 }
-def CommandCurrentSelectionForm__m_append_1__pO(var this : int64; var p_item : int64) : int64 {
+def CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem(var this : int64; var p_item : int64) : int64 {
     var l_item : int64 = p_item
-        var l_result : int64 = ScrollCurrentSelectionForm__m_append_1__hO(this, l_item)
+        var l_result : int64 = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addAt_2__hIO(this, l_result, l_item)
+        jm_addAt_2__hIO__xint_ABCustomItem(this, l_result, l_item)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -366,58 +366,58 @@ return 0l
 }
     return 0l
 }
-def CommandCurrentSelectionForm__m_insert_2__pIO(var this : int64; var p_itemNum : int64; var p_item : int64) : int64 {
+def CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem(var this : int64; var p_itemNum : int64; var p_item : int64) : int64 {
     var l_itemNum : int64 = p_itemNum
     var l_item : int64 = p_item
-        ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item)
+        ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def CommandCurrentSelectionForm__m_set_2__pIO(var this : int64; var p_itemNum : int64; var p_item : int64) : int64 {
+def CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem(var this : int64; var p_itemNum : int64; var p_item : int64) : int64 {
     var l_itemNum : int64 = p_itemNum
     var l_item : int64 = p_item
-        ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item)
+        ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def CommandCurrentSelectionForm__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def CommandCurrentSelectionForm__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics)
+        ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def CommandCurrentSelectionForm__m_paintItem_5__pOIOII(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
+def CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }
-        return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+        return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
 }
-def CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
+def CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(var this : int64; var p_graphics : int64; var p_index : int64; var p_item : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }
-        return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+        return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
 }
 

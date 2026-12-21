@@ -65,21 +65,21 @@ return 0l
         }
         return BasicEmailQueue__sget_basicEmailQueue()
 }
-def BasicEmailQueue__m_offer_1__pO(var this : int64; var p_emailInterface : int64) : int64 {
+def BasicEmailQueue__m_offer_1__pO__xEmailInterface(var this : int64; var p_emailInterface : int64) : int64 {
     var l_emailInterface : int64 = p_emailInterface
-        jm_offer_1__hO(this, l_emailInterface)
+        jm_offer_1__hO__xAny(this, l_emailInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_post_1__hO(this, l_emailInterface)
+        jm_post_1__hO__xEmailInterface(this, l_emailInterface)
         if ((jexc != 0l)) {
 return 0l
 }
         return 1l
 }
-def BasicEmailQueue__m_remove_1__pO(var this : int64; var p_emailInterface : int64) : int64 {
+def BasicEmailQueue__m_remove_1__pO__xEmailInterface(var this : int64; var p_emailInterface : int64) : int64 {
     var l_emailInterface : int64 = p_emailInterface
-        jm_remove_1__hO(this, l_emailInterface)
+        jm_remove_1__hO__xAny(this, l_emailInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -88,10 +88,10 @@ return 0l
 def BasicEmailQueue__m_remove_0(var this : int64) : int64 {
         return 0l
 }
-def BasicEmailQueue__m_post_1__pO(var this : int64; var p_emailInterface : int64) : int64 {
+def BasicEmailQueue__m_post_1__pO__xEmailInterface(var this : int64; var p_emailInterface : int64) : int64 {
     var l_emailInterface : int64 = p_emailInterface
-        if (jt(jm_send_1__hO(this, l_emailInterface))) {
-            jm_remove_1__hO(this, l_emailInterface)
+        if (jt(jm_send_1__hO__xEmailInterface(this, l_emailInterface))) {
+            jm_remove_1__hO__xEmailInterface(this, l_emailInterface)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -122,8 +122,8 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jm_send_1__hO(this, l_emailInterface))) {
-                jm_remove_1__hO(this, l_emailInterface)
+            if (jt(jm_send_1__hO__xEmailInterface(this, l_emailInterface))) {
+                jm_remove_1__hO__xEmailInterface(this, l_emailInterface)
                 if ((jexc != 0l)) {
 break
 }
@@ -139,7 +139,7 @@ return 0l
 }
     return 0l
 }
-def BasicEmailQueue__m_send_1__pO(var this : int64; var p_emailInterface : int64) : int64 {
+def BasicEmailQueue__m_send_1__pO__xEmailInterface(var this : int64; var p_emailInterface : int64) : int64 {
     var l_emailInterface : int64 = p_emailInterface
         while (true) {
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {

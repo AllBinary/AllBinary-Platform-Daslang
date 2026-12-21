@@ -30,7 +30,7 @@ def GenericProfileAction__init_2(var this : int64; var p_genericProfileActionJPa
 return 0l
 }
         if (jt(jb((l_actionNameNode != 0l)))) {
-            GenericProfileAction__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_actionNameNode))
+            GenericProfileAction__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_actionNameNode))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -40,7 +40,7 @@ return 0l
 return 0l
 }
         }
-        jm_setGenericProfileActionScript_1__hO(this, GenericProfileActionScript__new_2(GenericProfileAction__uget_genericProfileActionJPanel(this), l_node))
+        jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript(this, GenericProfileActionScript__new_2(GenericProfileAction__uget_genericProfileActionJPanel(this), l_node))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -63,7 +63,7 @@ def GenericProfileAction__init_1(var this : int64; var p_name : int64) : int64 {
     }
     GenericProfileAction__initFields(this)
         GenericProfileAction__uset_name(this, l_name)
-        jm_setGenericProfileActionScript_1__hO(this, GenericProfileActionScript__new_1(GenericProfileAction__uget_genericProfileActionJPanel(this)))
+        jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript(this, GenericProfileActionScript__new_1(GenericProfileAction__uget_genericProfileActionJPanel(this)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -101,13 +101,13 @@ return 0l
 }
         return l_hashMap
 }
-def GenericProfileAction__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def GenericProfileAction__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, GenericProfileActionData__sget_NAME(), jm_toHashMap_0(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(GenericProfileAction__u_getGenericProfileActionScript_0(this), l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(GenericProfileAction__u_getGenericProfileActionScript_0(this), l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -116,7 +116,7 @@ return 0l
 def GenericProfileAction__m_getGenericProfileActionScript_0(var this : int64) : int64 {
         return GenericProfileAction__uget_genericProfileActionScript(this)
 }
-def GenericProfileAction__m_setGenericProfileActionScript_1__pO(var this : int64; var p_genericProfileActionScript : int64) : int64 {
+def GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript(var this : int64; var p_genericProfileActionScript : int64) : int64 {
     var l_genericProfileActionScript : int64 = p_genericProfileActionScript
         GenericProfileAction__uset_genericProfileActionScript(this, l_genericProfileActionScript)
     return 0l

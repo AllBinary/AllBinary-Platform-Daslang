@@ -70,14 +70,14 @@ def AbFileSystem__m_readAsString_1__pS(var this : int64; var p_fileName : int64)
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_readAsString_2__hSA(this, l_fileName, l_bytes)
+        return jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes)
 }
-def AbFileSystem__m_readAsString_2__pSA(var this : int64; var p_fileName : int64; var p_bytes : int64) : int64 {
+def AbFileSystem__m_readAsString_2__pSA__xString_byteA(var this : int64; var p_fileName : int64; var p_bytes : int64) : int64 {
     var l_fileName : int64 = p_fileName
     var l_bytes : int64 = p_bytes
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
 }
-def AbFileSystem__m_close_1__pO(var this : int64; var p_closeable : int64) : int64 {
+def AbFileSystem__m_close_1__pO__xAny(var this : int64; var p_closeable : int64) : int64 {
     var l_closeable : int64 = p_closeable
         while (true) {
             if (jt(jb((l_closeable != 0l)))) {

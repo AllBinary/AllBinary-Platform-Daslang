@@ -83,8 +83,8 @@ def CssPropertyView__new_c_1(var p_cssProperty : int64) : int64 {
 def CssPropertyView__m_getProperty_0(var this : int64) : int64 {
         return CssPropertyView__uget_cssProperty(this)
 }
-def CssPropertyView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def CssPropertyView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        return jm_toXmlNode_1__hO(CssPropertyView__uget_cssProperty(this), l_document)
+        return jm_toXmlNode_1__hO__xDocument(CssPropertyView__uget_cssProperty(this), l_document)
 }
 

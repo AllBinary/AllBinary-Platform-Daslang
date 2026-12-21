@@ -64,7 +64,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_hashMap : int64 = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues)
+        var l_hashMap : int64 = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -80,10 +80,10 @@ return 0l
 }
         return Long__s_parseLong_1__hS(l_value)
 }
-def IdGeneratorEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def IdGeneratorEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         while (true) {
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -132,7 +132,7 @@ return 0l
 }
     return 0l
 }
-def IdGeneratorEntity__m_update_2__pSO(var this : int64; var p_name : int64; var p_value : int64) : int64 {
+def IdGeneratorEntity__m_update_2__pSO__xString_Long(var this : int64; var p_name : int64; var p_value : int64) : int64 {
     var l_name : int64 = p_name
     var l_value : int64 = p_value
         var l_map : int64 = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -147,15 +147,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_update_1__hO(this, l_map)
+        jm_update_1__hO__xHashMap(this, l_map)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def IdGeneratorEntity__m_update_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def IdGeneratorEntity__m_update_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
-        AbSqlBean__m_updateWhere_3__hSOO(this, IdGeneratorEntity__uget_NAME(this), jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this)), l_hashMap)
+        AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, IdGeneratorEntity__uget_NAME(this), jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this)), l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }

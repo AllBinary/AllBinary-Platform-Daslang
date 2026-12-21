@@ -59,7 +59,7 @@ def AppRendererShaderUpdaterFactory__s_getInstance_0() : int64 {
 def AppRendererShaderUpdaterFactory__m_getTestShaders_0(var this : int64) : int64 {
         return AppRendererShaderUpdaterFactory__uget_shaderOpenGLProcessorArray(this)
 }
-def AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO(var this : int64; var p_object3d : int64) : int64 {
+def AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny(var this : int64; var p_object3d : int64) : int64 {
     var l_object3d : int64 = p_object3d
     return 0l
 }

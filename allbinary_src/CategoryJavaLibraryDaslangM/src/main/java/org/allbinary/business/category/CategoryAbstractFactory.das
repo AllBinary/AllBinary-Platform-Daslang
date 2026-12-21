@@ -45,7 +45,7 @@ return 0l
 }
     return 0l
 }
-def CategoryAbstractFactory__m_getRootInstance_1__pO(var this : int64; var p_categoryAbPath : int64) : int64 {
+def CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath(var this : int64; var p_categoryAbPath : int64) : int64 {
     var l_categoryAbPath : int64 = p_categoryAbPath
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -53,7 +53,7 @@ return 0l
 }
     return 0l
 }
-def CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO(var this : int64; var p_node : int64) : int64 {
+def CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode(var this : int64; var p_node : int64) : int64 {
     var l_node : int64 = p_node
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -92,7 +92,7 @@ return 0l
 }
     return 0l
 }
-def CategoryAbstractFactory__m_getInstance_3__pOOS(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_categoryName : int64) : int64 {
+def CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_categoryName : int64) : int64 {
     var l_rootCategoryInterface : int64 = p_rootCategoryInterface
     var l_parentCategoryInterface : int64 = p_parentCategoryInterface
     var l_categoryName : int64 = p_categoryName
@@ -125,7 +125,7 @@ return 0l
 }
     return 0l
 }
-def CategoryAbstractFactory__m_getInstance_1__pO(var this : int64; var p_node : int64) : int64 {
+def CategoryAbstractFactory__m_getInstance_1__pO__xNode(var this : int64; var p_node : int64) : int64 {
     var l_node : int64 = p_node
         while (true) {
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -156,7 +156,7 @@ return 0l
 }
     return 0l
 }
-def CategoryAbstractFactory__m_getInstance_3__pOOO(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_node : int64) : int64 {
+def CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_node : int64) : int64 {
     var l_rootCategoryInterface : int64 = p_rootCategoryInterface
     var l_parentCategoryInterface : int64 = p_parentCategoryInterface
     var l_node : int64 = p_node
@@ -189,7 +189,7 @@ return 0l
 }
     return 0l
 }
-def CategoryAbstractFactory__m_getInstance_3__pOOO(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_categoryPropertiesHashMap : int64) : int64 {
+def CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_categoryPropertiesHashMap : int64) : int64 {
     var l_rootCategoryInterface : int64 = p_rootCategoryInterface
     var l_parentCategoryInterface : int64 = p_parentCategoryInterface
     var l_categoryPropertiesHashMap : int64 = p_categoryPropertiesHashMap

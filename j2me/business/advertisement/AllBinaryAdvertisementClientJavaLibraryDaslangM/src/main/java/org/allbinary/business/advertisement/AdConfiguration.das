@@ -46,7 +46,7 @@ def AdConfiguration__new_1(var p_advertIdArray : int64) : int64 {
 def AdConfiguration__m_getValidAdSpots_0(var this : int64) : int64 {
         return jr_newArray(0l)
 }
-def AdConfiguration__m_process_1__pO(var this : int64; var p_gameState : int64) : int64 {
+def AdConfiguration__m_process_1__pO__xGameState(var this : int64; var p_gameState : int64) : int64 {
     var l_gameState : int64 = p_gameState
     return 0l
 }

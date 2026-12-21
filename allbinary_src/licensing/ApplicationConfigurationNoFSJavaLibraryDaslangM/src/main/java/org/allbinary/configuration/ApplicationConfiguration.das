@@ -111,14 +111,14 @@ return 0l
 def ApplicationConfiguration__m_write_0(var this : int64) : int64 {
     return 0l
 }
-def ApplicationConfiguration__m_update_1__pO(var this : int64; var p_gameFeature : int64) : int64 {
+def ApplicationConfiguration__m_update_1__pO__xFeature(var this : int64; var p_gameFeature : int64) : int64 {
     var l_gameFeature : int64 = p_gameFeature
         if (jt(jb((l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))))) {
             var l_features : int64 = Features__s_getInstance_0()
             if ((jexc != 0l)) {
 return 0l
 }
-            if (jt(jm_isFeature_1__hO(l_features, l_gameFeature))) {
+            if (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))) {
                 if (jt(jnot(jm_isFullscreen_0(this)))) {
                     jm_setFullscreen_1__hZ(this, 1l)
                     if ((jexc != 0l)) {

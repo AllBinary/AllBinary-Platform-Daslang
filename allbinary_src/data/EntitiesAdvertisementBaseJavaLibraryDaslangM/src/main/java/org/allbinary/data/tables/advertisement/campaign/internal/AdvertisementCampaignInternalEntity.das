@@ -82,7 +82,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_hashMapVector : int64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues)
+        var l_hashMapVector : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -110,7 +110,7 @@ return 0l
 break
 }
             if (jt(jb((l_hashMap != 0l)))) {
-                jm_add_1__hO(l_vector, AdvertisementCampaign__new_1(l_hashMap))
+                jm_add_1__hO__xAdvertisementCampaignInterface(l_vector, AdvertisementCampaign__new_1(l_hashMap))
                 if ((jexc != 0l)) {
 break
 }
@@ -137,7 +137,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_hashMap : int64 = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues)
+        var l_hashMap : int64 = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -148,9 +148,9 @@ return 0l
         }
     return 0l
 }
-def AdvertisementCampaignInternalEntity__m_update_1__pO(var this : int64; var p_updatedValues : int64) : int64 {
+def AdvertisementCampaignInternalEntity__m_update_1__pO__xHashMap(var this : int64; var p_updatedValues : int64) : int64 {
     var l_updatedValues : int64 = p_updatedValues
-        AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0())), jm_get_1__hS(l_updatedValues, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0()))), l_updatedValues)
+        AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0())), jm_get_1__hS(l_updatedValues, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0()))), l_updatedValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -197,9 +197,9 @@ return 0l
 def AdvertisementCampaignInternalEntity__m_dropTable_0(var this : int64) : int64 {
         return AbSqlBean__m_dropTable_0(this)
 }
-def AdvertisementCampaignInternalEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def AdvertisementCampaignInternalEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
-        AbSqlBean__m_insert_1__hO(this, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
         if ((jexc != 0l)) {
 return 0l
 }

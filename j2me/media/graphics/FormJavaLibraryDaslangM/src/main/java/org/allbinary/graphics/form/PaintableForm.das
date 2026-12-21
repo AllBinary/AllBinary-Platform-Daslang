@@ -71,7 +71,7 @@ def PaintableForm__new_4(var p_title : int64; var p_items : int64; var p_backgro
     }
     return this
 }
-def PaintableForm__m_init_2__pOO(var this : int64; var p_rectangle : int64; var p_formType : int64) : int64 {
+def PaintableForm__m_init_2__pOO__xRectangle_FormType(var this : int64; var p_rectangle : int64; var p_formType : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
     var l_formType : int64 = p_formType
         PaintableForm__uset_rectangle(this, l_rectangle)

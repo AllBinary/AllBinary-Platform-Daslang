@@ -49,7 +49,7 @@ def EndGameInfo__new_0() : int64 {
     }
     return this
 }
-def EndGameInfo__m_update_2__pOO(var this : int64; var p_gameInfo : int64; var p_myCanvas : int64) : int64 {
+def EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas(var this : int64; var p_gameInfo : int64; var p_myCanvas : int64) : int64 {
     var l_gameInfo : int64 = p_gameInfo
     var l_myCanvas : int64 = p_myCanvas
         if (jt(jm_isLastLevel_0(l_gameInfo))) {

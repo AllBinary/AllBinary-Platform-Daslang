@@ -45,7 +45,7 @@ def GameSkill__init_3(var this : int64; var p_gameSkillType : int64; var p_extra
         return 0l
     }
     GameSkill__initFields(this)
-        jm_setGameSkillType_1__hO(this, l_gameSkillType)
+        jm_setGameSkillType_1__hO__xGameSkillType(this, l_gameSkillType)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -79,7 +79,7 @@ def GameSkill__new_3(var p_gameSkillType : int64; var p_extra : int64; var p_tim
 def GameSkill__m_getGameSkillType_0(var this : int64) : int64 {
         return GameSkill__uget_gameSkillType(this)
 }
-def GameSkill__m_setGameSkillType_1__pO(var this : int64; var p_gameSkillType : int64) : int64 {
+def GameSkill__m_setGameSkillType_1__pO__xGameSkillType(var this : int64; var p_gameSkillType : int64) : int64 {
     var l_gameSkillType : int64 = p_gameSkillType
         GameSkill__uset_gameSkillType(this, l_gameSkillType)
     return 0l
@@ -100,9 +100,9 @@ def GameSkill__m_setTime_1__pI(var this : int64; var p_time : int64) : int64 {
         GameSkill__uset_time(this, l_time)
     return 0l
 }
-def GameSkill__m_addProperty_1__pO(var this : int64; var p_gameSkillPropertyInterface : int64) : int64 {
+def GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface(var this : int64; var p_gameSkillPropertyInterface : int64) : int64 {
     var l_gameSkillPropertyInterface : int64 = p_gameSkillPropertyInterface
-        jm_add_1__hO(GameSkill__uget_vector(this), l_gameSkillPropertyInterface)
+        jm_add_1__hO__xGameSkillPropertyInterface(GameSkill__uget_vector(this), l_gameSkillPropertyInterface)
         if ((jexc != 0l)) {
 return 0l
 }

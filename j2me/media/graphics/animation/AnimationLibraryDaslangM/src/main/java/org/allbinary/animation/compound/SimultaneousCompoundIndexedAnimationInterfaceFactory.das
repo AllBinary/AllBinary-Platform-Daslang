@@ -35,7 +35,7 @@ def SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(va
     var l_size : int64 = p_size
         return jr_newArray(l_size)
 }
-def SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(var this : int64; var p_animationArray : int64) : int64 {
+def SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(var this : int64; var p_animationArray : int64) : int64 {
     var l_animationArray : int64 = p_animationArray
         return SimultaneousCompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
 }

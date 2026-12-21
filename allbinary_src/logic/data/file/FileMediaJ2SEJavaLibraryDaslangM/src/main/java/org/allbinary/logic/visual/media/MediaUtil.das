@@ -49,7 +49,7 @@ def MediaUtil__new_0() : int64 {
     }
     return this
 }
-def MediaUtil__m_saveImageFile_6__pOSSOII(var this : int64; var p_originalImageFile : int64; var p_newImageFileName : int64; var p_category : int64; var p_mediaData : int64; var p_newWidth : int64; var p_newHeight : int64) : int64 {
+def MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int(var this : int64; var p_originalImageFile : int64; var p_newImageFileName : int64; var p_category : int64; var p_mediaData : int64; var p_newWidth : int64; var p_newHeight : int64) : int64 {
     var l_originalImageFile : int64 = p_originalImageFile
     var l_newImageFileName : int64 = p_newImageFileName
     var l_category : int64 = p_category
@@ -62,7 +62,7 @@ def MediaUtil__m_saveImageFile_6__pOSSOII(var this : int64; var p_originalImageF
 return 0l
 }
         }
-        var l_bufferedImage : int64 = ImageIOUtil__s_read_1__hO(l_originalImageFile)
+        var l_bufferedImage : int64 = ImageIOUtil__s_read_1__hO__xAbFile(l_originalImageFile)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -73,7 +73,7 @@ return 0l
 }
         }
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
-            var l_hashMap : int64 = jm_getImageBufferPropertyHashMap_1__hO(this, l_bufferedImage)
+            var l_hashMap : int64 = jm_getImageBufferPropertyHashMap_1__hO__xBufferedImage(this, l_bufferedImage)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -94,11 +94,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_newBufferedImage : int64 = jm_createBufferedImageForSave_3__hOII(l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight)
+        var l_newBufferedImage : int64 = jm_createBufferedImageForSave_3__hOII__xBufferedImage_int_int(l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_isWritten : int64 = ImageIOUtil__s_write_3__hOSO(l_newBufferedImage, jm_getName_0(l_mediaData), l_imageFile)
+        var l_isWritten : int64 = ImageIOUtil__s_write_3__hOSO__xRenderedImage_String_AbFile(l_newBufferedImage, jm_getName_0(l_mediaData), l_imageFile)
         if ((jexc != 0l)) {
 return 0l
 }

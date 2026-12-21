@@ -114,7 +114,7 @@ def Layer__m_setVisible_1__pZ(var this : int64; var p_visible : int64) : int64 {
 def Layer__m_isVisible_0(var this : int64) : int64 {
         return Layer__uget_visible(this)
 }
-def Layer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def Layer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -152,7 +152,7 @@ return 0l
         Layer__uset_height(this, l_height)
     return 0l
 }
-def Layer__m_toStringAppend_1__pO(var this : int64; var p_stringBuffer : int64) : int64 {
+def Layer__m_toStringAppend_1__pO__xStringMaker(var this : int64; var p_stringBuffer : int64) : int64 {
     var l_stringBuffer : int64 = p_stringBuffer
     return 0l
 }

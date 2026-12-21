@@ -39,7 +39,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(BasicWorkFlow__uget_workFlowDoc(this), l_workFlowNode)
+        jm_appendChild_1__hO__xNode(BasicWorkFlow__uget_workFlowDoc(this), l_workFlowNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -78,7 +78,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO(jm_get_1__hS(l_requestHashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))))
+        BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO__xString(jm_get_1__hS(l_requestHashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -108,7 +108,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO(jm_get_1__hS(l_hashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))))
+        BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO__xString(jm_get_1__hS(l_hashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -198,7 +198,7 @@ return 0l
 }
         return l_hashMap
 }
-def BasicWorkFlow__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def BasicWorkFlow__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_hashMap : int64 = jm_toHashMap_0(this)
@@ -237,7 +237,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
                 if ((jexc != 0l)) {
 break
 }
@@ -341,7 +341,7 @@ return 0l
 def BasicWorkFlow__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def BasicWorkFlow__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

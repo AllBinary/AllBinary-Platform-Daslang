@@ -37,7 +37,7 @@ def AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(var p_image : int
     AllBinarySpriteRotationAnimationFactory__clinit()
     var l_image : int64 = p_image
     var l_animationBehaviorFactory : int64 = p_animationBehaviorFactory
-        return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0l, 0l, l_animationBehaviorFactory)
+        return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0l, 0l, l_animationBehaviorFactory)
 }
 def AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(var p_image : int64; var p_dx : int64; var p_dy : int64; var p_animationBehaviorFactory : int64) : int64 {
     AllBinarySpriteRotationAnimationFactory__clinit()
@@ -144,7 +144,7 @@ return 0l
         }
     return 0l
 }
-def AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         return jm_getInstance_1__hI(this, 0l)
 }

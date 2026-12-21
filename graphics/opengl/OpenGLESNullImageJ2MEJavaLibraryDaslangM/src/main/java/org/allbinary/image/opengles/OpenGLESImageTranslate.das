@@ -43,14 +43,14 @@ def OpenGLESImageTranslate__s_getInstance_0() : int64 {
     OpenGLESImageTranslate__clinit()
         return OpenGLESImageTranslate__sget_instance()
 }
-def OpenGLESImageTranslate__m_translate_4__pOODD(var this : int64; var p_gl : int64; var p_openGLESImage : int64; var p_x : int64; var p_y : int64) : int64 {
+def OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(var this : int64; var p_gl : int64; var p_openGLESImage : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_openGLESImage : int64 = p_openGLESImage
     var l_x : int64 = p_x
     var l_y : int64 = p_y
     return 0l
 }
-def OpenGLESImageTranslate__m_translate2_2__pOO(var this : int64; var p_gl : int64; var p_openGLESImage : int64) : int64 {
+def OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(var this : int64; var p_gl : int64; var p_openGLESImage : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_openGLESImage : int64 = p_openGLESImage
     return 0l

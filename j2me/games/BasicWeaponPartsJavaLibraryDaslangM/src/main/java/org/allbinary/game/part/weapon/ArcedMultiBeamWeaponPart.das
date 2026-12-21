@@ -43,7 +43,7 @@ def ArcedMultiBeamWeaponPart__new_7(var p_animationInterface : int64; var p_sour
     }
     return this
 }
-def ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(var this : int64; var p_allbinaryLayerManager : int64; var p_angle : int64; var p_otherAngle : int64; var p_weaponProperties : int64; var p_scoreableInterface : int64) : int64 {
+def ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(var this : int64; var p_allbinaryLayerManager : int64; var p_angle : int64; var p_otherAngle : int64; var p_weaponProperties : int64; var p_scoreableInterface : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_angle : int64 = p_angle
     var l_otherAngle : int64 = p_otherAngle
@@ -55,12 +55,12 @@ def ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(var this : int64; var p_a
         var l_weaponLayer : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N73862 : bool = true
+            var jfirst_N73868 : bool = true
             while (true) {
-                if ((!jfirst_N73862)) {
+                if ((!jfirst_N73868)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N73862 = false
+                jfirst_N73868 = false
                 if ((!jt(jb((l_index < ArcedMultiBeamWeaponPart__uget_total(this)))))) {
                     break
                 }

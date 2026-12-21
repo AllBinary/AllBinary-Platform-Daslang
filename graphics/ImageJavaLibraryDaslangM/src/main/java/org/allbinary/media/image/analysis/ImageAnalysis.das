@@ -49,7 +49,7 @@ def ImageAnalysis__new_0() : int64 {
     }
     return this
 }
-def ImageAnalysis__m_process_2__pAO(var this : int64; var p_bufferedImageArray : int64; var p_colorRangeInterface : int64) : int64 {
+def ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface(var this : int64; var p_bufferedImageArray : int64; var p_colorRangeInterface : int64) : int64 {
     var l_bufferedImageArray : int64 = p_bufferedImageArray
     var l_colorRangeInterface : int64 = p_colorRangeInterface
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
@@ -123,7 +123,7 @@ return 0l
                 if ((jexc != 0l)) {
 break
 }
-                var l_colorCacheable : int64 = jm_get_1__hO(ColorCacheFactory__s_getInstance_0(), l_keyInteger)
+                var l_colorCacheable : int64 = jm_get_1__hO__xInteger(ColorCacheFactory__s_getInstance_0(), l_keyInteger)
                 if ((jexc != 0l)) {
 break
 }
@@ -131,7 +131,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                ImageAnalysis__s_processColorRangeResults_3__hOOO(l_imageAnalysisResults, l_colorRangeInterface, l_color)
+                ImageAnalysis__s_processColorRangeResults_3__hOOO__xImageAnalysisResults_ColorRangeInterface_Color(l_imageAnalysisResults, l_colorRangeInterface, l_color)
                 if ((jexc != 0l)) {
 break
 }
@@ -188,7 +188,7 @@ def ImageAnalysis__s_processColorRangeResults_3__pOOO(var p_imageAnalysisResults
     var l_imageAnalysisResults : int64 = p_imageAnalysisResults
     var l_colorRangeInterface : int64 = p_colorRangeInterface
     var l_color : int64 = p_color
-        if (jt(jm_isInRange_1__hO(l_colorRangeInterface, l_color))) {
+        if (jt(jm_isInRange_1__hO__xColor(l_colorRangeInterface, l_color))) {
             jm_addMatchingPixelsChecked_0(jm_getImageColorRangeResults_0(l_imageAnalysisResults))
             if ((jexc != 0l)) {
 return 0l

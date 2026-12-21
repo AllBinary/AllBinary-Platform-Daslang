@@ -36,7 +36,7 @@ def CommandTextItemArrayFactory__new_1(var p_visitorInterface : int64) : int64 {
     }
     return this
 }
-def CommandTextItemArrayFactory__m_getInstance_3__pOOO(var this : int64; var p_vector : int64; var p_backgroundBasicColor : int64; var p_foregroundBasicColor : int64) : int64 {
+def CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor(var this : int64; var p_vector : int64; var p_backgroundBasicColor : int64; var p_foregroundBasicColor : int64) : int64 {
     var l_vector : int64 = p_vector
     var l_backgroundBasicColor : int64 = p_backgroundBasicColor
     var l_foregroundBasicColor : int64 = p_foregroundBasicColor
@@ -44,7 +44,7 @@ def CommandTextItemArrayFactory__m_getInstance_3__pOOO(var this : int64; var p_v
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_size : int64 = jm_getSize_1__hO(l_vectorUtil, l_vector)
+        var l_size : int64 = jm_getSize_1__hO__xAny(l_vectorUtil, l_vector)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -68,21 +68,21 @@ return 0l
         var l_command : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N73768 : bool = true
+            var jfirst_N73899 : bool = true
             while (true) {
-                if ((!jfirst_N73768)) {
+                if ((!jfirst_N73899)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N73768 = false
+                jfirst_N73899 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index)
+            l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index)
             if ((jexc != 0l)) {
 break
 }
             if (jt(jb((jm_getPriority_0(l_command) < l_priorityLimit)))) {
-                var l_aBoolean : int64 = jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command)
+                var l_aBoolean : int64 = jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command)
                 if ((jexc != 0l)) {
 break
 }
@@ -91,7 +91,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem)
+                    jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem)
                     if ((jexc != 0l)) {
 break
 }
@@ -109,12 +109,12 @@ return 0l
         var l_size2 : int64 = jr_alen(l_textItemArray)
         {
             var l_index_d1 : int64 = 0l
-            var jfirst_N74303 : bool = true
+            var jfirst_N74434 : bool = true
             while (true) {
-                if ((!jfirst_N74303)) {
+                if ((!jfirst_N74434)) {
                     l_index_d1 = ji((l_index_d1 + 1l))
                 }
-                jfirst_N74303 = false
+                jfirst_N74434 = false
                 if ((!jt(jb((l_index_d1 < l_size2))))) {
                     break
                 }

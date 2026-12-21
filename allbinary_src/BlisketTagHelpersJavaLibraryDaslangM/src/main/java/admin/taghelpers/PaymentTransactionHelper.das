@@ -105,7 +105,7 @@ return 0l
 def PaymentTransactionHelper__m_restore_0(var this : int64) : int64 {
         while (true) {
             var l_success : int64 = jr_str("Restore Successful")
-            var l_result : int64 = jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), TransactionEntity__new_0(), PaymentTransactionHelper__uget_portion(this))
+            var l_result : int64 = jm_restoreTable_2__hOO__xTransactionEntity_Portion(AbSqlTableUtil__s_getInstance_0(), TransactionEntity__new_0(), PaymentTransactionHelper__uget_portion(this))
             if ((jexc != 0l)) {
 break
 }
@@ -137,7 +137,7 @@ return 0l
 def PaymentTransactionHelper__m_backup_0(var this : int64) : int64 {
         while (true) {
             var l_success : int64 = jr_str("Restore Successful")
-            var l_result : int64 = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), TransactionEntity__new_0())
+            var l_result : int64 = jm_backupTable_1__hO__xTransactionEntity(AbSqlTableUtil__s_getInstance_0(), TransactionEntity__new_0())
             if ((jexc != 0l)) {
 break
 }

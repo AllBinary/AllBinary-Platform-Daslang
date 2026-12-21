@@ -53,7 +53,7 @@ def StreetAddressesEntity__new_1(var p_userName : int64) : int64 {
     }
     return this
 }
-def StreetAddressesEntity__m_remove_1__pO(var this : int64; var p_index : int64) : int64 {
+def StreetAddressesEntity__m_remove_1__pO__xInteger(var this : int64; var p_index : int64) : int64 {
     var l_index : int64 = p_index
         while (true) {
             var l_whereHashMap : int64 = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -64,11 +64,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_put_2__hSO(l_whereHashMap, StreetAddressData__sget_ID(), jm_toString_0(l_index))
+            jm_put_2__hSO__xString_String(l_whereHashMap, StreetAddressData__sget_ID(), jm_toString_0(l_index))
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap)
+            AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_whereHashMap)
             if ((jexc != 0l)) {
 break
 }
@@ -95,15 +95,15 @@ return 0l
 }
     return 0l
 }
-def StreetAddressesEntity__m_add_1__pO(var this : int64; var p_address : int64) : int64 {
+def StreetAddressesEntity__m_add_1__pO__xStreetAddress(var this : int64; var p_address : int64) : int64 {
     var l_address : int64 = p_address
-        jm_add_2__hOS(this, l_address, jgetf_INTEGER_MAX_VALUE_STRING(TableDataFactory__s_getInstance_0()))
+        jm_add_2__hOS__xStreetAddress_String(this, l_address, jgetf_INTEGER_MAX_VALUE_STRING(TableDataFactory__s_getInstance_0()))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def StreetAddressesEntity__m_add_2__pOS(var this : int64; var p_address : int64; var p_index : int64) : int64 {
+def StreetAddressesEntity__m_add_2__pOS__xStreetAddress_String(var this : int64; var p_address : int64; var p_index : int64) : int64 {
     var l_address : int64 = p_address
     var l_index : int64 = p_index
         while (true) {
@@ -159,7 +159,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -190,7 +190,7 @@ return 0l
 }
     return 0l
 }
-def StreetAddressesEntity__m_update_1__pO(var this : int64; var p_address : int64) : int64 {
+def StreetAddressesEntity__m_update_1__pO__xStreetAddress(var this : int64; var p_address : int64) : int64 {
     var l_address : int64 = p_address
         while (true) {
             var l_addressHashMap : int64 = jm_toHashMap_0(l_address)
@@ -209,7 +209,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyValuePairs, l_addressHashMap)
+            AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereKeyValuePairs, l_addressHashMap)
             if ((jexc != 0l)) {
 break
 }
@@ -257,7 +257,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_addressList : int64 = AbSqlBean__m_getRows_1__hO(this, l_keyAndValue)
+            var l_addressList : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keyAndValue)
             if ((jexc != 0l)) {
 break
 }
@@ -285,7 +285,7 @@ break
 break
 }
                 if (jt(jb((l_streetAddress != 0l)))) {
-                    jm_add_1__hO(l_streetAddressVector, l_streetAddress)
+                    jm_add_1__hO__xStreetAddress(l_streetAddressVector, l_streetAddress)
                     if ((jexc != 0l)) {
 break
 }
@@ -313,7 +313,7 @@ return 0l
 }
     return 0l
 }
-def StreetAddressesEntity__m_get_1__pO(var this : int64; var p_index : int64) : int64 {
+def StreetAddressesEntity__m_get_1__pO__xInteger(var this : int64; var p_index : int64) : int64 {
     var l_index : int64 = p_index
         while (true) {
             var l_keyAndValue : int64 = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -328,7 +328,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_addressHashMap : int64 = AbSqlBean__m_getRow_1__hO(this, l_keyAndValue)
+            var l_addressHashMap : int64 = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keyAndValue)
             if ((jexc != 0l)) {
 break
 }
@@ -373,7 +373,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_addressHashMap = AbSqlBean__m_getRow_1__hO(this, l_updateKeyAndValue)
+            l_addressHashMap = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_updateKeyAndValue)
             if ((jexc != 0l)) {
 break
 }
@@ -444,7 +444,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyAndValue, l_updateKeyAndValue)
+                AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereKeyAndValue, l_updateKeyAndValue)
                 if ((jexc != 0l)) {
 break
 }
@@ -457,7 +457,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyAndValue, l_updateKeyAndValue)
+            AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereKeyAndValue, l_updateKeyAndValue)
             if ((jexc != 0l)) {
 break
 }

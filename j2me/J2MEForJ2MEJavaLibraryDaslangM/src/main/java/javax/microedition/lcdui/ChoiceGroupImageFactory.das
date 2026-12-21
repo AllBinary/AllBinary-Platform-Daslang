@@ -103,7 +103,7 @@ def ChoiceGroupImageFactory__s_getInstance_0() : int64 {
 def ChoiceGroupImageFactory__m_getImageArray_0(var this : int64) : int64 {
         return ChoiceGroupImageFactory__uget_imageArray(this)
 }
-def ChoiceGroupImageFactory__m_init_1__pA(var this : int64; var p_imageArray : int64) : int64 {
+def ChoiceGroupImageFactory__m_init_1__pA__xImageA(var this : int64; var p_imageArray : int64) : int64 {
     var l_imageArray : int64 = p_imageArray
         ChoiceGroupImageFactory__uset_imgMultiOff(this, jr_aget(l_imageArray, 0l))
         if ((jexc != 0l)) {

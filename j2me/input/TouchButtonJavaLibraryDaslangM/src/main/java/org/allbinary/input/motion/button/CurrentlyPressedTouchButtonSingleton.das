@@ -56,21 +56,21 @@ def CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI(var this : int64; var
     var l_index : int64 = p_index
         return jm_removeAt_1__hI(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_index)
 }
-def CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(var this : int64; var p_touchButtonInput : int64) : int64 {
+def CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput(var this : int64; var p_touchButtonInput : int64) : int64 {
     var l_touchButtonInput : int64 = p_touchButtonInput
-        return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+        return jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
 }
 def CurrentlyPressedTouchButtonSingleton__m_get_1__pI(var this : int64; var p_index : int64) : int64 {
     var l_index : int64 = p_index
         return jr_aget(jgetf_objectArray(CurrentlyPressedTouchButtonSingleton__uget_list(this)), l_index)
 }
-def CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(var this : int64; var p_touchButtonInput : int64) : int64 {
+def CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput(var this : int64; var p_touchButtonInput : int64) : int64 {
     var l_touchButtonInput : int64 = p_touchButtonInput
-        return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+        return jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
 }
-def CurrentlyPressedTouchButtonSingleton__m_add_1__pO(var this : int64; var p_touchButtonInput : int64) : int64 {
+def CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput(var this : int64; var p_touchButtonInput : int64) : int64 {
     var l_touchButtonInput : int64 = p_touchButtonInput
-        jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+        jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
         if ((jexc != 0l)) {
 return 0l
 }

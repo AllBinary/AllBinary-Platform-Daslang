@@ -112,7 +112,7 @@ return 0l
 }
     return 0l
 }
-def GameKeyEventFactory__m_getInstanceForKey_2__pOI(var this : int64; var p_anyType : int64; var p_key : int64) : int64 {
+def GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(var this : int64; var p_anyType : int64; var p_key : int64) : int64 {
     var l_anyType : int64 = p_anyType
     var l_key : int64 = p_key
         var l_gameKeyEvent : int64 = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), l_key)
@@ -121,7 +121,7 @@ return 0l
 }
         return l_gameKeyEvent
 }
-def GameKeyEventFactory__m_getInstanceForInput_2__pOO(var this : int64; var p_anyType : int64; var p_input : int64) : int64 {
+def GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(var this : int64; var p_anyType : int64; var p_input : int64) : int64 {
     var l_anyType : int64 = p_anyType
     var l_input : int64 = p_input
         var l_gameKeyEvent : int64 = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), jm_getId_0(l_input))

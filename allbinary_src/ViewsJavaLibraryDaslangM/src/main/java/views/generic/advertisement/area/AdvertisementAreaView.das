@@ -39,7 +39,7 @@ def AdvertisementAreaView__new_1(var p_transformInfoInterface : int64) : int64 {
     }
     return this
 }
-def AdvertisementAreaView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def AdvertisementAreaView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_advertisementAreasEntityInterface : int64 = AdvertisementAreasEntityFactory__s_getInstance_0()
@@ -72,7 +72,7 @@ return 0l
     return 0l
 }
 def AdvertisementAreaView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

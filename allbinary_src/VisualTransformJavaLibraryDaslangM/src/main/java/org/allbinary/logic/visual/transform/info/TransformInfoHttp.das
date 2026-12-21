@@ -36,7 +36,7 @@ return 0l
 return 0l
 }
         }
-        jm_override_1__hO(this, l_propertiesHashMap)
+        jm_override_1__hO__xHashMap(this, l_propertiesHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -74,7 +74,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_override_1__hO(this, l_propertiesHashMap)
+        jm_override_1__hO__xHashMap(this, l_propertiesHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -108,7 +108,7 @@ return 0l
 return 0l
 }
         }
-        jm_set_1__hO(this, l_databaseHashMap)
+        jm_set_1__hO__xHashMap(this, l_databaseHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -141,7 +141,7 @@ return 0l
 return 0l
 }
         }
-        jm_set_1__hO(this, l_propertiesHashMap)
+        jm_set_1__hO__xHashMap(this, l_propertiesHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -178,7 +178,7 @@ def TransformInfoHttp__new_1(var p_parentViewOfThisTransformInfoInterface : int6
     }
     return this
 }
-def TransformInfoHttp__m_set_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def TransformInfoHttp__m_set_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
             jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str("Properties HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("set()"))
@@ -190,19 +190,19 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setName_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_NAME(l_transformInfoData)))
+        jm_setName_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_NAME(l_transformInfoData)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setStoreName_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+        jm_setStoreName_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setObjectFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData)))
+        jm_setObjectFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setObject_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECT(l_transformInfoData)))
+        jm_setObject_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_OBJECT(l_transformInfoData)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -225,25 +225,25 @@ return 0l
 return 0l
 }
         }
-        if (jt(jnot(jm_isEmpty_1__hO(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData)))))) {
-            jm_setObjectConfigFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData)))
+        if (jt(jnot(jm_isEmpty_1__hO__xString(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData)))))) {
+            jm_setObjectConfigFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData)))
             if ((jexc != 0l)) {
 return 0l
 }
         }
-        jm_setTemplateFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData)))
+        jm_setTemplateFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTemplate_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData)))
+        jm_setTemplate_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setDataFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData)))
+        jm_setDataFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setData_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DATA(l_transformInfoData)))
+        jm_setData_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DATA(l_transformInfoData)))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -39,11 +39,11 @@ def LayerBounds__new_1(var p_rectangle : int64) : int64 {
 def LayerBounds__m_getRectangleP_0(var this : int64) : int64 {
         return LayerBounds__uget_rectangle(this)
 }
-def LayerBounds__m_visit_1__pO(var this : int64; var p_boundsVisitorInterface : int64) : int64 {
+def LayerBounds__m_visit_1__pO__xBoundsVisitorInterface(var this : int64; var p_boundsVisitorInterface : int64) : int64 {
     var l_boundsVisitorInterface : int64 = p_boundsVisitorInterface
     return 0l
 }
-def LayerBounds__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -51,7 +51,7 @@ return 0l
 }
     return 0l
 }
-def LayerBounds__m_onBoundsChangeEvent_1__pO(var this : int64; var p_boundsChangeEvent : int64) : int64 {
+def LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent(var this : int64; var p_boundsChangeEvent : int64) : int64 {
     var l_boundsChangeEvent : int64 = p_boundsChangeEvent
         LayerBounds__uset_rectangle(this, jm_getRectangle_0(l_boundsChangeEvent))
         if ((jexc != 0l)) {

@@ -66,9 +66,9 @@ def PlacedLayerFactory__m_getSize_0(var this : int64) : int64 {
 def PlacedLayerFactory__m_getRandomInstance_0(var this : int64) : int64 {
         return jm_getRandom_1__hO(PlacedLayerFactory__uget_basicArrayListUtil(this), PlacedLayerFactory__uget_list(this))
 }
-def PlacedLayerFactory__m_add_1__pO(var this : int64; var p_layerInterfaceFactoryInterface : int64) : int64 {
+def PlacedLayerFactory__m_add_1__pO__xAllBinaryLayerFactoryInterface(var this : int64; var p_layerInterfaceFactoryInterface : int64) : int64 {
     var l_layerInterfaceFactoryInterface : int64 = p_layerInterfaceFactoryInterface
-        jm_add_1__hO(PlacedLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+        jm_add_1__hO__xAllBinaryLayerFactoryInterface(PlacedLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }

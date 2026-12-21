@@ -60,9 +60,9 @@ def AbEmail__m_log_0(var this : int64) : int64 {
 def AbEmail__m_toHashMap_0(var this : int64) : int64 {
         return jm_toHashMap_0(AbEmail__uget_email(this))
 }
-def AbEmail__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def AbEmail__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        return jm_toXmlNode_1__hO(AbEmail__uget_email(this), l_document)
+        return jm_toXmlNode_1__hO__xDocument(AbEmail__uget_email(this), l_document)
 }
 def AbEmail__m_getEmail_0(var this : int64) : int64 {
         return AbEmail__uget_email(this)

@@ -67,7 +67,7 @@ def LicenseRegistrationTextBox__new_3(var p_cmdListener : int64; var p_backgroun
     }
     return this
 }
-def LicenseRegistrationTextBox__m_initCommands_1__pO(var this : int64; var p_cmdListener : int64) : int64 {
+def LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener(var this : int64; var p_cmdListener : int64) : int64 {
     var l_cmdListener : int64 = p_cmdListener
         jm_removeAllCommands_0(this)
         if ((jexc != 0l)) {
@@ -81,11 +81,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addCommand_1__hO(this, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this))
+        jm_addCommand_1__hO__xCommand(this, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -162,13 +162,13 @@ return 0l
 }
     return 0l
 }
-def LicenseRegistrationTextBox__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def LicenseRegistrationTextBox__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        CustomTextBox__m_paint_1__hO(this, l_graphics)
+        CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(LicenseRegistrationTextBox__uget_paintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(LicenseRegistrationTextBox__uget_paintable(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

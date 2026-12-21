@@ -49,7 +49,7 @@ def AbKeys__new_0() : int64 {
     }
     return this
 }
-def AbKeys__m_getKey_2__pOS(var this : int64; var p_abeClientInformation : int64; var p_keyName : int64) : int64 {
+def AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String(var this : int64; var p_abeClientInformation : int64; var p_keyName : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_keyName : int64 = p_keyName
         while (true) {
@@ -60,7 +60,7 @@ break
             if (jt(jb((jt(jb((jt(jb((jt(jb((jm_compareTo_1__hS(l_keyName, jr_str("DirectX 8")) == 0l))) || jt(jb((jm_compareTo_1__hS(l_keyName, jr_str("DirectX")) == 0l)))))) || jt(jb((jm_compareTo_1__hS(l_keyName, jr_str("Low Level")) == 0l)))))) || jt(jb((jm_compareTo_1__hS(l_keyName, jr_str("System Drivers")) == 0l))))))) {
                 return jr_str("Temp For Input Library")
             }
-            return jm_getKey_1__hS(jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName)
+            return jm_getKey_1__hS(jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName)
         }
         if (((jexc != 0l) && (jr_catch(jcid_LicensingException)))) {
             var l_e : int64 = jexc

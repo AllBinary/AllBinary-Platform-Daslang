@@ -60,7 +60,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_anyType : int64 = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0l), l_classes, l_params)
+        var l_anyType : int64 = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0l), l_classes, l_params)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -36,7 +36,7 @@ def BasicGraphicsPipeline__new_1(var p_points : int64) : int64 {
     }
     return this
 }
-def BasicGraphicsPipeline__m_setInitMatrix_1__pO(var this : int64; var p_points : int64) : int64 {
+def BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(var this : int64; var p_points : int64) : int64 {
     var l_points : int64 = p_points
         BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points)
     return 0l
@@ -81,7 +81,7 @@ break
 break
 }
             } else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
                 if ((jexc != 0l)) {
 break
 }
@@ -94,7 +94,7 @@ return 0l
         BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_newBasicArrayList)
     return 0l
 }
-def BasicGraphicsPipeline__m_rotateToAngle_1__pO(var this : int64; var p_angle : int64) : int64 {
+def BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(var this : int64; var p_angle : int64) : int64 {
     var l_angle : int64 = p_angle
         jm_rotate_1__hI(this, jm_getValue_0(l_angle))
         if ((jexc != 0l)) {
@@ -163,12 +163,12 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(l_newBasicArrayList, l_point)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
                 if ((jexc != 0l)) {
 break
 }
             } else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
                 if ((jexc != 0l)) {
 break
 }
@@ -231,12 +231,12 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(l_newBasicArrayList, l_point)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
                 if ((jexc != 0l)) {
 break
 }
             } else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
                 if ((jexc != 0l)) {
 break
 }

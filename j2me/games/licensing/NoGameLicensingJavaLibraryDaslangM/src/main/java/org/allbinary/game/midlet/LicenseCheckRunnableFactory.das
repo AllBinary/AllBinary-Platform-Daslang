@@ -28,7 +28,7 @@ def LicenseCheckRunnableFactory__new_0() : int64 {
     }
     return this
 }
-def LicenseCheckRunnableFactory__m_getInstance_1__pO(var this : int64; var p_specialDemoGameMidlet : int64) : int64 {
+def LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet(var this : int64; var p_specialDemoGameMidlet : int64) : int64 {
     var l_specialDemoGameMidlet : int64 = p_specialDemoGameMidlet
         return NullABRunnable__s_getInstance_0()
 }

@@ -49,9 +49,9 @@ def ProfilingRefreshHelper__new_0() : int64 {
     }
     return this
 }
-def ProfilingRefreshHelper__m_initView_1__pO(var this : int64; var p_view : int64) : int64 {
+def ProfilingRefreshHelper__m_initView_1__pO__xView(var this : int64; var p_view : int64) : int64 {
     var l_view : int64 = p_view
-        AndroidGameStatistics__m_initView_1__hO(this, l_view)
+        AndroidGameStatistics__m_initView_1__hO__xView(this, l_view)
         if ((jexc != 0l)) {
 return 0l
 }

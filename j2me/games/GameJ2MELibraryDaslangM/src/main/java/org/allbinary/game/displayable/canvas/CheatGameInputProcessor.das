@@ -80,7 +80,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_key : int64 = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+                var l_key : int64 = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
                 if ((jexc != 0l)) {
 break
 }

@@ -163,12 +163,12 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_backupFile : int64 = AbFile__s_createAbFile_1__hO(l_backupFilePath)
+            var l_backupFile : int64 = AbFile__s_createAbFile_1__hO__xAbPath(l_backupFilePath)
             if ((jexc != 0l)) {
 break
 }
             if (jt(jm_exists_0(l_backupFile))) {
-                jm_backupFile_3__hOSS(this, l_backupFilePath, l_backupPath, l_tableName)
+                jm_backupFile_3__hOSS__xAbPath_String_String(this, l_backupFilePath, l_backupPath, l_tableName)
                 if ((jexc != 0l)) {
 break
 }
@@ -203,7 +203,7 @@ return 0l
 }
     return 0l
 }
-def AbSqlTableUtil__m_backupFile_3__pOSS(var this : int64; var p_path : int64; var p_backupPath : int64; var p_tableName : int64) : int64 {
+def AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String(var this : int64; var p_path : int64; var p_backupPath : int64; var p_tableName : int64) : int64 {
     var l_path : int64 = p_path
     var l_backupPath : int64 = p_backupPath
     var l_tableName : int64 = p_tableName
@@ -267,7 +267,7 @@ break
 break
 }
             }
-            Directory__s_create_1__hO(l_backupAbPath)
+            Directory__s_create_1__hO__xAbPath(l_backupAbPath)
             if ((jexc != 0l)) {
 break
 }
@@ -279,7 +279,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_copy_2__hOO(FileUtil__s_getInstance_0(), l_path, l_backupAbPath)
+            jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), l_path, l_backupAbPath)
             if ((jexc != 0l)) {
 break
 }
@@ -343,7 +343,7 @@ return 0l
         }
         return jm_toString_0(l_stringBuffer)
 }
-def AbSqlTableUtil__m_backupTable_1__pO(var this : int64; var p_abSqlTable : int64) : int64 {
+def AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable(var this : int64; var p_abSqlTable : int64) : int64 {
     var l_abSqlTable : int64 = p_abSqlTable
         var l_tableName : int64 = jm_getTableName_0(l_abSqlTable)
         if ((jexc != 0l)) {
@@ -356,7 +356,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jnot(Directory__s_create_1__hO(AbPath__new_1(l_path))))) {
+            if (jt(jnot(Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path))))) {
                 if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
                     jm_putF_3__hSOS(AbSqlTableUtil__uget_logUtil(this), jr_concat(AbSqlTableUtil__uget_ERROR_CREATING(this), l_path), this, AbSqlTableUtil__uget_METHOD_BACKUP_TABLE(this))
                     if ((jexc != 0l)) {
@@ -451,7 +451,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_outputStream)
+            jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_outputStream)
             if ((jexc != 0l)) {
 break
 }
@@ -473,7 +473,7 @@ return 0l
 }
     return 0l
 }
-def AbSqlTableUtil__m_restoreTable_2__pOO(var this : int64; var p_abSqlTable : int64; var p_portion : int64) : int64 {
+def AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion(var this : int64; var p_abSqlTable : int64; var p_portion : int64) : int64 {
     var l_abSqlTable : int64 = p_abSqlTable
     var l_portion : int64 = p_portion
         var l_tableName : int64 = jm_getTableName_0(l_abSqlTable)
@@ -490,7 +490,7 @@ break
 break
 }
             if (jt(jb((l_current == 0l)))) {
-                if (jt(Directory__s_create_1__hO(AbPath__new_1(l_path)))) {
+                if (jt(Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path)))) {
                     if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
                         jm_putF_3__hSOS(AbSqlTableUtil__uget_logUtil(this), jr_concat(AbSqlTableUtil__uget_ERROR_CREATING(this), l_path), this, AbSqlTableUtil__uget_METHOD_RESTORE_TABLE(this))
                         if ((jexc != 0l)) {

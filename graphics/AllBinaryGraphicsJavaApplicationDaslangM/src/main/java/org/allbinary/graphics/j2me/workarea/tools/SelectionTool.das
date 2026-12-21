@@ -67,7 +67,7 @@ def SelectionTool__new_1(var p_canvasJPanel : int64) : int64 {
     }
     return this
 }
-def SelectionTool__m_setColor_1__pO(var this : int64; var p_color : int64) : int64 {
+def SelectionTool__m_setColor_1__pO__xColor(var this : int64; var p_color : int64) : int64 {
     var l_color : int64 = p_color
     return 0l
 }
@@ -77,7 +77,7 @@ def SelectionTool__m_getTreeNode_0(var this : int64) : int64 {
 def SelectionTool__m_getPointsInterface_0(var this : int64) : int64 {
         return 0l
 }
-def SelectionTool__m_setPointsInterface_1__pO(var this : int64; var p_points : int64) : int64 {
+def SelectionTool__m_setPointsInterface_1__pO__xPoints(var this : int64; var p_points : int64) : int64 {
     var l_points : int64 = p_points
     return 0l
 }
@@ -93,7 +93,7 @@ def SelectionTool__m_deactivate_0(var this : int64) : int64 {
 def SelectionTool__m_activate_0(var this : int64) : int64 {
     return 0l
 }
-def SelectionTool__m_setFulcrumPoint_1__pO(var this : int64; var p_point : int64) : int64 {
+def SelectionTool__m_setFulcrumPoint_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
     return 0l
 }
@@ -224,7 +224,7 @@ return 0l
         }
         return l_yRect
 }
-def SelectionTool__m_paint_5__pOOOII(var this : int64; var p_g : int64; var p_canvasAngle : int64; var p_dimension : int64; var p_x : int64; var p_y : int64) : int64 {
+def SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int(var this : int64; var p_g : int64; var p_canvasAngle : int64; var p_dimension : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_g : int64 = p_g
     var l_canvasAngle : int64 = p_canvasAngle
     var l_dimension : int64 = p_dimension
@@ -256,14 +256,14 @@ return 0l
 }
     return 0l
 }
-def SelectionTool__m_toDom_1__pO(var this : int64; var p_canvasDom : int64) : int64 {
+def SelectionTool__m_toDom_1__pO__xCanvasDom(var this : int64; var p_canvasDom : int64) : int64 {
     var l_canvasDom : int64 = p_canvasDom
         return 0l
 }
 def SelectionTool__m_removePoint_0(var this : int64) : int64 {
         return 0l
 }
-def SelectionTool__m_addPoint_1__pO(var this : int64; var p_point : int64) : int64 {
+def SelectionTool__m_addPoint_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
     return 0l
 }
@@ -274,27 +274,27 @@ def SelectionTool__s_getStaticName_0() : int64 {
     SelectionTool__clinit()
         return SelectionTool__sget_NAME()
 }
-def SelectionTool__m_mouseClicked_3__pOII(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
+def SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     var l_xPixelsPerCell : int64 = p_xPixelsPerCell
     var l_yPixelsPerCell : int64 = p_yPixelsPerCell
     return 0l
 }
-def SelectionTool__m_mouseMoved_3__pOII(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
+def SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     var l_xPixelsPerCell : int64 = p_xPixelsPerCell
     var l_yPixelsPerCell : int64 = p_yPixelsPerCell
     return 0l
 }
-def SelectionTool__m_mouseEntered_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def SelectionTool__m_mouseEntered_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     return 0l
 }
-def SelectionTool__m_mouseExited_1__pO(var this : int64; var p_mouseEvent : int64) : int64 {
+def SelectionTool__m_mouseExited_1__pO__xMouseEvent(var this : int64; var p_mouseEvent : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     return 0l
 }
-def SelectionTool__m_mousePressed_3__pOII(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
+def SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     var l_xPixelsPerCell : int64 = p_xPixelsPerCell
     var l_yPixelsPerCell : int64 = p_yPixelsPerCell
@@ -309,7 +309,7 @@ return 0l
         SelectionTool__uset_endPoint(this, SelectionTool__uget_startPoint(this))
     return 0l
 }
-def SelectionTool__m_mouseReleased_3__pOII(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
+def SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     var l_xPixelsPerCell : int64 = p_xPixelsPerCell
     var l_yPixelsPerCell : int64 = p_yPixelsPerCell
@@ -328,7 +328,7 @@ return 0l
 }
     return 0l
 }
-def SelectionTool__m_mouseDragged_3__pOII(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
+def SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int(var this : int64; var p_mouseEvent : int64; var p_xPixelsPerCell : int64; var p_yPixelsPerCell : int64) : int64 {
     var l_mouseEvent : int64 = p_mouseEvent
     var l_xPixelsPerCell : int64 = p_xPixelsPerCell
     var l_yPixelsPerCell : int64 = p_yPixelsPerCell
@@ -338,21 +338,21 @@ return 0l
 }
     return 0l
 }
-def SelectionTool__m_keyPressed_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
         if (jt(jb((jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent))))) {
             SelectionTool__uset_controlIdDown(this, 1l)
         }
     return 0l
 }
-def SelectionTool__m_keyReleased_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
         if (jt(jb((jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent))))) {
             SelectionTool__uset_controlIdDown(this, 0l)
         }
     return 0l
 }
-def SelectionTool__m_keyTyped_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
     return 0l
 }

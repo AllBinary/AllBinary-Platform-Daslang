@@ -88,7 +88,7 @@ def InputAutomationNewBundleRunnable__new_1(var p_inputAutomationBundleActivator
     }
     return this
 }
-def InputAutomationNewBundleRunnable__m_setThread_1__pO(var this : int64; var p_thread : int64) : int64 {
+def InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread(var this : int64; var p_thread : int64) : int64 {
     var l_thread : int64 = p_thread
     return 0l
 }
@@ -125,7 +125,7 @@ return 0l
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            l_bundle = jm_install_1__hO(this, jm_get_1__hI(l_list, l_index))
+            l_bundle = jm_install_1__hO__xURL(this, jm_get_1__hI(l_list, l_index))
             if ((jexc != 0l)) {
 break
 }
@@ -199,7 +199,7 @@ break
 break
 }
                     if (jt(jb((l_symbolicName != 0l)))) {
-                        jm_put_2__hSO(l_hashMap, l_symbolicName, URL__new_1(jr_concat(InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file))))
+                        jm_put_2__hSO__xString_URL(l_hashMap, l_symbolicName, URL__new_1(jr_concat(InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file))))
                     if ((jexc != 0l)) {
 break
 }
@@ -245,7 +245,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_search_2__hOU(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO(l_file))
+        return jm_search_2__hOU(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file))
 }
 def InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0(var this : int64) : int64 {
         jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str("getInstalledJarSymbolicNameBasicArrayList"))
@@ -390,7 +390,7 @@ return 0l
 }
         return l_vector
 }
-def InputAutomationNewBundleRunnable__m_install_1__pO(var this : int64; var p_url : int64) : int64 {
+def InputAutomationNewBundleRunnable__m_install_1__pO__xURL(var this : int64; var p_url : int64) : int64 {
     var l_url : int64 = p_url
         jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOf(l_url)), this, jr_str("install"))
         if ((jexc != 0l)) {

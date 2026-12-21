@@ -56,19 +56,19 @@ def SubscriberUser__new_1(var p_userHashMap : int64) : int64 {
     }
     return this
 }
-def SubscriberUser__m_validateSession_1__pO(var this : int64; var p_weblisketSession : int64) : int64 {
+def SubscriberUser__m_validateSession_1__pO__xWeblisketSessionInterface(var this : int64; var p_weblisketSession : int64) : int64 {
     var l_weblisketSession : int64 = p_weblisketSession
-        User__m_validateSession_1__hO(this, l_weblisketSession)
+        User__m_validateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_updateSession_1__hO(this, l_weblisketSession)
+        jm_updateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def SubscriberUser__m_updateSession_1__pO(var this : int64; var p_weblisketSession : int64) : int64 {
+def SubscriberUser__m_updateSession_1__pO__xWeblisketSessionInterface(var this : int64; var p_weblisketSession : int64) : int64 {
     var l_weblisketSession : int64 = p_weblisketSession
         jm_setStoreName_1__hU(l_weblisketSession, jm_getPermissions_0(this))
         if ((jexc != 0l)) {

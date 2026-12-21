@@ -34,13 +34,13 @@ def MainGameDemoStatePaintable__new_2(var p_ownershipPaintableInterface : int64;
     }
     return this
 }
-def MainGameDemoStatePaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def MainGameDemoStatePaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics)
+        jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics)
+        jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

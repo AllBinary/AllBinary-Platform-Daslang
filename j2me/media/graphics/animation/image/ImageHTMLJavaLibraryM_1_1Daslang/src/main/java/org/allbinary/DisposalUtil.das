@@ -43,11 +43,11 @@ def DisposalUtil__s_getInstance_0() : int64 {
     DisposalUtil__clinit()
         return DisposalUtil__sget_instance()
 }
-def DisposalUtil__m_disposeImage_1__pO(var this : int64; var p_image : int64) : int64 {
+def DisposalUtil__m_disposeImage_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
     return 0l
 }
-def DisposalUtil__m_disposeResource_1__pO(var this : int64; var p_resource : int64) : int64 {
+def DisposalUtil__m_disposeResource_1__pO__xResource(var this : int64; var p_resource : int64) : int64 {
     var l_resource : int64 = p_resource
         if (jt(jnot(jm_isDisposed_0(l_resource)))) {
             jm_dispose_0(l_resource)

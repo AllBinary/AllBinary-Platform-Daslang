@@ -18,6 +18,7 @@ def ColorCacheFactory__clinit() : int64 {
     ColorCacheFactory__sinit = 1l
     Object__clinit()
     ColorCacheFactory__sv_cacheInterface = 0l
+    {
         var l_logUtil : int64 = LogUtil__s_getInstance_0()
         if ((jexc != 0l)) {
 return 0l
@@ -28,7 +29,7 @@ return 0l
 }
         var l_STATIC_BLOCK : int64 = jr_str("Static Block")
         while (true) {
-            jm_putF_3__hSUS(l_logUtil, jgetf_START(l_commonStrings), jr_str("ColorCacheFactory"), l_STATIC_BLOCK)
+            jm_putF_3__hSUS__xString_Class_String(l_logUtil, jgetf_START(l_commonStrings), jr_str("ColorCacheFactory"), l_STATIC_BLOCK)
             if ((jexc != 0l)) {
 break
 }
@@ -36,7 +37,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_putF_3__hSUS(l_logUtil, jgetf_END(l_commonStrings), jr_str("ColorCacheFactory"), l_STATIC_BLOCK)
+            jm_putF_3__hSUS__xString_Class_String(l_logUtil, jgetf_END(l_commonStrings), jr_str("ColorCacheFactory"), l_STATIC_BLOCK)
             if ((jexc != 0l)) {
 break
 }
@@ -53,6 +54,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
+    }
     return 0l
 }
 def ColorCacheFactory__initFields(var this : int64) : int64 {

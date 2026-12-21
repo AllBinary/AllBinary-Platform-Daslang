@@ -63,7 +63,7 @@ def QuoteHelper__new_2(var p_hashMap : int64; var p_pageContext : int64) : int64
     }
     return this
 }
-def QuoteHelper__m_emailUser_1__pO(var this : int64; var p_quoteRequest : int64) : int64 {
+def QuoteHelper__m_emailUser_1__pO__xQuoteRequest(var this : int64; var p_quoteRequest : int64) : int64 {
     var l_quoteRequest : int64 = p_quoteRequest
         var l_user : int64 = jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_quoteRequest))
         if ((jexc != 0l)) {
@@ -108,7 +108,7 @@ return 0l
 }
     return 0l
 }
-def QuoteHelper__m_emailAdmins_1__pO(var this : int64; var p_quoteRequest : int64) : int64 {
+def QuoteHelper__m_emailAdmins_1__pO__xQuoteRequest(var this : int64; var p_quoteRequest : int64) : int64 {
     var l_quoteRequest : int64 = p_quoteRequest
         var l_adminEmailSubject : int64 = jr_str("Quote Request")
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -240,11 +240,11 @@ break
 break
 }
             if (jt(jb((l_quoteRequest != 0l)))) {
-                jm_emailUser_1__hO(this, l_quoteRequest)
+                jm_emailUser_1__hO__xQuoteRequest(this, l_quoteRequest)
                 if ((jexc != 0l)) {
 break
 }
-                jm_emailAdmins_1__hO(this, l_quoteRequest)
+                jm_emailAdmins_1__hO__xQuoteRequest(this, l_quoteRequest)
                 if ((jexc != 0l)) {
 break
 }

@@ -47,7 +47,7 @@ def LapWidget__new_3(var p_location : int64; var p_direction : int64; var p_basi
     }
     return this
 }
-def LapWidget__m_update_1__pO(var this : int64; var p_lapInfo : int64) : int64 {
+def LapWidget__m_update_1__pO__xLapInfo(var this : int64; var p_lapInfo : int64) : int64 {
     var l_lapInfo : int64 = p_lapInfo
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -79,9 +79,9 @@ return 0l
 }
     return 0l
 }
-def LapWidget__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def LapWidget__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this))
+        BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this))
         if ((jexc != 0l)) {
 return 0l
 }

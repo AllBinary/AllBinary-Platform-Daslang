@@ -51,11 +51,11 @@ def TsUtil__m_intBitsToFloat_1__pI(var this : int64; var p_bits : int64) : int64
     var l_bits : int64 = p_bits
         return Float__s_intBitsToFloat_1__hI(l_bits)
 }
-def TsUtil__m_hashCode_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def TsUtil__m_hashCode_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         return jm_hashCode_0(l_anyType)
 }
-def TsUtil__m_waitFor_2__pOL(var this : int64; var p_any : int64; var p_timeoutMillis : int64) : int64 {
+def TsUtil__m_waitFor_2__pOL__xAny_long(var this : int64; var p_any : int64; var p_timeoutMillis : int64) : int64 {
     var l_any : int64 = p_any
     var l_timeoutMillis : int64 = p_timeoutMillis
         var l_anyType : int64 = l_any
@@ -65,7 +65,7 @@ return 0l
 }
     return 0l
 }
-def TsUtil__m_getRecord_2__pOI(var this : int64; var p_anyType : int64; var p_recordId : int64) : int64 {
+def TsUtil__m_getRecord_2__pOI__xAny_int(var this : int64; var p_anyType : int64; var p_recordId : int64) : int64 {
     var l_anyType : int64 = p_anyType
     var l_recordId : int64 = p_recordId
         var l_recordStore : int64 = l_anyType
@@ -75,7 +75,7 @@ def TsUtil__m_getRecord_2__pOI(var this : int64; var p_anyType : int64; var p_re
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0l)
+            jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0l)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -92,12 +92,12 @@ def TsUtil__m_equalIgnoreCase_2__pSS(var this : int64; var p_a : int64; var p_b 
     var l_b : int64 = p_b
         return jm_equalsIgnoreCase_1__hS(l_a, l_b)
 }
-def TsUtil__m_equalsNotstring_2__pOO(var this : int64; var p_anyType : int64; var p_object2 : int64) : int64 {
+def TsUtil__m_equalsNotstring_2__pOO__xAny_Any(var this : int64; var p_anyType : int64; var p_object2 : int64) : int64 {
     var l_anyType : int64 = p_anyType
     var l_object2 : int64 = p_object2
-        return jm_equals_1__hO(l_anyType, l_object2)
+        return jm_equals_1__hO__xAny(l_anyType, l_object2)
 }
-def TsUtil__m_getClassClassLoader_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def TsUtil__m_getClassClassLoader_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         return jm_getClassLoader_0(jr_classNameOf(l_anyType))
 }
@@ -113,7 +113,7 @@ def TsUtil__m_getByteArray_1__pS(var this : int64; var p_string : int64) : int64
     var l_string : int64 = p_string
         return jm_getBytes_0(l_string)
 }
-def TsUtil__m_isItemListener_1__pO(var this : int64; var p_owner : int64) : int64 {
+def TsUtil__m_isItemListener_1__pO__xDisplayable(var this : int64; var p_owner : int64) : int64 {
     var l_owner : int64 = p_owner
         if (jt(jb(jisa(jclass(l_owner), jcid_Form)))) {
             return 1l

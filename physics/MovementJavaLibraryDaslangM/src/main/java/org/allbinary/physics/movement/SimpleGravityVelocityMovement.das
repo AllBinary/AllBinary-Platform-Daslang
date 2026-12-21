@@ -35,13 +35,13 @@ def SimpleGravityVelocityMovement__new_1(var p_speedBasicDecimal : int64) : int6
     }
     return this
 }
-def SimpleGravityVelocityMovement__m_process_1__pO(var this : int64; var p_layer : int64) : int64 {
+def SimpleGravityVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(var this : int64; var p_layer : int64) : int64 {
     var l_layer : int64 = p_layer
         jm_process_2__hUI(SimpleGravityVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(SimpleGravityVelocityMovement__uget_gravityUtil(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+        BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
         if ((jexc != 0l)) {
 return 0l
 }

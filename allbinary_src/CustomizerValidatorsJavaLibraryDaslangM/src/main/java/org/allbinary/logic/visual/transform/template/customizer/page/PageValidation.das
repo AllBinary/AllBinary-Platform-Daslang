@@ -71,7 +71,7 @@ def PageValidation__init_b_1(var this : int64; var p_hashMap : int64) : int64 {
         return 0l
     }
     PageValidation__initFields(this)
-        jm_getFormData_1__hO(this, l_hashMap)
+        jm_getFormData_1__hO__xHashMap(this, l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -86,7 +86,7 @@ def PageValidation__new_b_1(var p_hashMap : int64) : int64 {
     }
     return this
 }
-def PageValidation__m_getFormData_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def PageValidation__m_getFormData_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         PageValidation__uset_title(this, TitleValidation__new_1(l_hashMap))
         if ((jexc != 0l)) {
@@ -163,17 +163,17 @@ return 0l
 def PageValidation__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def PageValidation__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def PageValidation__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }
-def PageValidation__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def PageValidation__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, jgetf_NAME(PageData__s_getInstance_0()))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(PageValidation__uget_title(this), l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(PageValidation__uget_title(this), l_document))
         if ((jexc != 0l)) {
 return 0l
 }

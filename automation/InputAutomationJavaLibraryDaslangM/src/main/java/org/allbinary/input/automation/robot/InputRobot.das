@@ -63,11 +63,11 @@ return 0l
 }
         return l_point
 }
-def InputRobot__m_mouseMoveToTarget_3__pOOO(var this : int64; var p_rectangle : int64; var p_x : int64; var p_y : int64) : int64 {
+def InputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer(var this : int64; var p_rectangle : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        var l_point : int64 = PointHelper__s_getCenterPoint_1__hO(l_rectangle)
+        var l_point : int64 = PointHelper__s_getCenterPoint_1__hO__xRectangle(l_rectangle)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -75,7 +75,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_message : int64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Moved Mouse To: x: ")), jgetf_x(l_point)), jr_str(" y: ")), jgetf_y(l_point)), jr_str(" in the middle of: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_rectangle)))
+        var l_message : int64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Moved Mouse To: x: ")), jgetf_x(l_point)), jr_str(" y: ")), jgetf_y(l_point)), jr_str(" in the middle of: ")), jm_toString_1__hO__xRectangle(StringUtil__s_getInstance_0(), l_rectangle)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -85,7 +85,7 @@ return 0l
 }
     return 0l
 }
-def InputRobot__m_mouseMove_1__pO(var this : int64; var p_point : int64) : int64 {
+def InputRobot__m_mouseMove_1__pO__xPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point))
         if ((jexc != 0l)) {
@@ -110,21 +110,21 @@ return 0l
 }
     return 0l
 }
-def InputRobot__m_mouseMoveToTarget_1__pO(var this : int64; var p_rectangle : int64) : int64 {
+def InputRobot__m_mouseMoveToTarget_1__pO__xRectangle(var this : int64; var p_rectangle : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
-        jm_mouseMoveToTarget_3__hOII(this, l_rectangle, 0l, 0l)
+        jm_mouseMoveToTarget_3__hOII__xRectangle_int_int(this, l_rectangle, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputRobot__m_createScreenCapture_1__pO(var this : int64; var p_screenRect : int64) : int64 {
+def InputRobot__m_createScreenCapture_1__pO__xRectangle(var this : int64; var p_screenRect : int64) : int64 {
     var l_screenRect : int64 = p_screenRect
-        return jm_createScreenCapture_1__hO(InputRobot__uget_robot(this), l_screenRect)
+        return jm_createScreenCapture_1__hO__xRectangle(InputRobot__uget_robot(this), l_screenRect)
 }
-def InputRobot__m_delay_1__pO(var this : int64; var p_ms : int64) : int64 {
+def InputRobot__m_delay_1__pO__xInteger(var this : int64; var p_ms : int64) : int64 {
     var l_ms : int64 = p_ms
-        jm_delay_1__hO(InputRobot__uget_robot(this), l_ms)
+        jm_delay_1__hO__xInteger(InputRobot__uget_robot(this), l_ms)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -133,66 +133,66 @@ return 0l
 def InputRobot__m_getAutoDelay_0(var this : int64) : int64 {
         return jm_getAutoDelay_0(InputRobot__uget_robot(this))
 }
-def InputRobot__m_getPixelColor_2__pOO(var this : int64; var p_x : int64; var p_y : int64) : int64 {
+def InputRobot__m_getPixelColor_2__pOO__xInteger_Integer(var this : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        return jm_getPixelColor_2__hOO(InputRobot__uget_robot(this), l_x, l_y)
+        return jm_getPixelColor_2__hOO__xInteger_Integer(InputRobot__uget_robot(this), l_x, l_y)
 }
 def InputRobot__m_isAutoWaitForIdle_0(var this : int64) : int64 {
         return jm_isAutoWaitForIdle_0(InputRobot__uget_robot(this))
 }
-def InputRobot__m_keyPress_1__pO(var this : int64; var p_keycode : int64) : int64 {
+def InputRobot__m_keyPress_1__pO__xInteger(var this : int64; var p_keycode : int64) : int64 {
     var l_keycode : int64 = p_keycode
-        jm_keyPress_1__hO(InputRobot__uget_robot(this), l_keycode)
+        jm_keyPress_1__hO__xInteger(InputRobot__uget_robot(this), l_keycode)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputRobot__m_keyRelease_1__pO(var this : int64; var p_keycode : int64) : int64 {
+def InputRobot__m_keyRelease_1__pO__xInteger(var this : int64; var p_keycode : int64) : int64 {
     var l_keycode : int64 = p_keycode
-        jm_keyRelease_1__hO(InputRobot__uget_robot(this), l_keycode)
+        jm_keyRelease_1__hO__xInteger(InputRobot__uget_robot(this), l_keycode)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputRobot__m_mouseMove_2__pOO(var this : int64; var p_x : int64; var p_y : int64) : int64 {
+def InputRobot__m_mouseMove_2__pOO__xInteger_Integer(var this : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        jm_mouseMove_2__hOO(InputRobot__uget_robot(this), l_x, l_y)
+        jm_mouseMove_2__hOO__xInteger_Integer(InputRobot__uget_robot(this), l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputRobot__m_mousePress_1__pO(var this : int64; var p_buttons : int64) : int64 {
+def InputRobot__m_mousePress_1__pO__xInteger(var this : int64; var p_buttons : int64) : int64 {
     var l_buttons : int64 = p_buttons
-        jm_mousePress_1__hO(InputRobot__uget_robot(this), l_buttons)
+        jm_mousePress_1__hO__xInteger(InputRobot__uget_robot(this), l_buttons)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputRobot__m_mouseRelease_1__pO(var this : int64; var p_buttons : int64) : int64 {
+def InputRobot__m_mouseRelease_1__pO__xInteger(var this : int64; var p_buttons : int64) : int64 {
     var l_buttons : int64 = p_buttons
-        jm_mouseRelease_1__hO(InputRobot__uget_robot(this), l_buttons)
+        jm_mouseRelease_1__hO__xInteger(InputRobot__uget_robot(this), l_buttons)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputRobot__m_mouseWheel_1__pO(var this : int64; var p_wheelAmt : int64) : int64 {
+def InputRobot__m_mouseWheel_1__pO__xInteger(var this : int64; var p_wheelAmt : int64) : int64 {
     var l_wheelAmt : int64 = p_wheelAmt
-        jm_mouseWheel_1__hO(InputRobot__uget_robot(this), l_wheelAmt)
+        jm_mouseWheel_1__hO__xInteger(InputRobot__uget_robot(this), l_wheelAmt)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputRobot__m_setAutoDelay_1__pO(var this : int64; var p_ms : int64) : int64 {
+def InputRobot__m_setAutoDelay_1__pO__xInteger(var this : int64; var p_ms : int64) : int64 {
     var l_ms : int64 = p_ms
-        jm_setAutoDelay_1__hO(InputRobot__uget_robot(this), l_ms)
+        jm_setAutoDelay_1__hO__xInteger(InputRobot__uget_robot(this), l_ms)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -21,7 +21,7 @@ def RaceTrackGeographicMap__init_7(var this : int64; var p_raceTrackInfo : int64
     var l_geographicMapCellPositionBaseFactory : int64 = p_geographicMapCellPositionBaseFactory
     var l_geographicMapCellTypeFactory : int64 = p_geographicMapCellTypeFactory
     var l_customMapGeneratorBaseFactory : int64 = p_customMapGeneratorBaseFactory
-        BaseRaceTrackGeographicMap__init_7(this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory)
+        BaseRaceTrackGeographicMap__init_7(this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -44,7 +44,7 @@ def RaceTrackGeographicMap__new_7(var p_raceTrackInfo : int64; var p_raceTrackDa
 def RaceTrackGeographicMap__m_getCustomMapGenerator_0(var this : int64) : int64 {
         return RaceTrackGeographicMap__uget_customMapGenerator(this)
 }
-def RaceTrackGeographicMap__m_isValid_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         var l_customMapArray : int64 = jm_getCustomMapArray_0(RaceTrackGeographicMap__uget_customMapGenerator(this))
         if ((jexc != 0l)) {

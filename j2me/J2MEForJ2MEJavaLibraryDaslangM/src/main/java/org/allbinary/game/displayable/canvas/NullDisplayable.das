@@ -49,7 +49,7 @@ def NullDisplayable__new_0() : int64 {
     }
     return this
 }
-def NullDisplayable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def NullDisplayable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(this))
         if ((jexc != 0l)) {

@@ -69,7 +69,7 @@ return 0l
 }
     return 0l
 }
-def ResourceUtil__m_setClassLoader_1__pO(var this : int64; var p_classLoader : int64) : int64 {
+def ResourceUtil__m_setClassLoader_1__pO__xClassLoader(var this : int64; var p_classLoader : int64) : int64 {
     var l_classLoader : int64 = p_classLoader
         jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jr_classNameOf(l_classLoader))), this, jr_str("setClassLoader"))
         if ((jexc != 0l)) {
@@ -137,7 +137,7 @@ return 0l
         }
         return l_inputStream
 }
-def ResourceUtil__m_addResource_2__pSO(var this : int64; var p_resource : int64; var p_value : int64) : int64 {
+def ResourceUtil__m_addResource_2__pSO__xString_Integer(var this : int64; var p_resource : int64; var p_value : int64) : int64 {
     var l_resource : int64 = p_resource
     var l_value : int64 = p_value
     return 0l

@@ -104,16 +104,16 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N74418 : bool = true
+            var jfirst_N74459 : bool = true
             while (true) {
-                if ((!jfirst_N74418)) {
+                if ((!jfirst_N74459)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N74418 = false
+                jfirst_N74459 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))))
+            jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))))
             if ((jexc != 0l)) {
 break
 }
@@ -133,7 +133,7 @@ return 0l
         }
     return 0l
 }
-def AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA(var this : int64; var p_imageArray : int64) : int64 {
+def AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA(var this : int64; var p_imageArray : int64) : int64 {
     var l_imageArray : int64 = p_imageArray
         AllBinaryArrayImageRotationAnimationFactory__uset_imageArray(this, l_imageArray)
     return 0l

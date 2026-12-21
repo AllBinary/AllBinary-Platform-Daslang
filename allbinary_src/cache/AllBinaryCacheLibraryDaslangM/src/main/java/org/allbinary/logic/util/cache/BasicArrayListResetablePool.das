@@ -33,7 +33,7 @@ def BasicArrayListResetablePool__new_1(var p_cacheableInterfaceFactoryInterface 
 def BasicArrayListResetablePool__m_clear_0(var this : int64) : int64 {
     return 0l
 }
-def BasicArrayListResetablePool__m_remove_1__pO(var this : int64; var p_key : int64) : int64 {
+def BasicArrayListResetablePool__m_remove_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
         var l_size : int64 = jm_size_0(BasicArrayListResetablePool__uget_buffers(this))
         if ((jexc != 0l)) {
@@ -42,7 +42,7 @@ return 0l
         if (jt(jb((l_size > 0l)))) {
             return jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(this), ji((l_size - 1l)))
         } else {
-            return jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key)
+            return jm_getInstance_1__hO__xAny(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key)
         }
     return 0l
 }

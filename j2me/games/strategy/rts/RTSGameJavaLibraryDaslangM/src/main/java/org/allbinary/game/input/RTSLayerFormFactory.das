@@ -28,7 +28,7 @@ def RTSLayerFormFactory__new_0() : int64 {
     }
     return this
 }
-def RTSLayerFormFactory__m_getInstance_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

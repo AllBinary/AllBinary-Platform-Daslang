@@ -53,7 +53,7 @@ def LogUtil__new_0() : int64 {
     }
     return this
 }
-def LogUtil__m_putL_1__pO(var this : int64; var p_log : int64) : int64 {
+def LogUtil__m_putL_1__pO__xLog(var this : int64; var p_log : int64) : int64 {
     var l_log : int64 = p_log
         if (jt(jb((l_log == LogFactory__sget_LOG())))) {
             return 0l
@@ -77,13 +77,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception)
+        jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def LogUtil__m_putF_3__pSOS(var this : int64; var p_specialMessage : int64; var p_anyType : int64; var p_functionName : int64) : int64 {
+def LogUtil__m_putF_3__pSOS__xString_Any_String(var this : int64; var p_specialMessage : int64; var p_anyType : int64; var p_functionName : int64) : int64 {
     var l_specialMessage : int64 = p_specialMessage
     var l_anyType : int64 = p_anyType
     var l_functionName : int64 = p_functionName
@@ -95,7 +95,7 @@ def LogUtil__m_putFS_3__pSSS(var this : int64; var p_specialMessage : int64; var
     var l_functionName : int64 = p_functionName
     return 0l
 }
-def LogUtil__m_put_4__pSOSO(var this : int64; var p_specialMessage : int64; var p_anyType : int64; var p_functionName : int64; var p_exception : int64) : int64 {
+def LogUtil__m_put_4__pSOSO__xString_Any_String_Any(var this : int64; var p_specialMessage : int64; var p_anyType : int64; var p_functionName : int64; var p_exception : int64) : int64 {
     var l_specialMessage : int64 = p_specialMessage
     var l_anyType : int64 = p_anyType
     var l_functionName : int64 = p_functionName
@@ -110,7 +110,7 @@ return 0l
 return 0l
 }
         }
-        var l_message : int64 = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)
+        var l_message : int64 = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)
         if ((jexc != 0l)) {
 return 0l
 }

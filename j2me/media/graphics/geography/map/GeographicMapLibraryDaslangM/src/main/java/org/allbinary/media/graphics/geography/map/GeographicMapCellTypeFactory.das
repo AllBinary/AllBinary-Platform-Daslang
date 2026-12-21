@@ -80,7 +80,7 @@ return 0l
 }
     return 0l
 }
-def GeographicMapCellTypeFactory__m_isPath_1__pO(var this : int64; var p_cellType : int64) : int64 {
+def GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(var this : int64; var p_cellType : int64) : int64 {
     var l_cellType : int64 = p_cellType
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

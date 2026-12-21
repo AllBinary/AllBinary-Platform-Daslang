@@ -46,7 +46,7 @@ def Unit2DecalGameResources__init_0(var this : int64) : int64 {
         var l_SIZE_FIVE : int64 = l_SMALL
         var l_SIZE_SIX : int64 = l_SMALL
         var l_SIZE : int64 = jr_arrayOf([l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX])
-        BasicGameResources__m_init_2__hSA(this, l_ROOT, l_SIZE)
+        BasicGameResources__m_init_2__hSA__xString_StringA(this, l_ROOT, l_SIZE)
         if ((jexc != 0l)) {
 return 0l
 }

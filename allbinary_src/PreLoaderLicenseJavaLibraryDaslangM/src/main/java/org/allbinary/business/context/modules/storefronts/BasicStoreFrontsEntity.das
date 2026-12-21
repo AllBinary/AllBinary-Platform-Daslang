@@ -52,7 +52,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_storeHashMap : int64 = InitSql__m_getRow_1__hO(this, l_keysAndValues)
+        var l_storeHashMap : int64 = InitSql__m_getRow_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }

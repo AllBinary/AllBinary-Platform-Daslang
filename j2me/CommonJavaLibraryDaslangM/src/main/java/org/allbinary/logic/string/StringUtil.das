@@ -105,7 +105,7 @@ return 0l
 }
         return l_count
 }
-def StringUtil__m_toString_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def StringUtil__m_toString_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         if (jt(jb((l_anyType != 0l)))) {
             return jm_toString_0(l_anyType)

@@ -108,9 +108,9 @@ return 0l
         } elif (jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)))) {
             l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)
         }
-        return jm_getStringForFeature_1__hO(this, l_graphicsFeature)
+        return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature)
 }
-def GameGraphicsResourceUtil__m_getStringForFeature_1__pO(var this : int64; var p_graphicsFeature : int64) : int64 {
+def GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature(var this : int64; var p_graphicsFeature : int64) : int64 {
     var l_graphicsFeature : int64 = p_graphicsFeature
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {

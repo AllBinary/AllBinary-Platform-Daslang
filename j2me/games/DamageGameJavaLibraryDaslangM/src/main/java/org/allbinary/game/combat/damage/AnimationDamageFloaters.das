@@ -30,12 +30,12 @@ def AnimationDamageFloaters__init_4(var this : int64; var p_layerInterface : int
         AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray)
         {
             var l_index : int64 = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1l))
-            var jfirst_N71435 : bool = true
+            var jfirst_N71441 : bool = true
             while (true) {
-                if ((!jfirst_N71435)) {
+                if ((!jfirst_N71441)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N71435 = false
+                jfirst_N71441 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -82,7 +82,7 @@ return 0l
 }
     return 0l
 }
-def AnimationDamageFloaters__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AnimationDamageFloaters__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         while (true) {
             var l_viewPosition : int64 = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this))
@@ -99,12 +99,12 @@ break
 }
             {
                 var l_index : int64 = 0l
-                var jfirst_N72163 : bool = true
+                var jfirst_N72169 : bool = true
                 while (true) {
-                    if ((!jfirst_N72163)) {
+                    if ((!jfirst_N72169)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N72163 = false
+                    jfirst_N72169 = false
                     if ((!jt(jb((l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this))))))) {
                         break
                     }
@@ -117,7 +117,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this))))
+                    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this))))
                     if ((jexc != 0l)) {
 break
 }

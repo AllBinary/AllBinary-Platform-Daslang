@@ -120,14 +120,14 @@ def XmlDocumentHelper__m_format_1__pS(var this : int64; var p_xmlString : int64)
     var l_xmlString : int64 = p_xmlString
         return jm_formatWithTransformer_2__hSO(this, l_xmlString, jm_createTransformer_0(this))
 }
-def XmlDocumentHelper__m_formatWithTransformer_2__pSO(var this : int64; var p_xmlString : int64; var p_transformer : int64) : int64 {
+def XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer(var this : int64; var p_xmlString : int64; var p_transformer : int64) : int64 {
     var l_xmlString : int64 = p_xmlString
     var l_transformer : int64 = p_transformer
         var l_src : int64 = InputSource__new_1(StringReader__new_1(l_xmlString))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_document : int64 = jm_parse_1__hO(jm_newDocumentBuilder_0(DocumentBuilderFactory__s_newInstance_0()), l_src)
+        var l_document : int64 = jm_parse_1__hO__xInputSource(jm_newDocumentBuilder_0(DocumentBuilderFactory__s_newInstance_0()), l_src)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -135,7 +135,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_transform_2__hOO(l_transformer, DOMSource__new_1(l_document), StreamResult__new_1(l_out))
+        jm_transform_2__hOO__xDOMSource_StreamResult(l_transformer, DOMSource__new_1(l_document), StreamResult__new_1(l_out))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -165,7 +165,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult)
+            jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult)
             if ((jexc != 0l)) {
 break
 }

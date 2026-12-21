@@ -29,7 +29,7 @@ def NoCacheableFactory__new_0() : int64 {
     }
     return this
 }
-def NoCacheableFactory__m_getInstance_1__pO(var this : int64; var p_key : int64) : int64 {
+def NoCacheableFactory__m_getInstance_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
         jthrow(Exception__new_1(jr_str("This Factory Does Not")))
         if ((jexc != 0l)) {

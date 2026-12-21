@@ -30,7 +30,7 @@ def ImageArrayRotationAnimation__init_4(var this : int64; var p_imageArray : int
 return 0l
 }
         ImageArrayRotationAnimation__initFields(this)
-        jm_initImageArray_3__hAOI(this, l_imageArray, l_angleInfo, l_totalAngle)
+        jm_initImageArray_3__hAOI__xImageA_AngleInfo_int(this, l_imageArray, l_angleInfo, l_totalAngle)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -45,7 +45,7 @@ def ImageArrayRotationAnimation__new_4(var p_imageArray : int64; var p_angleInfo
     }
     return this
 }
-def ImageArrayRotationAnimation__m_initImageArray_3__pAOI(var this : int64; var p_imageArray : int64; var p_angleInfo : int64; var p_totalAngle : int64) : int64 {
+def ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int(var this : int64; var p_imageArray : int64; var p_angleInfo : int64; var p_totalAngle : int64) : int64 {
     var l_imageArray : int64 = p_imageArray
     var l_angleInfo : int64 = p_angleInfo
     var l_totalAngle : int64 = p_totalAngle
@@ -65,9 +65,9 @@ return 0l
         }
     return 0l
 }
-def ImageArrayRotationAnimation__m_setImageArray_1__pA(var this : int64; var p_imageArray : int64) : int64 {
+def ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA(var this : int64; var p_imageArray : int64) : int64 {
     var l_imageArray : int64 = p_imageArray
-        ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this, l_imageArray)
+        ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA(this, l_imageArray)
         if ((jexc != 0l)) {
 return 0l
 }

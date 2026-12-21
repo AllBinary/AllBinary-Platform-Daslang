@@ -42,14 +42,14 @@ def BillingAddressView__new_1(var p_transformInfoInterface : int64) : int64 {
 def BillingAddressView__m_getRequest_0(var this : int64) : int64 {
         return BillingAddressView__uget_request(this)
 }
-def BillingAddressView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def BillingAddressView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_formNode : int64 = jm_createElement_1__hS(l_document, StreetAddressData__sget_FORM())
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_formNode, jm_toXmlNode_1__hO(BillingAddressView__uget_streetAddress(this), l_document))
+            jm_appendChild_1__hU(l_formNode, jm_toXmlNode_1__hO__xDocument(BillingAddressView__uget_streetAddress(this), l_document))
             if ((jexc != 0l)) {
 break
 }
@@ -75,11 +75,11 @@ return 0l
     return 0l
 }
 def BillingAddressView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addDomNodeInterface_1__hO(this, StatesView__new_0())
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, StatesView__new_0())
         if ((jexc != 0l)) {
 return 0l
 }

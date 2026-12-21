@@ -62,7 +62,7 @@ return 0l
         }
     return 0l
 }
-def LazyImageRotationAnimationFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def LazyImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
         LazyImageRotationAnimationFactory__uset_scaleProperties(this, l_scaleProperties)
     return 0l

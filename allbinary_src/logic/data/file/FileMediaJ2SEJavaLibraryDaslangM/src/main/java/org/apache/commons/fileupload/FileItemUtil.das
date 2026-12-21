@@ -52,15 +52,15 @@ def FileItemUtil__s_getInstance_0() : int64 {
     FileItemUtil__clinit()
         return FileItemUtil__sget_instance()
 }
-def FileItemUtil__m_getString_1__pA(var this : int64; var p_byteArray : int64) : int64 {
+def FileItemUtil__m_getString_1__pA__xbyteA(var this : int64; var p_byteArray : int64) : int64 {
     var l_byteArray : int64 = p_byteArray
         return jr_newString1(l_byteArray)
 }
-def FileItemUtil__m_getString_1__pO(var this : int64; var p_fileItem : int64) : int64 {
+def FileItemUtil__m_getString_1__pO__xFileItemStream(var this : int64; var p_fileItem : int64) : int64 {
     var l_fileItem : int64 = p_fileItem
-        return jr_newString1(jm_getBytes_1__hO(this, l_fileItem))
+        return jr_newString1(jm_getBytes_1__hO__xFileItemStream(this, l_fileItem))
 }
-def FileItemUtil__m_getBytes_1__pO(var this : int64; var p_fileItem : int64) : int64 {
+def FileItemUtil__m_getBytes_1__pO__xFileItemStream(var this : int64; var p_fileItem : int64) : int64 {
     var l_fileItem : int64 = p_fileItem
         var l_streamUtil : int64 = StreamUtil__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -108,7 +108,7 @@ break
 break
 }
             }
-            l_outputStream = jm_get_3__hOOA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384l))
+            l_outputStream = jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384l))
             if ((jexc != 0l)) {
 break
 }
@@ -117,11 +117,11 @@ break
         {
             var jsave_N70239 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(l_streamUtil, l_outputStream)
+            jm_close_1__hO__xByteArrayOutputStream(l_streamUtil, l_outputStream)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_close_1__hO(l_streamUtil, l_inputStream)
+            jm_close_1__hO__xInputStream(l_streamUtil, l_inputStream)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -134,10 +134,10 @@ return 0l
 }
     return 0l
 }
-def FileItemUtil__m_write_2__pOO(var this : int64; var p_fileItem : int64; var p_file : int64) : int64 {
+def FileItemUtil__m_write_2__pOO__xFileItem_AbFile(var this : int64; var p_fileItem : int64; var p_file : int64) : int64 {
     var l_fileItem : int64 = p_fileItem
     var l_file : int64 = p_file
-        jm_write_1__hU(l_fileItem, AbFileNativeUtil__s_get_1__hO(l_file))
+        jm_write_1__hU(l_fileItem, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))
         if ((jexc != 0l)) {
 return 0l
 }

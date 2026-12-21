@@ -49,7 +49,7 @@ def TransformInfoObjectConfigGeneratorFactory__new_0() : int64 {
     }
     return this
 }
-def TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(var this : int64; var p_transformInfoInterface : int64) : int64 {
+def TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoInterface(var this : int64; var p_transformInfoInterface : int64) : int64 {
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         var l_type : int64 = jm_getOutputTypeName_0(jm_getObjectConfigInterface_0(l_transformInfoInterface))
         if ((jexc != 0l)) {

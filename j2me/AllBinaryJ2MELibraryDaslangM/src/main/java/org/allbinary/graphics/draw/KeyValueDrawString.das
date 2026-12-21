@@ -42,7 +42,7 @@ def KeyValueDrawString__new_2(var p_label : int64; var p_x : int64) : int64 {
     }
     return this
 }
-def KeyValueDrawString__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_labelWidth : int64 = ji((jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawString__uget_LABEL(this)) - jm_length_0(KeyValueDrawString__uget_LABEL(this))))
         if ((jexc != 0l)) {
@@ -55,10 +55,10 @@ return 0l
 }
     return 0l
 }
-def KeyValueDrawString__m_paint_2__pOI(var this : int64; var p_graphics : int64; var p_y : int64) : int64 {
+def KeyValueDrawString__m_paint_2__pOI__xGraphics_int(var this : int64; var p_graphics : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_y : int64 = p_y
-        jm_process_1__hO(KeyValueDrawString__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(KeyValueDrawString__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

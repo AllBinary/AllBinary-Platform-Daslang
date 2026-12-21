@@ -57,10 +57,10 @@ def LayerManagerEventHandler__new_0() : int64 {
     }
     return this
 }
-def LayerManagerEventHandler__m_addListener_1__pO(var this : int64; var p_layerManagerEventListener : int64) : int64 {
+def LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener(var this : int64; var p_layerManagerEventListener : int64) : int64 {
     var l_layerManagerEventListener : int64 = p_layerManagerEventListener
-        if (jt(jnot(jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)))) {
-            jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
+        if (jt(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)))) {
+            jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -78,25 +78,25 @@ return 0l
 }
     return 0l
 }
-def LayerManagerEventHandler__m_removeListener_1__pO(var this : int64; var p_eventListenerInterface : int64) : int64 {
+def LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface(var this : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventListenerInterface : int64 = p_eventListenerInterface
-        jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
+        jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def LayerManagerEventHandler__m_fireEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         {
             var l_index : int64 = jm_size_0(LayerManagerEventHandler__uget_list(this))
-            var jfirst_N68378 : bool = true
+            var jfirst_N68384 : bool = true
             while (true) {
-                jfirst_N68378 = false
+                jfirst_N68384 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
@@ -105,7 +105,7 @@ def LayerManagerEventHandler__m_fireEvent_1__pO(var this : int64; var p_eventObj
                 if ((jexc != 0l)) {
 break
 }
-                jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+                jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
                 if ((jexc != 0l)) {
 break
 }
@@ -127,19 +127,19 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def LayerManagerEventHandler__m_fireDeleteEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         {
             var l_index : int64 = jm_size_0(LayerManagerEventHandler__uget_list(this))
-            var jfirst_N68870 : bool = true
+            var jfirst_N68876 : bool = true
             while (true) {
-                jfirst_N68870 = false
+                jfirst_N68876 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
@@ -148,7 +148,7 @@ def LayerManagerEventHandler__m_fireDeleteEvent_1__pO(var this : int64; var p_ev
                 if ((jexc != 0l)) {
 break
 }
-                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+                jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
                 if ((jexc != 0l)) {
 break
 }
@@ -181,7 +181,7 @@ return 0l
 break
 }
                 l_layerManagerEventListenerInterface = (l_eventListenerInterface)
-                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+                jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
                 if ((jexc != 0l)) {
 break
 }
@@ -205,11 +205,11 @@ return 0l
 }
     return 0l
 }
-def LayerManagerEventHandler__m_process_2__pOO(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
+def LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     var l_eventListenerInterface : int64 = p_eventListenerInterface
         var l_layerManagerEventListenerInterface : int64 = (l_eventListenerInterface)
-        jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+        jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }

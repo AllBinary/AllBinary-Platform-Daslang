@@ -35,7 +35,7 @@ def NumberOnOwnGroupSequenceAI__new_4(var p_numberOnSameTeam : int64; var p_arti
     }
     return this
 }
-def NumberOnOwnGroupSequenceAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         var l_layerInterface : int64 = jm_getOwnerLayerInterface_0(this)
         if ((jexc != 0l)) {
@@ -46,7 +46,7 @@ return 0l
 return 0l
 }
         if (jt(jb((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index)))) {
-            var l_size : int64 = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
+            var l_size : int64 = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -57,7 +57,7 @@ return 0l
 }
             }
         }
-        SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+        SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if ((jexc != 0l)) {
 return 0l
 }

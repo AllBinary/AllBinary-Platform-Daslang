@@ -30,7 +30,7 @@ def SpecialLeftGameInputProcessor__new_1(var p_collidableDestroyableDamageableLa
     }
     return this
 }
-def SpecialLeftGameInputProcessor__m_processEvent_2__pOO(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def SpecialLeftGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
         jm_left_0(SpecialLeftGameInputProcessor__uget_collidableDestroyableDamageableLayer(this))

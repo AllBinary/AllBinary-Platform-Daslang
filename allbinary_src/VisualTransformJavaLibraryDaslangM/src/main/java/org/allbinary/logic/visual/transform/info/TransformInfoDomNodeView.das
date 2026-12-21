@@ -86,7 +86,7 @@ def TransformInfoDomNodeView__new_b_1(var p_name : int64) : int64 {
     }
     return this
 }
-def TransformInfoDomNodeView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_transformInfoData : int64 = TransformInfoData__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -108,7 +108,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setNamedItem_1__hO(l_componentNodeAttributes, l_viewNameAttr)
+        jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes, l_viewNameAttr)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -121,7 +121,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setNamedItem_1__hO(l_componentNodeAttributes, l_mappedNameAttr)
+            jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes, l_mappedNameAttr)
             if ((jexc != 0l)) {
 return 0l
 }

@@ -52,7 +52,7 @@ def ThreadUtil__s_getInstance_0() : int64 {
     ThreadUtil__clinit()
         return ThreadUtil__sget_instance()
 }
-def ThreadUtil__m_isRunning_1__pO(var this : int64; var p_thread : int64) : int64 {
+def ThreadUtil__m_isRunning_1__pO__xThread(var this : int64; var p_thread : int64) : int64 {
     var l_thread : int64 = p_thread
         if (jt(jb((jt(jb((l_thread != 0l))) && jt(jm_isAlive_0(l_thread)))))) {
             return 1l
@@ -61,9 +61,9 @@ def ThreadUtil__m_isRunning_1__pO(var this : int64; var p_thread : int64) : int6
         }
     return 0l
 }
-def ThreadUtil__m_join_1__pO(var this : int64; var p_thread : int64) : int64 {
+def ThreadUtil__m_join_1__pO__xThread(var this : int64; var p_thread : int64) : int64 {
     var l_thread : int64 = p_thread
-        if (jt(jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread))) {
+        if (jt(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread))) {
             jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str("Waiting for Thread To Join/End"), this, ThreadUtil__uget_JOIN(this))
             if ((jexc != 0l)) {
 return 0l

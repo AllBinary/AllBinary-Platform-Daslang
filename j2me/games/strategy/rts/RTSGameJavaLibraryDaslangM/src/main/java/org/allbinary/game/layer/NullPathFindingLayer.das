@@ -74,7 +74,7 @@ return 0l
 }
     return 0l
 }
-def NullPathFindingLayer__m_handleCost_1__pO(var this : int64; var p_ownerLayer : int64) : int64 {
+def NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface(var this : int64; var p_ownerLayer : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -96,7 +96,7 @@ return 0l
 }
     return 0l
 }
-def NullPathFindingLayer__m_setTarget_1__pO(var this : int64; var p_targetGameLayer : int64) : int64 {
+def NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface(var this : int64; var p_targetGameLayer : int64) : int64 {
     var l_targetGameLayer : int64 = p_targetGameLayer
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -104,7 +104,7 @@ return 0l
 }
     return 0l
 }
-def NullPathFindingLayer__m_init_2__pOO(var this : int64; var p_geographicMapCellHistory : int64; var p_geographicMapCellPositionBasicArrayList : int64) : int64 {
+def NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(var this : int64; var p_geographicMapCellHistory : int64; var p_geographicMapCellPositionBasicArrayList : int64) : int64 {
     var l_geographicMapCellHistory : int64 = p_geographicMapCellHistory
     var l_geographicMapCellPositionBasicArrayList : int64 = p_geographicMapCellPositionBasicArrayList
         jthrow(RuntimeException__new_0())
@@ -113,7 +113,7 @@ return 0l
 }
     return 0l
 }
-def NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -121,7 +121,7 @@ return 0l
 }
     return 0l
 }
-def NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(var this : int64; var p_pathsList : int64) : int64 {
+def NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(var this : int64; var p_pathsList : int64) : int64 {
     var l_pathsList : int64 = p_pathsList
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -129,7 +129,7 @@ return 0l
 }
     return 0l
 }
-def NullPathFindingLayer__m_teleportTo_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -190,7 +190,7 @@ return 0l
 }
     return 0l
 }
-def NullPathFindingLayer__m_buildingChase_2__pOO(var this : int64; var p_allbinaryLayer : int64; var p_cellPosition : int64) : int64 {
+def NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(var this : int64; var p_allbinaryLayer : int64; var p_cellPosition : int64) : int64 {
     var l_allbinaryLayer : int64 = p_allbinaryLayer
     var l_cellPosition : int64 = p_cellPosition
         jthrow(RuntimeException__new_0())

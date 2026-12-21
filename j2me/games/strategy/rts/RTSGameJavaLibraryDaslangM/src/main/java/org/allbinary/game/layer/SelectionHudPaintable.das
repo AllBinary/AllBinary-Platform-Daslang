@@ -66,7 +66,7 @@ def SelectionHudPaintable__new_0() : int64 {
     }
     return this
 }
-def SelectionHudPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_commonButtons : int64 = CommonButtons__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -127,7 +127,7 @@ def SelectionHudPaintable__m_updateInfo_0(var this : int64) : int64 {
 def SelectionHudPaintable__m_getPrimitiveLongUtil_0(var this : int64) : int64 {
         return SelectionHudPaintable__uget_primitiveLongUtil(this)
 }
-def SelectionHudPaintable__m_setAnimationInterface_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         SelectionHudPaintable__uset_animationInterface(this, l_animationInterface)
     return 0l
@@ -143,7 +143,7 @@ def SelectionHudPaintable__m_setName_1__pS(var this : int64; var p_name : int64)
 def SelectionHudPaintable__m_getName_0(var this : int64) : int64 {
         return SelectionHudPaintable__uget_name(this)
 }
-def SelectionHudPaintable__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         SelectionHudPaintable__uset_basicColor(this, l_basicColor)
         jm_setColor_1__hI(this, jm_intValue_0(l_basicColor))
@@ -177,9 +177,9 @@ def SelectionHudPaintable__m_getHeight_0(var this : int64) : int64 {
 def SelectionHudPaintable__m_getX_0(var this : int64) : int64 {
         return SelectionHudPaintable__uget_x(this)
 }
-def SelectionHudPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def SelectionHudPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

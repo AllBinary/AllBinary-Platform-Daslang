@@ -48,7 +48,7 @@ def OpenGLESImageExclusionUtil__s_getInstance_0() : int64 {
     OpenGLESImageExclusionUtil__clinit()
         return OpenGLESImageExclusionUtil__sget_instance()
 }
-def OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(var this : int64; var p_image : int64) : int64 {
+def OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         return 0l
 }

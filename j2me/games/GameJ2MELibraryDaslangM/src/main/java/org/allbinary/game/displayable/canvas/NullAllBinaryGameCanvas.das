@@ -46,7 +46,7 @@ return 0l
 }
     return 0l
 }
-def NullAllBinaryGameCanvas__m_addCommand_1__pO(var this : int64; var p_cmd : int64) : int64 {
+def NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand(var this : int64; var p_cmd : int64) : int64 {
     var l_cmd : int64 = p_cmd
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -68,7 +68,7 @@ return 0l
 }
     return 0l
 }
-def NullAllBinaryGameCanvas__m_removeCommand_1__pO(var this : int64; var p_cmd : int64) : int64 {
+def NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand(var this : int64; var p_cmd : int64) : int64 {
     var l_cmd : int64 = p_cmd
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -76,7 +76,7 @@ return 0l
 }
     return 0l
 }
-def NullAllBinaryGameCanvas__m_setCommandListener_1__pO(var this : int64; var p_l : int64) : int64 {
+def NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener(var this : int64; var p_l : int64) : int64 {
     var l_l : int64 = p_l
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

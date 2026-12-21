@@ -181,11 +181,11 @@ return 0l
 break
 }
                     if (jt(jnot(jm_isClosed_0(l_sqlConnection)))) {
-                        jm_remove_1__hO(l_connectionVector, l_sqlConnection)
+                        jm_remove_1__hO__xConnection(l_connectionVector, l_sqlConnection)
                         if ((jexc != 0l)) {
 break
 }
-                        jm_put_2__hSO(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector)
+                        jm_put_2__hSO__xString_BasicArrayList(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector)
                         if ((jexc != 0l)) {
 break
 }
@@ -252,7 +252,7 @@ return 0l
         }
         return DriverManager__s_getConnection_1__hS(l_url)
 }
-def SqlConnectionPool__m_add_2__pSO(var this : int64; var p_url : int64; var p_sqlConnection : int64) : int64 {
+def SqlConnectionPool__m_add_2__pSO__xString_Connection(var this : int64; var p_url : int64; var p_sqlConnection : int64) : int64 {
     var l_url : int64 = p_url
     var l_sqlConnection : int64 = p_sqlConnection
         if (jt(jnot(jm_isClosed_0(l_sqlConnection)))) {
@@ -266,7 +266,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_add_1__hO(l_connectionVector, l_sqlConnection)
+                jm_add_1__hO__xConnection(l_connectionVector, l_sqlConnection)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -281,11 +281,11 @@ return 0l
 return 0l
 }
                 }
-                jm_add_1__hO(l_connectionVector, l_sqlConnection)
+                jm_add_1__hO__xConnection(l_connectionVector, l_sqlConnection)
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_put_2__hSO(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector)
+                jm_put_2__hSO__xString_BasicArrayList(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector)
                 if ((jexc != 0l)) {
 return 0l
 }

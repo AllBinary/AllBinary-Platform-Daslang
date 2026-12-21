@@ -44,9 +44,9 @@ return 0l
 def Points__m_getPoints_0(var this : int64) : int64 {
         return Points__uget_pointVector(this)
 }
-def Points__m_addPoints_1__pO(var this : int64; var p_vector : int64) : int64 {
+def Points__m_addPoints_1__pO__xBasicArrayList(var this : int64; var p_vector : int64) : int64 {
     var l_vector : int64 = p_vector
-        jm_addAll2_1__hO(Points__uget_pointVector(this), l_vector)
+        jm_addAll2_1__hO__xBasicArrayList(Points__uget_pointVector(this), l_vector)
         if ((jexc != 0l)) {
 return 0l
 }

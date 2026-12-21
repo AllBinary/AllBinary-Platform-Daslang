@@ -56,7 +56,7 @@ def CountedLayerInterfaceFactoryPart__init_2(var this : int64; var p_total : int
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_2__hIO(this, l_total, l_countedPickedUpLayerInterfaceFactory)
+        jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(this, l_total, l_countedPickedUpLayerInterfaceFactory)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -71,7 +71,7 @@ def CountedLayerInterfaceFactoryPart__new_2(var p_total : int64; var p_countedPi
     }
     return this
 }
-def CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -87,17 +87,17 @@ return 0l
 }
     return 0l
 }
-def CountedLayerInterfaceFactoryPart__m_init_2__pIO(var this : int64; var p_total : int64; var p_countedPickedUpLayerInterfaceFactory : int64) : int64 {
+def CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory(var this : int64; var p_total : int64; var p_countedPickedUpLayerInterfaceFactory : int64) : int64 {
     var l_total : int64 = p_total
     var l_countedPickedUpLayerInterfaceFactory : int64 = p_countedPickedUpLayerInterfaceFactory
-        jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this, l_countedPickedUpLayerInterfaceFactory)
+        jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory)
         if ((jexc != 0l)) {
 return 0l
 }
         CountedLayerInterfaceFactoryPart__uset_total(this, l_total)
     return 0l
 }
-def CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(var this : int64; var p_hashtable : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int(var this : int64; var p_hashtable : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_hashtable : int64 = p_hashtable
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -107,7 +107,7 @@ def CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(var this : int64; v
             if ((jexc != 0l)) {
 return 0l
 }
-            return jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z)
+            return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z)
         } else {
             jthrow(Exception__new_1(jr_str("No more left. Could use a listener to automatically remove")))
             if ((jexc != 0l)) {
@@ -129,22 +129,22 @@ return 0l
         CountedLayerInterfaceFactoryPart__uset_myFontProcessor(this, CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor(this))
     return 0l
 }
-def CountedLayerInterfaceFactoryPart__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
 def CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0(var this : int64) : int64 {
         return CountedLayerInterfaceFactoryPart__uget_animationInterface(this)
 }
-def CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         CountedLayerInterfaceFactoryPart__uset_animationInterface(this, l_animationInterface)
     return 0l
@@ -163,7 +163,7 @@ def CountedLayerInterfaceFactoryPart__m_getTotalString_0(var this : int64) : int
 def CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0(var this : int64) : int64 {
         return CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory(this)
 }
-def CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO(var this : int64; var p_countedPickedUpLayerInterfaceFactory : int64) : int64 {
+def CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory(var this : int64; var p_countedPickedUpLayerInterfaceFactory : int64) : int64 {
     var l_countedPickedUpLayerInterfaceFactory : int64 = p_countedPickedUpLayerInterfaceFactory
         CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory)
     return 0l

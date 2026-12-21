@@ -52,7 +52,7 @@ return 0l
 }
     return 0l
 }
-def RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO(var this : int64; var p_value : int64) : int64 {
+def RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -89,7 +89,7 @@ return 0l
 }
     return 0l
 }
-def RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO(var this : int64; var p_categoryHierarchyInterface : int64) : int64 {
+def RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface(var this : int64; var p_categoryHierarchyInterface : int64) : int64 {
     var l_categoryHierarchyInterface : int64 = p_categoryHierarchyInterface
         jthrow(Exception__new_1(jr_str("Not Root")))
         if ((jexc != 0l)) {
@@ -97,7 +97,7 @@ return 0l
 }
     return 0l
 }
-def RootCategoryPropertiesAbstract__m_getPath_1__pO(var this : int64; var p_categoryHierarchyInterface : int64) : int64 {
+def RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface(var this : int64; var p_categoryHierarchyInterface : int64) : int64 {
     var l_categoryHierarchyInterface : int64 = p_categoryHierarchyInterface
         return AbPath__s_createAbPath_0()
 }
@@ -132,7 +132,7 @@ return 0l
 def RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

@@ -81,7 +81,7 @@ return 0l
 }
     return 0l
 }
-def FrameLog__m_addActions_1__pO(var this : int64; var p_vectorOfStrings : int64) : int64 {
+def FrameLog__m_addActions_1__pO__xBasicArrayList(var this : int64; var p_vectorOfStrings : int64) : int64 {
     var l_vectorOfStrings : int64 = p_vectorOfStrings
         var l_size : int64 = jm_size_0(l_vectorOfStrings)
         if ((jexc != 0l)) {
@@ -98,7 +98,7 @@ return 0l
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            jm_addAction_1__hO(this, jm_get_1__hI(l_vectorOfStrings, l_index))
+            jm_addAction_1__hO__xString(this, jm_get_1__hI(l_vectorOfStrings, l_index))
             if ((jexc != 0l)) {
 break
 }

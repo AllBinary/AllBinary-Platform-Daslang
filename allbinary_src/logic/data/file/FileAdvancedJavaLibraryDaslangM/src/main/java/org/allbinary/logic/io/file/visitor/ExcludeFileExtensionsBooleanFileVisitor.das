@@ -30,14 +30,14 @@ def ExcludeFileExtensionsBooleanFileVisitor__new_1(var p_filterStringBasicArrayL
     }
     return this
 }
-def ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO(var this : int64; var p_file : int64) : int64 {
+def ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
         if (jt(jb((jm_size_0(jm_getFilterStringBasicArrayList_0(this)) == 0l)))) {
             return 1l
         }
-        return BooleanFileVisitor__m_visit_1__hO(this, l_file)
+        return BooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file)
 }
-def ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS(var this : int64; var p_file : int64; var p_fileNameString : int64) : int64 {
+def ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String(var this : int64; var p_file : int64; var p_fileNameString : int64) : int64 {
     var l_file : int64 = p_file
     var l_fileNameString : int64 = p_fileNameString
         var l_fileNameAndExtension : int64 = jm_getPath_0(l_file)

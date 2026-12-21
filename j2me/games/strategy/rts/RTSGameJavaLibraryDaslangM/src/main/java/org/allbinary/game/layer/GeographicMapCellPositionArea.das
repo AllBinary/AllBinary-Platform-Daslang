@@ -64,7 +64,7 @@ def GeographicMapCellPositionArea__new_1(var p_layerInterface : int64) : int64 {
     }
     return this
 }
-def GeographicMapCellPositionArea__m_update_1__pO(var this : int64; var p_geographicMapInterface : int64) : int64 {
+def GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap(var this : int64; var p_geographicMapInterface : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
         GeographicMapCellPositionArea__uset_occupyingGeographicMapCellPositionList(this, jm_getAllXY_5__hOOIIO(GeographicMapCellPositionArea__uget_layerCoveringCellPositionsUtil(this), l_geographicMapInterface, GeographicMapCellPositionArea__uget_layerInterface(this), jm_getXP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), jm_getYP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), GeographicMapCellPositionArea__uget_reusableOccupyingGeographicMapCellPositionList(this)))
         if ((jexc != 0l)) {

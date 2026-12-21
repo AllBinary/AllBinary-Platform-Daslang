@@ -39,7 +39,7 @@ def AbstractInputAutomationWorker__new_1(var p_inputAutomationActionInterface : 
     }
     return this
 }
-def AbstractInputAutomationWorker__m_setThread_1__pO(var this : int64; var p_thread : int64) : int64 {
+def AbstractInputAutomationWorker__m_setThread_1__pO__xThread(var this : int64; var p_thread : int64) : int64 {
     var l_thread : int64 = p_thread
     return 0l
 }
@@ -166,7 +166,7 @@ return 0l
 def AbstractInputAutomationWorker__m_getInputAutomationActionInterface_0(var this : int64) : int64 {
         return AbstractInputAutomationWorker__uget_inputAutomationActionInterface(this)
 }
-def AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO(var this : int64; var p_inputAutomationActionInterface : int64) : int64 {
+def AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO__xInputAutomationActionInterface(var this : int64; var p_inputAutomationActionInterface : int64) : int64 {
     var l_inputAutomationActionInterface : int64 = p_inputAutomationActionInterface
         AbstractInputAutomationWorker__uset_inputAutomationActionInterface(this, l_inputAutomationActionInterface)
     return 0l
@@ -174,7 +174,7 @@ def AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO(var
 def AbstractInputAutomationWorker__m_getCaptureWorker_0(var this : int64) : int64 {
         return AbstractInputAutomationWorker__uget_captureWorkerInterface(this)
 }
-def AbstractInputAutomationWorker__m_setCaptureWorker_1__pO(var this : int64; var p_captureWorkerInterface : int64) : int64 {
+def AbstractInputAutomationWorker__m_setCaptureWorker_1__pO__xCaptureWorkerInterface(var this : int64; var p_captureWorkerInterface : int64) : int64 {
     var l_captureWorkerInterface : int64 = p_captureWorkerInterface
         AbstractInputAutomationWorker__uset_captureWorkerInterface(this, l_captureWorkerInterface)
     return 0l
@@ -182,7 +182,7 @@ def AbstractInputAutomationWorker__m_setCaptureWorker_1__pO(var this : int64; va
 def AbstractInputAutomationWorker__m_getImageComparisonWorker_0(var this : int64) : int64 {
         return AbstractInputAutomationWorker__uget_imageComparisonWorker(this)
 }
-def AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO(var this : int64; var p_imageComparisonWorker : int64) : int64 {
+def AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO__xImageComparisonWorker(var this : int64; var p_imageComparisonWorker : int64) : int64 {
     var l_imageComparisonWorker : int64 = p_imageComparisonWorker
         AbstractInputAutomationWorker__uset_imageComparisonWorker(this, l_imageComparisonWorker)
     return 0l
@@ -190,7 +190,7 @@ def AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO(var this : i
 def AbstractInputAutomationWorker__m_getMotionRectanglesWorker_0(var this : int64) : int64 {
         return AbstractInputAutomationWorker__uget_motionRectanglesWorker(this)
 }
-def AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO(var this : int64; var p_motionRectanglesWorker : int64) : int64 {
+def AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO__xMotionRectanglesWorker(var this : int64; var p_motionRectanglesWorker : int64) : int64 {
     var l_motionRectanglesWorker : int64 = p_motionRectanglesWorker
         AbstractInputAutomationWorker__uset_motionRectanglesWorker(this, l_motionRectanglesWorker)
     return 0l

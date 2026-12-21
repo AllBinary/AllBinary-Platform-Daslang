@@ -49,10 +49,10 @@ def GeographicMapCellPositionEventHandler__new_0() : int64 {
     }
     return this
 }
-def GeographicMapCellPositionEventHandler__m_addListener_1__pO(var this : int64; var p_miniMapLayer : int64) : int64 {
+def GeographicMapCellPositionEventHandler__m_addListener_1__pO__xMiniMapLayer(var this : int64; var p_miniMapLayer : int64) : int64 {
     var l_miniMapLayer : int64 = p_miniMapLayer
-        if (jt(jnot(jm_contains_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)))) {
-            jm_add_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)
+        if (jt(jnot(jm_contains_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)))) {
+            jm_add_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -70,25 +70,25 @@ return 0l
 }
     return 0l
 }
-def GeographicMapCellPositionEventHandler__m_removeListener_1__pO(var this : int64; var p_eventListenerInterface : int64) : int64 {
+def GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface(var this : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventListenerInterface : int64 = p_eventListenerInterface
-        jm_remove_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_eventListenerInterface)
+        jm_remove_1__hO__xEventListenerInterface(GeographicMapCellPositionEventHandler__uget_list(this), l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         {
             var l_index : int64 = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this))
-            var jfirst_N70527 : bool = true
+            var jfirst_N70533 : bool = true
             while (true) {
-                jfirst_N70527 = false
+                jfirst_N70533 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
@@ -97,7 +97,7 @@ def GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(var this : int64; v
                 if ((jexc != 0l)) {
 break
 }
-                jm_onGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject)
+                jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer, l_eventObject)
                 if ((jexc != 0l)) {
 break
 }
@@ -119,20 +119,20 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         var l_list : int64 = GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList(this)
         {
             var l_index : int64 = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this))
-            var jfirst_N70966 : bool = true
+            var jfirst_N70972 : bool = true
             while (true) {
-                jfirst_N70966 = false
+                jfirst_N70972 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
@@ -141,7 +141,7 @@ def GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(var this : in
                 if ((jexc != 0l)) {
 break
 }
-                jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject)
+                jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer, l_eventObject)
                 if ((jexc != 0l)) {
 break
 }
@@ -171,12 +171,12 @@ return 0l
 }
         {
             var l_index_d1 : int64 = 0l
-            var jfirst_N71374 : bool = true
+            var jfirst_N71380 : bool = true
             while (true) {
-                if ((!jfirst_N71374)) {
+                if ((!jfirst_N71380)) {
                     l_index_d1 = ji((l_index_d1 + 1l))
                 }
-                jfirst_N71374 = false
+                jfirst_N71380 = false
                 if ((!jt(jb((l_index_d1 < l_size))))) {
                     break
                 }
@@ -186,7 +186,7 @@ return 0l
 break
 }
                 l_geographicMapCellPositionEventListenerInterface = (l_eventListenerInterface)
-                jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
+                jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
                 if ((jexc != 0l)) {
 break
 }
@@ -210,11 +210,11 @@ return 0l
 }
     return 0l
 }
-def GeographicMapCellPositionEventHandler__m_process_2__pOO(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
+def GeographicMapCellPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     var l_eventListenerInterface : int64 = p_eventListenerInterface
         var l_geographicMapCellPositionEventListenerInterface : int64 = (l_eventListenerInterface)
-        jm_onGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
+        jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -52,7 +52,7 @@ def InventoryColumnUtil__s_getInstance_0() : int64 {
     InventoryColumnUtil__clinit()
         return InventoryColumnUtil__sget_instance()
 }
-def InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(var this : int64; var p_inventoryEntity : int64; var p_category : int64; var p_column : int64) : int64 {
+def InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String(var this : int64; var p_inventoryEntity : int64; var p_category : int64; var p_column : int64) : int64 {
     var l_inventoryEntity : int64 = p_inventoryEntity
     var l_category : int64 = p_category
     var l_column : int64 = p_column

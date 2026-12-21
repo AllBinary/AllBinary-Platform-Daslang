@@ -61,14 +61,14 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setWaypointBehavior_1__hO(this, WaypointBehaviorBase__new_0())
+        jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this, WaypointBehaviorBase__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
         AdvancedRTSGameLayer__uset_shakeListener(this, jgetf_shakeListener(l_advancedRTSProperties))
         AdvancedRTSGameLayer__uset_vibration(this, jgetf_vibration(l_advancedRTSProperties))
         AdvancedRTSGameLayer__uset_duration(this, jgetf_duration(l_advancedRTSProperties))
-        jm_setParentLayer_1__hO(this, l_parentLayer)
+        jm_setParentLayer_1__hO__xPathFindingLayerInterface(this, l_parentLayer)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -83,9 +83,9 @@ def AdvancedRTSGameLayer__new_18(var p_remoteInfo : int64; var p_parentLayer : i
     }
     return this
 }
-def AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(var this : int64; var p_geographicMapInterface : int64) : int64 {
+def AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(var this : int64; var p_geographicMapInterface : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
-        RTSLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface)
+        RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -95,7 +95,7 @@ return 0l
 }
     return 0l
 }
-def AdvancedRTSGameLayer__m_initVisibility_1__pO(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
+def AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
         var l_advancedRTSPlayerLayerInterface : int64 = l_rtsPlayerLayerInterface
         if (jt(jb((jt(jm_isLocalPlayer_0(l_advancedRTSPlayerLayerInterface)) || jt(jb((jm_getGameType_0(l_advancedRTSPlayerLayerInterface) == jgetf_BOT(GameTypeFactory__s_getInstance_0())))))))) {
@@ -111,13 +111,13 @@ return 0l
         }
     return 0l
 }
-def AdvancedRTSGameLayer__m_construct_1__pO(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
+def AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
-        RTSLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+        RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+        jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -156,7 +156,7 @@ return 0l
 def AdvancedRTSGameLayer__m_getParentLayer_0(var this : int64) : int64 {
         return AdvancedRTSGameLayer__uget_parentLayer(this)
 }
-def AdvancedRTSGameLayer__m_setParentLayer_1__pO(var this : int64; var p_parentLayer : int64) : int64 {
+def AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface(var this : int64; var p_parentLayer : int64) : int64 {
     var l_parentLayer : int64 = p_parentLayer
         AdvancedRTSGameLayer__uset_parentLayer(this, l_parentLayer)
     return 0l
@@ -164,7 +164,7 @@ def AdvancedRTSGameLayer__m_setParentLayer_1__pO(var this : int64; var p_parentL
 def AdvancedRTSGameLayer__m_getWaypointBehavior_0(var this : int64) : int64 {
         return AdvancedRTSGameLayer__uget_waypointBehaviorBase(this)
 }
-def AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO(var this : int64; var p_unitWaypointHelper : int64) : int64 {
+def AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase(var this : int64; var p_unitWaypointHelper : int64) : int64 {
     var l_unitWaypointHelper : int64 = p_unitWaypointHelper
         AdvancedRTSGameLayer__uset_waypointBehaviorBase(this, l_unitWaypointHelper)
     return 0l
@@ -193,14 +193,14 @@ def AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0(var this : int64)
         }
         return 0l
 }
-def AdvancedRTSGameLayer__m_buildingChase_2__pOO(var this : int64; var p_allbinaryLayer : int64; var p_cellPosition : int64) : int64 {
+def AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(var this : int64; var p_allbinaryLayer : int64; var p_cellPosition : int64) : int64 {
     var l_allbinaryLayer : int64 = p_allbinaryLayer
     var l_cellPosition : int64 = p_cellPosition
         var l_geographicMapCellPosition : int64 = jm_getCurrentGeographicMapCellPosition_0(this)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_buildingDirection : int64 = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
+        var l_buildingDirection : int64 = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -347,7 +347,7 @@ def AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0(var th
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_update_1__hO(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
+        jm_update_1__hO__xBasicGeographicMap(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -390,7 +390,7 @@ return 0l
         }
     return 0l
 }
-def AdvancedRTSGameLayer__m_onDestroyed_1__pO(var this : int64; var p_destroyedEvent : int64) : int64 {
+def AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent(var this : int64; var p_destroyedEvent : int64) : int64 {
     var l_destroyedEvent : int64 = p_destroyedEvent
         while (true) {
             var l_layerInterface : int64 = jm_getLayerInterface_0(l_destroyedEvent)

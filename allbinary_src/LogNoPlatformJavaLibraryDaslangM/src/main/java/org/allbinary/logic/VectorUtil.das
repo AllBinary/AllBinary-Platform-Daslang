@@ -43,12 +43,12 @@ def VectorUtil__s_getInstance_0() : int64 {
     VectorUtil__clinit()
         return VectorUtil__sget_instance()
 }
-def VectorUtil__m_getSize_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def VectorUtil__m_getSize_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         var l_vector : int64 = l_anyType
         return jm_size_0(l_vector)
 }
-def VectorUtil__m_elementAt_2__pOI(var this : int64; var p_anyType : int64; var p_index : int64) : int64 {
+def VectorUtil__m_elementAt_2__pOI__xAny_int(var this : int64; var p_anyType : int64; var p_index : int64) : int64 {
     var l_anyType : int64 = p_anyType
     var l_index : int64 = p_index
         var l_vector : int64 = l_anyType

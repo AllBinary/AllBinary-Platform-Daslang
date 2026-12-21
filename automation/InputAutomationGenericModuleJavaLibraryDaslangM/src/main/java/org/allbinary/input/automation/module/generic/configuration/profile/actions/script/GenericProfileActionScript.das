@@ -41,7 +41,7 @@ return 0l
 }
         GenericProfileActionScript__initFields(this)
         GenericProfileActionScript__uset_genericProfileActionJPanel(this, l_genericProfileActionJPanel)
-        jm_setProfileActionConditionInterfaceVector_1__hO(this, BasicArrayListD__new_0())
+        jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -70,7 +70,7 @@ return 0l
 break
 }
                 if (jt(jb((jm_getNodeType_0(l_actionConditionNode) == Node__sget_ELEMENT_NODE())))) {
-                    jm_addCondition_1__hU(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO(l_actionConditionNode))
+                    jm_addCondition_1__hU(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionConditionNode))
                     if ((jexc != 0l)) {
 break
 }
@@ -105,7 +105,7 @@ def GenericProfileActionScript__init_1(var this : int64; var p_genericProfileAct
     }
     GenericProfileActionScript__initFields(this)
         GenericProfileActionScript__uset_genericProfileActionJPanel(this, l_genericProfileActionJPanel)
-        jm_setProfileActionConditionInterfaceVector_1__hO(this, BasicArrayListD__new_0())
+        jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -120,33 +120,33 @@ def GenericProfileActionScript__new_1(var p_genericProfileActionJPanel : int64) 
     }
     return this
 }
-def GenericProfileActionScript__m_addCondition_1__pO(var this : int64; var p_profileActionScriptNodeInterface : int64) : int64 {
+def GenericProfileActionScript__m_addCondition_1__pO__xProfileActionScriptNodeInterface(var this : int64; var p_profileActionScriptNodeInterface : int64) : int64 {
     var l_profileActionScriptNodeInterface : int64 = p_profileActionScriptNodeInterface
         jm_putF_3__hSOS(GenericProfileActionScript__uget_logUtil(this), jgetf_START(GenericProfileActionScript__uget_commonStrings(this)), this, jr_str("addCondition"))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(jm_getProfileActionConditionInterfaceVector_0(this), l_profileActionScriptNodeInterface)
+        jm_add_1__hO__xProfileActionScriptNodeInterface(jm_getProfileActionConditionInterfaceVector_0(this), l_profileActionScriptNodeInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(this, l_profileActionScriptNodeInterface)
+        jm_add_1__hO__xProfileActionScriptNodeInterface(this, l_profileActionScriptNodeInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GenericProfileActionScript__m_removeCondition_1__pO(var this : int64; var p_profileActionScriptNodeInterface : int64) : int64 {
+def GenericProfileActionScript__m_removeCondition_1__pO__xProfileActionScriptNodeInterface(var this : int64; var p_profileActionScriptNodeInterface : int64) : int64 {
     var l_profileActionScriptNodeInterface : int64 = p_profileActionScriptNodeInterface
         jm_putF_3__hSOS(GenericProfileActionScript__uget_logUtil(this), jgetf_START(GenericProfileActionScript__uget_commonStrings(this)), this, jr_str("removeCondition"))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_remove_1__hO(jm_getProfileActionConditionInterfaceVector_0(this), l_profileActionScriptNodeInterface)
+        jm_remove_1__hO__xProfileActionScriptNodeInterface(jm_getProfileActionConditionInterfaceVector_0(this), l_profileActionScriptNodeInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_remove_1__hO(this, l_profileActionScriptNodeInterface)
+        jm_remove_1__hO__xProfileActionScriptNodeInterface(this, l_profileActionScriptNodeInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -166,12 +166,12 @@ return 0l
 def GenericProfileActionScript__m_getProfileActionConditionInterfaceVector_0(var this : int64) : int64 {
         return GenericProfileActionScript__uget_profileActionConditionInterfaceVector(this)
 }
-def GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO(var this : int64; var p_profileActionConditionInterfaceVector : int64) : int64 {
+def GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList(var this : int64; var p_profileActionConditionInterfaceVector : int64) : int64 {
     var l_profileActionConditionInterfaceVector : int64 = p_profileActionConditionInterfaceVector
         GenericProfileActionScript__uset_profileActionConditionInterfaceVector(this, l_profileActionConditionInterfaceVector)
     return 0l
 }
-def GenericProfileActionScript__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def GenericProfileActionScript__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, GenericProfileActionData__sget_SCRIPT())
         if ((jexc != 0l)) {
@@ -200,7 +200,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_profileActionConditionInterface, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_profileActionConditionInterface, l_document))
             if ((jexc != 0l)) {
 break
 }

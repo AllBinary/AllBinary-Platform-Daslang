@@ -43,7 +43,7 @@ def AllBinaryThreedTiledLayerFactory__s_getInstance_0() : int64 {
     AllBinaryThreedTiledLayerFactory__clinit()
         return AllBinaryThreedTiledLayerFactory__sget_instance()
 }
-def AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO(var this : int64; var p_raceTrackInfo : int64; var p_raceTrackData : int64) : int64 {
+def AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData(var this : int64; var p_raceTrackInfo : int64; var p_raceTrackData : int64) : int64 {
     var l_raceTrackInfo : int64 = p_raceTrackInfo
     var l_raceTrackData : int64 = p_raceTrackData
         jthrow(Exception__new_1(jr_str("No Threed")))

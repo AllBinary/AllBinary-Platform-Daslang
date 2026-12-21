@@ -279,7 +279,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        Assertions__s_assertSame_2__hOO(l_a, l_b)
+        Assertions__s_assertSame_2__hOO__xTimeTypeUtil_TimeTypeUtil(l_a, l_b)
         if ((jexc != 0l)) {
 return 0l
 }

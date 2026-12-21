@@ -40,16 +40,16 @@ def MetaView__new_1(var p_transformInfoInterface : int64) : int64 {
     return this
 }
 def MetaView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, MetaView__uget_metasValidation(this))
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, MetaView__uget_metasValidation(this))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def MetaView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def MetaView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
-            return jm_toXmlNode_1__hO(MetaView__uget_metasValidation(this), l_document)
+            return jm_toXmlNode_1__hO__xDocument(MetaView__uget_metasValidation(this), l_document)
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc

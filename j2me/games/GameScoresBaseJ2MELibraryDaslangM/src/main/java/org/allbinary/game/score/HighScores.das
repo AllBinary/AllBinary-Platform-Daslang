@@ -44,7 +44,7 @@ def HighScores__new_3(var p_name : int64; var p_heading : int64; var p_columnTwo
     }
     return this
 }
-def HighScores__m_setList_1__pO(var this : int64; var p_orderedHighScoresList : int64) : int64 {
+def HighScores__m_setList_1__pO__xBasicArrayList(var this : int64; var p_orderedHighScoresList : int64) : int64 {
     var l_orderedHighScoresList : int64 = p_orderedHighScoresList
         HighScores__uset_orderedHighScoresList(this, l_orderedHighScoresList)
     return 0l
@@ -58,9 +58,9 @@ def HighScores__m_getName_0(var this : int64) : int64 {
 def HighScores__m_getTotal_0(var this : int64) : int64 {
         return jm_size_0(jm_getList_0(this))
 }
-def HighScores__m_addHighScore_1__pO(var this : int64; var p_newHighScore : int64) : int64 {
+def HighScores__m_addHighScore_1__pO__xHighScore(var this : int64; var p_newHighScore : int64) : int64 {
     var l_newHighScore : int64 = p_newHighScore
-        jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
+        jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -75,7 +75,7 @@ def HighScores__m_getColumnOneHeading_0(var this : int64) : int64 {
 def HighScores__m_getColumnTwoHeading_0(var this : int64) : int64 {
         return HighScores__uget_columnTwoHeading(this)
 }
-def HighScores__m_isBestScore_1__pO(var this : int64; var p_newHighScore : int64) : int64 {
+def HighScores__m_isBestScore_1__pO__xHighScore(var this : int64; var p_newHighScore : int64) : int64 {
     var l_newHighScore : int64 = p_newHighScore
         return 0l
 }

@@ -55,11 +55,11 @@ def UserEmailEventConfiguration__init_1(var this : int64; var p_hashMap : int64)
         return 0l
     }
     UserEmailEventConfiguration__initFields(this)
-        jm_setName_1__hO(this, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_NAME()))
+        jm_setName_1__hO__xString(this, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_NAME()))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setEventListenerClassPath_1__hO(this, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH()))
+        jm_setEventListenerClassPath_1__hO__xString(this, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH()))
         if ((jexc != 0l)) {
 return 0l
 }

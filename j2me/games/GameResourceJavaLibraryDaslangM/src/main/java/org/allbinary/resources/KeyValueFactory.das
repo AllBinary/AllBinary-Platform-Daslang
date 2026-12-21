@@ -50,9 +50,9 @@ def KeyValueFactory__s_getInstance_0() : int64 {
 }
 def KeyValueFactory__m_get_1__pS(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
-        if (jt(jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key)))) {
+        if (jt(jnot(jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key)))) {
             return l_key
         }
-        return jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key)
+        return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key)
 }
 

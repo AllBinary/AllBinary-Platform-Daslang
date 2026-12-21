@@ -48,12 +48,12 @@ def ArrayUtil__s_getInstance_0() : int64 {
     ArrayUtil__clinit()
         return ArrayUtil__sget_instance()
 }
-def ArrayUtil__m_copyOf_2__pAI(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
+def ArrayUtil__m_copyOf_2__pAI__xAnyA_int(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
     var l_original : int64 = p_original
     var l_newLength : int64 = p_newLength
         return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original))
 }
-def ArrayUtil__m_copyOfType_3__pAIO(var this : int64; var p_original : int64; var p_newLength : int64; var p_newType : int64) : int64 {
+def ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(var this : int64; var p_original : int64; var p_newLength : int64; var p_newType : int64) : int64 {
     var l_original : int64 = p_original
     var l_newLength : int64 = p_newLength
     var l_newType : int64 = p_newType
@@ -67,7 +67,7 @@ return 0l
 }
         return l_copy
 }
-def ArrayUtil__m_copyOfbyte_2__pAI(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
+def ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
     var l_original : int64 = p_original
     var l_newLength : int64 = p_newLength
         var l_copy : int64 = jr_newArray(l_newLength)
@@ -80,7 +80,7 @@ return 0l
 }
         return l_copy
 }
-def ArrayUtil__m_copyOfshort_2__pAI(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
+def ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
     var l_original : int64 = p_original
     var l_newLength : int64 = p_newLength
         var l_copy : int64 = jr_newArray(l_newLength)
@@ -93,7 +93,7 @@ return 0l
 }
         return l_copy
 }
-def ArrayUtil__m_copyOfint_2__pAI(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
+def ArrayUtil__m_copyOfint_2__pAI__xintA_int(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
     var l_original : int64 = p_original
     var l_newLength : int64 = p_newLength
         var l_copy : int64 = jr_newArray(l_newLength)
@@ -106,7 +106,7 @@ return 0l
 }
         return l_copy
 }
-def ArrayUtil__m_copyOflong_2__pAI(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
+def ArrayUtil__m_copyOflong_2__pAI__xlongA_int(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
     var l_original : int64 = p_original
     var l_newLength : int64 = p_newLength
         var l_copy : int64 = jr_newArray(l_newLength)
@@ -119,7 +119,7 @@ return 0l
 }
         return l_copy
 }
-def ArrayUtil__m_copyOfchar_2__pAI(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
+def ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
     var l_original : int64 = p_original
     var l_newLength : int64 = p_newLength
         var l_copy : int64 = jr_newArray(l_newLength)
@@ -132,7 +132,7 @@ return 0l
 }
         return l_copy
 }
-def ArrayUtil__m_copyOffloat_2__pAI(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
+def ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
     var l_original : int64 = p_original
     var l_newLength : int64 = p_newLength
         var l_copy : int64 = jr_newArray(l_newLength)
@@ -145,7 +145,7 @@ return 0l
 }
         return l_copy
 }
-def ArrayUtil__m_copyOfdouble_2__pAI(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
+def ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
     var l_original : int64 = p_original
     var l_newLength : int64 = p_newLength
         var l_copy : int64 = jr_newArray(l_newLength)
@@ -158,7 +158,7 @@ return 0l
 }
         return l_copy
 }
-def ArrayUtil__m_copyOfboolean_2__pAI(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
+def ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(var this : int64; var p_original : int64; var p_newLength : int64) : int64 {
     var l_original : int64 = p_original
     var l_newLength : int64 = p_newLength
         var l_copy : int64 = jr_newArray(l_newLength)
@@ -171,7 +171,7 @@ return 0l
 }
         return l_copy
 }
-def ArrayUtil__m_reverse_1__pA(var this : int64; var p_intArray : int64) : int64 {
+def ArrayUtil__m_reverse_1__pA__xintA(var this : int64; var p_intArray : int64) : int64 {
     var l_intArray : int64 = p_intArray
         var l_length : int64 = ji((jr_alen(l_intArray) - 1l))
         var l_temp : int64 = 0l
@@ -206,7 +206,7 @@ return 0l
 }
     return 0l
 }
-def ArrayUtil__m_flip_3__pAII(var this : int64; var p_intArray : int64; var p_width : int64; var p_height : int64) : int64 {
+def ArrayUtil__m_flip_3__pAII__xintA_int_int(var this : int64; var p_intArray : int64; var p_width : int64; var p_height : int64) : int64 {
     var l_intArray : int64 = p_intArray
     var l_width : int64 = p_width
     var l_height : int64 = p_height
@@ -262,7 +262,7 @@ return 0l
 }
     return 0l
 }
-def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(var this : int64; var p_twoDimensionalIntArray : int64) : int64 {
+def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(var this : int64; var p_twoDimensionalIntArray : int64) : int64 {
     var l_twoDimensionalIntArray : int64 = p_twoDimensionalIntArray
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -331,7 +331,7 @@ return 0l
 }
         return jm_toString_0(l_stringBuffer)
 }
-def ArrayUtil__m_toStringFromObjectArray_1__pA(var this : int64; var p_objectArray : int64) : int64 {
+def ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(var this : int64; var p_objectArray : int64) : int64 {
     var l_objectArray : int64 = p_objectArray
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -367,7 +367,7 @@ return 0l
 }
         return jm_toString_0(l_stringBuffer)
 }
-def ArrayUtil__m_toStringFromByteArray_1__pA(var this : int64; var p_byteArray : int64) : int64 {
+def ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(var this : int64; var p_byteArray : int64) : int64 {
     var l_byteArray : int64 = p_byteArray
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {

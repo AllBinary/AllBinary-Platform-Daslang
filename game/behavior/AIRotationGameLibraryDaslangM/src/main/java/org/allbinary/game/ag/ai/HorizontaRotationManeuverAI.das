@@ -90,7 +90,7 @@ return 0l
 }
     return 0l
 }
-def HorizontaRotationManeuverAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         var l_rotationAnimationInterface : int64 = (HorizontaRotationManeuverAI__uget_rotationAnimationInterface(this))
         var l_angleIncrementInfo : int64 = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface))

@@ -38,7 +38,7 @@ def AllBinaryEventCircularPool__new_1(var p_max : int64) : int64 {
     }
     return this
 }
-def AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(var this : int64; var p_allBinaryEventObjectFactoryInterface : int64) : int64 {
+def AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface(var this : int64; var p_allBinaryEventObjectFactoryInterface : int64) : int64 {
     var l_allBinaryEventObjectFactoryInterface : int64 = p_allBinaryEventObjectFactoryInterface
         jm_setIndex_1__hI(AllBinaryEventCircularPool__uget_circularIndexUtil(this), 0l)
         if ((jexc != 0l)) {

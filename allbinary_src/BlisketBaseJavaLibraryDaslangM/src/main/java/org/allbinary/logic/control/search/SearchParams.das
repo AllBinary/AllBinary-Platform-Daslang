@@ -162,33 +162,33 @@ def SearchParams__m_getEndPageInt_0(var this : int64) : int64 {
         }
     return 0l
 }
-def SearchParams__m_getParamsNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def SearchParams__m_getParamsNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_paramsNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_PARAMS(), SearchData__sget_PARAMS())
+        var l_paramsNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_PARAMS(), SearchData__sget_PARAMS())
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_paramsNode, jm_getFieldsNode_1__hO(this, l_document))
+        jm_appendChild_1__hO(l_paramsNode, jm_getFieldsNode_1__hO__xDocument(this, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_paramsNode, jm_getOrderNode_1__hO(this, l_document))
+        jm_appendChild_1__hO(l_paramsNode, jm_getOrderNode_1__hO__xDocument(this, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_paramsNode, jm_getSortByNode_1__hO(this, l_document))
+        jm_appendChild_1__hO(l_paramsNode, jm_getSortByNode_1__hO__xDocument(this, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_paramsNode, jm_getLengthNode_1__hO(this, l_document))
+        jm_appendChild_1__hO(l_paramsNode, jm_getLengthNode_1__hO__xDocument(this, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
         return l_paramsNode
 }
-def SearchParams__m_getFieldsNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def SearchParams__m_getFieldsNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_fieldsNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_FIELDS(), jm_toString_0(Integer__new_1(jm_size_0(SearchParams__uget_columnsAndSearchValues(this)))))
+        var l_fieldsNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_FIELDS(), jm_toString_0(Integer__new_1(jm_size_0(SearchParams__uget_columnsAndSearchValues(this)))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -220,7 +220,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, SearchData__sget_FIELD(), l_key, ToDomHelper__s_convertNull_1__hS(l_searchValue)))
+            jm_appendChild_1__hU(l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, SearchData__sget_FIELD(), l_key, ToDomHelper__s_convertNull_1__hS(l_searchValue)))
             if ((jexc != 0l)) {
 break
 }
@@ -231,16 +231,16 @@ return 0l
 }
         return l_fieldsNode
 }
-def SearchParams__m_getOrderNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def SearchParams__m_getOrderNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this)))
+        return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this)))
 }
-def SearchParams__m_getSortByNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def SearchParams__m_getSortByNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this)))
+        return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this)))
 }
-def SearchParams__m_getLengthNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def SearchParams__m_getLengthNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this)))
+        return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this)))
 }
 

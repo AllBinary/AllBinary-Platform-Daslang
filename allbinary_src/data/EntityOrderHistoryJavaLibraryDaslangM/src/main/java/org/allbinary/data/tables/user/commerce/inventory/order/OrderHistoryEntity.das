@@ -42,7 +42,7 @@ def OrderHistoryEntity__new_0() : int64 {
     }
     return this
 }
-def OrderHistoryEntity__m_insert_2__pSO(var this : int64; var p_userName : int64; var p_order : int64) : int64 {
+def OrderHistoryEntity__m_insert_2__pSO__xString_Order(var this : int64; var p_userName : int64; var p_order : int64) : int64 {
     var l_userName : int64 = p_userName
     var l_order : int64 = p_order
         var l_vector : int64 = BasicArrayListD__new_0()
@@ -74,7 +74,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_shippingCost : int64 = jm_getCost_1__hO(l_shippingInterface, l_order)
+            var l_shippingCost : int64 = jm_getCost_1__hO__xOrder(l_shippingInterface, l_order)
             if ((jexc != 0l)) {
 break
 }
@@ -86,7 +86,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_taxRate : int64 = jm_getTaxRate_2__hOO(jm_getInstance_2__hOO(TaxFactory__s_getInstance_0(), l_abeClientInformation, l_storeFrontInterface), l_shippingAddress, l_storeFrontInterface)
+            var l_taxRate : int64 = jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface(jm_getInstance_2__hOO__xAbeClientInformationInterface_StoreFrontInterface(TaxFactory__s_getInstance_0(), l_abeClientInformation, l_storeFrontInterface), l_shippingAddress, l_storeFrontInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -110,7 +110,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_multiply_1__hO(l_tax, l_taxRate)
+            jm_multiply_1__hO__xFloat(l_tax, l_taxRate)
             if ((jexc != 0l)) {
 break
 }
@@ -363,7 +363,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_insert_1__hO(this, l_vector)
+            jm_insert_1__hO__xBasicArrayList(this, l_vector)
             if ((jexc != 0l)) {
 break
 }
@@ -390,10 +390,10 @@ return 0l
 }
     return 0l
 }
-def OrderHistoryEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def OrderHistoryEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         while (true) {
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -451,7 +451,7 @@ break
 break
 }
             }
-            AbSqlBean__m_updateWhere_3__hSSO(this, OrderData__sget_ID(), l_orderId, l_updateHashMap)
+            AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, OrderData__sget_ID(), l_orderId, l_updateHashMap)
             if ((jexc != 0l)) {
 break
 }
@@ -496,7 +496,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_updateWhere_3__hSSO(this, OrderData__sget_ID(), l_orderId, l_updateHashMap)
+            AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, OrderData__sget_ID(), l_orderId, l_updateHashMap)
             if ((jexc != 0l)) {
 break
 }
@@ -517,7 +517,7 @@ return 0l
 }
     return 0l
 }
-def OrderHistoryEntity__m_getStoreOrders_1__pO(var this : int64; var p_storeFrontInterface : int64) : int64 {
+def OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface(var this : int64; var p_storeFrontInterface : int64) : int64 {
     var l_storeFrontInterface : int64 = p_storeFrontInterface
         var l_orderReviewVector : int64 = BasicArrayListD__new_0()
         if ((jexc != 0l)) {
@@ -531,7 +531,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_orderHashMapVector : int64 = AbSqlBean__m_getRows_1__hO(this, l_whereHashMap)
+        var l_orderHashMapVector : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_whereHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -558,7 +558,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_orderReviewVector, l_orderReview)
+            jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview)
             if ((jexc != 0l)) {
 break
 }
@@ -583,7 +583,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_orderHashMapVector : int64 = AbSqlBean__m_getRows_1__hO(this, l_whereHashMap)
+        var l_orderHashMapVector : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_whereHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -610,7 +610,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_orderReviewVector, l_orderReview)
+            jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview)
             if ((jexc != 0l)) {
 break
 }
@@ -637,7 +637,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_orderHashMapVector : int64 = AbSqlBean__m_getRowsWhereBetween_4__hOSSS(this, l_whereHashMap, OrderHistoryData__sget_ORDERDATE(), l_fromDate, l_toDate)
+        var l_orderHashMapVector : int64 = AbSqlBean__m_getRowsWhereBetween_4__hOSSS__xHashMap_String_String_String(this, l_whereHashMap, OrderHistoryData__sget_ORDERDATE(), l_fromDate, l_toDate)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -664,7 +664,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_orderReviewVector, l_orderReview)
+            jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview)
             if ((jexc != 0l)) {
 break
 }
@@ -709,7 +709,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_orderReviewVector, l_orderReview)
+            jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview)
             if ((jexc != 0l)) {
 break
 }
@@ -730,7 +730,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_orderReviewHashMap : int64 = AbSqlBean__m_getRow_1__hO(this, l_whereHashMap)
+        var l_orderReviewHashMap : int64 = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_whereHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -1082,11 +1082,11 @@ def OrderHistoryEntity__m_createTable_0(var this : int64) : int64 {
 def OrderHistoryEntity__m_dropTable_0(var this : int64) : int64 {
         return AbSqlBean__m_dropTable_0(this)
 }
-def OrderHistoryEntity__m_update_2__pOO(var this : int64; var p_whereHashMap : int64; var p_orderHashMap : int64) : int64 {
+def OrderHistoryEntity__m_update_2__pOO__xHashMap_HashMap(var this : int64; var p_whereHashMap : int64; var p_orderHashMap : int64) : int64 {
     var l_whereHashMap : int64 = p_whereHashMap
     var l_orderHashMap : int64 = p_orderHashMap
         while (true) {
-            OrderHistoryEntity__u_updateWhere_2__hOO(this, l_whereHashMap, l_orderHashMap)
+            OrderHistoryEntity__u_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereHashMap, l_orderHashMap)
             if ((jexc != 0l)) {
 break
 }

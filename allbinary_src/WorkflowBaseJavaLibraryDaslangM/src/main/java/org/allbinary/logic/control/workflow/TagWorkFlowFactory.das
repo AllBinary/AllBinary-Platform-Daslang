@@ -49,7 +49,7 @@ def TagWorkFlowFactory__new_0() : int64 {
     }
     return this
 }
-def TagWorkFlowFactory__m_getInstance_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_propertiesHashMap : int64; var p_pageContext : int64) : int64 {
+def TagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext(var this : int64; var p_abeClientInformation : int64; var p_propertiesHashMap : int64; var p_pageContext : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_propertiesHashMap : int64 = p_propertiesHashMap
     var l_pageContext : int64 = p_pageContext
@@ -70,7 +70,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jr_aset(l_classes, 1l, jm_getClass_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str("javax.servlet.jsp.PageContext")))
+            jr_aset(l_classes, 1l, jm_getClass_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str("javax.servlet.jsp.PageContext")))
             if ((jexc != 0l)) {
 break
 }
@@ -82,7 +82,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            return jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params)
+            return jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params)
         }
         if (((jexc != 0l) && (jr_catch(jcid_LicensingException)))) {
             var l_e : int64 = jexc

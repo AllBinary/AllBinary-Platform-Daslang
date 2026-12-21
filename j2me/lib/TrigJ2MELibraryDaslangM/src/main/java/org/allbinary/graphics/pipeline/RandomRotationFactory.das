@@ -52,7 +52,7 @@ def RandomRotationFactory__s_getInstance_0() : int64 {
     RandomRotationFactory__clinit()
         return RandomRotationFactory__sget_instance()
 }
-def RandomRotationFactory__m_getInstanceList_2__pOI(var this : int64; var p_vector : int64; var p_howMuch : int64) : int64 {
+def RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int(var this : int64; var p_vector : int64; var p_howMuch : int64) : int64 {
     var l_vector : int64 = p_vector
     var l_howMuch : int64 = p_howMuch
         var l_graphicsPipe : int64 = BasicGraphicsPipeline__new_1(l_vector)

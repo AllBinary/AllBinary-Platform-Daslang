@@ -43,7 +43,7 @@ def PointsUtil__s_getInstance_0() : int64 {
     PointsUtil__clinit()
         return PointsUtil__sget_instance()
 }
-def PointsUtil__m_doTransforms_3__pOOO(var this : int64; var p_pointVector : int64; var p_angle : int64; var p_fulcrumPoint : int64) : int64 {
+def PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint(var this : int64; var p_pointVector : int64; var p_angle : int64; var p_fulcrumPoint : int64) : int64 {
     var l_pointVector : int64 = p_pointVector
     var l_angle : int64 = p_angle
     var l_fulcrumPoint : int64 = p_fulcrumPoint

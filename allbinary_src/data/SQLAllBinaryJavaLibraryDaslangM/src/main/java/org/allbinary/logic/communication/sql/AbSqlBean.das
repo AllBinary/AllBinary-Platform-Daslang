@@ -151,7 +151,7 @@ return 0l
 }
     return 0l
 }
-def AbSqlBean__m_getField_2__pOS(var this : int64; var p_keysAndValues : int64; var p_requestedField : int64) : int64 {
+def AbSqlBean__m_getField_2__pOS__xHashMap_String(var this : int64; var p_keysAndValues : int64; var p_requestedField : int64) : int64 {
     var l_keysAndValues : int64 = p_keysAndValues
     var l_requestedField : int64 = p_requestedField
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -303,7 +303,7 @@ return 0l
 }
     return 0l
 }
-def AbSqlBean__m_isSubsetOfEntry_3__pSSO(var this : int64; var p_key : int64; var p_value : int64; var p_columnsAndValues : int64) : int64 {
+def AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap(var this : int64; var p_key : int64; var p_value : int64; var p_columnsAndValues : int64) : int64 {
     var l_key : int64 = p_key
     var l_value : int64 = p_value
     var l_columnsAndValues : int64 = p_columnsAndValues
@@ -416,7 +416,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    if (jt(jb((jm_compareTo_1__hO(l_field, jm_get_1__hS(l_columnsAndValues, l_columnName)) != 0l)))) {
+                    if (jt(jb((jm_compareTo_1__hO__xString(l_field, jm_get_1__hS(l_columnsAndValues, l_columnName)) != 0l)))) {
                         return GLOBALS2__sget_NOTASUBSET()
                     }
                     }

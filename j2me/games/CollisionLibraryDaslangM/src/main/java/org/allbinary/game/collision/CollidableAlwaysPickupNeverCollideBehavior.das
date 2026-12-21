@@ -29,7 +29,7 @@ def CollidableAlwaysPickupNeverCollideBehavior__new_0() : int64 {
     }
     return this
 }
-def CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         return jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0())
 }

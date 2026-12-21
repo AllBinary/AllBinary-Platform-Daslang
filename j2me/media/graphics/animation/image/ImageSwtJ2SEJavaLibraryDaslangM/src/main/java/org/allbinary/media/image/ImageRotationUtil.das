@@ -53,14 +53,14 @@ def ImageRotationUtil__new_0() : int64 {
     }
     return this
 }
-def ImageRotationUtil__m_rotateImage_3__pOOI(var this : int64; var p_originalImage : int64; var p_image : int64; var p_totalAngle : int64) : int64 {
+def ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(var this : int64; var p_originalImage : int64; var p_image : int64; var p_totalAngle : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_image : int64 = p_image
     var l_totalAngle : int64 = p_totalAngle
         var l_originalImage2 : int64 = l_originalImage
         if (jt(jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) {
             if (jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE())))) {
-                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+                var l_openGLESImage : int64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -89,7 +89,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
+            jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -101,7 +101,7 @@ return 0l
         }
     return 0l
 }
-def ImageRotationUtil__m_createRotatedImage_2__pOI(var this : int64; var p_originalImage : int64; var p_rotationInDegrees : int64) : int64 {
+def ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(var this : int64; var p_originalImage : int64; var p_rotationInDegrees : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_rotationInDegrees : int64 = p_rotationInDegrees
         return l_originalImage

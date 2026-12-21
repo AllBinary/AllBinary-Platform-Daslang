@@ -35,20 +35,20 @@ def KeyValuePersistance__new_1(var p_recordId : int64) : int64 {
     }
     return this
 }
-def KeyValuePersistance__m_loadAll_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
-        jm_loadAllSize_2__hOI(this, l_abeClientInformation, 1l)
+        jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, 1l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def KeyValuePersistance__m_loadAllSize_2__pOI(var this : int64; var p_abeClientInformation : int64; var p_size : int64) : int64 {
+def KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int(var this : int64; var p_abeClientInformation : int64; var p_size : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_size : int64 = p_size
         var l_recordStore : int64 = NullRecordStore__sget_NULL_RECORD_STORE()
         while (true) {
-            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1l)
+            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1l)
             if ((jexc != 0l)) {
 break
 }
@@ -83,7 +83,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                l_recordAsBytes = jm_getRecord_2__hOI(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id)
+                l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id)
                 if ((jexc != 0l)) {
 break
 }
@@ -132,7 +132,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_add_1__hO(KeyValuePersistance__uget_valueList(this), l_hashtable)
+                    jm_add_1__hO__xABHashtable(KeyValuePersistance__uget_valueList(this), l_hashtable)
                     if ((jexc != 0l)) {
 break
 }
@@ -177,16 +177,16 @@ return 0l
 }
     return 0l
 }
-def KeyValuePersistance__m_save_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_hashtable : int64) : int64 {
+def KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(var this : int64; var p_abeClientInformation : int64; var p_hashtable : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_hashtable : int64 = p_hashtable
         var l_recordStore : int64 = NullRecordStore__sget_NULL_RECORD_STORE()
         while (true) {
-            jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
+            jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
             if ((jexc != 0l)) {
 break
 }
-            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1l)
+            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1l)
             if ((jexc != 0l)) {
 break
 }
@@ -203,7 +203,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_objectArray : int64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+            var l_objectArray : int64 = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
             if ((jexc != 0l)) {
 break
 }
@@ -220,7 +220,7 @@ break
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }
-                jm_writeUTF_1__hO(l_outputStream, jr_aget(l_objectArray, l_index))
+                jm_writeUTF_1__hO__xString(l_outputStream, jr_aget(l_objectArray, l_index))
                 if ((jexc != 0l)) {
 break
 }
@@ -232,7 +232,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                l_value = jm_get_1__hO(l_hashtable, l_anyType)
+                l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType)
                 if ((jexc != 0l)) {
 break
 }
@@ -253,7 +253,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0l, jr_alen(l_savedGameBytes))
+            jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0l, jr_alen(l_savedGameBytes))
             if ((jexc != 0l)) {
 break
 }

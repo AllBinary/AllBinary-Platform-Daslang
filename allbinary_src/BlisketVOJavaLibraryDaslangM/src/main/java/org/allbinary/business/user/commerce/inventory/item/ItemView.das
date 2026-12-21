@@ -34,7 +34,7 @@ def ItemView__new_2(var p_itemInterface : int64; var p_vector : int64) : int64 {
     }
     return this
 }
-def ItemView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ItemView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_hashMap : int64 = jm_toHashMap_0(ItemView__uget_itemInterface(this))
         if ((jexc != 0l)) {
@@ -52,7 +52,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_basicItemView, l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_basicItemView, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -88,7 +88,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if ((jexc != 0l)) {
 break
 }
@@ -101,7 +101,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO(jm_getShippingAddress_0(ItemView__uget_itemInterface(this)), l_document))
+        jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO__xDocument(jm_getShippingAddress_0(ItemView__uget_itemInterface(this)), l_document))
         if ((jexc != 0l)) {
 return 0l
 }

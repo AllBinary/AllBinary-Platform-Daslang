@@ -32,10 +32,10 @@ def ImageComparator__new_1(var p_imageComparatorConstraintsInterface : int64) : 
     }
     return this
 }
-def ImageComparator__m_process_2__pOO(var this : int64; var p_imageComparisonInfo : int64; var p_point : int64) : int64 {
+def ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint(var this : int64; var p_imageComparisonInfo : int64; var p_point : int64) : int64 {
     var l_imageComparisonInfo : int64 = p_imageComparisonInfo
     var l_point : int64 = p_point
-        var l_isCollsionWithAvoidRectangles : int64 = jm_isCollisionWithAvoidRectangles_1__hO(ImageComparator__uget_imageComparatorConstraintsInterface(this), l_point)
+        var l_isCollsionWithAvoidRectangles : int64 = jm_isCollisionWithAvoidRectangles_1__hO__xGPoint(ImageComparator__uget_imageComparatorConstraintsInterface(this), l_point)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -56,7 +56,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_colorCacheable : int64 = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger)
+            var l_colorCacheable : int64 = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -68,7 +68,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_colorCacheable2 : int64 = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger)
+            var l_colorCacheable2 : int64 = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -76,7 +76,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            if (jt(jb((jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 0l, l_point, l_color)) || jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 1l, l_point, l_color2)))))) {
+            if (jt(jb((jt(jm_isColorAllowed_3__hIOO__xint_GPoint_Color(ImageComparator__uget_imageComparatorConstraintsInterface(this), 0l, l_point, l_color)) || jt(jm_isColorAllowed_3__hIOO__xint_GPoint_Color(ImageComparator__uget_imageComparatorConstraintsInterface(this), 1l, l_point, l_color2)))))) {
                 if (jt(jb((jr_iabs(ji((l_rgb1 - l_rgb2))) <= jm_getTolerance_0(l_imageComparisonInfo))))) {
                     jsetf_pixelsThatMatch(l_imageComparisonInfo, ji((jgetf_pixelsThatMatch(l_imageComparisonInfo) + 1l)))
                 } else {
@@ -91,15 +91,15 @@ return 0l
         }
     return 0l
 }
-def ImageComparator__m_compare_5__pOOOOI(var this : int64; var p_bufferedImage1 : int64; var p_bufferedImage2 : int64; var p_frameOne : int64; var p_frameTwo : int64; var p_tolerance : int64) : int64 {
+def ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int(var this : int64; var p_bufferedImage1 : int64; var p_bufferedImage2 : int64; var p_frameOne : int64; var p_frameTwo : int64; var p_tolerance : int64) : int64 {
     var l_bufferedImage1 : int64 = p_bufferedImage1
     var l_bufferedImage2 : int64 = p_bufferedImage2
     var l_frameOne : int64 = p_frameOne
     var l_frameTwo : int64 = p_frameTwo
     var l_tolerance : int64 = p_tolerance
-        return jm_compare_6__hOOOOIS(this, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        return jm_compare_6__hOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String(this, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
 }
-def ImageComparator__m_compare_6__pOOOOIS(var this : int64; var p_bufferedImage1 : int64; var p_bufferedImage2 : int64; var p_frameOne : int64; var p_frameTwo : int64; var p_tolerance : int64; var p_name : int64) : int64 {
+def ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String(var this : int64; var p_bufferedImage1 : int64; var p_bufferedImage2 : int64; var p_frameOne : int64; var p_frameTwo : int64; var p_tolerance : int64; var p_name : int64) : int64 {
     var l_bufferedImage1 : int64 = p_bufferedImage1
     var l_bufferedImage2 : int64 = p_bufferedImage2
     var l_frameOne : int64 = p_frameOne

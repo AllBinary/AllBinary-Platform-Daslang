@@ -98,7 +98,7 @@ return 0l
 }
     return 0l
 }
-def SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA(var this : int64; var p_sequence : int64) : int64 {
+def SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA(var this : int64; var p_sequence : int64) : int64 {
     var l_sequence : int64 = p_sequence
     return 0l
 }
@@ -125,7 +125,7 @@ return 0l
 }
     return 0l
 }
-def SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -141,7 +141,7 @@ def SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(var this : int64; va
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
             if ((jexc != 0l)) {
 break
 }
@@ -152,7 +152,7 @@ return 0l
 }
     return 0l
 }
-def SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -169,7 +169,7 @@ def SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(var this : i
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
+            jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
             if ((jexc != 0l)) {
 break
 }
@@ -183,7 +183,7 @@ return 0l
 def SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0(var this : int64) : int64 {
         return SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this)
 }
-def SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(var this : int64; var p_animationInterfaceArray : int64) : int64 {
+def SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA(var this : int64; var p_animationInterfaceArray : int64) : int64 {
     var l_animationInterfaceArray : int64 = p_animationInterfaceArray
         SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     return 0l

@@ -61,14 +61,14 @@ def ShaderManager__new_2(var p_GL_VERTEX_SHADER : int64; var p_GL_FRAGMENT_SHADE
     }
     return this
 }
-def ShaderManager__m_load_4__pOSAI(var this : int64; var p_gl : int64; var p_resource : int64; var p_shaderAsStringArray : int64; var p_shaderType : int64) : int64 {
+def ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int(var this : int64; var p_gl : int64; var p_resource : int64; var p_shaderAsStringArray : int64; var p_shaderType : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_resource : int64 = p_resource
     var l_shaderAsStringArray : int64 = p_shaderAsStringArray
     var l_shaderType : int64 = p_shaderType
         return ((-1l))
 }
-def ShaderManager__m_loadShader_4__pOSOI(var this : int64; var p_gl : int64; var p_resource : int64; var p_stringList : int64; var p_shaderType : int64) : int64 {
+def ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int(var this : int64; var p_gl : int64; var p_resource : int64; var p_stringList : int64; var p_shaderType : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_resource : int64 = p_resource
     var l_stringList : int64 = p_stringList

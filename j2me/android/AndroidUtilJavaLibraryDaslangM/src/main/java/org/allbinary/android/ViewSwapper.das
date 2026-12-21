@@ -57,12 +57,12 @@ def ViewSwapper__new_2(var p_activity : int64; var p_rootViewId : int64) : int64
     }
     return this
 }
-def ViewSwapper__m_setMainViews_1__pA(var this : int64; var p_viewArray : int64) : int64 {
+def ViewSwapper__m_setMainViews_1__pA__xViewA(var this : int64; var p_viewArray : int64) : int64 {
     var l_viewArray : int64 = p_viewArray
         ViewSwapper__uset_mainViewArray(this, l_viewArray)
     return 0l
 }
-def ViewSwapper__m_setTopViewArray_1__pA(var this : int64; var p_topViewArray : int64) : int64 {
+def ViewSwapper__m_setTopViewArray_1__pA__xViewA(var this : int64; var p_topViewArray : int64) : int64 {
     var l_topViewArray : int64 = p_topViewArray
         ViewSwapper__uset_topViewArray(this, l_topViewArray)
     return 0l

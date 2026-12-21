@@ -36,7 +36,7 @@ def MotionRectangleConstraints__m_getMinDimension_0(var this : int64) : int64 {
 def MotionRectangleConstraints__m_getMaxDimension_0(var this : int64) : int64 {
         return MotionRectangleConstraints__uget_maxDimension(this)
 }
-def MotionRectangleConstraints__m_isTooSmall_1__pO(var this : int64; var p_rectangle : int64) : int64 {
+def MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle(var this : int64; var p_rectangle : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
         if (jt(jb((jt(jb((jgetf_width(l_rectangle) < jgetf_width(jm_getMinDimension_0(this))))) || jt(jb((jgetf_height(l_rectangle) < jgetf_height(jm_getMinDimension_0(this))))))))) {
             return 1l
@@ -45,7 +45,7 @@ def MotionRectangleConstraints__m_isTooSmall_1__pO(var this : int64; var p_recta
         }
     return 0l
 }
-def MotionRectangleConstraints__m_isAreaTooSmall_1__pO(var this : int64; var p_rectangle : int64) : int64 {
+def MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle(var this : int64; var p_rectangle : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
         if (jt(jb((ji((jgetf_width(l_rectangle) * jgetf_height(l_rectangle))) < jm_getMinArea_0(this))))) {
             return 1l
@@ -54,7 +54,7 @@ def MotionRectangleConstraints__m_isAreaTooSmall_1__pO(var this : int64; var p_r
         }
     return 0l
 }
-def MotionRectangleConstraints__m_isTooBig_1__pO(var this : int64; var p_rectangle : int64) : int64 {
+def MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle(var this : int64; var p_rectangle : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
         if (jt(jb((jt(jb((jgetf_width(l_rectangle) > jgetf_width(jm_getMaxDimension_0(this))))) || jt(jb((jgetf_height(l_rectangle) > jgetf_height(jm_getMaxDimension_0(this))))))))) {
             return 1l
@@ -63,7 +63,7 @@ def MotionRectangleConstraints__m_isTooBig_1__pO(var this : int64; var p_rectang
         }
     return 0l
 }
-def MotionRectangleConstraints__m_isValid_3__pOOO(var this : int64; var p_frame : int64; var p_bufferedImage : int64; var p_rectangle : int64) : int64 {
+def MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle(var this : int64; var p_frame : int64; var p_bufferedImage : int64; var p_rectangle : int64) : int64 {
     var l_frame : int64 = p_frame
     var l_bufferedImage : int64 = p_bufferedImage
     var l_rectangle : int64 = p_rectangle
@@ -73,12 +73,12 @@ return 0l
 }
     return 0l
 }
-def MotionRectangleConstraints__m_setMinDimension_1__pO(var this : int64; var p_minDimension : int64) : int64 {
+def MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension(var this : int64; var p_minDimension : int64) : int64 {
     var l_minDimension : int64 = p_minDimension
         MotionRectangleConstraints__uset_minDimension(this, l_minDimension)
     return 0l
 }
-def MotionRectangleConstraints__m_setMaxDimension_1__pO(var this : int64; var p_maxDimension : int64) : int64 {
+def MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension(var this : int64; var p_maxDimension : int64) : int64 {
     var l_maxDimension : int64 = p_maxDimension
         MotionRectangleConstraints__uset_maxDimension(this, l_maxDimension)
     return 0l

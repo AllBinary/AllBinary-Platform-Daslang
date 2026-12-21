@@ -44,11 +44,11 @@ def NoPlayerGameInput__new_0() : int64 {
     }
     return this
 }
-def NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }

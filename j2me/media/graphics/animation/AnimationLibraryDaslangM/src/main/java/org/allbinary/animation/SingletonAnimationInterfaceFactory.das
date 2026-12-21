@@ -36,11 +36,11 @@ def SingletonAnimationInterfaceFactory__m_getInstance_1__pI(var this : int64; va
     var l_instanceId : int64 = p_instanceId
         return SingletonAnimationInterfaceFactory__uget_animationInterface(this)
 }
-def SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         return SingletonAnimationInterfaceFactory__uget_animationInterface(this)
 }
-def SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
     return 0l
 }

@@ -44,7 +44,7 @@ def ImageJ2MEScaleUtil__new_0() : int64 {
     }
     return this
 }
-def ImageJ2MEScaleUtil__m_scaleArray_3__pAII(var this : int64; var p_images : int64; var p_width : int64; var p_height : int64) : int64 {
+def ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(var this : int64; var p_images : int64; var p_width : int64; var p_height : int64) : int64 {
     var l_images : int64 = p_images
     var l_width : int64 = p_width
     var l_height : int64 = p_height
@@ -54,9 +54,9 @@ return 0l
 }
         {
             var l_index : int64 = jr_alen(l_images)
-            var jfirst_N70342 : bool = true
+            var jfirst_N70383 : bool = true
             while (true) {
-                jfirst_N70342 = false
+                jfirst_N70383 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
@@ -71,7 +71,7 @@ return 0l
 }
         return l_scaledImages
 }
-def ImageJ2MEScaleUtil__m_scale_3__pOII(var this : int64; var p_image : int64; var p_width : int64; var p_height : int64) : int64 {
+def ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(var this : int64; var p_image : int64; var p_width : int64; var p_height : int64) : int64 {
     var l_image : int64 = p_image
     var l_width : int64 = p_width
     var l_height : int64 = p_height
@@ -87,7 +87,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_getRGB_7__hAIIIIII(l_image, l_originalData, 0l, jm_getWidth_0(l_image), 0l, 0l, jm_getWidth_0(l_image), jm_getHeight_0(l_image))
+        jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_image, l_originalData, 0l, jm_getWidth_0(l_image), 0l, 0l, jm_getWidth_0(l_image), jm_getHeight_0(l_image))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -102,18 +102,18 @@ return 0l
         var l_dy : int64 = 0l
         {
             var l_index : int64 = l_height
-            var jfirst_N71185 : bool = true
+            var jfirst_N71226 : bool = true
             while (true) {
-                jfirst_N71185 = false
+                jfirst_N71226 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
             l_dy = jishr((ji((l_index * l_heightRatioFactor))), 3l)
             {
                 var l_index2 : int64 = l_width
-                var jfirst_N71244 : bool = true
+                var jfirst_N71285 : bool = true
                 while (true) {
-                    jfirst_N71244 = false
+                    jfirst_N71285 = false
                     if ((!jt(jb((jr_predec(l_index2) >= 0l))))) {
                         break
                     }
@@ -132,7 +132,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_scaledImage : int64 = Image__s_createRGBImage_4__hAIIZ(l_scaledData, l_width, l_height, 1l)
+        var l_scaledImage : int64 = Image__s_createRGBImage_4__hAIIZ__xintA_int_int_boolean(l_scaledData, l_width, l_height, 1l)
         if ((jexc != 0l)) {
 return 0l
 }

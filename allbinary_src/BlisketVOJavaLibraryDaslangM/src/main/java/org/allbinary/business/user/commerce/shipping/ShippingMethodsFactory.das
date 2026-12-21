@@ -28,6 +28,7 @@ def ShippingMethodsFactory__clinit() : int64 {
     }
     ShippingMethodsFactory__sinit = 1l
     Object__clinit()
+    {
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
 return 0l
@@ -60,6 +61,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
+    }
     ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = jr_str("shippingMethods.xml")
     return 0l
 }
@@ -106,7 +108,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_data : int64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath)
+        var l_data : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -141,7 +143,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_shippingMethodNameNode : int64 = DomSearchHelper__s_getNode_2__hSO(ShippingMethodData__sget_NAME(), l_shippingMethodNodeChildren)
+            var l_shippingMethodNameNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(ShippingMethodData__sget_NAME(), l_shippingMethodNodeChildren)
             if ((jexc != 0l)) {
 break
 }
@@ -149,15 +151,15 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_shippingMethodClassName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode)
+            var l_shippingMethodClassName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode)
             if ((jexc != 0l)) {
 break
 }
-            var l_shippingMethodInterface : int64 = jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_shippingMethodClassName)
+            var l_shippingMethodInterface : int64 = jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_shippingMethodClassName)
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(ShippingMethodsFactory__uget_shippingVector(this), l_shippingMethodInterface)
+            jm_add_1__hO__xShippingInterface(ShippingMethodsFactory__uget_shippingVector(this), l_shippingMethodInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -165,7 +167,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_defaultShippingMethodNameNodeValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_defaultShippingMethodNameNode)
+            var l_defaultShippingMethodNameNodeValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_defaultShippingMethodNameNode)
             if ((jexc != 0l)) {
 break
 }
@@ -186,7 +188,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_add_1__hO(ShippingMethodsFactory__uget_shippingVector(this), NoShippingModuleView__new_0())
+            jm_add_1__hO__xNoShippingModuleView(ShippingMethodsFactory__uget_shippingVector(this), NoShippingModuleView__new_0())
             if ((jexc != 0l)) {
 return 0l
 }

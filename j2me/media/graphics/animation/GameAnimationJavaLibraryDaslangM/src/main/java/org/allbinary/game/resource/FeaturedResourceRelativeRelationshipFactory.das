@@ -49,7 +49,7 @@ def FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() : int64 {
     FeaturedResourceRelativeRelationshipFactory__clinit()
         return FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE()
 }
-def FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(var this : int64; var p_resource : int64; var p_layer : int64) : int64 {
+def FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer(var this : int64; var p_resource : int64; var p_layer : int64) : int64 {
     var l_resource : int64 = p_resource
     var l_layer : int64 = p_layer
         var l_featureReleaseList : int64 = jm_getList_0(this)
@@ -62,12 +62,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N69859 : bool = true
+            var jfirst_N69865 : bool = true
             while (true) {
-                if ((!jfirst_N69859)) {
+                if ((!jfirst_N69865)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N69859 = false
+                jfirst_N69865 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -81,7 +81,7 @@ break
 break
 }
                 if (jt(jb((l_list != jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this)))))) {
-                    return jm_duplicate_2__hOO(this, l_list, l_layer)
+                    return jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(this, l_list, l_layer)
                 }
             }
             }
@@ -95,7 +95,7 @@ return 0l
 }
     return 0l
 }
-def FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(var this : int64; var p_list : int64; var p_layer : int64) : int64 {
+def FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer(var this : int64; var p_list : int64; var p_layer : int64) : int64 {
     var l_list : int64 = p_list
     var l_layer : int64 = p_layer
         var l_pointFactory : int64 = PointFactory__s_getInstance_0()
@@ -112,12 +112,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N70451 : bool = true
+            var jfirst_N70457 : bool = true
             while (true) {
-                if ((!jfirst_N70451)) {
+                if ((!jfirst_N70457)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N70451 = false
+                jfirst_N70457 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -125,7 +125,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
+            jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
             if ((jexc != 0l)) {
 break
 }

@@ -55,7 +55,7 @@ break
                     if (jt(jnot(jm_isDirectory_0(l_entry)))) {
                         var l_offset : int64 = 0l
                         var l_i : int64 = 0l
-                        while (jt(jb(((jasg(l_i, jm_read_3__hAII(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset))))) != ((-1l)))))) {
+                        while (jt(jb(((jasg(l_i, jm_read_3__hAII__xbyteA_int_int(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset))))) != ((-1l)))))) {
                             l_offset = ji((l_offset + l_i))
                             if (jt(jb((l_offset >= jr_alen(l_cache))))) {
                                 var l_newcache : int64 = jr_newArray(ji((jr_alen(l_cache) + 1024l)))

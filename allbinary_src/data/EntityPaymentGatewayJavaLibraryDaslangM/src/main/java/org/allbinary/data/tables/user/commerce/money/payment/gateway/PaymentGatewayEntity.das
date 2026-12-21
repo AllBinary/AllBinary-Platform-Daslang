@@ -48,7 +48,7 @@ def PaymentGatewayEntity__new_0() : int64 {
     }
     return this
 }
-def PaymentGatewayEntity__m_add_1__pO(var this : int64; var p_paymentGatewayInterface : int64) : int64 {
+def PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface(var this : int64; var p_paymentGatewayInterface : int64) : int64 {
     var l_paymentGatewayInterface : int64 = p_paymentGatewayInterface
         while (true) {
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -85,7 +85,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_insert_1__hO(this, l_vector)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_vector)
             if ((jexc != 0l)) {
 break
 }
@@ -112,7 +112,7 @@ return 0l
 }
     return 0l
 }
-def PaymentGatewayEntity__m_update_1__pO(var this : int64; var p_paymentGatewayInterface : int64) : int64 {
+def PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface(var this : int64; var p_paymentGatewayInterface : int64) : int64 {
     var l_paymentGatewayInterface : int64 = p_paymentGatewayInterface
         while (true) {
             var l_calendar : int64 = Calendar__s_getInstance_0()
@@ -149,7 +149,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyValuePairs, l_updateHashMap)
+            AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereKeyValuePairs, l_updateHashMap)
             if ((jexc != 0l)) {
 break
 }
@@ -176,7 +176,7 @@ return 0l
 }
     return 0l
 }
-def PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO(var this : int64; var p_storeName : int64; var p_paymentType : int64) : int64 {
+def PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentType(var this : int64; var p_storeName : int64; var p_paymentType : int64) : int64 {
     var l_storeName : int64 = p_storeName
     var l_paymentType : int64 = p_paymentType
         while (true) {
@@ -196,7 +196,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_paymentGatewayHashMap = AbSqlBean__m_getRow_1__hO(this, l_whereKeyAndValue)
+            l_paymentGatewayHashMap = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_whereKeyAndValue)
             if ((jexc != 0l)) {
 break
 }
@@ -293,7 +293,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_paymentGatewayInterface : int64 = jm_getInstance_1__hO(PaymentGatewayInterfaceFactory__new_0(), l_paymentGatewayHashMap)
+                var l_paymentGatewayInterface : int64 = jm_getInstance_1__hO__xHashMap(PaymentGatewayInterfaceFactory__new_0(), l_paymentGatewayHashMap)
                 if ((jexc != 0l)) {
 break
 }
@@ -305,7 +305,7 @@ break
                 }
                 return l_paymentGatewayInterface
             } else {
-                return jm_getInstance_1__hO(PaymentGatewayInterfaceFactory__new_0(), l_paymentType)
+                return jm_getInstance_1__hO__xBasicPaymentType(PaymentGatewayInterfaceFactory__new_0(), l_paymentType)
             }
             break
         }
@@ -364,7 +364,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_add_1__hO(l_paymentGatewayVector, l_paymentType)
+                    jm_add_1__hO__xBasicPaymentType(l_paymentGatewayVector, l_paymentType)
                     if ((jexc != 0l)) {
 break
 }
@@ -401,7 +401,7 @@ return 0l
 }
     return 0l
 }
-def PaymentGatewayEntity__m_remove_2__pSO(var this : int64; var p_storeName : int64; var p_paymentType : int64) : int64 {
+def PaymentGatewayEntity__m_remove_2__pSO__xString_BasicPaymentType(var this : int64; var p_storeName : int64; var p_paymentType : int64) : int64 {
     var l_storeName : int64 = p_storeName
     var l_paymentType : int64 = p_paymentType
         while (true) {
@@ -417,7 +417,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap)
+            AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_whereHashMap)
             if ((jexc != 0l)) {
 break
 }

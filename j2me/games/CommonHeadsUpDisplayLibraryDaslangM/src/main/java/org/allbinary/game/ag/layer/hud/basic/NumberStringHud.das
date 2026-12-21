@@ -57,17 +57,17 @@ def NumberStringHud__new_6(var p_prependString : int64; var p_max : int64; var p
     }
     return this
 }
-def NumberStringHud__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def NumberStringHud__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        NumberStringHud__uset_offset(this, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font))))
+        NumberStringHud__uset_offset(this, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font))))
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+        BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -108,7 +108,7 @@ return 0l
 }
     return 0l
 }
-def NumberStringHud__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def NumberStringHud__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, NumberStringHud__uget_PREPEND_STRING(this), 0l, jr_alen(NumberStringHud__uget_PREPEND_STRING(this)), NumberStringHud__uget_valueString(this), 0l, NumberStringHud__uget_valueTotalDigits(this), NumberStringHud__uget_offset(this))
         if ((jexc != 0l)) {
@@ -116,11 +116,11 @@ return 0l
 }
     return 0l
 }
-def NumberStringHud__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -132,17 +132,17 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0l, l_len, l_x, l_y, 0l)
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0l, l_len, l_x, l_y, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0l, l_len2, ji((l_x - NumberStringHud__uget_offset(this))), l_y, 0l)
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0l, l_len2, ji((l_x - NumberStringHud__uget_offset(this))), l_y, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def NumberStringHud__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def NumberStringHud__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

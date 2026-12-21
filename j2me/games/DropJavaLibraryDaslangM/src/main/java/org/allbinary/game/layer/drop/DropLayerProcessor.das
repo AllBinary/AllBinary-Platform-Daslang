@@ -44,7 +44,7 @@ def DropLayerProcessor__s_getInstance_0() : int64 {
     DropLayerProcessor__clinit()
         return DropLayerProcessor__sget_LAYER_PROCESSOR()
 }
-def DropLayerProcessor__m_process_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         var l_list : int64 = jm_getList_0(this)
         if ((jexc != 0l)) {
@@ -58,12 +58,12 @@ return 0l
         var l_dropLayerInterface : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N70146 : bool = true
+            var jfirst_N70152 : bool = true
             while (true) {
-                if ((!jfirst_N70146)) {
+                if ((!jfirst_N70152)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N70146 = false
+                jfirst_N70152 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }

@@ -38,7 +38,7 @@ def InputProcessor__m_keyPressedByDevice_2__pII(var this : int64; var p_keyCode 
     var l_deviceId : int64 = p_deviceId
     return 0l
 }
-def InputProcessor__m_keyReleasedByDevice_3__pOII(var this : int64; var p_canvas : int64; var p_keyCode : int64; var p_deviceId : int64) : int64 {
+def InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(var this : int64; var p_canvas : int64; var p_keyCode : int64; var p_deviceId : int64) : int64 {
     var l_canvas : int64 = p_canvas
     var l_keyCode : int64 = p_keyCode
     var l_deviceId : int64 = p_deviceId

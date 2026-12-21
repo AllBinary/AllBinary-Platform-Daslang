@@ -35,7 +35,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -50,7 +50,7 @@ def LoadGameForm__new_4(var p_commandListener : int64; var p_title : int64; var 
     }
     return this
 }
-def LoadGameForm__m_initCommands_1__pO(var this : int64; var p_cmdListener : int64) : int64 {
+def LoadGameForm__m_initCommands_1__pO__xCommandListener(var this : int64; var p_cmdListener : int64) : int64 {
     var l_cmdListener : int64 = p_cmdListener
         var l_gameCommandsFactory : int64 = GameCommandsFactory__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -72,7 +72,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -88,7 +88,7 @@ return 0l
 return 0l
 }
         if (jt(jb((jm_size_0(l_list) > 0l)))) {
-            jm_add_3__hOSI(this, l_list, jr_str("Select A Saved Game"), Choice__sget_EXCLUSIVE())
+            jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str("Select A Saved Game"), Choice__sget_EXCLUSIVE())
             if ((jexc != 0l)) {
 return 0l
 }
@@ -106,11 +106,11 @@ return 0l
 }
     return 0l
 }
-def LoadGameForm__m_add_3__pOSI(var this : int64; var p_list : int64; var p_name : int64; var p_option : int64) : int64 {
+def LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int(var this : int64; var p_list : int64; var p_name : int64; var p_option : int64) : int64 {
     var l_list : int64 = p_list
     var l_name : int64 = p_name
     var l_option : int64 = p_option
-        var l_choiceGroup : int64 = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
+        var l_choiceGroup : int64 = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -126,7 +126,7 @@ return 0l
 }
     return 0l
 }
-def LoadGameForm__m_getChoiceGroup_3__pOSI(var this : int64; var p_list : int64; var p_name : int64; var p_option : int64) : int64 {
+def LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(var this : int64; var p_list : int64; var p_name : int64; var p_option : int64) : int64 {
     var l_list : int64 = p_list
     var l_name : int64 = p_name
     var l_option : int64 = p_option
@@ -142,12 +142,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N80856 : bool = true
+            var jfirst_N81226 : bool = true
             while (true) {
-                if ((!jfirst_N80856)) {
+                if ((!jfirst_N81226)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N80856 = false
+                jfirst_N81226 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }

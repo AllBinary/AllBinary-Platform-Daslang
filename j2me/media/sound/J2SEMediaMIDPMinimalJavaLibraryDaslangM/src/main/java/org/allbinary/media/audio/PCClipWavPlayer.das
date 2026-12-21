@@ -33,11 +33,11 @@ return 0l
 return 0l
 }
         while (true) {
-            l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO(l_inputStream)
+            l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream)
             if ((jexc != 0l)) {
 break
 }
-            l_clip = jm_create_1__hO(this, l_audioInputStream)
+            l_clip = jm_create_1__hO__xAudioInputStream(this, l_audioInputStream)
             if ((jexc != 0l)) {
 break
 }
@@ -78,7 +78,7 @@ def PCClipWavPlayer__new_1(var p_inputStream : int64) : int64 {
     return this
 }
 def PCClipWavPlayer__m_close_0(var this : int64) : int64 {
-        jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this))
+        jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -103,7 +103,7 @@ def PCClipWavPlayer__m_getContentType_0(var this : int64) : int64 {
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
 }
 def PCClipWavPlayer__m_start_0(var this : int64) : int64 {
-        jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this))
+        jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -128,7 +128,7 @@ return 0l
 }
     return 0l
 }
-def PCClipWavPlayer__m_create_1__pO(var this : int64; var p_audioInputStream : int64) : int64 {
+def PCClipWavPlayer__m_create_1__pO__xAudioInputStream(var this : int64; var p_audioInputStream : int64) : int64 {
     var l_audioInputStream : int64 = p_audioInputStream
         var l_clip : int64 = AudioSystem__s_getClip_0()
         if ((jexc != 0l)) {
@@ -138,14 +138,14 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_open_1__hO(l_clip, l_audioInputStream)
+        jm_open_1__hO__xAudioInputStream(l_clip, l_audioInputStream)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_clip
 }
 def PCClipWavPlayer__m_stop_0(var this : int64) : int64 {
-        jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this))
+        jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -206,7 +206,7 @@ return 0l
 def PCClipWavPlayer__m_getDuration_0(var this : int64) : int64 {
         return jldiv(jm_getMicrosecondLength_0(PCClipWavPlayer__uget_clip(this)), 1000l)
 }
-def PCClipWavPlayer__m_update_1__pO(var this : int64; var p_event : int64) : int64 {
+def PCClipWavPlayer__m_update_1__pO__xLineEvent(var this : int64; var p_event : int64) : int64 {
     var l_event : int64 = p_event
         if (jt(jm_equals_1__hU(jm_getType_0(l_event), jgetf_STOP(LineEvent__sget_Type())))) {
             var l_size : int64 = jm_size_0(PCClipWavPlayer__uget_listenersList(this))
@@ -215,12 +215,12 @@ return 0l
 }
             {
                 var l_index : int64 = 0l
-                var jfirst_N85747 : bool = true
+                var jfirst_N85875 : bool = true
                 while (true) {
-                    if ((!jfirst_N85747)) {
+                    if ((!jfirst_N85875)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N85747 = false
+                    jfirst_N85875 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }

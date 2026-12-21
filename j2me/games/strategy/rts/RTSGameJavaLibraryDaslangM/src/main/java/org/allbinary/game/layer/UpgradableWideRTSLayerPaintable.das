@@ -35,9 +35,9 @@ def UpgradableWideRTSLayerPaintable__new_1(var p_upgradableRTSLayerHudPaintable 
     }
     return this
 }
-def UpgradableWideRTSLayerPaintable__m_update_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
-        RTSLayerCompositePaintable__m_update_1__hO(this, l_rtsLayer)
+        RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(this, l_rtsLayer)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -47,7 +47,7 @@ return 0l
 }
     return 0l
 }
-def UpgradableWideRTSLayerPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_drawString_4__hOIII(l_graphics, jm_getCost_0(this), jgetf_textX(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), 0l)
         if ((jexc != 0l)) {

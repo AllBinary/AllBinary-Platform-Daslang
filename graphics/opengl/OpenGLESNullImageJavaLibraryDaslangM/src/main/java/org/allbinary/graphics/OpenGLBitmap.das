@@ -32,7 +32,7 @@ def OpenGLBitmap__new_1(var p_bitmap : int64) : int64 {
     }
     return this
 }
-def OpenGLBitmap__m_getPixels_7__pAIIIIII(var this : int64; var p_pixels : int64; var p_offset : int64; var p_stride : int64; var p_x : int64; var p_y : int64; var p_width : int64; var p_height : int64) : int64 {
+def OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(var this : int64; var p_pixels : int64; var p_offset : int64; var p_stride : int64; var p_x : int64; var p_y : int64; var p_width : int64; var p_height : int64) : int64 {
     var l_pixels : int64 = p_pixels
     var l_offset : int64 = p_offset
     var l_stride : int64 = p_stride
@@ -42,7 +42,7 @@ def OpenGLBitmap__m_getPixels_7__pAIIIIII(var this : int64; var p_pixels : int64
     var l_height : int64 = p_height
     return 0l
 }
-def OpenGLBitmap__m_setPixels_7__pAIIIIII(var this : int64; var p_pixels : int64; var p_offset : int64; var p_stride : int64; var p_x : int64; var p_y : int64; var p_width : int64; var p_height : int64) : int64 {
+def OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(var this : int64; var p_pixels : int64; var p_offset : int64; var p_stride : int64; var p_x : int64; var p_y : int64; var p_width : int64; var p_height : int64) : int64 {
     var l_pixels : int64 = p_pixels
     var l_offset : int64 = p_offset
     var l_stride : int64 = p_stride

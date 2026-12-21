@@ -80,7 +80,7 @@ return 0l
 def UserEmailEventsConfiguration__m_getEventConfigurationHashMap_0(var this : int64) : int64 {
         return UserEmailEventsConfiguration__uget_emailEventHashMap(this)
 }
-def UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO(var this : int64; var p_userEmailEventConfigurationInterface : int64) : int64 {
+def UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface(var this : int64; var p_userEmailEventConfigurationInterface : int64) : int64 {
     var l_userEmailEventConfigurationInterface : int64 = p_userEmailEventConfigurationInterface
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
             jm_putF_3__hSOS(UserEmailEventsConfiguration__uget_logUtil(this), jr_concat(jr_str("Adding: "), jm_log_0(l_userEmailEventConfigurationInterface)), this, jr_str("addUserEmailEventConfiguration"))
@@ -88,13 +88,13 @@ def UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO(var thi
 return 0l
 }
         }
-        jm_put_2__hSO(UserEmailEventsConfiguration__uget_emailEventHashMap(this), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface)
+        jm_put_2__hSO__xString_UserEmailEventConfigurationInterface(UserEmailEventsConfiguration__uget_emailEventHashMap(this), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def UserEmailEventsConfiguration__m_getEventListener_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_userEmailEventNameData : int64; var p_userInterface : int64) : int64 {
+def UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(var this : int64; var p_abeClientInformation : int64; var p_userEmailEventNameData : int64; var p_userInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_userEmailEventNameData : int64 = p_userEmailEventNameData
     var l_userInterface : int64 = p_userInterface
@@ -102,6 +102,6 @@ def UserEmailEventsConfiguration__m_getEventListener_3__pOOO(var this : int64; v
         if ((jexc != 0l)) {
 return 0l
 }
-        return UserEmailEventListenerFactory__s_getInstance_3__hOOO(l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface)
+        return UserEmailEventListenerFactory__s_getInstance_3__hOOO__xAbeClientInformationInterface_UserEmailEventConfigurationInterface_UserInterface(l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface)
 }
 

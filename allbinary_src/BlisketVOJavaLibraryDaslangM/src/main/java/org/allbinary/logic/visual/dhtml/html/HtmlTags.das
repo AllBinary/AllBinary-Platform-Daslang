@@ -38,9 +38,9 @@ def HtmlTags__m_get_1__pI(var this : int64; var p_index : int64) : int64 {
     var l_index : int64 = p_index
         return jm_get_1__hI(HtmlTags__uget_htmlTagVector(this), l_index)
 }
-def HtmlTags__m_add_1__pO(var this : int64; var p_htmlTag : int64) : int64 {
+def HtmlTags__m_add_1__pO__xHtmlTag(var this : int64; var p_htmlTag : int64) : int64 {
     var l_htmlTag : int64 = p_htmlTag
-        jm_add_1__hO(HtmlTags__uget_htmlTagVector(this), l_htmlTag)
+        jm_add_1__hO__xHtmlTag(HtmlTags__uget_htmlTagVector(this), l_htmlTag)
         if ((jexc != 0l)) {
 return 0l
 }

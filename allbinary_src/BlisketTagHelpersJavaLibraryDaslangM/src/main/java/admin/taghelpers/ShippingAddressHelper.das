@@ -138,7 +138,7 @@ return 0l
 def ShippingAddressHelper__m_restore_0(var this : int64) : int64 {
         while (true) {
             var l_success : int64 = jr_str("Restore Successful")
-            var l_result : int64 = jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), ShippingAddressHelper__uget_portion(this))
+            var l_result : int64 = jm_restoreTable_2__hOO__xShippingAddressesEntity_Portion(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), ShippingAddressHelper__uget_portion(this))
             if ((jexc != 0l)) {
 break
 }
@@ -170,7 +170,7 @@ return 0l
 def ShippingAddressHelper__m_backup_0(var this : int64) : int64 {
         while (true) {
             var l_success : int64 = jr_str("Backup Successful")
-            var l_result : int64 = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
+            var l_result : int64 = jm_backupTable_1__hO__xShippingAddressesEntity(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
             if ((jexc != 0l)) {
 break
 }
@@ -270,7 +270,7 @@ def ShippingAddressHelper__m_setToBillingAddress_0(var this : int64) : int64 {
 break
 }
             if (jt(jb((l_streetAddress != 0l)))) {
-                jm_add_1__hO(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), l_streetAddress)
+                jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), l_streetAddress)
                 if ((jexc != 0l)) {
 break
 }
@@ -299,7 +299,7 @@ return 0l
 def ShippingAddressHelper__m_delete_0(var this : int64) : int64 {
         while (true) {
             var l_success : int64 = jr_str("Successfully Removed Shipping Address")
-            jm_remove_1__hO(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), Integer__new_1(jm_getId_0(ShippingAddressHelper__uget_streetAddress(this))))
+            jm_remove_1__hO__xInteger(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), Integer__new_1(jm_getId_0(ShippingAddressHelper__uget_streetAddress(this))))
             if ((jexc != 0l)) {
 break
 }

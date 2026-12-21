@@ -43,7 +43,7 @@ def PointsUtil__s_getInstance_0() : int64 {
     PointsUtil__clinit()
         return PointsUtil__sget_instance()
 }
-def PointsUtil__m_adjustXY_3__pAII(var this : int64; var p_points : int64; var p_x : int64; var p_y : int64) : int64 {
+def PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int(var this : int64; var p_points : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_points : int64 = p_points
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -113,12 +113,12 @@ return 0l
 }
         return l_newPoints
 }
-def PointsUtil__m_adjust_2__pAI(var this : int64; var p_points : int64; var p_both : int64) : int64 {
+def PointsUtil__m_adjust_2__pAI__xintAA_int(var this : int64; var p_points : int64; var p_both : int64) : int64 {
     var l_points : int64 = p_points
     var l_both : int64 = p_both
-        return jm_adjust_3__hAII(this, l_points, l_both, l_both)
+        return jm_adjust_3__hAII__xintAA_int_int(this, l_points, l_both, l_both)
 }
-def PointsUtil__m_adjust_3__pAII(var this : int64; var p_points : int64; var p_x : int64; var p_y : int64) : int64 {
+def PointsUtil__m_adjust_3__pAII__xintAA_int_int(var this : int64; var p_points : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_points : int64 = p_points
     var l_x : int64 = p_x
     var l_y : int64 = p_y

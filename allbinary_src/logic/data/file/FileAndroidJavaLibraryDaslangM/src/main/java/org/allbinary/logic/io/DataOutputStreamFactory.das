@@ -43,9 +43,9 @@ def DataOutputStreamFactory__s_getInstance_0() : int64 {
     DataOutputStreamFactory__clinit()
         return DataOutputStreamFactory__sget_instance()
 }
-def DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(var this : int64; var p_file : int64) : int64 {
+def DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
-        var l_idFileOutputStream : int64 = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+        var l_idFileOutputStream : int64 = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
         if ((jexc != 0l)) {
 return 0l
 }

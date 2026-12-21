@@ -89,7 +89,7 @@ def AdvertisementArea__m_setDescription_1__pS(var this : int64; var p_descriptio
         AdvertisementArea__uset_description(this, l_description)
     return 0l
 }
-def AdvertisementArea__m_setConstraints_1__pO(var this : int64; var p_advertisementConstraintsInterface : int64) : int64 {
+def AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface(var this : int64; var p_advertisementConstraintsInterface : int64) : int64 {
     var l_advertisementConstraintsInterface : int64 = p_advertisementConstraintsInterface
         AdvertisementArea__uset_advertisementAreaConstraintsInterface(this, AdvertisementArea__uget_advertisementAreaConstraintsInterface(this))
     return 0l

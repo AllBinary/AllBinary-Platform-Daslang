@@ -42,9 +42,9 @@ def SaveImageComparisonWorker__new_0() : int64 {
     }
     return this
 }
-def SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO(var this : int64; var p_imageComparisonResultsEvent : int64) : int64 {
+def SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent(var this : int64; var p_imageComparisonResultsEvent : int64) : int64 {
     var l_imageComparisonResultsEvent : int64 = p_imageComparisonResultsEvent
-        jm_add_1__hO(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent)
+        jm_add_1__hO__xImageComparisonResultsEvent(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -54,9 +54,9 @@ return 0l
 }
     return 0l
 }
-def SaveImageComparisonWorker__m_onEvent_1__pO(var this : int64; var p_allBinaryEventObject : int64) : int64 {
+def SaveImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_allBinaryEventObject : int64) : int64 {
     var l_allBinaryEventObject : int64 = p_allBinaryEventObject
-        jm_onImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject)
+        jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent(this, l_allBinaryEventObject)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -104,7 +104,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_remove_1__hO(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo)
+            jm_remove_1__hO__xImageComparisonResult(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo)
             if ((jexc != 0l)) {
 break
 }

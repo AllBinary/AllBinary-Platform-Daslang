@@ -64,7 +64,7 @@ return 0l
 }
         return jm_getDefaultConfiguration_0(l_gd)
 }
-def ImageUnifierUtil__m_getImage_2__pAO(var this : int64; var p_bufferedImageArray : int64; var p_imageUnifierProperties : int64) : int64 {
+def ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties(var this : int64; var p_bufferedImageArray : int64; var p_imageUnifierProperties : int64) : int64 {
     var l_bufferedImageArray : int64 = p_bufferedImageArray
     var l_imageUnifierProperties : int64 = p_imageUnifierProperties
         var l_newBufferedImage : int64 = jm_create_2__hII(ImageUnifierUtil__uget_imageUtil(this), jm_getWidth_0(l_imageUnifierProperties), jm_getHeight_0(l_imageUnifierProperties))

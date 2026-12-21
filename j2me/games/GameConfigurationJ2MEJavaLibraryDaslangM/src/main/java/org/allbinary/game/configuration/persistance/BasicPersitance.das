@@ -56,15 +56,15 @@ def BasicPersitance__new_1(var p_recordId : int64) : int64 {
     }
     return this
 }
-def BasicPersitance__m_deleteRecoreStore_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
-        RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this, l_abeClientInformation))
+        RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicPersitance__m_deleteAll_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         var l_size : int64 = jm_size_0(BasicPersitance__uget_idList(this))
         if ((jexc != 0l)) {
@@ -85,7 +85,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_delete_2__hOI(this, l_abeClientInformation, jm_intValue_0(l_integer))
+            jm_delete_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_intValue_0(l_integer))
             if ((jexc != 0l)) {
 break
 }
@@ -100,7 +100,7 @@ return 0l
 }
     return 0l
 }
-def BasicPersitance__m_delete_2__pOI(var this : int64; var p_abeClientInformation : int64; var p_deleteId : int64) : int64 {
+def BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(var this : int64; var p_abeClientInformation : int64; var p_deleteId : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_deleteId : int64 = p_deleteId
         var l_recordStore : int64 = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -109,7 +109,7 @@ def BasicPersitance__m_delete_2__pOI(var this : int64; var p_abeClientInformatio
             if ((jexc != 0l)) {
 break
 }
-            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1l)
+            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1l)
             if ((jexc != 0l)) {
 break
 }
@@ -149,9 +149,9 @@ return 0l
 }
     return 0l
 }
-def BasicPersitance__m_getRecordId_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
-        return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this))
+        return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this))
 }
 def BasicPersitance__m_getList_0(var this : int64) : int64 {
         return BasicPersitance__uget_valueList(this)

@@ -47,7 +47,7 @@ return 0l
 }
     return 0l
 }
-def AbstractArrayListPool__m_remove_1__pO(var this : int64; var p_key : int64) : int64 {
+def AbstractArrayListPool__m_remove_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbstractArrayListPool__uget_commonStrings(this))))
         if ((jexc != 0l)) {
@@ -55,15 +55,15 @@ return 0l
 }
     return 0l
 }
-def AbstractArrayListPool__m_add_1__pO(var this : int64; var p_cacheableInterface : int64) : int64 {
+def AbstractArrayListPool__m_add_1__pO__xCacheableInterface(var this : int64; var p_cacheableInterface : int64) : int64 {
     var l_cacheableInterface : int64 = p_cacheableInterface
-        jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
+        jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def AbstractArrayListPool__m_addArray_1__pA(var this : int64; var p_cacheableInterfaces : int64) : int64 {
+def AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA(var this : int64; var p_cacheableInterfaces : int64) : int64 {
     var l_cacheableInterfaces : int64 = p_cacheableInterfaces
         {
             var l_index : int64 = 0l

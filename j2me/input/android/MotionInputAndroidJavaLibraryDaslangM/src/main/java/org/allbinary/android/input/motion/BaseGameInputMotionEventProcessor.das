@@ -42,7 +42,7 @@ def BaseGameInputMotionEventProcessor__new_0() : int64 {
     }
     return this
 }
-def BaseGameInputMotionEventProcessor__m_process_1__pO(var this : int64; var p_motionEvent : int64) : int64 {
+def BaseGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent(var this : int64; var p_motionEvent : int64) : int64 {
     var l_motionEvent : int64 = p_motionEvent
     return 0l
 }

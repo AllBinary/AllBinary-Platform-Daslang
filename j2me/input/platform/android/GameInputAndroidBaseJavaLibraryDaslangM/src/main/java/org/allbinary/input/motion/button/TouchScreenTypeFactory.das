@@ -43,7 +43,7 @@ def TouchScreenTypeFactory__s_getInstance_0() : int64 {
     TouchScreenTypeFactory__clinit()
         return TouchScreenTypeFactory__sget_instance()
 }
-def TouchScreenTypeFactory__m_update_1__pO(var this : int64; var p_activity : int64) : int64 {
+def TouchScreenTypeFactory__m_update_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
         if ((jexc != 0l)) {

@@ -30,7 +30,7 @@ def SimpleWeaponLayer__init_8(var this : int64; var p_name : int64; var p_remote
 return 0l
 }
         SimpleWeaponLayer__initFields(this)
-        jm_setCollidableInferface_1__hO(this, CollidableWeaponBehavior__new_1(1l))
+        jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this, CollidableWeaponBehavior__new_1(1l))
         if ((jexc != 0l)) {
 return 0l
 }

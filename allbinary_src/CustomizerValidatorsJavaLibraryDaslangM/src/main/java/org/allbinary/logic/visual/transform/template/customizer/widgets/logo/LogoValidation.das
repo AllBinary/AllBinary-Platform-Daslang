@@ -72,7 +72,7 @@ def LogoValidation__init_b_1(var this : int64; var p_hashMap : int64) : int64 {
     }
     LogoValidation__initFields(this)
         LogoValidation__uset_isFile(this, 1l)
-        jm_getFormData_1__hO(this, l_hashMap)
+        jm_getFormData_1__hO__xHashMap(this, l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -87,7 +87,7 @@ def LogoValidation__new_b_1(var p_hashMap : int64) : int64 {
     }
     return this
 }
-def LogoValidation__m_getFormData_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def LogoValidation__m_getFormData_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         LogoValidation__uset_logoFileItem(this, jm_get_1__hS(l_hashMap, jgetf_IMAGE(LogoData__s_getInstance_0())))
         if ((jexc != 0l)) {
@@ -231,7 +231,7 @@ return 0l
 def LogoValidation__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def LogoValidation__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def LogoValidation__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }
@@ -269,13 +269,13 @@ return 0l
         }
         return l_hashMap
 }
-def LogoValidation__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def LogoValidation__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_hashMap : int64 = jm_toHashMap_0(this)
         if ((jexc != 0l)) {
 return 0l
 }
-        return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(LogoData__s_getInstance_0()), l_hashMap)
+        return ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(LogoData__s_getInstance_0()), l_hashMap)
 }
 def LogoValidation__m_processLogoFile_0(var this : int64) : int64 {
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {

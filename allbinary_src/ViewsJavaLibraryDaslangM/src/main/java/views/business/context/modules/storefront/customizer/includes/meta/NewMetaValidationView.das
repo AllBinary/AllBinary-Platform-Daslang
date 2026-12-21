@@ -91,7 +91,7 @@ return 0l
 def NewMetaValidationView__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def NewMetaValidationView__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def NewMetaValidationView__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

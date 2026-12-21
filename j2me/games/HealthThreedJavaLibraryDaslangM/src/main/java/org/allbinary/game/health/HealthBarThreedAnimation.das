@@ -72,9 +72,9 @@ return 0l
 }
         {
             var l_index : int64 = l_size
-            var jfirst_N73510 : bool = true
+            var jfirst_N73516 : bool = true
             while (true) {
-                jfirst_N73510 = false
+                jfirst_N73516 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
@@ -107,23 +107,23 @@ return 0l
         var l_index : int64 = 0l
         {
             l_row = 0l
-            var jfirst_N74073 : bool = true
+            var jfirst_N74079 : bool = true
             while (true) {
-                if ((!jfirst_N74073)) {
+                if ((!jfirst_N74079)) {
                     l_row = ji((l_row + 1l))
                 }
-                jfirst_N74073 = false
+                jfirst_N74079 = false
                 if ((!jt(jb((l_row <= l_segsH))))) {
                     break
                 }
             {
                 l_col = 0l
-                var jfirst_N74081 : bool = true
+                var jfirst_N74087 : bool = true
                 while (true) {
-                    if ((!jfirst_N74081)) {
+                    if ((!jfirst_N74087)) {
                         l_col = ji((l_col + 1l))
                     }
-                    jfirst_N74081 = false
+                    jfirst_N74087 = false
                     if ((!jt(jb((l_col <= l_segsW))))) {
                         break
                     }
@@ -159,7 +159,7 @@ return 0l
 }
     return 0l
 }
-def HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y

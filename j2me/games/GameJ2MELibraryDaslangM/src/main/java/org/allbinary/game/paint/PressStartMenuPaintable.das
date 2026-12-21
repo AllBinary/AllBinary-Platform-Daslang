@@ -69,7 +69,7 @@ def PressStartMenuPaintable__new_0() : int64 {
     }
     return this
 }
-def PressStartMenuPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -79,7 +79,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        PressStartMenuPaintable__uset_line(this, ji(((ji((4l * MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))) + (jishr(jm_getHeight_0(l_font), 1l)))))
+        PressStartMenuPaintable__uset_line(this, ji(((ji((4l * MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)))) + (jishr(jm_getHeight_0(l_font), 1l)))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -89,7 +89,7 @@ return 0l
 }
     return 0l
 }
-def PressStartMenuPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def PressStartMenuPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         if (jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this)))) {
             if (jt(jm_isFlash_0(this))) {
@@ -105,7 +105,7 @@ return 0l
             }
         }
         if (jt(jm_isFlash_0(this))) {
-            jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics)
+            jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics)
             if ((jexc != 0l)) {
 return 0l
 }

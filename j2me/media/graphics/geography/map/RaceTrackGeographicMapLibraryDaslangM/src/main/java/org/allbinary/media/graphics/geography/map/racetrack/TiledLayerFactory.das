@@ -28,7 +28,7 @@ def TiledLayerFactory__new_0() : int64 {
     }
     return this
 }
-def TiledLayerFactory__m_getInstance_1__pO(var this : int64; var p_raceTrackData : int64) : int64 {
+def TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData(var this : int64; var p_raceTrackData : int64) : int64 {
     var l_raceTrackData : int64 = p_raceTrackData
         var l_mapArray : int64 = jm_getMapArray_0(l_raceTrackData)
         if ((jexc != 0l)) {
@@ -36,7 +36,7 @@ return 0l
 }
         return TiledLayer__new_5(jr_alen(jr_aget(l_mapArray, 0l)), jr_alen(l_mapArray), jm_getTileSetImage_0(l_raceTrackData), jm_getCellWidth_0(l_raceTrackData), jm_getCellHeight_0(l_raceTrackData))
 }
-def TiledLayerFactory__m_getMiniInstance_1__pO(var this : int64; var p_raceTrackData : int64) : int64 {
+def TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(var this : int64; var p_raceTrackData : int64) : int64 {
     var l_raceTrackData : int64 = p_raceTrackData
         var l_mapArray : int64 = jm_getMapArray_0(l_raceTrackData)
         if ((jexc != 0l)) {

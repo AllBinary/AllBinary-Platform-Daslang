@@ -69,13 +69,13 @@ def CompositeShaderUpdater__new_4(var p_uniformBlockArray : int64; var p_uniform
     }
     return this
 }
-def CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(var this : int64; var p_gl : int64; var p_eglConfig : int64; var p_programHandle : int64) : int64 {
+def CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int(var this : int64; var p_gl : int64; var p_eglConfig : int64; var p_programHandle : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_eglConfig : int64 = p_eglConfig
     var l_programHandle : int64 = p_programHandle
     return 0l
 }
-def CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(var this : int64; var p_gl : int64) : int64 {
+def CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
     return 0l
 }

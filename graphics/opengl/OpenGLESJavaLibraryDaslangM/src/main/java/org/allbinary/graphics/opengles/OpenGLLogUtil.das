@@ -56,7 +56,7 @@ def OpenGLLogUtil__s_getInstance_0() : int64 {
     OpenGLLogUtil__clinit()
         return OpenGLLogUtil__sget_instance()
 }
-def OpenGLLogUtil__m_logError_1__pO(var this : int64; var p_gl : int64) : int64 {
+def OpenGLLogUtil__m_logError_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
         var l_error : int64 = jm_glGetError_0(l_gl)
         if ((jexc != 0l)) {
@@ -84,7 +84,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0l)
+                jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0l)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -107,7 +107,7 @@ return 0l
         }
     return 0l
 }
-def OpenGLLogUtil__m_logError_2__pOO(var this : int64; var p_gl : int64; var p_image : int64) : int64 {
+def OpenGLLogUtil__m_logError_2__pOO__xGL10_Image(var this : int64; var p_gl : int64; var p_image : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_image : int64 = p_image
         var l_error : int64 = jm_glGetError_0(l_gl)
@@ -136,7 +136,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0l)
+                jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0l)
                 if ((jexc != 0l)) {
 return 0l
 }

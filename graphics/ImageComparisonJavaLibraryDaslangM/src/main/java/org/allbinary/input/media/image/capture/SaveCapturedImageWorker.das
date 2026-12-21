@@ -50,9 +50,9 @@ def SaveCapturedImageWorker__m_setRunning_1__pZ(var this : int64; var p_running 
         SaveCapturedImageWorker__uset_running(this, l_running)
     return 0l
 }
-def SaveCapturedImageWorker__m_onCaptureEvent_1__pO(var this : int64; var p_capturedImageEvent : int64) : int64 {
+def SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent(var this : int64; var p_capturedImageEvent : int64) : int64 {
     var l_capturedImageEvent : int64 = p_capturedImageEvent
-        jm_add_1__hO(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageEvent)
+        jm_add_1__hO__xCapturedImageWorkerResultsEvent(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageEvent)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -62,9 +62,9 @@ return 0l
 }
     return 0l
 }
-def SaveCapturedImageWorker__m_onEvent_1__pO(var this : int64; var p_allBinaryEventObject : int64) : int64 {
+def SaveCapturedImageWorker__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_allBinaryEventObject : int64) : int64 {
     var l_allBinaryEventObject : int64 = p_allBinaryEventObject
-        jm_onCaptureEvent_1__hO(this, l_allBinaryEventObject)
+        jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_allBinaryEventObject)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -100,7 +100,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_remove_1__hO(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageWorkerResultsEvent)
+            jm_remove_1__hO__xCapturedImageWorkerResultsEvent(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageWorkerResultsEvent)
             if ((jexc != 0l)) {
 break
 }

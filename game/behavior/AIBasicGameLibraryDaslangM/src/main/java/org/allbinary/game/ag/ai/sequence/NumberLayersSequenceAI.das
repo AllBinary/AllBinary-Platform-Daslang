@@ -35,7 +35,7 @@ def NumberLayersSequenceAI__new_4(var p_numberOfEnemiesLeft : int64; var p_artif
     }
     return this
 }
-def NumberLayersSequenceAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         if (jt(jb((jm_getIndex_0(this) == 0l)))) {
             if (jt(jb((jm_getSize_0(l_allBinaryLayerManager) < NumberLayersSequenceAI__uget_numberOfLayersLeft(this))))) {
@@ -45,7 +45,7 @@ return 0l
 }
             }
         }
-        SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+        SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if ((jexc != 0l)) {
 return 0l
 }

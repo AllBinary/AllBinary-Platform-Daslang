@@ -146,11 +146,11 @@ return 0l
         {
             var jsave_N73346 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_idData)
+            jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_idData)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_idOutData)
+            jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_idOutData)
             if ((jexc != 0l)) {
 return 0l
 }

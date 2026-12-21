@@ -42,7 +42,7 @@ def BasicWeightShippingModule__new_0() : int64 {
     }
     return this
 }
-def BasicWeightShippingModule__m_getCost_1__pO(var this : int64; var p_order : int64) : int64 {
+def BasicWeightShippingModule__m_getCost_1__pO__xOrderInterface(var this : int64; var p_order : int64) : int64 {
     var l_order : int64 = p_order
         var l_basket : int64 = jm_getBasket_0(l_order)
         if ((jexc != 0l)) {

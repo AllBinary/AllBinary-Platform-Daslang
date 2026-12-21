@@ -43,7 +43,7 @@ def BasicProjectileWeaponPart__new_6(var p_animationInterface : int64; var p_sou
     }
     return this
 }
-def BasicProjectileWeaponPart__m_processScore_5__pOIIOO(var this : int64; var p_allbinaryLayerManager : int64; var p_angle : int64; var p_otherAngle : int64; var p_weaponProperties : int64; var p_scoreableInterface : int64) : int64 {
+def BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(var this : int64; var p_allbinaryLayerManager : int64; var p_angle : int64; var p_otherAngle : int64; var p_weaponProperties : int64; var p_scoreableInterface : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_angle : int64 = p_angle
     var l_otherAngle : int64 = p_otherAngle

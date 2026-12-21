@@ -53,7 +53,7 @@ def TableTag__m_isEnabled_0(var this : int64) : int64 {
         }
         return 0l
 }
-def TableTag__m_setTagHelperFactory_1__pO(var this : int64; var p_tagHelperFactoryInterface : int64) : int64 {
+def TableTag__m_setTagHelperFactory_1__pO__xTagHelperFactoryInterface(var this : int64; var p_tagHelperFactoryInterface : int64) : int64 {
     var l_tagHelperFactoryInterface : int64 = p_tagHelperFactoryInterface
         TableTag__uset_tagHelperFactoryInterface(this, l_tagHelperFactoryInterface)
     return 0l
@@ -61,7 +61,7 @@ def TableTag__m_setTagHelperFactory_1__pO(var this : int64; var p_tagHelperFacto
 def TableTag__m_getTagHelperFactoryInterface_0(var this : int64) : int64 {
         return TableTag__uget_tagHelperFactoryInterface(this)
 }
-def TableTag__m_setTagRequestHelperFactory_1__pO(var this : int64; var p_tagHelperFactoryInterface : int64) : int64 {
+def TableTag__m_setTagRequestHelperFactory_1__pO__xTagHelperFactoryInterface(var this : int64; var p_tagHelperFactoryInterface : int64) : int64 {
     var l_tagHelperFactoryInterface : int64 = p_tagHelperFactoryInterface
         TableTag__uset_tagRequestHelperFactoryInterface(this, l_tagHelperFactoryInterface)
     return 0l
@@ -69,7 +69,7 @@ def TableTag__m_setTagRequestHelperFactory_1__pO(var this : int64; var p_tagHelp
 def TableTag__m_getTagRequestHelperFactoryInterface_0(var this : int64) : int64 {
         return TableTag__uget_tagRequestHelperFactoryInterface(this)
 }
-def TableTag__m_setCurrent_1__pO(var this : int64; var p_current : int64) : int64 {
+def TableTag__m_setCurrent_1__pO__xInteger(var this : int64; var p_current : int64) : int64 {
     var l_current : int64 = p_current
         TableTag__uset_current(this, l_current)
     return 0l
@@ -77,7 +77,7 @@ def TableTag__m_setCurrent_1__pO(var this : int64; var p_current : int64) : int6
 def TableTag__m_getCurrent_0(var this : int64) : int64 {
         return TableTag__uget_current(this)
 }
-def TableTag__m_setTotal_1__pO(var this : int64; var p_total : int64) : int64 {
+def TableTag__m_setTotal_1__pO__xInteger(var this : int64; var p_total : int64) : int64 {
     var l_total : int64 = p_total
         TableTag__uset_total(this, l_total)
     return 0l

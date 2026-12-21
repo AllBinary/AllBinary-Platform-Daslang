@@ -68,7 +68,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_hideSoftInputFromWindow_2__hOI(l_inputMethodManager, l_token, 0l)
+            jm_hideSoftInputFromWindow_2__hOI__xIBinder_int(l_inputMethodManager, l_token, 0l)
             if ((jexc != 0l)) {
 break
 }

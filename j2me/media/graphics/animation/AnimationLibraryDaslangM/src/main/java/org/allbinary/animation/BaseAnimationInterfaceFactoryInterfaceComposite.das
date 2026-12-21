@@ -39,12 +39,12 @@ def BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI(var thi
 def BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0(var this : int64) : int64 {
         return BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(this)
 }
-def BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA(var this : int64; var p_basicAnimationInterfaceFactoryInterfaceArray : int64) : int64 {
+def BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA(var this : int64; var p_basicAnimationInterfaceFactoryInterfaceArray : int64) : int64 {
     var l_basicAnimationInterfaceFactoryInterfaceArray : int64 = p_basicAnimationInterfaceFactoryInterfaceArray
         BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray)
     return 0l
 }
-def BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
     return 0l
 }

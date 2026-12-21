@@ -35,7 +35,7 @@ def XmlRpcRemoteLogClient__new_1(var p_clientInfo : int64) : int64 {
     }
     return this
 }
-def XmlRpcRemoteLogClient__m_get_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def XmlRpcRemoteLogClient__m_get_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         while (true) {
             var l_param : int64 = BasicArrayListD__new_0()
@@ -58,7 +58,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_setClient_1__hO(this, l_xmlRpcClient)
+            jm_setClient_1__hO__xXmlRpcClient(this, l_xmlRpcClient)
             if ((jexc != 0l)) {
 break
 }
@@ -67,7 +67,7 @@ break
 break
 }
             var l_hashtable : int64 = l_anyType
-            jm_add_1__hO(l_param, l_hashtable)
+            jm_add_1__hO__xABHashtable(l_param, l_hashtable)
             if ((jexc != 0l)) {
 break
 }
@@ -89,7 +89,7 @@ break
 return 0l
 }
             if (jt(jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this))))) {
-                return jm_tryAnother_1__hO(this, l_anyType)
+                return jm_tryAnother_1__hO__xAny(this, l_anyType)
             } else {
                 jthrow(Exception__new_1(XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG(this)))
                 if ((jexc != 0l)) {
@@ -99,11 +99,11 @@ return 0l
         } elif (((jexc != 0l) && (jr_catch(jcid_XmlRpcException)))) {
             var l_e_d1 : int64 = jexc
             jexc = 0l
-            return jm_tryAnother_1__hO(this, l_anyType)
+            return jm_tryAnother_1__hO__xAny(this, l_anyType)
         } elif (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e_d2 : int64 = jexc
             jexc = 0l
-            return jm_tryAnother_1__hO(this, l_anyType)
+            return jm_tryAnother_1__hO__xAny(this, l_anyType)
         }
         if ((jexc != 0l)) {
 return 0l

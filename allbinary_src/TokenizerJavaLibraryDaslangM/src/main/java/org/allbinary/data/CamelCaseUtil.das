@@ -48,7 +48,7 @@ def CamelCaseUtil__s_getInstance_0() : int64 {
     CamelCaseUtil__clinit()
         return CamelCaseUtil__sget_instance()
 }
-def CamelCaseUtil__m_getAsCamelCase_2__pSO(var this : int64; var p_string : int64; var p_stringBuilder : int64) : int64 {
+def CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker(var this : int64; var p_string : int64; var p_stringBuilder : int64) : int64 {
     var l_string : int64 = p_string
     var l_stringBuilder : int64 = p_stringBuilder
         var l_stringValidationUtil : int64 = StringValidationUtil__s_getInstance_0()
@@ -67,7 +67,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list)
+        jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list)
         if ((jexc != 0l)) {
 return 0l
 }

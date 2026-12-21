@@ -23,11 +23,11 @@ def ShippingAddressTag__init_0(var this : int64) : int64 {
         return 0l
     }
     ShippingAddressTag__initFields(this)
-        jm_setTagHelperFactory_1__hO(this, ShippingAddressHelperFactory__new_0())
+        jm_setTagHelperFactory_1__hO__xShippingAddressHelperFactory(this, ShippingAddressHelperFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTagRequestHelperFactory_1__hO(this, ShippingAddressHelperFactory__new_0())
+        jm_setTagRequestHelperFactory_1__hO__xShippingAddressHelperFactory(this, ShippingAddressHelperFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }

@@ -57,7 +57,7 @@ def TaxFactory__new_0() : int64 {
     }
     return this
 }
-def TaxFactory__m_getInstance_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_storeFrontInterface : int64) : int64 {
+def TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInterface(var this : int64; var p_abeClientInformation : int64; var p_storeFrontInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_storeFrontInterface : int64 = p_storeFrontInterface
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -104,7 +104,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_data : int64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(l_transformInfoObjectConfigData)), l_abPath)
+        var l_data : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(l_transformInfoObjectConfigData)), l_abPath)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -136,16 +136,16 @@ break
 break
 }
             if (jt(jb((l_nodeList != 0l)))) {
-                var l_classNameNode : int64 = DomSearchHelper__s_getNode_2__hSO(DynamicObjectData__sget_NAME(), l_nodeList)
+                var l_classNameNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(DynamicObjectData__sget_NAME(), l_nodeList)
                 if ((jexc != 0l)) {
 break
 }
                 if (jt(jb((l_classNameNode != 0l)))) {
-                    var l_className : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode)
+                    var l_className : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode)
                     if ((jexc != 0l)) {
 break
 }
-                    return jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className)
+                    return jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className)
                 } else {
                     if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0())))) {
                         jm_putF_3__hSOS(TaxFactory__uget_logUtil(this), jr_str("Class Node Null"), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this)))

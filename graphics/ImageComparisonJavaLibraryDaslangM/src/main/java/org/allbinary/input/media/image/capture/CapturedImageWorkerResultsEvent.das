@@ -23,7 +23,7 @@ return 0l
 }
         CapturedImageWorkerResultsEvent__initFields(this)
         CapturedImageWorkerResultsEvent__uset_frame(this, l_frame)
-        jm_setBufferedImage_1__hO(this, l_bufferedImage)
+        jm_setBufferedImage_1__hO__xBufferedImage(this, l_bufferedImage)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -41,7 +41,7 @@ def CapturedImageWorkerResultsEvent__new_3(var p_anyType : int64; var p_frame : 
 def CapturedImageWorkerResultsEvent__m_getBufferedImage_0(var this : int64) : int64 {
         return CapturedImageWorkerResultsEvent__uget_bufferedImage(this)
 }
-def CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO(var this : int64; var p_bufferedImage : int64) : int64 {
+def CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO__xBufferedImage(var this : int64; var p_bufferedImage : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
         CapturedImageWorkerResultsEvent__uset_bufferedImage(this, l_bufferedImage)
     return 0l

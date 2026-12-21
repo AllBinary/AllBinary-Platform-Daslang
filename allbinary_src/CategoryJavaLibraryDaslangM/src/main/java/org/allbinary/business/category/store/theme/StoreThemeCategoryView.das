@@ -30,9 +30,9 @@ def StoreThemeCategoryView__new_1(var p_categoryInterface : int64) : int64 {
     }
     return this
 }
-def StoreThemeCategoryView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = CategoryView__m_toXmlNode_1__hO(this, l_document)
+        var l_node : int64 = CategoryView__m_toXmlNode_1__hO__xDocument(this, l_document)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -44,7 +44,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        Arrays__s_sort_2__hAO(l_themeValidationArray, ThemeComparator__new_0())
+        Arrays__s_sort_2__hAO__xThemeValidationA_ThemeComparator(l_themeValidationArray, ThemeComparator__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -64,7 +64,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_themeValidation, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_themeValidation, l_document))
             if ((jexc != 0l)) {
 break
 }

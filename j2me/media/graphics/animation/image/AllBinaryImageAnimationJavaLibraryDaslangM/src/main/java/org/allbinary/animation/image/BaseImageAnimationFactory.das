@@ -75,7 +75,7 @@ def BaseImageAnimationFactory__m_getImage_0(var this : int64) : int64 {
 def BaseImageAnimationFactory__m_getSequenceArray_0(var this : int64) : int64 {
         return BaseImageAnimationFactory__uget_sequenceArray(this)
 }
-def BaseImageAnimationFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
         BaseImageAnimationFactory__uset_scaleProperties(this, l_scaleProperties)
         if (jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this)))) {

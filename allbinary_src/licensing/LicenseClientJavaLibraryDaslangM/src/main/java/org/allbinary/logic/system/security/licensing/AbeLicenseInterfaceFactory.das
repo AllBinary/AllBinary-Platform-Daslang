@@ -69,16 +69,16 @@ def AbeLicenseInterfaceFactory__new_0() : int64 {
     }
     return this
 }
-def AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         if (jt(AbeLicenseInterfaceFactory__u_isTimeToGetKey_0(this))) {
-            return jm_get_1__hO(this, l_abeClientInformation)
+            return jm_get_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         } else {
             return AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this)
         }
     return 0l
 }
-def AbeLicenseInterfaceFactory__m_get_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def AbeLicenseInterfaceFactory__m_get_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         while (true) {
             jm_putF_3__hSOS(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_str("Getting Keys"), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)))
@@ -93,7 +93,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, jm_get_1__hO(l_licenseClient, l_abeClientInformation))
+            AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, jm_get_1__hO__xAbeClientInformationInterface(l_licenseClient, l_abeClientInformation))
             if ((jexc != 0l)) {
 break
 }

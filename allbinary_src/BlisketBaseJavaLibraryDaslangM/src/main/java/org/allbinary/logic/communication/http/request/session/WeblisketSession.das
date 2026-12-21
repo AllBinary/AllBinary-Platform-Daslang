@@ -43,7 +43,7 @@ def WeblisketSession__init_b_2(var this : int64; var p_hashMap : int64; var p_ht
 return 0l
 }
         if (jt(jb((jm_getStoreName_0(this) == 0l)))) {
-            jm_setStoreName_1__hO(this, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+            jm_setStoreName_1__hO__xString(this, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -93,17 +93,17 @@ return 0l
 }
     return 0l
 }
-def WeblisketSession__m_setRole_1__pO(var this : int64; var p_aRole : int64) : int64 {
+def WeblisketSession__m_setRole_1__pO__xUserRole(var this : int64; var p_aRole : int64) : int64 {
     var l_aRole : int64 = p_aRole
-        jm_setAttribute_2__hSO(WeblisketSession__uget_session(this), jm_toString_0(UserRoleData__sget_NAME()), l_aRole)
+        jm_setAttribute_2__hSO__xString_UserRole(WeblisketSession__uget_session(this), jm_toString_0(UserRoleData__sget_NAME()), l_aRole)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def WeblisketSession__m_setAttempts_1__pO(var this : int64; var p_value : int64) : int64 {
+def WeblisketSession__m_setAttempts_1__pO__xInteger(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
-        jm_setAttribute_2__hSO(WeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value)
+        jm_setAttribute_2__hSO__xString_Integer(WeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -181,7 +181,7 @@ return 0l
 return 0l
 }
             }
-            jm_setAttribute_2__hSO(WeblisketSession__uget_session(this), l_basketName, l_orderInterface)
+            jm_setAttribute_2__hSO__xString_OrderInterface(WeblisketSession__uget_session(this), l_basketName, l_orderInterface)
             if ((jexc != 0l)) {
 return 0l
 }

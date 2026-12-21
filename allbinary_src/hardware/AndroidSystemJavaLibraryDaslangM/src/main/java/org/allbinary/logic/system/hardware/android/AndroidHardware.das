@@ -135,7 +135,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine))
+            jm_add_1__hO__xUnknownHardware(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine))
             if ((jexc != 0l)) {
 break
 }
@@ -188,11 +188,11 @@ return 0l
 }
         return jm_toString_0(l_stringBuilder)
 }
-def AndroidHardware__m_compareTo_1__pO(var this : int64; var p_hardwareInterface : int64) : int64 {
+def AndroidHardware__m_compareTo_1__pO__xHardwareInterface(var this : int64; var p_hardwareInterface : int64) : int64 {
     var l_hardwareInterface : int64 = p_hardwareInterface
         return 1l
 }
-def AndroidHardware__m_difference_1__pO(var this : int64; var p_hardwareInterface : int64) : int64 {
+def AndroidHardware__m_difference_1__pO__xHardwareInterface(var this : int64; var p_hardwareInterface : int64) : int64 {
     var l_hardwareInterface : int64 = p_hardwareInterface
         return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
 }

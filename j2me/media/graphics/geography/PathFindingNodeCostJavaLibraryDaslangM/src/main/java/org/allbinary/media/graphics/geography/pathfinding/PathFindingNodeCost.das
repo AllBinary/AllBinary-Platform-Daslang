@@ -64,12 +64,12 @@ def PathFindingNodeCost__new_3(var p_parent : int64; var p_geographicMapCellPosi
 def PathFindingNodeCost__m_getPathFindingNodeCostInfo_0(var this : int64) : int64 {
         return PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this)
 }
-def PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO(var this : int64; var p_pathFindingNodeCostInfo : int64) : int64 {
+def PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo(var this : int64; var p_pathFindingNodeCostInfo : int64) : int64 {
     var l_pathFindingNodeCostInfo : int64 = p_pathFindingNodeCostInfo
         PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this, l_pathFindingNodeCostInfo)
     return 0l
 }
-def PathFindingNodeCost__m_compareTo_1__pO(var this : int64; var p_pathFindingNodeCost : int64) : int64 {
+def PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost(var this : int64; var p_pathFindingNodeCost : int64) : int64 {
     var l_pathFindingNodeCost : int64 = p_pathFindingNodeCost
         return jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost))
 }

@@ -119,7 +119,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed))
+        jm_setSpeed_1__hO__xBasicDecimal(this, BasicDecimal__new_1(l_speed))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -168,7 +168,7 @@ def WeaponProperties__m_getTargetingTime_0(var this : int64) : int64 {
 def WeaponProperties__m_getSpeed_0(var this : int64) : int64 {
         return WeaponProperties__uget_speed(this)
 }
-def WeaponProperties__m_setSpeed_1__pO(var this : int64; var p_speed : int64) : int64 {
+def WeaponProperties__m_setSpeed_1__pO__xBasicDecimal(var this : int64; var p_speed : int64) : int64 {
     var l_speed : int64 = p_speed
         WeaponProperties__uset_speed(this, l_speed)
     return 0l

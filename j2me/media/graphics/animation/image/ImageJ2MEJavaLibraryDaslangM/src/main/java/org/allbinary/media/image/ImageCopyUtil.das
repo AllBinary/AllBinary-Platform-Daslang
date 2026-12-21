@@ -73,11 +73,11 @@ def ImageCopyUtil__new_0() : int64 {
     }
     return this
 }
-def ImageCopyUtil__m_createImageForRotation_1__pO(var this : int64; var p_originalImage : int64) : int64 {
+def ImageCopyUtil__m_createImageForRotation_1__pO__xImage(var this : int64; var p_originalImage : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
-        return jm_createImage_1__hO(this, l_originalImage)
+        return jm_createImage_1__hO__xImage(this, l_originalImage)
 }
-def ImageCopyUtil__m_createImage_1__pO(var this : int64; var p_originalImage : int64) : int64 {
+def ImageCopyUtil__m_createImage_1__pO__xImage(var this : int64; var p_originalImage : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
         if (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this)))))) {
             jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0())
@@ -91,7 +91,7 @@ return 0l
 return 0l
 }
         if (jt(jm_isMutable_0(l_image))) {
-            jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0l, 0l, ImageCopyUtil__uget_anchor(this))
+            jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0l, 0l, ImageCopyUtil__uget_anchor(this))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -104,7 +104,7 @@ return 0l
         }
     return 0l
 }
-def ImageCopyUtil__m_createImageScale_3__pODZ(var this : int64; var p_originalImage : int64; var p_canvasScale : int64; var p_resize : int64) : int64 {
+def ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(var this : int64; var p_originalImage : int64; var p_canvasScale : int64; var p_resize : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_canvasScale : int64 = p_canvasScale
     var l_resize : int64 = p_resize
@@ -148,7 +148,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
+            jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
             if ((jexc != 0l)) {
 return 0l
 }

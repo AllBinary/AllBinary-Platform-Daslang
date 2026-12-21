@@ -52,9 +52,9 @@ return 0l
 }
     return 0l
 }
-def PositionWidget__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def PositionWidget__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this))
+        BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PositionWidget__uget_positionString(this))
         if ((jexc != 0l)) {
 return 0l
 }

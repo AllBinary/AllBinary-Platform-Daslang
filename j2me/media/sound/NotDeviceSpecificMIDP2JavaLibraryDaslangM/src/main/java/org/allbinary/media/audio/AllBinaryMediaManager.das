@@ -106,7 +106,7 @@ def AllBinaryMediaManager__s_createPlayer_1__pS(var p_resource : int64) : int64 
                 if ((jexc != 0l)) {
 return 0l
 }
-                return jm_createPlayerFromInputStream_2__hOS(MIDPUtil__s_getInstance_0(), l_inputStream, jm_getName_0(jgetf_MIME_AUDIO_WAV(AudioContentTypeDataFactory__s_getInstance_0())))
+                return jm_createPlayerFromInputStream_2__hOS__xInputStream_String(MIDPUtil__s_getInstance_0(), l_inputStream, jm_getName_0(jgetf_MIME_AUDIO_WAV(AudioContentTypeDataFactory__s_getInstance_0())))
             }
         } else {
             return NoPlayer__sget_NO_PLAYER()

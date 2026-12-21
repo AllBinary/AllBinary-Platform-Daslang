@@ -159,7 +159,7 @@ def GameKeyMappingFactory__m_getGameKey_1__pI(var this : int64; var p_key : int6
     var l_key : int64 = p_key
         return jr_aget(GameKeyMappingFactory__uget_intKeyToGameKey(this), l_key)
 }
-def GameKeyMappingFactory__m_setGameKey_1__pO(var this : int64; var p_gameKey : int64) : int64 {
+def GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey(var this : int64; var p_gameKey : int64) : int64 {
     var l_gameKey : int64 = p_gameKey
         jr_aset(GameKeyMappingFactory__uget_intKeyToGameKey(this), jm_getId_0(l_gameKey), l_gameKey)
         if ((jexc != 0l)) {

@@ -77,7 +77,7 @@ def VisibleCellPositionsSingleton__new_0() : int64 {
     }
     return this
 }
-def VisibleCellPositionsSingleton__m_init_1__pO(var this : int64; var p_simpleTiledLayer : int64) : int64 {
+def VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer(var this : int64; var p_simpleTiledLayer : int64) : int64 {
     var l_simpleTiledLayer : int64 = p_simpleTiledLayer
         VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer(this, VisibleCellPositionsSingleton__uget_ALL_VISIBLE_TILEDLAYER(this))
         VisibleCellPositionsSingleton__uset_currentIndex(this, 0l)
@@ -101,13 +101,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setSimpleTiledLayer_1__hO(this, l_simpleTiledLayer)
+        jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this, l_simpleTiledLayer)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def VisibleCellPositionsSingleton__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -115,12 +115,12 @@ return 0l
 }
     return 0l
 }
-def VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO(var this : int64; var p_event : int64) : int64 {
+def VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent(var this : int64; var p_event : int64) : int64 {
     var l_event : int64 = p_event
         VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer(this, VisibleCellPositionsSingleton__uget_simpleTiledLayer(this))
     return 0l
 }
-def VisibleCellPositionsSingleton__m_onMoveEvent_1__pO(var this : int64; var p_scrollMapEvent : int64) : int64 {
+def VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent(var this : int64; var p_scrollMapEvent : int64) : int64 {
     var l_scrollMapEvent : int64 = p_scrollMapEvent
         jm_move_2__hII(this, jm_getDx_0(l_scrollMapEvent), jm_getDy_0(l_scrollMapEvent))
         if ((jexc != 0l)) {
@@ -128,7 +128,7 @@ return 0l
 }
     return 0l
 }
-def VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO(var this : int64; var p_list : int64) : int64 {
+def VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         {
             var l_index : int64 = ji((jm_size_0(l_list) - 1l))
@@ -156,7 +156,7 @@ return 0l
 }
     return 0l
 }
-def VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO(var this : int64; var p_list : int64) : int64 {
+def VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         {
             var l_index : int64 = ji((jm_size_0(l_list) - 1l))
@@ -240,7 +240,7 @@ def VisibleCellPositionsSingleton__m_shouldProcess_0(var this : int64) : int64 {
         }
     return 0l
 }
-def VisibleCellPositionsSingleton__m_addCellPositions_1__pO(var this : int64; var p_list : int64) : int64 {
+def VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         {
             var l_index : int64 = ji((jm_size_0(l_list) - 1l))
@@ -268,7 +268,7 @@ return 0l
 }
     return 0l
 }
-def VisibleCellPositionsSingleton__m_isVisible_1__pO(var this : int64; var p_cellPosition : int64) : int64 {
+def VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition(var this : int64; var p_cellPosition : int64) : int64 {
     var l_cellPosition : int64 = p_cellPosition
         if (jt(jb((jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) > 0l)))) {
             return 1l
@@ -286,7 +286,7 @@ return 0l
 }
     return 0l
 }
-def VisibleCellPositionsSingleton__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_paint_2__hOA(VisibleCellPositionsSingleton__uget_paintSimpleTiledLayer(this), l_graphics, VisibleCellPositionsSingleton__uget_currentlyVisibleCellPositions(this))
         if ((jexc != 0l)) {
@@ -294,7 +294,7 @@ return 0l
 }
     return 0l
 }
-def VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO(var this : int64; var p_simpleTiledLayer : int64) : int64 {
+def VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer(var this : int64; var p_simpleTiledLayer : int64) : int64 {
     var l_simpleTiledLayer : int64 = p_simpleTiledLayer
         VisibleCellPositionsSingleton__uset_simpleTiledLayer(this, l_simpleTiledLayer)
     return 0l

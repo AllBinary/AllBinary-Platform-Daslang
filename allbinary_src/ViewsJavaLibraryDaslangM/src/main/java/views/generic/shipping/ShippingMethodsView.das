@@ -43,7 +43,7 @@ def ShippingMethodsView__new_1(var p_transformInfoInterface : int64) : int64 {
     }
     return this
 }
-def ShippingMethodsView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ShippingMethodsView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_shippingMethodsNode : int64 = jm_createElement_1__hS(l_document, ShippingMethodsData__sget_SHIPPINGMETHODSORDERSUMMARIES())
@@ -94,11 +94,11 @@ break
 break
 }
                 var l_shippingView : int64 = l_shipping
-                jm_appendChild_1__hU(l_shippingMethodNode, jm_toXmlNode_1__hO(l_shippingView, l_document))
+                jm_appendChild_1__hU(l_shippingMethodNode, jm_toXmlNode_1__hO__xDocument(l_shippingView, l_document))
                 if ((jexc != 0l)) {
 break
 }
-                var l_shippingCost : int64 = jm_getCost_1__hO(l_shipping, l_order)
+                var l_shippingCost : int64 = jm_getCost_1__hO__xOrderInterface(l_shipping, l_order)
                 if ((jexc != 0l)) {
 break
 }
@@ -106,7 +106,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_taxRate : int64 = jm_getTaxRate_2__hOO(jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), ShippingMethodsView__uget_abeClientInformation(this), ShippingMethodsView__uget_storeFrontInterface(this)), l_streetAddress, ShippingMethodsView__uget_storeFrontInterface(this))
+                var l_taxRate : int64 = jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface(jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), ShippingMethodsView__uget_abeClientInformation(this), ShippingMethodsView__uget_storeFrontInterface(this)), l_streetAddress, ShippingMethodsView__uget_storeFrontInterface(this))
                 if ((jexc != 0l)) {
 break
 }
@@ -130,7 +130,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_multiply_1__hO(l_tax, l_taxRate)
+                jm_multiply_1__hO__xFloat(l_tax, l_taxRate)
                 if ((jexc != 0l)) {
 break
 }
@@ -138,15 +138,15 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost)))
+                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost)))
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate)))
+                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate)))
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal)))
+                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal)))
                 if ((jexc != 0l)) {
 break
 }
@@ -154,15 +154,15 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total)))
+                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total)))
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(ShippingMethodsView__uget_shippingMethods(this)))))
+                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(ShippingMethodsView__uget_shippingMethods(this)))))
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hO(l_shippingMethodsNode, l_shippingMethodNode)
+                jm_appendChild_1__hO__xNode(l_shippingMethodsNode, l_shippingMethodNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -193,7 +193,7 @@ return 0l
     return 0l
 }
 def ShippingMethodsView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

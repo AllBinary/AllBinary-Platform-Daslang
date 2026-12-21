@@ -21,11 +21,11 @@ def JListSwingWorker__init_2(var this : int64; var p_jList : int64; var p_listMo
         return 0l
     }
     JListSwingWorker__initFields(this)
-        jm_setJList_1__hO(this, l_jList)
+        jm_setJList_1__hO__xJList(this, l_jList)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setListModel_1__hO(this, l_listModel)
+        jm_setListModel_1__hO__xListModel(this, l_listModel)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -53,7 +53,7 @@ return 0l
 def JListSwingWorker__m_getJList_0(var this : int64) : int64 {
         return JListSwingWorker__uget_jList(this)
 }
-def JListSwingWorker__m_setJList_1__pO(var this : int64; var p_jList : int64) : int64 {
+def JListSwingWorker__m_setJList_1__pO__xJList(var this : int64; var p_jList : int64) : int64 {
     var l_jList : int64 = p_jList
         JListSwingWorker__uset_jList(this, l_jList)
     return 0l
@@ -61,7 +61,7 @@ def JListSwingWorker__m_setJList_1__pO(var this : int64; var p_jList : int64) : 
 def JListSwingWorker__m_getListModel_0(var this : int64) : int64 {
         return JListSwingWorker__uget_listModel(this)
 }
-def JListSwingWorker__m_setListModel_1__pO(var this : int64; var p_listModel : int64) : int64 {
+def JListSwingWorker__m_setListModel_1__pO__xListModel(var this : int64; var p_listModel : int64) : int64 {
     var l_listModel : int64 = p_listModel
         JListSwingWorker__uset_listModel(this, l_listModel)
     return 0l

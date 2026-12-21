@@ -24,7 +24,7 @@ def BooleanFileVisitor__init_1(var this : int64; var p_filterStringBasicArrayLis
         return 0l
     }
     BooleanFileVisitor__initFields(this)
-        jm_setFilterStringBasicArrayList_1__hO(this, l_filterStringBasicArrayList)
+        jm_setFilterStringBasicArrayList_1__hO__xBasicArrayList(this, l_filterStringBasicArrayList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -43,11 +43,11 @@ def BooleanFileVisitor__new_1(var p_filterStringBasicArrayList : int64) : int64 
     }
     return this
 }
-def BooleanFileVisitor__m_visit_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def BooleanFileVisitor__m_visit_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
-        return jm_visit_1__hO(this, l_anyType)
+        return jm_visit_1__hO__xAbFile(this, l_anyType)
 }
-def BooleanFileVisitor__m_visit_1__pO(var this : int64; var p_file : int64) : int64 {
+def BooleanFileVisitor__m_visit_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
         var l_list : int64 = jm_getFilterStringBasicArrayList_0(this)
         if ((jexc != 0l)) {
@@ -73,7 +73,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jm_booleanValue_0(jm_visit_2__hOS(this, l_file, l_nextFileFilterString)))) {
+            if (jt(jm_booleanValue_0(jm_visit_2__hOS__xAbFile_String(this, l_file, l_nextFileFilterString)))) {
                 return 1l
             }
             }
@@ -86,12 +86,12 @@ return 0l
 def BooleanFileVisitor__m_getFilterStringBasicArrayList_0(var this : int64) : int64 {
         return BooleanFileVisitor__uget_filterStringBasicArrayList(this)
 }
-def BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO(var this : int64; var p_filterStringBasicArrayList : int64) : int64 {
+def BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList(var this : int64; var p_filterStringBasicArrayList : int64) : int64 {
     var l_filterStringBasicArrayList : int64 = p_filterStringBasicArrayList
         BooleanFileVisitor__uset_filterStringBasicArrayList(this, l_filterStringBasicArrayList)
     return 0l
 }
-def BooleanFileVisitor__m_visit_2__pOS(var this : int64; var p_file : int64; var p_fileNameString : int64) : int64 {
+def BooleanFileVisitor__m_visit_2__pOS__xAbFile_String(var this : int64; var p_file : int64; var p_fileNameString : int64) : int64 {
     var l_file : int64 = p_file
     var l_fileNameString : int64 = p_fileNameString
         return 0l

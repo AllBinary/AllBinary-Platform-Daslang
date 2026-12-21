@@ -43,7 +43,7 @@ def ModifierBaseProcessor__s_getInstance_0() : int64 {
     ModifierBaseProcessor__clinit()
         return ModifierBaseProcessor__sget_instance()
 }
-def ModifierBaseProcessor__m_updateColor_5__pOOOIO(var this : int64; var p_imageModifierUtil : int64; var p_originalImage : int64; var p_imageToShow : int64; var p_index : int64; var p_basicColor : int64) : int64 {
+def ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(var this : int64; var p_imageModifierUtil : int64; var p_originalImage : int64; var p_imageToShow : int64; var p_index : int64; var p_basicColor : int64) : int64 {
     var l_imageModifierUtil : int64 = p_imageModifierUtil
     var l_originalImage : int64 = p_originalImage
     var l_imageToShow : int64 = p_imageToShow
@@ -51,7 +51,7 @@ def ModifierBaseProcessor__m_updateColor_5__pOOOIO(var this : int64; var p_image
     var l_basicColor : int64 = p_basicColor
     return 0l
 }
-def ModifierBaseProcessor__m_updateAlpha_5__pOOOII(var this : int64; var p_imageModifierUtil : int64; var p_originalImage : int64; var p_imageToShow : int64; var p_index : int64; var p_alpha : int64) : int64 {
+def ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int(var this : int64; var p_imageModifierUtil : int64; var p_originalImage : int64; var p_imageToShow : int64; var p_index : int64; var p_alpha : int64) : int64 {
     var l_imageModifierUtil : int64 = p_imageModifierUtil
     var l_originalImage : int64 = p_originalImage
     var l_imageToShow : int64 = p_imageToShow

@@ -82,7 +82,7 @@ return 0l
 }
     return 0l
 }
-def RawKeyEventHandler__m_addListeners_1__pO(var this : int64; var p_vector : int64) : int64 {
+def RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList(var this : int64; var p_vector : int64) : int64 {
     var l_vector : int64 = p_vector
         var l_eventListenerInterface : int64 = 0l
         var l_size : int64 = jm_size_0(l_vector)
@@ -104,7 +104,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_addListener_1__hO(this, l_eventListenerInterface)
+            jm_addListener_1__hO__xRawKeyEventListener(this, l_eventListenerInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -115,37 +115,37 @@ return 0l
 }
     return 0l
 }
-def RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(var this : int64; var p_eventListenerInterface : int64) : int64 {
+def RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener(var this : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventListenerInterface : int64 = p_eventListenerInterface
-        if (jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
-            jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+        if (jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
+            jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def RawKeyEventHandler__m_addListener_1__pO(var this : int64; var p_eventListenerInterface : int64) : int64 {
+def RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener(var this : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventListenerInterface : int64 = p_eventListenerInterface
-        if (jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
-            jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+        if (jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
+            jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(var this : int64; var p_eventListenerInterface : int64) : int64 {
+def RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener(var this : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventListenerInterface : int64 = p_eventListenerInterface
-        jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+        jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def RawKeyEventHandler__m_removeListener_1__pO(var this : int64; var p_eventListenerInterface : int64) : int64 {
+def RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener(var this : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventListenerInterface : int64 = p_eventListenerInterface
-        jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+        jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -163,7 +163,7 @@ def RawKeyEventHandler__m_fireEvent_3__pIIZ(var this : int64; var p_keyCode : in
                 if ((jexc != 0l)) {
 break
 }
-                jm_process_4__hIIZO(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
+                jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
                 if ((jexc != 0l)) {
 break
 }
@@ -191,7 +191,7 @@ return 0l
 }
     return 0l
 }
-def RawKeyEventHandler__m_process_4__pIIZO(var this : int64; var p_keyCode : int64; var p_deviceId : int64; var p_repeated : int64; var p_eventListenerInterface : int64) : int64 {
+def RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener(var this : int64; var p_keyCode : int64; var p_deviceId : int64; var p_repeated : int64; var p_eventListenerInterface : int64) : int64 {
     var l_keyCode : int64 = p_keyCode
     var l_deviceId : int64 = p_deviceId
     var l_repeated : int64 = p_repeated

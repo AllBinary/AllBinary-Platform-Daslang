@@ -49,7 +49,7 @@ def ImageJ2MEScaleUtil__new_0() : int64 {
     }
     return this
 }
-def ImageJ2MEScaleUtil__m_scaleArray_3__pAII(var this : int64; var p_images : int64; var p_width : int64; var p_height : int64) : int64 {
+def ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(var this : int64; var p_images : int64; var p_width : int64; var p_height : int64) : int64 {
     var l_images : int64 = p_images
     var l_width : int64 = p_width
     var l_height : int64 = p_height
@@ -59,9 +59,9 @@ return 0l
 }
         {
             var l_index : int64 = jr_alen(l_images)
-            var jfirst_N77188 : bool = true
+            var jfirst_N77229 : bool = true
             while (true) {
-                jfirst_N77188 = false
+                jfirst_N77229 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
@@ -76,7 +76,7 @@ return 0l
 }
         return l_scaledImages
 }
-def ImageJ2MEScaleUtil__m_scale_3__pOII(var this : int64; var p_image : int64; var p_width : int64; var p_height : int64) : int64 {
+def ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(var this : int64; var p_image : int64; var p_width : int64; var p_height : int64) : int64 {
     var l_image : int64 = p_image
     var l_width : int64 = p_width
     var l_height : int64 = p_height
@@ -103,11 +103,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_canvas : int64 = jm_get_1__hO((jm_graphics_0(PlayN__s_getInstance_0())), l_scaledPlayNImage)
+        var l_canvas : int64 = jm_get_1__hO__xHtmlImage((jm_graphics_0(PlayN__s_getInstance_0())), l_scaledPlayNImage)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_drawScale_9__hOIIIIIIII(l_canvas, l_originalPlayNImage, 0l, 0l, jm_getWidth_0(l_scaledImage), jm_getHeight_0(l_scaledImage), 0l, 0l, jm_getWidth_0(l_image), jm_getHeight_0(l_image))
+        jm_drawScale_9__hOIIIIIIII__xCoreImage_int_int_int_int_int_int_int_int(l_canvas, l_originalPlayNImage, 0l, 0l, jm_getWidth_0(l_scaledImage), jm_getHeight_0(l_scaledImage), 0l, 0l, jm_getWidth_0(l_image), jm_getHeight_0(l_image))
         if ((jexc != 0l)) {
 return 0l
 }

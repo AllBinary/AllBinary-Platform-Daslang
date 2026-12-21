@@ -43,7 +43,7 @@ def ItemPaintableFactory__s_getInstance_0() : int64 {
     ItemPaintableFactory__clinit()
         return ItemPaintableFactory__sget_instance()
 }
-def ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(var this : int64; var p_paintableForm : int64) : int64 {
+def ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(var this : int64; var p_paintableForm : int64) : int64 {
     var l_paintableForm : int64 = p_paintableForm
         return ItemPaintableFactory__sget_instance()
 }

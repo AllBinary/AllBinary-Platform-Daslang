@@ -36,7 +36,7 @@ def UserView__new_1(var p_transformInfoInterface : int64) : int64 {
     return this
 }
 def UserView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, UserDomNode__new_1(UserView__uget_user(this)))
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, UserDomNode__new_1(UserView__uget_user(this)))
         if ((jexc != 0l)) {
 return 0l
 }

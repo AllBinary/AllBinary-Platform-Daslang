@@ -207,7 +207,7 @@ def ProfileActionScriptItem__new_1(var p_label : int64) : int64 {
     return this
 }
 def ProfileActionScriptItem__m_init_0(var this : int64) : int64 {
-        jm_setJPopupMenu_1__hO(this, JPopupMenu__new_0())
+        jm_setJPopupMenu_1__hO__xJPopupMenu(this, JPopupMenu__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -227,17 +227,17 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemEdit)
+        jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this), l_jMenuItemEdit)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemDelete)
+        jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this), l_jMenuItemDelete)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ProfileActionScriptItem__m_process_1__pO(var this : int64; var p_frame : int64) : int64 {
+def ProfileActionScriptItem__m_process_1__pO__xLong(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -255,7 +255,7 @@ return 0l
 }
     return 0l
 }
-def ProfileActionScriptItem__m_actionPerformed_1__pO(var this : int64; var p_actionEvent : int64) : int64 {
+def ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_actionEvent : int64) : int64 {
     var l_actionEvent : int64 = p_actionEvent
         if (jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0l)))) {
             jm_showDialog_0(this)
@@ -265,7 +265,7 @@ return 0l
         }
     return 0l
 }
-def ProfileActionScriptItem__m_setJPopupMenu_1__pO(var this : int64; var p_jPopupMenu : int64) : int64 {
+def ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu(var this : int64; var p_jPopupMenu : int64) : int64 {
     var l_jPopupMenu : int64 = p_jPopupMenu
         ProfileActionScriptItem__uset_jPopupMenu(this, l_jPopupMenu)
     return 0l

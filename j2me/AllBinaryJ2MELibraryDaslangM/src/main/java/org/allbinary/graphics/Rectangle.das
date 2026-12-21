@@ -39,7 +39,7 @@ def Rectangle__new_3(var p_point : int64; var p_width : int64; var p_height : in
 def Rectangle__m_getPoint_0(var this : int64) : int64 {
         return Rectangle__uget_point(this)
 }
-def Rectangle__m_setPoint_1__pO(var this : int64; var p_point : int64) : int64 {
+def Rectangle__m_setPoint_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         Rectangle__uset_point(this, l_point)
     return 0l

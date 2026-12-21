@@ -51,7 +51,7 @@ def BasicProfileActionScriptInputNode__new_0() : int64 {
     }
     return this
 }
-def BasicProfileActionScriptInputNode__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def BasicProfileActionScriptInputNode__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, GenericProfileActionScriptInputData__sget_NAME())
         if ((jexc != 0l)) {

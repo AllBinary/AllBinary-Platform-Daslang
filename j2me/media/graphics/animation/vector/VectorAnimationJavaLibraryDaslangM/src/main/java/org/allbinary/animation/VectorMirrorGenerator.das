@@ -53,7 +53,7 @@ def VectorMirrorGenerator__new_0() : int64 {
     }
     return this
 }
-def VectorMirrorGenerator__m_getInstance_2__pAI(var this : int64; var p_points : int64; var p_width : int64) : int64 {
+def VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int(var this : int64; var p_points : int64; var p_width : int64) : int64 {
     var l_points : int64 = p_points
     var l_width : int64 = p_width
         while (true) {
@@ -109,7 +109,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList)
+                jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList)
                 if ((jexc != 0l)) {
 break
 }
@@ -129,7 +129,7 @@ break
                     if ((!jt(jb((l_index_d1 < jr_alen(l_points)))))) {
                         break
                     }
-                jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index_d1), l_width))
+                jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index_d1), l_width))
                 if ((jexc != 0l)) {
 break
 }
@@ -138,7 +138,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_newPoints : int64 = jm_toAnimationArrayFromListOfPointList_1__hO(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
+            var l_newPoints : int64 = jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
             if ((jexc != 0l)) {
 break
 }
@@ -162,7 +162,7 @@ return 0l
 }
     return 0l
 }
-def VectorMirrorGenerator__m_getInstance_2__pOI(var this : int64; var p_pointBasicArrayList : int64; var p_width : int64) : int64 {
+def VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int(var this : int64; var p_pointBasicArrayList : int64; var p_width : int64) : int64 {
     var l_pointBasicArrayList : int64 = p_pointBasicArrayList
     var l_width : int64 = p_width
         var l_graphicsPipe : int64 = BasicGraphicsPipeline__new_1(l_pointBasicArrayList)

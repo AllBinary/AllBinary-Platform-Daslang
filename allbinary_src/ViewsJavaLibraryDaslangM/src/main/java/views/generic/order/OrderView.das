@@ -64,10 +64,10 @@ return 0l
 }
     return 0l
 }
-def OrderView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def OrderView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
-            var l_orderHistoryNode : int64 = jm_toXmlNode_1__hO(OrderView__uget_orderHistory(this), l_document)
+            var l_orderHistoryNode : int64 = jm_toXmlNode_1__hO__xDocument(OrderView__uget_orderHistory(this), l_document)
             if ((jexc != 0l)) {
 break
 }
@@ -75,11 +75,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_orderHistoryNode, jm_toXmlNode_1__hO(OrderView__uget_basketReview(this), l_document))
+            jm_appendChild_1__hU(l_orderHistoryNode, jm_toXmlNode_1__hO__xDocument(OrderView__uget_basketReview(this), l_document))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_node, l_orderHistoryNode)
+            jm_appendChild_1__hO__xNode(l_node, l_orderHistoryNode)
             if ((jexc != 0l)) {
 break
 }
@@ -102,7 +102,7 @@ return 0l
     return 0l
 }
 def OrderView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

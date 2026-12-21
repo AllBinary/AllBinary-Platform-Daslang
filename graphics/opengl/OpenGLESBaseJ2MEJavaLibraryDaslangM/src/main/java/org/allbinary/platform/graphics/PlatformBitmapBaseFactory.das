@@ -39,7 +39,7 @@ def PlatformBitmapBaseFactory__new_0() : int64 {
     }
     return this
 }
-def PlatformBitmapBaseFactory__m_createBitmap_1__pO(var this : int64; var p_image : int64) : int64 {
+def PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

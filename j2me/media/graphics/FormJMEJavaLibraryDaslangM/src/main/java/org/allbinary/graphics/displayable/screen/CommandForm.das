@@ -89,7 +89,7 @@ def CommandForm__new_4(var p_commandListener : int64; var p_formTitle : int64; v
     }
     return this
 }
-def CommandForm__m_initCommands_1__pO(var this : int64; var p_cmdListener : int64) : int64 {
+def CommandForm__m_initCommands_1__pO__xCommandListener(var this : int64; var p_cmdListener : int64) : int64 {
     var l_cmdListener : int64 = p_cmdListener
     return 0l
 }
@@ -117,13 +117,13 @@ return 0l
 def CommandForm__m_getSourceId_0(var this : int64) : int64 {
         return 0l
 }
-def CommandForm__m_addCommand_1__pO(var this : int64; var p_command : int64) : int64 {
+def CommandForm__m_addCommand_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
-        jm_push_1__hO(CommandForm__uget_commandStack(this), l_command)
+        jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command)
         if ((jexc != 0l)) {
 return 0l
 }
-        Form__m_addCommand_1__hO(this, l_command)
+        Form__m_addCommand_1__hO__xCommand(this, l_command)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -145,7 +145,7 @@ return 0l
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)))
+            Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)))
             if ((jexc != 0l)) {
 break
 }

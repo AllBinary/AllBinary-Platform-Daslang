@@ -74,7 +74,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_put_2__hSO(BufferedImageInfoFactory__sget_hashMap(), l_key, l_bufferedImageInfo)
+            jm_put_2__hSO__xString_BufferedImageInfo(BufferedImageInfoFactory__sget_hashMap(), l_key, l_bufferedImageInfo)
             if ((jexc != 0l)) {
 return 0l
 }

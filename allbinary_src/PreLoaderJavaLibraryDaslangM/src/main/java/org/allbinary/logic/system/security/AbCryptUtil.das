@@ -49,12 +49,12 @@ def AbCryptUtil__new_0() : int64 {
     }
     return this
 }
-def AbCryptUtil__m_decrypt_2__pOS(var this : int64; var p_inputStream : int64; var p_key : int64) : int64 {
+def AbCryptUtil__m_decrypt_2__pOS__xInputStream_String(var this : int64; var p_inputStream : int64; var p_key : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
     var l_key : int64 = p_key
         var l_outputStream : int64 = 0l
         while (true) {
-            l_outputStream = jm_get_3__hOOA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384l))
+            l_outputStream = jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384l))
             if ((jexc != 0l)) {
 break
 }
@@ -71,11 +71,11 @@ break
         {
             var jsave_N68465 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(AbCryptUtil__uget_streamUtil(this), l_outputStream)
+            jm_close_1__hO__xByteArrayOutputStream(AbCryptUtil__uget_streamUtil(this), l_outputStream)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_close_1__hO(AbCryptUtil__uget_streamUtil(this), l_inputStream)
+            jm_close_1__hO__xInputStream(AbCryptUtil__uget_streamUtil(this), l_inputStream)
             if ((jexc != 0l)) {
 return 0l
 }

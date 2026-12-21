@@ -28,7 +28,7 @@ def AnalogControllerVisitor__new_0() : int64 {
     }
     return this
 }
-def AnalogControllerVisitor__m_process_2__pOO(var this : int64; var p_allbinaryLayerManager : int64; var p_analogLocationInputProcessor : int64) : int64 {
+def AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(var this : int64; var p_allbinaryLayerManager : int64; var p_analogLocationInputProcessor : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_analogLocationInputProcessor : int64 = p_analogLocationInputProcessor
     return 0l

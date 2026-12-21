@@ -65,7 +65,7 @@ def TrueTypeFontUtil__new_0() : int64 {
     }
     return this
 }
-def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(var this : int64; var p_gl : int64; var p_filename : int64; var p_cellSize : int64; var p_basicColor : int64) : int64 {
+def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(var this : int64; var p_gl : int64; var p_filename : int64; var p_cellSize : int64; var p_basicColor : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_filename : int64 = p_filename
     var l_cellSize : int64 = p_cellSize
@@ -90,7 +90,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                     if ((jexc != 0l)) {
 break
 }
@@ -104,7 +104,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d1))
+                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d1))
                     if ((jexc != 0l)) {
 break
 }
@@ -118,7 +118,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d2))
+                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d2))
                     if ((jexc != 0l)) {
 break
 }
@@ -171,7 +171,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_getRGB_7__hAIIIIII(l_image, l_pixels, 0l, l_width, 0l, 0l, l_width, l_height)
+        jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_image, l_pixels, 0l, l_width, 0l, 0l, l_width, l_height)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -181,12 +181,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N81920 : bool = true
+            var jfirst_N81961 : bool = true
             while (true) {
-                if ((!jfirst_N81920)) {
+                if ((!jfirst_N81961)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N81920 = false
+                jfirst_N81961 = false
                 if ((!jt(jb((l_index < jr_alen(l_pixels)))))) {
                     break
                 }
@@ -201,16 +201,16 @@ return 0l
 }
         {
             var l_row : int64 = 0l
-            var jfirst_N82035 : bool = true
+            var jfirst_N82076 : bool = true
             while (true) {
-                if ((!jfirst_N82035)) {
+                if ((!jfirst_N82076)) {
                     l_row = ji((l_row + 1l))
                 }
-                jfirst_N82035 = false
+                jfirst_N82076 = false
                 if ((!jt(jb((l_row < l_height))))) {
                     break
                 }
-            jm_setPixels_5__hIIIAI(l_imageData, 0l, l_row, l_width, l_pixels, ji((l_row * l_width)))
+            jm_setPixels_5__hIIIAI__xint_int_int_intA_int(l_imageData, 0l, l_row, l_width, l_pixels, ji((l_row * l_width)))
             if ((jexc != 0l)) {
 break
 }
@@ -233,7 +233,7 @@ return 0l
 }
     return 0l
 }
-def TrueTypeFontUtil__m_getFontBitmap_3__pSIO(var this : int64; var p_filename : int64; var p_cellSize : int64; var p_basicColor : int64) : int64 {
+def TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor(var this : int64; var p_filename : int64; var p_cellSize : int64; var p_basicColor : int64) : int64 {
     var l_filename : int64 = p_filename
     var l_cellSize : int64 = p_cellSize
     var l_basicColor : int64 = p_basicColor
@@ -264,12 +264,12 @@ return 0l
         var l_y : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N83055 : bool = true
+            var jfirst_N83096 : bool = true
             while (true) {
-                if ((!jfirst_N83055)) {
+                if ((!jfirst_N83096)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N83055 = false
+                jfirst_N83096 = false
                 if ((!jt(jb((l_index < TrueTypeFontUtil__uget_size(this)))))) {
                     break
                 }
@@ -337,12 +337,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N84203 : bool = true
+            var jfirst_N84244 : bool = true
             while (true) {
-                if ((!jfirst_N84203)) {
+                if ((!jfirst_N84244)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N84203 = false
+                jfirst_N84244 = false
                 if ((!jt(jb((l_index < TrueTypeFontUtil__uget_size(this)))))) {
                     break
                 }

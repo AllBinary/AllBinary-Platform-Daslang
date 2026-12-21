@@ -100,7 +100,7 @@ def InputFactory__new_0() : int64 {
     }
     return this
 }
-def InputFactory__m_add_2__pIO(var this : int64; var p_id : int64; var p_input : int64) : int64 {
+def InputFactory__m_add_2__pIO__xint_Input(var this : int64; var p_id : int64; var p_input : int64) : int64 {
     var l_id : int64 = p_id
     var l_input : int64 = p_input
         jr_aset(InputFactory__uget_inputIntegerArray(this), l_id, l_input)

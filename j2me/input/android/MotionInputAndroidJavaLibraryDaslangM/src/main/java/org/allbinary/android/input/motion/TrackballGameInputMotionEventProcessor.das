@@ -57,7 +57,7 @@ def TrackballGameInputMotionEventProcessor__new_0() : int64 {
     }
     return this
 }
-def TrackballGameInputMotionEventProcessor__m_process_1__pO(var this : int64; var p_motionEvent : int64) : int64 {
+def TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent(var this : int64; var p_motionEvent : int64) : int64 {
     var l_motionEvent : int64 = p_motionEvent
         while (true) {
             var l_x : int64 = jm_getX_0(l_motionEvent)

@@ -52,11 +52,11 @@ def BuildingLayer__init_17(var this : int64; var p_remoteInfo : int64; var p_bui
 return 0l
 }
         BuildingLayer__initFields(this)
-        jm_setCollidableInferface_1__hO(this, CollidableRTSBehavior__new_1(1l))
+        jm_setCollidableInferface_1__hO__xCollidableRTSBehavior(this, CollidableRTSBehavior__new_1(1l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()))
+        jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -109,7 +109,7 @@ def BuildingLayer__new_17(var p_remoteInfo : int64; var p_buildingPropertiesFact
     }
     return this
 }
-def BuildingLayer__m_initVisibility_1__pO(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
+def BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
         var l_advancedRTSPlayerLayerInterface : int64 = l_rtsPlayerLayerInterface
         if (jt(jm_isLocalPlayer_0(l_advancedRTSPlayerLayerInterface))) {
@@ -121,15 +121,15 @@ return 0l
         } else {
             BuildingLayer__uset_local(this, 0l)
         }
-        AdvancedRTSGameLayer__m_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+        AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BuildingLayer__m_construct_1__pO(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
+def BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
-        AdvancedRTSGameLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+        AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -139,7 +139,7 @@ return 0l
 }
     return 0l
 }
-def BuildingLayer__m_onMovement_1__pO(var this : int64; var p_trackingEvent : int64) : int64 {
+def BuildingLayer__m_onMovement_1__pO__xTrackingEvent(var this : int64; var p_trackingEvent : int64) : int64 {
     var l_trackingEvent : int64 = p_trackingEvent
         while (true) {
             var l_layerInterface : int64 = jm_getLayerInterface_0(l_trackingEvent)
@@ -167,7 +167,7 @@ return 0l
 }
     return 0l
 }
-def BuildingLayer__m_processBuiltTick_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         if (jt(jm_isDamaged_0(jm_getHealthInterface_0(this)))) {
             jm_setAnimationInterface_1__hU(this, BuildingLayer__uget_destroyAnimationInterface(this))
@@ -225,7 +225,7 @@ return 0l
 }
             }
         } else {
-            AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this, l_allBinaryLayerManager)
+            AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -349,12 +349,12 @@ return 0l
         var l_list : int64 = 0l
         {
             var l_index2 : int64 = ji((jm_size_0(l_occupyList) - 1l))
-            var jfirst_N91561 : bool = true
+            var jfirst_N91567 : bool = true
             while (true) {
-                if ((!jfirst_N91561)) {
+                if ((!jfirst_N91567)) {
                     l_index2 = ji((l_index2 - 1l))
                 }
-                jfirst_N91561 = false
+                jfirst_N91567 = false
                 if ((!jt(jb((l_index2 >= 0l))))) {
                     break
                 }
@@ -368,12 +368,12 @@ break
 }
             {
                 var l_index : int64 = ji((jm_size_0(l_surroundList) - 1l))
-                var jfirst_N91654 : bool = true
+                var jfirst_N91660 : bool = true
                 while (true) {
-                    if ((!jfirst_N91654)) {
+                    if ((!jfirst_N91660)) {
                         l_index = ji((l_index - 1l))
                     }
-                    jfirst_N91654 = false
+                    jfirst_N91660 = false
                     if ((!jt(jb((l_index >= 0l))))) {
                         break
                     }
@@ -381,16 +381,16 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                if (jt(jb((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) != l_NO_DIRECTION)))) {
+                if (jt(jb((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) != l_NO_DIRECTION)))) {
                     l_list = BasicArrayListS__new_1(1l)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_add_1__hO(l_list, l_surroundGeographicMapCellPosition)
+                    jm_add_1__hO__xGeographicMapCellPosition(l_list, l_surroundGeographicMapCellPosition)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_add_1__hO(l_pathsList, l_list)
+                    jm_add_1__hO__xBasicArrayList(l_pathsList, l_list)
                     if ((jexc != 0l)) {
 break
 }
@@ -400,7 +400,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_put_2__hOO(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList)
+            jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList)
             if ((jexc != 0l)) {
 break
 }
@@ -411,9 +411,9 @@ return 0l
 }
     return 0l
 }
-def BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
-        var l_pathsList : int64 = jm_get_1__hO(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition)
+        var l_pathsList : int64 = jm_get_1__hO__xGeographicMapCellPosition(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -425,18 +425,18 @@ def BuildingLayer__m_getEndGeographicMapCellPositionList_0(var this : int64) : i
 def BuildingLayer__m_shouldHandleStartSameAsEnd_0(var this : int64) : int64 {
         return 0l
 }
-def BuildingLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def BuildingLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         if (jt(jm_isVisible_0(this))) {
-            AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+            AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_paint_1__hO(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
+            jm_paint_1__hO__xGraphics(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_paint_1__hO(BuildingLayer__uget_healthBar(this), l_graphics)
+            jm_paint_1__hO__xGraphics(BuildingLayer__uget_healthBar(this), l_graphics)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -472,7 +472,7 @@ def BuildingLayer__m_addVisibility_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
+        jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -480,7 +480,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
+        jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -491,7 +491,7 @@ def BuildingLayer__m_removeVisibility_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
+        jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -499,7 +499,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
+        jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
         if ((jexc != 0l)) {
 return 0l
 }

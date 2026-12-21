@@ -52,7 +52,7 @@ def DestroyedLayerProcessor__s_getInstance_0() : int64 {
     DestroyedLayerProcessor__clinit()
         return DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR()
 }
-def DestroyedLayerProcessor__m_process_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         var l_list : int64 = jm_getList_0(this)
         if ((jexc != 0l)) {
@@ -74,12 +74,12 @@ return 0l
         var l_layerInterface : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N74061 : bool = true
+            var jfirst_N74067 : bool = true
             while (true) {
-                if ((!jfirst_N74061)) {
+                if ((!jfirst_N74067)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N74061 = false
+                jfirst_N74067 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -89,15 +89,19 @@ break
 }
             if (jt(jb((l_layerInterfaceCanBeNull != 0l)))) {
                 l_layerInterface = l_layerInterfaceCanBeNull
-                jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface)
+                jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
                 if ((jexc != 0l)) {
 break
 }
-                l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface)
+                l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface)
                 if ((jexc != 0l)) {
 break
 }
-                jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent)
+                jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent)
+                if ((jexc != 0l)) {
+break
+}
+                jm_release_0(l_layerInterface)
                 if ((jexc != 0l)) {
 break
 }

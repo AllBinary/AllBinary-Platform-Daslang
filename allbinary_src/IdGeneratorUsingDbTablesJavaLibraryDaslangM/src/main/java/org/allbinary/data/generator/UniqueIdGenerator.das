@@ -64,7 +64,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_insert_1__hO(UniqueIdGenerator__uget_idGeneratorEntity(this), l_vector)
+            jm_insert_1__hO__xBasicArrayList(UniqueIdGenerator__uget_idGeneratorEntity(this), l_vector)
             if ((jexc != 0l)) {
 break
 }
@@ -105,7 +105,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_update_2__hSO(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this), l_newValue)
+            jm_update_2__hSO__xString_Long(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this), l_newValue)
             if ((jexc != 0l)) {
 break
 }

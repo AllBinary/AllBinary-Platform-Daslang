@@ -28,11 +28,11 @@ def WaypointLayer__init_10(var this : int64; var p_remoteInfo : int64; var p_par
 return 0l
 }
         WaypointLayer__initFields(this)
-        jm_setCollidableInferface_1__hO(this, CollidableWaypointBehavior__new_1(1l))
+        jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this, CollidableWaypointBehavior__new_1(1l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
+        jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -51,26 +51,26 @@ def WaypointLayer__new_10(var p_remoteInfo : int64; var p_parentLayer : int64; v
     }
     return this
 }
-def WaypointLayer__m_construct_1__pO(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
+def WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
         WaypointLayer__uset_percentCompleteP(this, 100l)
-        jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+        jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def WaypointLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def WaypointLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         if (jt(jm_isVisible_0(this))) {
-            AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+            AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def WaypointLayer__m_processTick_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         while (true) {
             jm_nextFrame_0(WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(this))

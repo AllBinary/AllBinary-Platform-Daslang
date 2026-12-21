@@ -44,11 +44,11 @@ def InputMappingEventHandler__s_getInstance_0() : int64 {
     InputMappingEventHandler__clinit()
         return InputMappingEventHandler__sget_gameKeyEventHandler()
 }
-def InputMappingEventHandler__m_process_2__pOO(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
+def InputMappingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     var l_eventListenerInterface : int64 = p_eventListenerInterface
         var l_inputMappingEventListenerInterface : int64 = l_eventListenerInterface
-        jm_onInputMappingEvent_1__hO(l_inputMappingEventListenerInterface, l_eventObject)
+        jm_onInputMappingEvent_1__hO__xInputMappingEvent(l_inputMappingEventListenerInterface, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }

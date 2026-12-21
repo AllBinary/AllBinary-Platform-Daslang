@@ -49,7 +49,7 @@ def CustomizerUtil__new_0() : int64 {
     }
     return this
 }
-def CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO(var this : int64; var p_customizerTransformInfoInterface : int64; var p_transformInfoInterface : int64) : int64 {
+def CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface(var this : int64; var p_customizerTransformInfoInterface : int64; var p_transformInfoInterface : int64) : int64 {
     var l_customizerTransformInfoInterface : int64 = p_customizerTransformInfoInterface
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -73,7 +73,7 @@ return 0l
 }
         return l_customizedTransformInfoInterface
 }
-def CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO(var this : int64; var p_customizerTransformInfoInterface : int64; var p_transformInfoInterface : int64) : int64 {
+def CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface(var this : int64; var p_customizerTransformInfoInterface : int64; var p_transformInfoInterface : int64) : int64 {
     var l_customizerTransformInfoInterface : int64 = p_customizerTransformInfoInterface
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -95,9 +95,9 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_getTransformInfoObjectConfigComponentNodes_1__hO(this, l_customizedTransformInfoInterface)
+        return jm_getTransformInfoObjectConfigComponentNodes_1__hO__xTransformInfoInterface(this, l_customizedTransformInfoInterface)
 }
-def CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO(var this : int64; var p_transformInfoInterface : int64) : int64 {
+def CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO__xTransformInfoInterface(var this : int64; var p_transformInfoInterface : int64) : int64 {
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
             jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("getTransformInfoObjectConfigComponentNodes()"))
@@ -111,7 +111,7 @@ return 0l
 }
         return jm_getTransforms_0(l_transformInfoObjectConfigInterface)
 }
-def CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO(var this : int64; var p_transformInfoInterface : int64) : int64 {
+def CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface(var this : int64; var p_transformInfoInterface : int64) : int64 {
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
             jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("getTransformInfoObjectConfigComponentNodes()"))
@@ -125,7 +125,7 @@ return 0l
 }
         return jm_getGroupTransforms_0(l_transformInfoObjectConfigInterface)
 }
-def CustomizerUtil__m_insert_2__pOO(var this : int64; var p_transformInfoInterface : int64; var p_domNodeInterface : int64) : int64 {
+def CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface(var this : int64; var p_transformInfoInterface : int64; var p_domNodeInterface : int64) : int64 {
     var l_transformInfoInterface : int64 = p_transformInfoInterface
     var l_domNodeInterface : int64 = p_domNodeInterface
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -138,7 +138,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_allViewsToBeModified : int64 = jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO(this, l_transformInfoInterface)
+        var l_allViewsToBeModified : int64 = jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface(this, l_transformInfoInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -146,11 +146,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(l_domNodeInterface, l_document))
+        jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_documentString : int64 = XmlDocumentHelper__s_toString_1__hO(l_document)
+        var l_documentString : int64 = XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -298,7 +298,7 @@ break
 break
 }
                 }
-                jm_write_2__hOS(this, l_specifiedTransformInfoInterface, l_documentString)
+                jm_write_2__hOS__xTransformInfoInterface_String(this, l_specifiedTransformInfoInterface, l_documentString)
                 if ((jexc != 0l)) {
 break
 }
@@ -310,7 +310,7 @@ return 0l
 }
     return 0l
 }
-def CustomizerUtil__m_write_2__pOS(var this : int64; var p_specifiedTransformInfoInterface : int64; var p_documentString : int64) : int64 {
+def CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String(var this : int64; var p_specifiedTransformInfoInterface : int64; var p_documentString : int64) : int64 {
     var l_specifiedTransformInfoInterface : int64 = p_specifiedTransformInfoInterface
     var l_documentString : int64 = p_documentString
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -333,7 +333,7 @@ return 0l
 }
     return 0l
 }
-def CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO(var this : int64; var p_transformInfoInterface : int64) : int64 {
+def CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface(var this : int64; var p_transformInfoInterface : int64) : int64 {
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
             jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("getViewDataForComponentsInObjectConfig()"))

@@ -42,7 +42,7 @@ def RemoteHighScoresSubmissionProcessor__new_0() : int64 {
     }
     return this
 }
-def RemoteHighScoresSubmissionProcessor__m_process_3__pOOO(var this : int64; var p_remoteHighScores : int64; var p_abeClientInformation : int64; var p_highScore : int64) : int64 {
+def RemoteHighScoresSubmissionProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_HighScore(var this : int64; var p_remoteHighScores : int64; var p_abeClientInformation : int64; var p_highScore : int64) : int64 {
     var l_remoteHighScores : int64 = p_remoteHighScores
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_highScore : int64 = p_highScore
@@ -100,7 +100,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_update_1__hO(l_remoteHighScores, l_resultHashtable)
+                jm_update_1__hO__xABHashtable(l_remoteHighScores, l_resultHashtable)
                 if ((jexc != 0l)) {
 break
 }

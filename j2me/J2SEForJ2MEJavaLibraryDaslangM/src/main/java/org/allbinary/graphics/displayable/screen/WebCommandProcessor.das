@@ -56,13 +56,13 @@ def WebCommandProcessor__s_getInstance_0() : int64 {
     WebCommandProcessor__clinit()
         return WebCommandProcessor__sget_instance()
 }
-def WebCommandProcessor__m_process_3__pOOO(var this : int64; var p_midletCommandListener : int64; var p_command : int64; var p_canvas : int64) : int64 {
+def WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(var this : int64; var p_midletCommandListener : int64; var p_command : int64; var p_canvas : int64) : int64 {
     var l_midletCommandListener : int64 = p_midletCommandListener
     var l_command : int64 = p_command
     var l_canvas : int64 = p_canvas
         while (true) {
             if (jt(jb((jt(Desktop__s_isDesktopSupported_0()) && jt(jm_isSupported_1__hU(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action()))))))) {
-                jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0l)))
+                jm_browse_1__hO__xURI(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0l)))
                 if ((jexc != 0l)) {
 break
 }

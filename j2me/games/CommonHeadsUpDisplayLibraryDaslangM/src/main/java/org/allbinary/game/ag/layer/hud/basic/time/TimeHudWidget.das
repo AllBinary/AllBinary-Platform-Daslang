@@ -65,7 +65,7 @@ def TimeHudWidget__new_5(var p_location : int64; var p_direction : int64; var p_
     }
     return this
 }
-def TimeHudWidget__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def TimeHudWidget__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -75,11 +75,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        TimeHudWidget__uset_offset(this, ji((jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(this)) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 3l))))
+        TimeHudWidget__uset_offset(this, ji((jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(this)) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 3l))))
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+        BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -110,7 +110,7 @@ return 0l
 def TimeHudWidget__m_getTimer_0(var this : int64) : int64 {
         return TimeHudWidget__uget_timer(this)
 }
-def TimeHudWidget__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def TimeHudWidget__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this), 0l, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this)), TimeHudWidget__uget_string(this), 0l, TimeHudWidget__uget_totalDigits(this), TimeHudWidget__uget_offset(this))
         if ((jexc != 0l)) {

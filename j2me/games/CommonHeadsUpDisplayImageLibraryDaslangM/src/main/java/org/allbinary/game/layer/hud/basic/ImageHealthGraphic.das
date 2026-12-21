@@ -33,12 +33,12 @@ return 0l
 }
         {
             var l_numOfHealth : int64 = 0l
-            var jfirst_N71206 : bool = true
+            var jfirst_N71247 : bool = true
             while (true) {
-                if ((!jfirst_N71206)) {
+                if ((!jfirst_N71247)) {
                     l_numOfHealth = ji((l_numOfHealth + 1l))
                 }
-                jfirst_N71206 = false
+                jfirst_N71247 = false
                 if ((!jt(jb((l_numOfHealth <= ImageHealthGraphic__uget_max(this)))))) {
                     break
                 }
@@ -53,23 +53,23 @@ return 0l
 }
         {
             var l_numOfHealth_d1 : int64 = 0l
-            var jfirst_N71364 : bool = true
+            var jfirst_N71405 : bool = true
             while (true) {
-                if ((!jfirst_N71364)) {
+                if ((!jfirst_N71405)) {
                     l_numOfHealth_d1 = ji((l_numOfHealth_d1 + 1l))
                 }
-                jfirst_N71364 = false
+                jfirst_N71405 = false
                 if ((!jt(jb((l_numOfHealth_d1 <= ImageHealthGraphic__uget_max(this)))))) {
                     break
                 }
             {
                 var l_index : int64 = 0l
-                var jfirst_N71372 : bool = true
+                var jfirst_N71413 : bool = true
                 while (true) {
-                    if ((!jfirst_N71372)) {
+                    if ((!jfirst_N71413)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N71372 = false
+                    jfirst_N71413 = false
                     if ((!jt(jb((l_index < l_numOfHealth_d1))))) {
                         break
                     }
@@ -98,7 +98,7 @@ def ImageHealthGraphic__new_4(var p_animationInterface : int64; var p_healthInte
     }
     return this
 }
-def ImageHealthGraphic__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ImageHealthGraphic__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_drawImage_4__hOUUI(l_graphics, jr_aget(ImageHealthGraphic__uget_image(this), ImageHealthGraphic__uget_max(this)), ImageHealthGraphic__uget_x(this), ImageHealthGraphic__uget_y(this), Anchor__sget_TOP_LEFT())
         if ((jexc != 0l)) {

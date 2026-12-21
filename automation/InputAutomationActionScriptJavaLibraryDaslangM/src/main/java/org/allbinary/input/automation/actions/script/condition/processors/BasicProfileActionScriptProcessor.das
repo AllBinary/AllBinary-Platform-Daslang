@@ -49,9 +49,9 @@ def BasicProfileActionScriptProcessor__new_1(var p_label : int64) : int64 {
     }
     return this
 }
-def BasicProfileActionScriptProcessor__m_actionPerformed_1__pO(var this : int64; var p_actionEvent : int64) : int64 {
+def BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_actionEvent : int64) : int64 {
     var l_actionEvent : int64 = p_actionEvent
-        ProfileActionScriptItem__m_actionPerformed_1__hO(this, l_actionEvent)
+        ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent(this, l_actionEvent)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -61,7 +61,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_removeProcessor_1__hO(l_profileActionScriptConditionInterface, this)
+                jm_removeProcessor_1__hO__xProfileActionScriptProcessorInterface(l_profileActionScriptConditionInterface, this)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -73,7 +73,7 @@ return 0l
         }
     return 0l
 }
-def BasicProfileActionScriptProcessor__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, GenericProfileActionScriptProcessorData__sget_NAME())
         if ((jexc != 0l)) {

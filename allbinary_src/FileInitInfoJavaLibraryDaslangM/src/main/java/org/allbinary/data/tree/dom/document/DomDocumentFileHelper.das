@@ -33,7 +33,7 @@ def DomDocumentFileHelper__s_createDocument_1__pO(var p_xmlFile : int64) : int64
     DomDocumentFileHelper__clinit()
     var l_xmlFile : int64 = p_xmlFile
         while (true) {
-            return DomDocumentHelper__s_create_1__hU(AbFileInputStream__s_createFromAbFile_1__hO(l_xmlFile))
+            return DomDocumentHelper__s_create_1__hU(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_xmlFile))
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc
@@ -76,7 +76,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_dataOutputStream = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file)
+            l_dataOutputStream = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file)
             if ((jexc != 0l)) {
 break
 }
@@ -84,7 +84,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult)
+            jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult)
             if ((jexc != 0l)) {
 break
 }
@@ -105,7 +105,7 @@ return 0l
         {
             var jsave_N71470 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+            jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if ((jexc != 0l)) {
 return 0l
 }

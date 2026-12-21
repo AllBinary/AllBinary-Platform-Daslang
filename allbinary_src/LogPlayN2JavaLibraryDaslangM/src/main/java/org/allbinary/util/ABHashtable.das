@@ -38,21 +38,21 @@ def ABHashtable__m_isEmpty_0(var this : int64) : int64 {
 def ABHashtable__m_elements_0(var this : int64) : int64 {
         return Hashtable__m_elements_0(this)
 }
-def ABHashtable__m_contains_1__pO(var this : int64; var p_value : int64) : int64 {
+def ABHashtable__m_contains_1__pO__xAny(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
-        return Hashtable__m_contains_1__hO(this, l_value)
+        return Hashtable__m_contains_1__hO__xAny(this, l_value)
 }
-def ABHashtable__m_containsValue_1__pO(var this : int64; var p_value : int64) : int64 {
+def ABHashtable__m_containsValue_1__pO__xAny(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
-        return Hashtable__m_containsValue_1__hO(this, l_value)
+        return Hashtable__m_containsValue_1__hO__xAny(this, l_value)
 }
-def ABHashtable__m_containsKey_1__pO(var this : int64; var p_key : int64) : int64 {
+def ABHashtable__m_containsKey_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
-        return Hashtable__m_containsKey_1__hO(this, l_key)
+        return Hashtable__m_containsKey_1__hO__xAny(this, l_key)
 }
-def ABHashtable__m_get_1__pO(var this : int64; var p_key : int64) : int64 {
+def ABHashtable__m_get_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
-        return Hashtable__m_get_1__hO(this, l_key)
+        return Hashtable__m_get_1__hO__xAny(this, l_key)
 }
 def ABHashtable__m_clear_0(var this : int64) : int64 {
         Hashtable__m_clear_0(this)
@@ -67,9 +67,9 @@ def ABHashtable__m_clone_0(var this : int64) : int64 {
 def ABHashtable__m_toString_0(var this : int64) : int64 {
         return Hashtable__m_toString_0(this)
 }
-def ABHashtable__m_equals_1__pO(var this : int64; var p_obj : int64) : int64 {
+def ABHashtable__m_equals_1__pO__xAny(var this : int64; var p_obj : int64) : int64 {
     var l_obj : int64 = p_obj
-        return Hashtable__m_equals_1__hO(this, l_obj)
+        return Hashtable__m_equals_1__hO__xAny(this, l_obj)
 }
 def ABHashtable__m_hashCode_0(var this : int64) : int64 {
         return Hashtable__m_hashCode_0(this)

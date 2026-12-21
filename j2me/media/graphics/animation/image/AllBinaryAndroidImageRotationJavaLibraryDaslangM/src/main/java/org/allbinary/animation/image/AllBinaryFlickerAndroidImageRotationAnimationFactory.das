@@ -28,7 +28,7 @@ def AllBinaryFlickerAndroidImageRotationAnimationFactory__init_5(var this : int6
         return 0l
     }
     AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields(this)
-        jm_setImage_1__hO(this, l_image)
+        jm_setImage_1__hO__xImage(this, l_image)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -56,7 +56,7 @@ return 0l
 def AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getAngleIncrement_0(var this : int64) : int64 {
         return AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement(this)
 }
-def AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO(var this : int64; var p_image : int64) : int64 {
+def AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_image(this, l_image)
     return 0l
@@ -64,7 +64,7 @@ def AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO(var t
 def AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getImage_0(var this : int64) : int64 {
         return AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_image(this)
 }
-def AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
     return 0l
 }

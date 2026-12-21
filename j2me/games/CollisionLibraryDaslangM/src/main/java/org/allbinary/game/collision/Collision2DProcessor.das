@@ -28,7 +28,7 @@ def Collision2DProcessor__new_0() : int64 {
     }
     return this
 }
-def Collision2DProcessor__m_isCollision_2__pOO(var this : int64; var p_myLayer : int64; var p_myLayer2 : int64) : int64 {
+def Collision2DProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(var this : int64; var p_myLayer : int64; var p_myLayer2 : int64) : int64 {
     var l_myLayer : int64 = p_myLayer
     var l_myLayer2 : int64 = p_myLayer2
         if (jt(jb((jt(jb((jt(jb((jt(jb((jm_getXP_0(l_myLayer2) >= jm_getX2_0(l_myLayer)))) || jt(jb((jm_getYP_0(l_myLayer2) >= jm_getY2_0(l_myLayer))))))) || jt(jb((jm_getX2_0(l_myLayer2) <= jm_getXP_0(l_myLayer))))))) || jt(jb((jm_getY2_0(l_myLayer2) <= jm_getYP_0(l_myLayer)))))))) {

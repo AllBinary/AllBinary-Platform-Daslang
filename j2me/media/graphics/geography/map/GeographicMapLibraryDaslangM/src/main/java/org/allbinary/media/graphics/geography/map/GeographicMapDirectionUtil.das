@@ -57,7 +57,7 @@ def GeographicMapDirectionUtil__new_0() : int64 {
     }
     return this
 }
-def GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO(var this : int64; var p_fromGeographicMapCellPosition : int64; var p_toGeographicMapCellPosition : int64) : int64 {
+def GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(var this : int64; var p_fromGeographicMapCellPosition : int64; var p_toGeographicMapCellPosition : int64) : int64 {
     var l_fromGeographicMapCellPosition : int64 = p_fromGeographicMapCellPosition
     var l_toGeographicMapCellPosition : int64 = p_toGeographicMapCellPosition
         var l_fromColumn : int64 = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -98,7 +98,7 @@ return 0l
         }
         return jgetf_NOT_BORDERED_WITH(l_directionFactory)
 }
-def GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO(var this : int64; var p_fromGeographicMapCellPosition : int64; var p_toGeographicMapCellPosition : int64) : int64 {
+def GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(var this : int64; var p_fromGeographicMapCellPosition : int64; var p_toGeographicMapCellPosition : int64) : int64 {
     var l_fromGeographicMapCellPosition : int64 = p_fromGeographicMapCellPosition
     var l_toGeographicMapCellPosition : int64 = p_toGeographicMapCellPosition
         var l_fromColumn : int64 = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -155,7 +155,7 @@ return 0l
         }
         return jgetf_NOT_BORDERED_WITH(l_directionFactory)
 }
-def GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO(var this : int64; var p_fromGeographicMapCellPosition : int64; var p_toGeographicMapCellPosition : int64) : int64 {
+def GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(var this : int64; var p_fromGeographicMapCellPosition : int64; var p_toGeographicMapCellPosition : int64) : int64 {
     var l_fromGeographicMapCellPosition : int64 = p_fromGeographicMapCellPosition
     var l_toGeographicMapCellPosition : int64 = p_toGeographicMapCellPosition
         var l_fromColumn : int64 = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -191,7 +191,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_string : int64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition)), jr_str(" == ")), CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition)))
+        var l_string : int64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition)), jr_str(" == ")), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -205,7 +205,7 @@ return 0l
 }
     return 0l
 }
-def GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO(var this : int64; var p_fromGeographicMapCellPosition : int64; var p_toGeographicMapCellPosition : int64) : int64 {
+def GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(var this : int64; var p_fromGeographicMapCellPosition : int64; var p_toGeographicMapCellPosition : int64) : int64 {
     var l_fromGeographicMapCellPosition : int64 = p_fromGeographicMapCellPosition
     var l_toGeographicMapCellPosition : int64 = p_toGeographicMapCellPosition
         var l_fromColumn : int64 = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -261,7 +261,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition))
+        jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -269,7 +269,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition))
+        jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition))
         if ((jexc != 0l)) {
 return 0l
 }

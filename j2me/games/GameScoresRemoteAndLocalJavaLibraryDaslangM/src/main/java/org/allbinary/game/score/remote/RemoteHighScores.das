@@ -51,7 +51,7 @@ return 0l
         RemoteHighScores__initFields(this)
         RemoteHighScores__uset_abeClientInformation(this, l_abeClientInformation)
         RemoteHighScores__uset_softwareInformation(this, l_softwareInformation)
-        jm_setAscending_1__hO(this, l_ascending)
+        jm_setAscending_1__hO__xBoolean(this, l_ascending)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -80,7 +80,7 @@ def RemoteHighScores__s_getInstance_6__pOOOSSO(var p_abeClientInformation : int6
     var l_heading : int64 = p_heading
     var l_columnTwoHeading : int64 = p_columnTwoHeading
     var l_isAscending : int64 = p_isAscending
-        return RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1l)
+        return RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1l)
 }
 def RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ(var p_abeClientInformation : int64; var p_softwareInformation : int64; var p_gameInfo : int64; var p_heading : int64; var p_columnTwoHeading : int64; var p_isAscending : int64; var p_preload : int64) : int64 {
     RemoteHighScores__clinit()
@@ -96,7 +96,7 @@ def RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ(var p_abeClientInformatio
 return 0l
 }
         while (true) {
-            var l_highScores : int64 = jm_get_1__hO(RemoteHighScores__sget_hashTable(), l_gameInfo)
+            var l_highScores : int64 = jm_get_1__hO__xGameInfo(RemoteHighScores__sget_hashTable(), l_gameInfo)
             if ((jexc != 0l)) {
 break
 }
@@ -105,7 +105,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_put_2__hOO(RemoteHighScores__sget_hashTable(), l_gameInfo, l_highScores)
+                jm_put_2__hOO__xGameInfo_HighScores(RemoteHighScores__sget_hashTable(), l_gameInfo, l_highScores)
                 if ((jexc != 0l)) {
 break
 }
@@ -130,7 +130,7 @@ return 0l
 }
     return 0l
 }
-def RemoteHighScores__m_addHighScore_1__pO(var this : int64; var p_newHighScore : int64) : int64 {
+def RemoteHighScores__m_addHighScore_1__pO__xHighScore(var this : int64; var p_newHighScore : int64) : int64 {
     var l_newHighScore : int64 = p_newHighScore
         jm_process_3__hOOO(RemoteHighScoresSubmissionProcessorFactory__s_getInstance_0(), this, RemoteHighScores__uget_abeClientInformation(this), l_newHighScore)
         if ((jexc != 0l)) {
@@ -138,13 +138,13 @@ return 0l
 }
     return 0l
 }
-def RemoteHighScores__m_update_1__pO(var this : int64; var p_hashtable : int64) : int64 {
+def RemoteHighScores__m_update_1__pO__xABHashtable(var this : int64; var p_hashtable : int64) : int64 {
     var l_hashtable : int64 = p_hashtable
         jm_clear_0(jm_getList_0(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_vector : int64 = jm_get_1__hO(l_hashtable, jgetf_HIGH_SCORES(RemoteHighScoresData__s_getInstance_0()))
+        var l_vector : int64 = jm_get_1__hO__xAny(l_hashtable, jgetf_HIGH_SCORES(RemoteHighScoresData__s_getInstance_0()))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -184,7 +184,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(jm_getList_0(this), l_highScore)
+                jm_add_1__hO__xHighScore(jm_getList_0(this), l_highScore)
                 if ((jexc != 0l)) {
 break
 }
@@ -207,8 +207,8 @@ return 0l
 return 0l
 }
             var l_nextElement : int64 = 0l
-            while (jt(jm_hasMoreElements_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration))) {
-                l_nextElement = jm_nextElement_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration)
+            while (jt(jm_hasMoreElements_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration))) {
+                l_nextElement = jm_nextElement_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration)
                 if ((jexc != 0l)) {
 break
 }
@@ -223,7 +223,7 @@ return 0l
         }
     return 0l
 }
-def RemoteHighScores__m_setAscending_1__pO(var this : int64; var p_ascending : int64) : int64 {
+def RemoteHighScores__m_setAscending_1__pO__xBoolean(var this : int64; var p_ascending : int64) : int64 {
     var l_ascending : int64 = p_ascending
         RemoteHighScores__uset_ascending(this, l_ascending)
     return 0l

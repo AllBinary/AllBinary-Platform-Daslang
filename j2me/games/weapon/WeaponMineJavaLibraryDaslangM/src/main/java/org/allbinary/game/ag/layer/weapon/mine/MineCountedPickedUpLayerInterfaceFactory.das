@@ -68,16 +68,16 @@ def MineCountedPickedUpLayerInterfaceFactory__s_getInstance_0() : int64 {
 def MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0(var this : int64) : int64 {
         return 3l
 }
-def MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(var this : int64; var p_hashtable : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(var this : int64; var p_hashtable : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_hashtable : int64 = p_hashtable
     var l_x : int64 = p_x
     var l_y : int64 = p_y
     var l_z : int64 = p_z
-        var l_sourceLayerInterface : int64 = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0l))
+        var l_sourceLayerInterface : int64 = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0l))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_angle : int64 = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1l))
+        var l_angle : int64 = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1l))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -77,7 +77,7 @@ return 0l
 return 0l
 }
         }
-        jm_setStoreName_1__hO(this, jm_get_1__hS(l_databaseHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+        jm_setStoreName_1__hO__xString(this, jm_get_1__hS(l_databaseHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
         if ((jexc != 0l)) {
 return 0l
 }

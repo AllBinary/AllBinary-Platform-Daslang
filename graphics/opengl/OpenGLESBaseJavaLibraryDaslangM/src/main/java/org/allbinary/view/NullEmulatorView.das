@@ -39,15 +39,15 @@ def NullEmulatorView__new_0() : int64 {
     }
     return this
 }
-def NullEmulatorView__m_setMidlet_1__pO(var this : int64; var p_midlet : int64) : int64 {
+def NullEmulatorView__m_setMidlet_1__pO__xMIDlet(var this : int64; var p_midlet : int64) : int64 {
     var l_midlet : int64 = p_midlet
     return 0l
 }
-def NullEmulatorView__m_onEmulatorInitComplete_1__pO(var this : int64; var p_midletActivity : int64) : int64 {
+def NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny(var this : int64; var p_midletActivity : int64) : int64 {
     var l_midletActivity : int64 = p_midletActivity
     return 0l
 }
-def NullEmulatorView__m_onSetDisplayable_1__pO(var this : int64; var p_displayable : int64) : int64 {
+def NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable(var this : int64; var p_displayable : int64) : int64 {
     var l_displayable : int64 = p_displayable
     return 0l
 }

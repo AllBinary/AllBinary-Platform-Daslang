@@ -43,7 +43,7 @@ def PostGameCommandFactory__s_getInstance_0() : int64 {
     PostGameCommandFactory__clinit()
         return PostGameCommandFactory__sget_instance()
 }
-def PostGameCommandFactory__m_addCommands_1__pO(var this : int64; var p_canvas : int64) : int64 {
+def PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas(var this : int64; var p_canvas : int64) : int64 {
     var l_canvas : int64 = p_canvas
         var l_operatingSystemInterface : int64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())
         if ((jexc != 0l)) {
@@ -59,7 +59,7 @@ return 0l
 return 0l
 }
         }
-        jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
+        jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
         if ((jexc != 0l)) {
 return 0l
 }

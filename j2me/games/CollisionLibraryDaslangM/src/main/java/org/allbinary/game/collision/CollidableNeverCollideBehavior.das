@@ -30,22 +30,22 @@ def CollidableNeverCollideBehavior__new_1(var p_isCollidable : int64) : int64 {
     }
     return this
 }
-def CollidableNeverCollideBehavior__m_isCollision_2__pOO(var this : int64; var p_ownerLayer : int64; var p_allbinaryCollidableLayer : int64) : int64 {
+def CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(var this : int64; var p_ownerLayer : int64; var p_allbinaryCollidableLayer : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     var l_allbinaryCollidableLayer : int64 = p_allbinaryCollidableLayer
         return 0l
 }
-def CollidableNeverCollideBehavior__m_collide_2__pOO(var this : int64; var p_ownerLayer : int64; var p_allbinaryCollidableLayer : int64) : int64 {
+def CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(var this : int64; var p_ownerLayer : int64; var p_allbinaryCollidableLayer : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     var l_allbinaryCollidableLayer : int64 = p_allbinaryCollidableLayer
     return 0l
 }
-def CollidableNeverCollideBehavior__m_collideInterface_2__pOO(var this : int64; var p_ownerLayer : int64; var p_collidableInterfaceCompositeInterface : int64) : int64 {
+def CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(var this : int64; var p_ownerLayer : int64; var p_collidableInterfaceCompositeInterface : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     var l_collidableInterfaceCompositeInterface : int64 = p_collidableInterfaceCompositeInterface
     return 0l
 }
-def CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(var this : int64; var p_ownerLayer : int64; var p_collidableInterfaceCompositeInterface : int64) : int64 {
+def CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(var this : int64; var p_ownerLayer : int64; var p_collidableInterfaceCompositeInterface : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     var l_collidableInterfaceCompositeInterface : int64 = p_collidableInterfaceCompositeInterface
         return 0l

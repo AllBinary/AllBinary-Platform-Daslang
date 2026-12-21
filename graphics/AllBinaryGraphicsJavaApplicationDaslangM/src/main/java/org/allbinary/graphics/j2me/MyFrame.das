@@ -116,15 +116,15 @@ def MyFrame__init_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setSize_1__hO(this, Dimension__new_2(550l, 400l))
+        jm_setSize_1__hO__xDimension(this, Dimension__new_2(550l, 400l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setSize_1__hO(MyFrame__uget_mainJPanel(this), Dimension__new_2(550l, 400l))
+        jm_setSize_1__hO__xDimension(MyFrame__uget_mainJPanel(this), Dimension__new_2(550l, 400l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setSize_1__hO(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550l, 400l))
+        jm_setSize_1__hO__xDimension(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550l, 400l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -340,7 +340,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        MyFrame__u_addWindowListener_1__hO(this, MyFrame_1__new_1(this))
+        MyFrame__u_addWindowListener_1__hO__xWindowAdapter(this, MyFrame_1__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -348,7 +348,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_jButton2(this), MyFrame_2__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jButton2(this), MyFrame_2__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -360,7 +360,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_saveJButton(this), MyFrame_3__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_saveJButton(this), MyFrame_3__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -372,7 +372,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_jButton1(this), MyFrame_4__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jButton1(this), MyFrame_4__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -384,7 +384,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_openJButton(this), MyFrame_5__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_openJButton(this), MyFrame_5__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -436,7 +436,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(MyFrame__uget_playJButton(this), MyFrame_6__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_playJButton(this), MyFrame_6__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -448,7 +448,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(MyFrame__uget_stopJjButton(this), MyFrame_7__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_stopJjButton(this), MyFrame_7__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -460,19 +460,19 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(MyFrame__uget_jPanel1(this), GridLayout__new_2(1l, 0l))
+        jm_setLayout_1__hO__xGridLayout(MyFrame__uget_jPanel1(this), GridLayout__new_2(1l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(MyFrame__uget_mainJPanel(this), GridLayout__new_2(1l, 0l))
+        jm_setLayout_1__hO__xGridLayout(MyFrame__uget_mainJPanel(this), GridLayout__new_2(1l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMinimumSize_1__hO(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550l, 400l))
+        jm_setMinimumSize_1__hO__xDimension(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550l, 400l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addChangeListener_1__hO(MyFrame__uget_jTabbedPane(this), MyFrame_8__new_1(this))
+        jm_addChangeListener_1__hO__xChangeListener(MyFrame__uget_jTabbedPane(this), MyFrame_8__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -488,7 +488,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(MyFrame__uget_statusJPanel(this), GridLayout__new_2(1l, 0l))
+        jm_setLayout_1__hO__xGridLayout(MyFrame__uget_statusJPanel(this), GridLayout__new_2(1l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -508,7 +508,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_fileJMenu(this), MyFrame_9__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_fileJMenu(this), MyFrame_9__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -516,7 +516,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_newJMenuItem(this), MyFrame_10__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_newJMenuItem(this), MyFrame_10__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -528,7 +528,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_openJMenuItem(this), MyFrame_11__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_openJMenuItem(this), MyFrame_11__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -540,7 +540,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(MyFrame__uget_saveJMenuItem(this), MyFrame_12__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_saveJMenuItem(this), MyFrame_12__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -560,7 +560,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_exportJMenuItem1(this), MyFrame_13__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_exportJMenuItem1(this), MyFrame_13__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -572,7 +572,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_exitJMenuItem(this), MyFrame_14__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_exitJMenuItem(this), MyFrame_14__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -592,7 +592,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(MyFrame__uget_zoomInJMenuItem(this), MyFrame_15__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_zoomInJMenuItem(this), MyFrame_15__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -604,7 +604,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(MyFrame__uget_zoomOutJMenuItem(this), MyFrame_16__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_zoomOutJMenuItem(this), MyFrame_16__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -624,7 +624,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(MyFrame__uget_explodeAllJMenuItem(this), MyFrame_17__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_explodeAllJMenuItem(this), MyFrame_17__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -640,7 +640,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_frameJMenu(this), MyFrame_18__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_frameJMenu(this), MyFrame_18__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -704,7 +704,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_centerJMenuItem(this), MyFrame_19__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_centerJMenuItem(this), MyFrame_19__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -724,7 +724,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(MyFrame__uget_autoExplodeJMenuItem(this), MyFrame_20__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_autoExplodeJMenuItem(this), MyFrame_20__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -744,7 +744,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(MyFrame__uget_jMenuItem1(this), MyFrame_21__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jMenuItem1(this), MyFrame_21__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -756,7 +756,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(MyFrame__uget_autoRotateGenerationJMenuItem(this), MyFrame_22__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_autoRotateGenerationJMenuItem(this), MyFrame_22__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -802,10 +802,10 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_explodeAllJMenuItemMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_explodeAllJMenuItemMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
-            MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_EXPLODE(), 0l)))
+            MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_EXPLODE(), 0l)))
             if ((jexc != 0l)) {
 break
 }
@@ -824,10 +824,10 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
-            MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_AUTOEXPLODE(), 0l)))
+            MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_AUTOEXPLODE(), 0l)))
             if ((jexc != 0l)) {
 break
 }
@@ -846,7 +846,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_stopJjButtonMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_stopJjButtonMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_stop_0(jm_getSelectedWorkArea_0(this))
         if ((jexc != 0l)) {
@@ -854,7 +854,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_playJButtonMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_playJButtonMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_play_0(jm_getSelectedWorkArea_0(this))
         if ((jexc != 0l)) {
@@ -862,7 +862,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_setVisible_1__hZ(MyFrame__uget_rotateJDialog(this), 1l)
         if ((jexc != 0l)) {
@@ -870,7 +870,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_zoomOutJMenuItemMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_zoomOutJMenuItemMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_changeZoom_1__hI(jm_getSelectedWorkArea_0(this), ((-1l)))
         if ((jexc != 0l)) {
@@ -878,7 +878,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_zoomInJMenuItemMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_zoomInJMenuItemMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_changeZoom_1__hI(jm_getSelectedWorkArea_0(this), 1l)
         if ((jexc != 0l)) {
@@ -886,7 +886,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_openJMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_openJMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_openGraphics_0(this)
         if ((jexc != 0l)) {
@@ -894,7 +894,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_exportJMenuItem1ActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_exportJMenuItem1ActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_export_0(this)
         if ((jexc != 0l)) {
@@ -902,7 +902,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_saveJMenuItemMousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_saveJMenuItemMousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_save_0(this)
         if ((jexc != 0l)) {
@@ -910,7 +910,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_jTabbedPaneStateChanged_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_jTabbedPaneStateChanged_1__pO__xChangeEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_updateSelectedWorkArea_0(this)
         if ((jexc != 0l)) {
@@ -918,11 +918,11 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_frameJMenuActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_frameJMenuActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def MyFrame__m_exitJMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_exitJMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         System__s_exit_1__hI(0l)
         if ((jexc != 0l)) {
@@ -930,7 +930,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_newJMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_newJMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_newGraphics_0(this)
         if ((jexc != 0l)) {
@@ -938,11 +938,11 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_fileJMenuActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def MyFrame__m_exitForm_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_exitForm_1__pO__xAwtWindowEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         System__s_exit_1__hI(0l)
         if ((jexc != 0l)) {
@@ -950,7 +950,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_openJButtonActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_openJButtonActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_openGraphics_0(this)
         if ((jexc != 0l)) {
@@ -958,7 +958,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_jButton2ActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_jButton2ActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_newGraphics_0(this)
         if ((jexc != 0l)) {
@@ -966,10 +966,10 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_centerJMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_centerJMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
-            MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_CENTER(), 0l)))
+            MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_CENTER(), 0l)))
             if ((jexc != 0l)) {
 break
 }
@@ -988,7 +988,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_saveJButtonActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_saveJButtonActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_save_0(this)
         if ((jexc != 0l)) {
@@ -996,7 +996,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_jButton1ActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_jButton1ActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_export_0(this)
         if ((jexc != 0l)) {
@@ -1004,7 +1004,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_jMenuItem1ActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
             jm_autoMirror_0(jm_getSelectedWorkArea_0(this))
@@ -1026,7 +1026,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_onFiles_1__pA(var this : int64; var p_files : int64) : int64 {
+def MyFrame__m_onFiles_1__pA__xFileA(var this : int64; var p_files : int64) : int64 {
     var l_files : int64 = p_files
         while (true) {
             jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str("Reading: "), jr_strOf(l_files)), this, jr_str("onFiles"))
@@ -1035,12 +1035,12 @@ break
 }
             {
                 var l_index : int64 = 0l
-                var jfirst_N92386 : bool = true
+                var jfirst_N89371 : bool = true
                 while (true) {
-                    if ((!jfirst_N92386)) {
+                    if ((!jfirst_N89371)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N92386 = false
+                    jfirst_N89371 = false
                     if ((!jt(jb((l_index < jr_alen(l_files)))))) {
                         break
                     }
@@ -1052,11 +1052,11 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1l, 1l))
+                jm_setLayout_1__hO__xGridLayout(l_workAreaJPanel, GridLayout__new_2(1l, 1l))
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(this, l_workAreaJPanel)
+                jm_add_1__hO__xWorkAreaJPanelInterface(this, l_workAreaJPanel)
                 if ((jexc != 0l)) {
 break
 }
@@ -1153,11 +1153,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str("Export: "), jm_toString_1__hO(DomHelper__s_getInstance_0(), l_document)), this, jr_str("exportJMenuItem1ActionPerformed"))
+            jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str("Export: "), jm_toString_1__hO__xDocument(DomHelper__s_getInstance_0(), l_document)), this, jr_str("exportJMenuItem1ActionPerformed"))
             if ((jexc != 0l)) {
 break
 }
-            jm_export_3__hOSO(MyFrame__uget_xslHelper(this), l_file, jr_concat(jr_concat(MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str("/")), MyFrame__uget_JAVA_TEMPLATE(this)), l_document)
+            jm_export_3__hOSO__xFile_String_Document(MyFrame__uget_xslHelper(this), l_file, jr_concat(jr_concat(MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str("/")), MyFrame__uget_JAVA_TEMPLATE(this)), l_document)
             if ((jexc != 0l)) {
 break
 }
@@ -1205,7 +1205,7 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_onHashMap_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def MyFrame__m_onHashMap_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         var l_angleIncrementInteger : int64 = jm_get_1__hU(l_hashMap, Integer__s_valueOf_1__hI(0l))
         if ((jexc != 0l)) {
@@ -1231,12 +1231,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N94729 : bool = true
+            var jfirst_N91714 : bool = true
             while (true) {
-                if ((!jfirst_N94729)) {
+                if ((!jfirst_N91714)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N94729 = false
+                jfirst_N91714 = false
                 if ((!jt(jb((l_index < l_numberOfTabs))))) {
                     break
                 }
@@ -1265,7 +1265,7 @@ return 0l
         }
     return 0l
 }
-def MyFrame__m_add_1__pO(var this : int64; var p_newCanvasInterface : int64) : int64 {
+def MyFrame__m_add_1__pO__xWorkAreaJPanelInterface(var this : int64; var p_newCanvasInterface : int64) : int64 {
     var l_newCanvasInterface : int64 = p_newCanvasInterface
         while (true) {
             MyFrame__uset_numberOfWorkAreas(this, ji((MyFrame__uget_numberOfWorkAreas(this) + 1l)))
@@ -1275,11 +1275,11 @@ def MyFrame__m_add_1__pO(var this : int64; var p_newCanvasInterface : int64) : i
 break
 }
             }
-            jm_addTab_2__hSO(MyFrame__uget_jTabbedPane(this), jm_getName_0(l_newCanvasInterface), l_newCanvasInterface)
+            jm_addTab_2__hSO__xString_JPanel(MyFrame__uget_jTabbedPane(this), jm_getName_0(l_newCanvasInterface), l_newCanvasInterface)
             if ((jexc != 0l)) {
 break
 }
-            jm_setSelectedComponent_1__hO(MyFrame__uget_jTabbedPane(this), l_newCanvasInterface)
+            jm_setSelectedComponent_1__hO__xJPanel(MyFrame__uget_jTabbedPane(this), l_newCanvasInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -1312,19 +1312,19 @@ return 0l
 }
     return 0l
 }
-def MyFrame__m_keyPressed_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def MyFrame__m_keyPressed_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
-        jm_keyPressed_1__hO(jm_getSelectedWorkArea_0(this), l_keyEvent)
+        jm_keyPressed_1__hO__xAwtKeyEvent(jm_getSelectedWorkArea_0(this), l_keyEvent)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def MyFrame__m_keyReleased_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def MyFrame__m_keyReleased_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
     return 0l
 }
-def MyFrame__m_keyTyped_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def MyFrame__m_keyTyped_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
     return 0l
 }
@@ -1385,9 +1385,9 @@ def MyFrame_1__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_1__m_windowClosing_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_1__m_windowClosing_1__pO__xAwtWindowEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_1__u_exitForm_1__hU(this, l_evt)
+                MyFrame_1__u_exitForm_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1415,9 +1415,9 @@ def MyFrame_2__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_2__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_2__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_2__u_jButton2ActionPerformed_1__hU(this, l_evt)
+                MyFrame_2__u_jButton2ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1445,9 +1445,9 @@ def MyFrame_3__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_3__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_3__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_3__u_saveJButtonActionPerformed_1__hU(this, l_evt)
+                MyFrame_3__u_saveJButtonActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1475,9 +1475,9 @@ def MyFrame_4__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_4__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_4__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_4__u_jButton1ActionPerformed_1__hU(this, l_evt)
+                MyFrame_4__u_jButton1ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1505,9 +1505,9 @@ def MyFrame_5__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_5__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_5__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_5__u_openJButtonActionPerformed_1__hU(this, l_evt)
+                MyFrame_5__u_openJButtonActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1535,9 +1535,9 @@ def MyFrame_6__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_6__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_6__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_6__u_playJButtonMousePressed_1__hU(this, l_evt)
+                MyFrame_6__u_playJButtonMousePressed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1565,9 +1565,9 @@ def MyFrame_7__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_7__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_7__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_7__u_stopJjButtonMousePressed_1__hU(this, l_evt)
+                MyFrame_7__u_stopJjButtonMousePressed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1595,9 +1595,9 @@ def MyFrame_8__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_8__m_stateChanged_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_8__m_stateChanged_1__pO__xChangeEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_8__u_jTabbedPaneStateChanged_1__hU(this, l_evt)
+                MyFrame_8__u_jTabbedPaneStateChanged_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1625,9 +1625,9 @@ def MyFrame_9__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_9__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_9__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_9__u_fileJMenuActionPerformed_1__hU(this, l_evt)
+                MyFrame_9__u_fileJMenuActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1655,9 +1655,9 @@ def MyFrame_10__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_10__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_10__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_10__u_newJMenuItemActionPerformed_1__hU(this, l_evt)
+                MyFrame_10__u_newJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1685,9 +1685,9 @@ def MyFrame_11__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_11__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_11__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_11__u_openJMenuItemActionPerformed_1__hU(this, l_evt)
+                MyFrame_11__u_openJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1715,9 +1715,9 @@ def MyFrame_12__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_12__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_12__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_12__u_saveJMenuItemMousePressed_1__hU(this, l_evt)
+                MyFrame_12__u_saveJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1745,9 +1745,9 @@ def MyFrame_13__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_13__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_13__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU(this, l_evt)
+                MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1775,9 +1775,9 @@ def MyFrame_14__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_14__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_14__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_14__u_exitJMenuItemActionPerformed_1__hU(this, l_evt)
+                MyFrame_14__u_exitJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1805,9 +1805,9 @@ def MyFrame_15__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_15__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_15__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU(this, l_evt)
+                MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1835,9 +1835,9 @@ def MyFrame_16__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_16__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_16__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU(this, l_evt)
+                MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1865,9 +1865,9 @@ def MyFrame_17__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_17__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_17__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU(this, l_evt)
+                MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1895,9 +1895,9 @@ def MyFrame_18__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_18__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_18__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_18__u_frameJMenuActionPerformed_1__hU(this, l_evt)
+                MyFrame_18__u_frameJMenuActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1925,9 +1925,9 @@ def MyFrame_19__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_19__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_19__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_19__u_centerJMenuItemActionPerformed_1__hU(this, l_evt)
+                MyFrame_19__u_centerJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1955,9 +1955,9 @@ def MyFrame_20__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_20__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_20__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU(this, l_evt)
+                MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1985,9 +1985,9 @@ def MyFrame_21__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_21__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_21__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_21__u_jMenuItem1ActionPerformed_1__hU(this, l_evt)
+                MyFrame_21__u_jMenuItem1ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -2015,9 +2015,9 @@ def MyFrame_22__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MyFrame_22__m_mousePressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def MyFrame_22__m_mousePressed_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU(this, l_evt)
+                MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }

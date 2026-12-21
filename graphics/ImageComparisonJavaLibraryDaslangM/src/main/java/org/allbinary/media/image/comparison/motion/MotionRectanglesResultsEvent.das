@@ -23,7 +23,7 @@ return 0l
 }
         MotionRectanglesResultsEvent__initFields(this)
         MotionRectanglesResultsEvent__uset_frame(this, l_frame)
-        jm_setMotionRectangles_1__hO(this, l_motionRectangles)
+        jm_setMotionRectangles_1__hO__xMotionRectangles(this, l_motionRectangles)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -41,7 +41,7 @@ def MotionRectanglesResultsEvent__new_3(var p_anyType : int64; var p_frame : int
 def MotionRectanglesResultsEvent__m_getMotionRectangles_0(var this : int64) : int64 {
         return MotionRectanglesResultsEvent__uget_motionRectangles(this)
 }
-def MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO(var this : int64; var p_motionRectangles : int64) : int64 {
+def MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles(var this : int64; var p_motionRectangles : int64) : int64 {
     var l_motionRectangles : int64 = p_motionRectangles
         MotionRectanglesResultsEvent__uset_motionRectangles(this, l_motionRectangles)
     return 0l

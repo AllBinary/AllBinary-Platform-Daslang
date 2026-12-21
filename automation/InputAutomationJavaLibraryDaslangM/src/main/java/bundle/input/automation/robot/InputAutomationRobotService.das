@@ -20,7 +20,7 @@ def InputAutomationRobotService__init_1(var this : int64; var p_inputRobotInterf
         return 0l
     }
     InputAutomationRobotService__initFields(this)
-        jm_setInputRobotInterfaceArray_1__hA(this, l_inputRobotInterfaceArray)
+        jm_setInputRobotInterfaceArray_1__hA__xInputRobotInterfaceA(this, l_inputRobotInterfaceArray)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -38,7 +38,7 @@ def InputAutomationRobotService__new_1(var p_inputRobotInterfaceArray : int64) :
 def InputAutomationRobotService__m_getInputRobotInterfaceArray_0(var this : int64) : int64 {
         return InputAutomationRobotService__uget_inputRobotInterfaceArray(this)
 }
-def InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA(var this : int64; var p_inputRobotInterfaceArray : int64) : int64 {
+def InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA__xInputRobotInterfaceA(var this : int64; var p_inputRobotInterfaceArray : int64) : int64 {
     var l_inputRobotInterfaceArray : int64 = p_inputRobotInterfaceArray
         InputAutomationRobotService__uset_inputRobotInterfaceArray(this, l_inputRobotInterfaceArray)
     return 0l

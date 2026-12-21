@@ -39,7 +39,7 @@ def ScoreComparator__new_1(var p_isHighestBest : int64) : int64 {
 def ScoreComparator__m_getBestScore_0(var this : int64) : int64 {
         return ((jt(ScoreComparator__uget_isHighestBest(this))) ? Long__sget_MAX_VALUE() : 0l)
 }
-def ScoreComparator__m_compare_2__pAA(var this : int64; var p_recordOne : int64; var p_recordTwo : int64) : int64 {
+def ScoreComparator__m_compare_2__pAA__xbyteA_byteA(var this : int64; var p_recordOne : int64; var p_recordTwo : int64) : int64 {
     var l_recordOne : int64 = p_recordOne
     var l_recordTwo : int64 = p_recordTwo
         var l_byteArrayInputStreamOne : int64 = ByteArrayInputStream__new_1(l_recordOne)

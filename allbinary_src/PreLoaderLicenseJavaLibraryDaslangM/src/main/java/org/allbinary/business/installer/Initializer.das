@@ -104,7 +104,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l)))
+            jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l)))
             if ((jexc != 0l)) {
 break
 }
@@ -137,7 +137,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_getFormData_1__hO(this, l_hashMap)
+        jm_getFormData_1__hO__xHashMap(this, l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -159,7 +159,7 @@ def Initializer__init_b_1(var this : int64; var p_initHashMap : int64) : int64 {
         return 0l
     }
     Initializer__initFields(this)
-        jm_getFormData_1__hO(this, l_initHashMap)
+        jm_getFormData_1__hO__xHashMap(this, l_initHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -174,7 +174,7 @@ def Initializer__new_b_1(var p_initHashMap : int64) : int64 {
     }
     return this
 }
-def Initializer__m_getFormData_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def Initializer__m_getFormData_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         while (true) {
             var l_initializerData : int64 = InitializerData__s_getInstance_0()

@@ -43,12 +43,12 @@ def AdvertisementAreaConstraints__new_1(var p_document : int64) : int64 {
     }
     return this
 }
-def AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO(var this : int64; var p_displayInBrowserContraintsInterface : int64) : int64 {
+def AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface(var this : int64; var p_displayInBrowserContraintsInterface : int64) : int64 {
     var l_displayInBrowserContraintsInterface : int64 = p_displayInBrowserContraintsInterface
         AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this, l_displayInBrowserContraintsInterface)
     return 0l
 }
-def AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO(var this : int64; var p_twoDimensionConstraintsInterface : int64) : int64 {
+def AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface(var this : int64; var p_twoDimensionConstraintsInterface : int64) : int64 {
     var l_twoDimensionConstraintsInterface : int64 = p_twoDimensionConstraintsInterface
         AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface(this, l_twoDimensionConstraintsInterface)
     return 0l

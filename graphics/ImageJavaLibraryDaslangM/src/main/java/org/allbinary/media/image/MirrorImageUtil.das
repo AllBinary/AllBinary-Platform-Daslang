@@ -53,7 +53,7 @@ def MirrorImageUtil__new_0() : int64 {
     }
     return this
 }
-def MirrorImageUtil__m_getImage_3__pOZZ(var this : int64; var p_bufferedImage : int64; var p_verticle : int64; var p_horizontal : int64) : int64 {
+def MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean(var this : int64; var p_bufferedImage : int64; var p_verticle : int64; var p_horizontal : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_verticle : int64 = p_verticle
     var l_horizontal : int64 = p_horizontal
@@ -115,7 +115,7 @@ return 0l
 }
         return l_newBufferedImage
 }
-def MirrorImageUtil__m_getImages_3__pOZZ(var this : int64; var p_bufferedImage : int64; var p_verticle : int64; var p_horizontal : int64) : int64 {
+def MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean(var this : int64; var p_bufferedImage : int64; var p_verticle : int64; var p_horizontal : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_verticle : int64 = p_verticle
     var l_horizontal : int64 = p_horizontal

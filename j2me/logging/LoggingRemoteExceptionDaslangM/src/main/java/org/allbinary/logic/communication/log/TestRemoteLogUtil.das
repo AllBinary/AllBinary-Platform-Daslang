@@ -41,7 +41,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("Test"), jr_str("TestClass"), Exception__new_1(jr_str("Pretend Exception")))
+        jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("Test"), jr_str("TestClass"), Exception__new_1(jr_str("Pretend Exception")))
         if ((jexc != 0l)) {
 return 0l
 }

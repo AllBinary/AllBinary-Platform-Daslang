@@ -53,7 +53,7 @@ def OrderedIntArrayPermutationUtil__new_0() : int64 {
     }
     return this
 }
-def OrderedIntArrayPermutationUtil__m_getNext_1__pA(var this : int64; var p_data : int64) : int64 {
+def OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA(var this : int64; var p_data : int64) : int64 {
     var l_data : int64 = p_data
         var l_length : int64 = jr_alen(l_data)
         var l_i : int64 = ji((l_length - 1l))
@@ -70,14 +70,14 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_swap_3__hAII(this, l_data, ji((l_i - 1l)), ji((l_j - 1l)))
+        jm_swap_3__hAII__xintA_int_int(this, l_data, ji((l_i - 1l)), ji((l_j - 1l)))
         if ((jexc != 0l)) {
 return 0l
 }
         l_i = ji((l_i + 1l))
         l_j = l_length
         while (jt(jb((l_i < l_j)))) {
-            jm_swap_3__hAII(this, l_data, ji((l_i - 1l)), ji((l_j - 1l)))
+            jm_swap_3__hAII__xintA_int_int(this, l_data, ji((l_i - 1l)), ji((l_j - 1l)))
             if ((jexc != 0l)) {
 break
 }
@@ -89,7 +89,7 @@ return 0l
 }
     return 0l
 }
-def OrderedIntArrayPermutationUtil__m_swap_3__pAII(var this : int64; var p_data : int64; var p_a : int64; var p_b : int64) : int64 {
+def OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int(var this : int64; var p_data : int64; var p_a : int64; var p_b : int64) : int64 {
     var l_data : int64 = p_data
     var l_a : int64 = p_a
     var l_b : int64 = p_b
@@ -128,7 +128,7 @@ def OrderedIntArrayPermutationUtil__m_factorial_1__pI(var this : int64; var p_da
         }
         return l_temp
 }
-def OrderedIntArrayPermutationUtil__m_generate_2__pAO(var this : int64; var p_data : int64; var p_visitor : int64) : int64 {
+def OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor(var this : int64; var p_data : int64; var p_visitor : int64) : int64 {
     var l_data : int64 = p_data
     var l_visitor : int64 = p_visitor
         var l_iterations : int64 = jm_factorial_1__hI(this, jr_alen(l_data))
@@ -154,7 +154,7 @@ return 0l
                 if ((!jt(jb((l_count < jlsub(l_iterations, 1l)))))) {
                     break
                 }
-            jm_getNext_1__hA(this, l_data)
+            jm_getNext_1__hA__xintA(this, l_data)
             if ((jexc != 0l)) {
 break
 }
@@ -210,11 +210,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_print_2__hAO(l_permutationVisitor, l_data, StringMaker__new_0())
+        jm_print_2__hAO__xintA_StringMaker(l_permutationVisitor, l_data, StringMaker__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_generate_2__hAO(OrderedIntArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
+        jm_generate_2__hAO__xintA_IntPermutationVisitor(OrderedIntArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
         if ((jexc != 0l)) {
 return 0l
 }

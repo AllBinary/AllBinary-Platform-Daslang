@@ -44,7 +44,7 @@ def SelectAdvancedRTSLayerVisitorFactory__new_0() : int64 {
     }
     return this
 }
-def SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO(var this : int64; var p_selectedRTSLayersPlayerGameInput : int64) : int64 {
+def SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput(var this : int64; var p_selectedRTSLayersPlayerGameInput : int64) : int64 {
     var l_selectedRTSLayersPlayerGameInput : int64 = p_selectedRTSLayersPlayerGameInput
         return SelectAdvancedRTSLayerVisitor__new_1(l_selectedRTSLayersPlayerGameInput)
 }

@@ -42,7 +42,7 @@ def NullCompleteMotionGestureReceiver__new_0() : int64 {
     }
     return this
 }
-def NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(var this : int64; var p_list : int64) : int64 {
+def NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
     return 0l
 }

@@ -56,7 +56,7 @@ def InventorySearchProductUtil__s_getInstance_0() : int64 {
     InventorySearchProductUtil__clinit()
         return InventorySearchProductUtil__sget_instance()
 }
-def InventorySearchProductUtil__m_getProduct_3__pOOS(var this : int64; var p_abeClientInformation : int64; var p_searchRequest : int64; var p_product : int64) : int64 {
+def InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String(var this : int64; var p_abeClientInformation : int64; var p_searchRequest : int64; var p_product : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_searchRequest : int64 = p_searchRequest
     var l_product : int64 = p_product
@@ -70,7 +70,7 @@ break
 break
 }
             if (jt(jb((l_itemInterface != 0l)))) {
-                var l_viewDocumentInterface : int64 = TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest)
+                var l_viewDocumentInterface : int64 = TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest)
                 if ((jexc != 0l)) {
 break
 }

@@ -48,11 +48,11 @@ def NullSpecialAnimationFactory__m_getInstance_1__pI(var this : int64; var p_ins
     var l_instanceId : int64 = p_instanceId
         return SpecialAnimation__s_getInstance_0()
 }
-def NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         return SpecialAnimation__s_getInstance_0()
 }
-def NullSpecialAnimationFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def NullSpecialAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
     return 0l
 }

@@ -38,39 +38,39 @@ def PlayerGameInput__new_3(var p_gameKeyEventList : int64; var p_removalGameKeyE
     }
     return this
 }
-def PlayerGameInput__m_onPressGameKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
-        jm_add_1__hO(this, l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PlayerGameInput__m_onDownGameKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
-        jm_add_1__hO(this, l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PlayerGameInput__m_onDownKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
-        jm_add_1__hO(this, l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PlayerGameInput__m_onDownKey_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def PlayerGameInput__m_onDownKey_1__pO__xInteger(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameKeyEvent))), this, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(this)))
         if ((jexc != 0l)) {
@@ -78,19 +78,19 @@ return 0l
 }
     return 0l
 }
-def PlayerGameInput__m_onUpGameKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
-        jm_addForRemoval_1__hO(this, l_gameKeyEvent)
+        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PlayerGameInput__m_onUpKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def PlayerGameInput__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {

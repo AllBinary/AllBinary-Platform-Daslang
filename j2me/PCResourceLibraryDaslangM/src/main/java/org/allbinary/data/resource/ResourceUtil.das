@@ -64,7 +64,7 @@ def ResourceUtil__m_setLoadingPaths_2__pSS(var this : int64; var p_path : int64;
         ResourceUtil__uset_ext(this, l_ext)
     return 0l
 }
-def ResourceUtil__m_setClassLoader_1__pO(var this : int64; var p_classLoader : int64) : int64 {
+def ResourceUtil__m_setClassLoader_1__pO__xClassLoader(var this : int64; var p_classLoader : int64) : int64 {
     var l_classLoader : int64 = p_classLoader
     return 0l
 }
@@ -100,7 +100,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
+            jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -108,7 +108,7 @@ return 0l
         }
         return l_inputStream
 }
-def ResourceUtil__m_addResource_2__pSO(var this : int64; var p_resource : int64; var p_value : int64) : int64 {
+def ResourceUtil__m_addResource_2__pSO__xString_Integer(var this : int64; var p_resource : int64; var p_value : int64) : int64 {
     var l_resource : int64 = p_resource
     var l_value : int64 = p_value
     return 0l

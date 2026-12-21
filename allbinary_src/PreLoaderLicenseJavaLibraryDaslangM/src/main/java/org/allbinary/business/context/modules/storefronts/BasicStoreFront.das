@@ -275,7 +275,7 @@ def BasicStoreFront__m_getSubStores_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            var l_subStoreVector : int64 = jm_getTokensFromString_2__hSO(l_tokenizer, BasicStoreFront__uget_subStores(this), BasicArrayListD__new_0())
+            var l_subStoreVector : int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, BasicStoreFront__uget_subStores(this), BasicArrayListD__new_0())
             if ((jexc != 0l)) {
 break
 }

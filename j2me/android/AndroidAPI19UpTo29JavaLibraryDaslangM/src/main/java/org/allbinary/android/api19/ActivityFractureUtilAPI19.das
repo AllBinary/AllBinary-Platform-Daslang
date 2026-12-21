@@ -43,7 +43,7 @@ def ActivityFractureUtilAPI19__s_getInstance_0() : int64 {
     ActivityFractureUtilAPI19__clinit()
         return ActivityFractureUtilAPI19__sget_instance19()
 }
-def ActivityFractureUtilAPI19__m_setFullScreen_1__pO(var this : int64; var p_activity : int64) : int64 {
+def ActivityFractureUtilAPI19__m_setFullScreen_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
         var l_decorView : int64 = jm_getDecorView_0(jm_getWindow_0(l_activity))
         if ((jexc != 0l)) {

@@ -49,34 +49,34 @@ def ImageModifierUtil__s_getInstanceOrCreate_0() : int64 {
     ImageModifierUtil__clinit()
         return ImageModifierUtil__new_0()
 }
-def ImageModifierUtil__m_setColor_4__pOOIO(var this : int64; var p_unusedOriginalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_basicColor : int64) : int64 {
+def ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(var this : int64; var p_unusedOriginalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_basicColor : int64) : int64 {
     var l_unusedOriginalImage : int64 = p_unusedOriginalImage
     var l_image : int64 = p_image
     var l_imageIndex : int64 = p_imageIndex
     var l_basicColor : int64 = p_basicColor
     return 0l
 }
-def ImageModifierUtil__m_changeColor_4__pOOIO(var this : int64; var p_unusedOriginalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_basicColor : int64) : int64 {
+def ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(var this : int64; var p_unusedOriginalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_basicColor : int64) : int64 {
     var l_unusedOriginalImage : int64 = p_unusedOriginalImage
     var l_image : int64 = p_image
     var l_imageIndex : int64 = p_imageIndex
     var l_basicColor : int64 = p_basicColor
     return 0l
 }
-def ImageModifierUtil__m_setAlpha_4__pOOII(var this : int64; var p_originalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_alpha : int64) : int64 {
+def ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(var this : int64; var p_originalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_alpha : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_image : int64 = p_image
     var l_imageIndex : int64 = p_imageIndex
     var l_alpha : int64 = p_alpha
         var l_alphaF : int64 = jd2f(jl2d(l_alpha))
         var l_alphaFloat : int64 = jd2f(jd(jr_ddiv(jf(l_alphaF), jf(jd(255.0lf)))))
-        jm_setAlphaF_4__hOOID(this, l_originalImage, l_image, l_imageIndex, l_alphaFloat)
+        jm_setAlphaF_4__hOOID__xImage_Image_int_float(this, l_originalImage, l_image, l_imageIndex, l_alphaFloat)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ImageModifierUtil__m_setAlphaF_4__pOOID(var this : int64; var p_originalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_alpha : int64) : int64 {
+def ImageModifierUtil__m_setAlphaF_4__pOOID__xImage_Image_int_float(var this : int64; var p_originalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_alpha : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_image : int64 = p_image
     var l_imageIndex : int64 = p_imageIndex
@@ -86,14 +86,14 @@ def ImageModifierUtil__m_setAlphaF_4__pOOID(var this : int64; var p_originalImag
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setAlpha2_4__hOOID(this, l_originalImage, l_image, l_imageIndex, l_alpha)
+            jm_setAlpha2_4__hOOID__xImage_Image_int_float(this, l_originalImage, l_image, l_imageIndex, l_alpha)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def ImageModifierUtil__m_setAlpha2_4__pOOID(var this : int64; var p_originalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_alpha : int64) : int64 {
+def ImageModifierUtil__m_setAlpha2_4__pOOID__xImage_Image_int_float(var this : int64; var p_originalImage : int64; var p_image : int64; var p_imageIndex : int64; var p_alpha : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_image : int64 = p_image
     var l_imageIndex : int64 = p_imageIndex
@@ -107,7 +107,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_canvas : int64 = jm_getCanvas_1__hO(ImageModifierUtil__uget_playnUtil(this), l_canvasImage)
+        var l_canvas : int64 = jm_getCanvas_1__hO__xImageImpl(ImageModifierUtil__uget_playnUtil(this), l_canvasImage)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -119,13 +119,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_draw_3__hOII(l_canvas, l_originalPlaynImage, 0l, 0l)
+        jm_draw_3__hOII__xCoreImage_int_int(l_canvas, l_originalPlaynImage, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ImageModifierUtil__m_setAlpha3_2__pOD(var this : int64; var p_image : int64; var p_alpha : int64) : int64 {
+def ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float(var this : int64; var p_image : int64; var p_alpha : int64) : int64 {
     var l_image : int64 = p_image
     var l_alpha : int64 = p_alpha
         var l_alphaF : int64 = l_alpha
@@ -135,7 +135,7 @@ def ImageModifierUtil__m_setAlpha3_2__pOD(var this : int64; var p_image : int64;
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_canvas : int64 = jm_getCanvas_1__hO(ImageModifierUtil__uget_playnUtil(this), l_canvasImage)
+        var l_canvas : int64 = jm_getCanvas_1__hO__xImageImpl(ImageModifierUtil__uget_playnUtil(this), l_canvasImage)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -145,7 +145,7 @@ return 0l
 }
     return 0l
 }
-def ImageModifierUtil__m_getImageArray_1__pA(var this : int64; var p_originalImageArray : int64) : int64 {
+def ImageModifierUtil__m_getImageArray_1__pA__xImageA(var this : int64; var p_originalImageArray : int64) : int64 {
     var l_originalImageArray : int64 = p_originalImageArray
         var l_size : int64 = jr_alen(l_originalImageArray)
         ImageModifierUtil__uset_alphaArray(this, jr_newArray(l_size))
@@ -158,12 +158,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N79977 : bool = true
+            var jfirst_N80018 : bool = true
             while (true) {
-                if ((!jfirst_N79977)) {
+                if ((!jfirst_N80018)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N79977 = false
+                jfirst_N80018 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -182,7 +182,7 @@ return 0l
 }
         return l_imageArray
 }
-def ImageModifierUtil__m_handleImage_3__pAIO(var this : int64; var p_imageArray : int64; var p_index : int64; var p_image : int64) : int64 {
+def ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(var this : int64; var p_imageArray : int64; var p_index : int64; var p_image : int64) : int64 {
     var l_imageArray : int64 = p_imageArray
     var l_index : int64 = p_index
     var l_image : int64 = p_image
@@ -192,7 +192,7 @@ return 0l
 }
         if (jt(jb((l_image3 != 0l)))) {
             if (jt(jb((jt(jb((jt(jm_isReady_0(l_image3)) || jt(jb((jladd(jm_width_0(l_image3), jm_height_0(l_image3)) <= 0l)))))) || jt(jb((jm_getName_0(l_image) == jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this))))))))) {
-                jm_copy_4__hAIOO(this, l_imageArray, l_index, l_image, l_image3)
+                jm_copy_4__hAIOO__xImageA_int_Image_CoreImage(this, l_imageArray, l_index, l_image, l_image3)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -201,7 +201,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_addCallback_1__hO(l_image3, l_callback)
+                jm_addCallback_1__hO__xCallback(l_image3, l_callback)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -214,7 +214,7 @@ return 0l
         }
     return 0l
 }
-def ImageModifierUtil__m_copy_4__pAIOO(var this : int64; var p_imageArray : int64; var p_index : int64; var p_image : int64; var p_image3 : int64) : int64 {
+def ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_CoreImage(var this : int64; var p_imageArray : int64; var p_index : int64; var p_image : int64; var p_image3 : int64) : int64 {
     var l_imageArray : int64 = p_imageArray
     var l_index : int64 = p_index
     var l_image : int64 = p_image
@@ -228,7 +228,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_drawImage_4__hOIII(l_graphics, l_image, 0l, 0l, Anchor__sget_TOP_LEFT())
+            jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_image, 0l, 0l, Anchor__sget_TOP_LEFT())
             if ((jexc != 0l)) {
 break
 }
@@ -255,12 +255,12 @@ def ImageModifierUtil__m_reset_0(var this : int64) : int64 {
         var l_size : int64 = jr_alen(ImageModifierUtil__uget_alphaArray(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N82489 : bool = true
+            var jfirst_N82530 : bool = true
             while (true) {
-                if ((!jfirst_N82489)) {
+                if ((!jfirst_N82530)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N82489 = false
+                jfirst_N82530 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -318,7 +318,7 @@ def ImageCopyCallback__new_6(var p_jouter : int64; var p_imageModifierUtil : int
     }
     return this
 }
-def ImageCopyCallback__m_onSuccess_1__pO(var this : int64; var p_resource : int64) : int64 {
+def ImageCopyCallback__m_onSuccess_1__pO__xAny(var this : int64; var p_resource : int64) : int64 {
     var l_resource : int64 = p_resource
             var l_logUtil : int64 = LogUtil__s_getInstance_0()
             if ((jexc != 0l)) {
@@ -335,7 +335,7 @@ return 0l
 }
     return 0l
 }
-def ImageCopyCallback__m_onFailure_1__pO(var this : int64; var p_e : int64) : int64 {
+def ImageCopyCallback__m_onFailure_1__pO__xThrowable(var this : int64; var p_e : int64) : int64 {
     var l_e : int64 = p_e
             var l_logUtil : int64 = LogUtil__s_getInstance_0()
             if ((jexc != 0l)) {

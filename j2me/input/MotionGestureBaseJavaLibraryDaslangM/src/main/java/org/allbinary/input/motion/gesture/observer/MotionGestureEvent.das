@@ -61,7 +61,7 @@ return 0l
 }
         MotionGestureEvent__initFields(this)
         MotionGestureEvent__uset_id(this, l_id)
-        jm_setMotionGesture_1__hO(this, l_motionGesture)
+        jm_setMotionGesture_1__hO__xMotionGestureInput(this, l_motionGesture)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -79,7 +79,7 @@ def MotionGestureEvent__new_3(var p_source : int64; var p_id : int64; var p_moti
 def MotionGestureEvent__m_getMotionGesture_0(var this : int64) : int64 {
         return MotionGestureEvent__uget_motionGesture(this)
 }
-def MotionGestureEvent__m_setMotionGesture_1__pO(var this : int64; var p_motionGesture : int64) : int64 {
+def MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput(var this : int64; var p_motionGesture : int64) : int64 {
     var l_motionGesture : int64 = p_motionGesture
         MotionGestureEvent__uset_motionGesture(this, l_motionGesture)
     return 0l
@@ -87,7 +87,7 @@ def MotionGestureEvent__m_setMotionGesture_1__pO(var this : int64; var p_motionG
 def MotionGestureEvent__m_getPreviousPoint_0(var this : int64) : int64 {
         return MotionGestureEvent__uget_previousPoint(this)
 }
-def MotionGestureEvent__m_setPreviousPoint_1__pO(var this : int64; var p_previousPoint : int64) : int64 {
+def MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint(var this : int64; var p_previousPoint : int64) : int64 {
     var l_previousPoint : int64 = p_previousPoint
         MotionGestureEvent__uset_previousPoint(this, l_previousPoint)
     return 0l
@@ -95,7 +95,7 @@ def MotionGestureEvent__m_setPreviousPoint_1__pO(var this : int64; var p_previou
 def MotionGestureEvent__m_getCurrentPoint_0(var this : int64) : int64 {
         return MotionGestureEvent__uget_currentPoint(this)
 }
-def MotionGestureEvent__m_setCurrentPoint_1__pO(var this : int64; var p_currentPoint : int64) : int64 {
+def MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint(var this : int64; var p_currentPoint : int64) : int64 {
     var l_currentPoint : int64 = p_currentPoint
         MotionGestureEvent__uset_currentPoint(this, l_currentPoint)
     return 0l

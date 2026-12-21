@@ -40,7 +40,7 @@ return 0l
 }
     return 0l
 }
-def Validation__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def Validation__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

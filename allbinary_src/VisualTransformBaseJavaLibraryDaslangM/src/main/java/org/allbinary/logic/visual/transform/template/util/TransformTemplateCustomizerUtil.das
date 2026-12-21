@@ -86,43 +86,43 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(l_hashMap, jr_arrayOf([jr_concat(l_viewName, l_SPACE)]), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOf([jr_concat(l_viewName, l_SPACE)]), l_ONE_EMPTY_STRING_ARRAY)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(l_hashMap, jr_arrayOf([jr_concat(l_storeName, l_SPACE)]), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOf([jr_concat(l_storeName, l_SPACE)]), l_ONE_EMPTY_STRING_ARRAY)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this)]), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this)]), l_ONE_EMPTY_STRING_ARRAY)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this)]), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this)]), l_ONE_EMPTY_STRING_ARRAY)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this)]), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this)]), l_ONE_EMPTY_STRING_ARRAY)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this)]), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this)]), l_ONE_EMPTY_STRING_ARRAY)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this)]), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this)]), l_ONE_EMPTY_STRING_ARRAY)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this)]), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this)]), l_ONE_EMPTY_STRING_ARRAY)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this)]), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this)]), l_ONE_EMPTY_STRING_ARRAY)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this)]), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOf([TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this)]), l_ONE_EMPTY_STRING_ARRAY)
         if ((jexc != 0l)) {
 return 0l
 }

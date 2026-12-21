@@ -29,11 +29,11 @@ def DirectoryBooleanFileVisitor__new_0() : int64 {
     }
     return this
 }
-def DirectoryBooleanFileVisitor__m_visit_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def DirectoryBooleanFileVisitor__m_visit_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
-        return jm_visit_1__hO(this, l_anyType)
+        return jm_visit_1__hO__xAbFile(this, l_anyType)
 }
-def DirectoryBooleanFileVisitor__m_visit_1__pO(var this : int64; var p_file : int64) : int64 {
+def DirectoryBooleanFileVisitor__m_visit_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
         if (jt(jm_isDirectory_0(l_file))) {
             return 1l

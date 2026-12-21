@@ -29,7 +29,7 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0() : int64
     }
     return this
 }
-def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(var this : int64; var p_allBinaryLayerManager : int64; var p_layerInterface : int64; var p_startIndex : int64) : int64 {
+def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(var this : int64; var p_allBinaryLayerManager : int64; var p_layerInterface : int64; var p_startIndex : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
     var l_layerInterface : int64 = p_layerInterface
     var l_startIndex : int64 = p_startIndex
@@ -38,7 +38,7 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface))) {
+        if (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface))) {
             var l_layerManager : int64 = jm_getLayerManager_0(this)
             if ((jexc != 0l)) {
 return 0l
@@ -51,12 +51,12 @@ return 0l
             var l_collidableBase2 : int64 = 0l
             {
                 var l_index : int64 = ji((l_startIndex + 1l))
-                var jfirst_N70584 : bool = true
+                var jfirst_N70590 : bool = true
                 while (true) {
-                    if ((!jfirst_N70584)) {
+                    if ((!jfirst_N70590)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N70584 = false
+                    jfirst_N70590 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }
@@ -68,12 +68,12 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                if (jt(jb((jt(jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface)) && jt(jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)))))) {
-                    jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+                if (jt(jb((jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface)) && jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)))))) {
+                    jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
+                    jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
                     if ((jexc != 0l)) {
 break
 }
@@ -86,7 +86,7 @@ return 0l
         }
     return 0l
 }
-def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         if (jt(jm_implmentsCollidableInterface_0(l_layerInterface))) {
             return 1l

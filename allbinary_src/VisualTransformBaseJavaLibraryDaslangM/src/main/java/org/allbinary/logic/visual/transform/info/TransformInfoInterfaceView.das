@@ -32,7 +32,7 @@ def TransformInfoInterfaceView__new_1(var p_transformInfoInterface : int64) : in
     }
     return this
 }
-def TransformInfoInterfaceView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def TransformInfoInterfaceView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_toHashMap_0(TransformInfoInterfaceView__uget_transformInfoInterface(this)))
 }

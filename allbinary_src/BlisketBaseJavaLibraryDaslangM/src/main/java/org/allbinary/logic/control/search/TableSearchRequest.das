@@ -44,7 +44,7 @@ def TableSearchRequest__m_setKeywords_1__pS(var this : int64; var p_value : int6
         TableSearchRequest__uset_keywords(this, l_value)
     return 0l
 }
-def TableSearchRequest__m_setParams_1__pO(var this : int64; var p_searchParams : int64) : int64 {
+def TableSearchRequest__m_setParams_1__pO__xSearchParams(var this : int64; var p_searchParams : int64) : int64 {
     var l_searchParams : int64 = p_searchParams
         TableSearchRequest__uset_searchParams(this, l_searchParams)
     return 0l
@@ -83,7 +83,7 @@ def TableSearchRequest__m_getFileBaseName_0(var this : int64) : int64 {
 def TableSearchRequest__m_getContentType_0(var this : int64) : int64 {
         return TableSearchRequest__uget_contentType(this)
 }
-def TableSearchRequest__m_getFileBaseNameNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this))
 }

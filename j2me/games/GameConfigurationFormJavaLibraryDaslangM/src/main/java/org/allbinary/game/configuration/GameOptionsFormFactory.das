@@ -49,7 +49,7 @@ def GameOptionsFormFactory__s_getInstance_0() : int64 {
     GameOptionsFormFactory__clinit()
         return GameOptionsFormFactory__sget_instance()
 }
-def GameOptionsFormFactory__m_init_4__pOSOO(var this : int64; var p_commandListener : int64; var p_title : int64; var p_backgrounBasicColor : int64; var p_foregroundBasicColor : int64) : int64 {
+def GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor(var this : int64; var p_commandListener : int64; var p_title : int64; var p_backgrounBasicColor : int64; var p_foregroundBasicColor : int64) : int64 {
     var l_commandListener : int64 = p_commandListener
     var l_title : int64 = p_title
     var l_backgrounBasicColor : int64 = p_backgrounBasicColor

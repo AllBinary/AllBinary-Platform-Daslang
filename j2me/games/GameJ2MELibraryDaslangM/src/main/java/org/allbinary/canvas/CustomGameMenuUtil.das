@@ -35,7 +35,7 @@ def CustomGameMenuUtil__s_add_1__pO(var p_canvas : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(AppletUtil__s_isAppletLoader_1__hO(l_canvas))) {
+        if (jt(AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas))) {
         } elif (jt(J2MEUtil__s_isHTML_0())) {
         } else {
             jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory))

@@ -22,7 +22,7 @@ def BufferedImageFrameCacheable__init_2(var this : int64; var p_bufferedImage : 
     }
     BufferedImageFrameCacheable__initFields(this)
         BufferedImageFrameCacheable__uset_frame(this, l_frame)
-        jm_setBufferedImage_1__hO(this, l_bufferedImage)
+        jm_setBufferedImage_1__hO__xBufferedImage(this, l_bufferedImage)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -43,7 +43,7 @@ def BufferedImageFrameCacheable__m_getKey_0(var this : int64) : int64 {
 def BufferedImageFrameCacheable__m_getBufferedImage_0(var this : int64) : int64 {
         return BufferedImageFrameCacheable__uget_bufferedImage(this)
 }
-def BufferedImageFrameCacheable__m_setBufferedImage_1__pO(var this : int64; var p_bufferedImage : int64) : int64 {
+def BufferedImageFrameCacheable__m_setBufferedImage_1__pO__xBufferedImage(var this : int64; var p_bufferedImage : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
         BufferedImageFrameCacheable__uset_bufferedImage(this, l_bufferedImage)
     return 0l
@@ -51,7 +51,7 @@ def BufferedImageFrameCacheable__m_setBufferedImage_1__pO(var this : int64; var 
 def BufferedImageFrameCacheable__m_getFrame_0(var this : int64) : int64 {
         return BufferedImageFrameCacheable__uget_frame(this)
 }
-def BufferedImageFrameCacheable__m_setFrame_1__pO(var this : int64; var p_frame : int64) : int64 {
+def BufferedImageFrameCacheable__m_setFrame_1__pO__xLong(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         BufferedImageFrameCacheable__uset_frame(this, l_frame)
     return 0l

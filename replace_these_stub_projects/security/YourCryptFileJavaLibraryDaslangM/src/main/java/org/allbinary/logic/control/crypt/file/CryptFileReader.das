@@ -31,11 +31,11 @@ def CryptFileReader__new_2(var p_decryptedExtension : int64; var p_encryptedExte
     }
     return this
 }
-def CryptFileReader__m_get_1__pO(var this : int64; var p_fileAbPath : int64) : int64 {
+def CryptFileReader__m_get_1__pO__xAbPath(var this : int64; var p_fileAbPath : int64) : int64 {
     var l_fileAbPath : int64 = p_fileAbPath
         return 0l
 }
-def CryptFileReader__m_getInputStream_1__pO(var this : int64; var p_fileAbPath : int64) : int64 {
+def CryptFileReader__m_getInputStream_1__pO__xAbPath(var this : int64; var p_fileAbPath : int64) : int64 {
     var l_fileAbPath : int64 = p_fileAbPath
         return 0l
 }

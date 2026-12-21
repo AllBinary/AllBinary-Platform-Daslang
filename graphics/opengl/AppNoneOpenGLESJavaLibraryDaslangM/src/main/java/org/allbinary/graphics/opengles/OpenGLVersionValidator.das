@@ -55,7 +55,7 @@ def OpenGLVersionValidator__m_isAvailable_1__pS(var this : int64; var p_glVersio
     var l_glVersionRequired : int64 = p_glVersionRequired
         return 0l
 }
-def OpenGLVersionValidator__m_setShaderComposite_2__pOO(var this : int64; var p_shaderComposite : int64; var p_anyType : int64) : int64 {
+def OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any(var this : int64; var p_shaderComposite : int64; var p_anyType : int64) : int64 {
     var l_shaderComposite : int64 = p_shaderComposite
     var l_anyType : int64 = p_anyType
     return 0l

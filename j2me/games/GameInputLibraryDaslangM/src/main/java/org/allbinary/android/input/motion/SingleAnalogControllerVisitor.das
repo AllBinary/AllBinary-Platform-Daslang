@@ -32,14 +32,14 @@ def SingleAnalogControllerVisitor__new_1(var p_playerInputId : int64) : int64 {
     }
     return this
 }
-def SingleAnalogControllerVisitor__m_process_2__pOO(var this : int64; var p_allbinaryLayerManager : int64; var p_analogLocationInputProcessor : int64) : int64 {
+def SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(var this : int64; var p_allbinaryLayerManager : int64; var p_analogLocationInputProcessor : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_analogLocationInputProcessor : int64 = p_analogLocationInputProcessor
         var l_analogLocationInput : int64 = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+        jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
         if ((jexc != 0l)) {
 return 0l
 }

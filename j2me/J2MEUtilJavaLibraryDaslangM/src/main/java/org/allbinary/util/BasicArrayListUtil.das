@@ -56,19 +56,19 @@ def BasicArrayListUtil__s_getInstance_0() : int64 {
     BasicArrayListUtil__clinit()
         return BasicArrayListUtil__sget_instance()
 }
-def BasicArrayListUtil__m_getRandom_1__pO(var this : int64; var p_list : int64) : int64 {
+def BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
-        var l_i_random : int64 = jm_getRandomIndex_1__hO(this, l_list)
+        var l_i_random : int64 = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list)
         if ((jexc != 0l)) {
 return 0l
 }
         return jr_aget(jgetf_objectArray(l_list), l_i_random)
 }
-def BasicArrayListUtil__m_getRandomIndex_1__pO(var this : int64; var p_list : int64) : int64 {
+def BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         return jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list))
 }
-def BasicArrayListUtil__m_reverse_1__pO(var this : int64; var p_list : int64) : int64 {
+def BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_lastMinusOneIndex : int64 = ji((jm_size_0(l_list) - 2l))
         if ((jexc != 0l)) {
@@ -97,7 +97,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_addAt_2__hIO(l_list, ji((l_secondSwapIndex + 1l)), l_temp)
+            jm_addAt_2__hIO__xint_Any(l_list, ji((l_secondSwapIndex + 1l)), l_temp)
             if ((jexc != 0l)) {
 break
 }
@@ -108,7 +108,7 @@ return 0l
 }
     return 0l
 }
-def BasicArrayListUtil__m_log_1__pO(var this : int64; var p_list : int64) : int64 {
+def BasicArrayListUtil__m_log_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_S_LABEL : int64 = jr_str(" s: ")
         var l_size : int64 = jm_size_0(l_list)
@@ -207,7 +207,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list)
+        jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list)
         if ((jexc != 0l)) {
 return 0l
 }

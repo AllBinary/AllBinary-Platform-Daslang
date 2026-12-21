@@ -45,11 +45,11 @@ def SimpleGeographicMap__init_6(var this : int64; var p_id : int64; var p_name :
         SimpleGeographicMap__uset_name(this, l_name)
         SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(this, l_cellTypeIdToGeographicMapCellType)
         SimpleGeographicMap__uset_tiledLayer(this, l_tiledLayer)
-        jm_setBackgroundBasicColor_1__hO(this, l_backgroundBasicColor)
+        jm_setBackgroundBasicColor_1__hO__xBasicColor(this, l_backgroundBasicColor)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setForegroundBasicColor_1__hO(this, l_foregroundBasicColor)
+        jm_setForegroundBasicColor_1__hO__xBasicColor(this, l_foregroundBasicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -76,7 +76,7 @@ def SimpleGeographicMap__m_reset_0(var this : int64) : int64 {
 def SimpleGeographicMap__m_getAllBinaryTiledLayer_0(var this : int64) : int64 {
         return SimpleGeographicMap__uget_tiledLayer(this)
 }
-def SimpleGeographicMap__m_getCellTypeAt_1__pO(var this : int64; var p_cellPosition : int64) : int64 {
+def SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(var this : int64; var p_cellPosition : int64) : int64 {
     var l_cellPosition : int64 = p_cellPosition
         var l_i_column : int64 = jm_getColumn_0(l_cellPosition)
         if ((jexc != 0l)) {
@@ -105,7 +105,7 @@ def SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(var this : int64;
 def SimpleGeographicMap__m_getForegroundBasicColor_0(var this : int64) : int64 {
         return SimpleGeographicMap__uget_foregroundBasicColor(this)
 }
-def SimpleGeographicMap__m_setForegroundBasicColor_1__pO(var this : int64; var p_foregroundBasicColor : int64) : int64 {
+def SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor(var this : int64; var p_foregroundBasicColor : int64) : int64 {
     var l_foregroundBasicColor : int64 = p_foregroundBasicColor
         SimpleGeographicMap__uset_foregroundBasicColor(this, l_foregroundBasicColor)
     return 0l
@@ -113,7 +113,7 @@ def SimpleGeographicMap__m_setForegroundBasicColor_1__pO(var this : int64; var p
 def SimpleGeographicMap__m_getBackgroundBasicColor_0(var this : int64) : int64 {
         return SimpleGeographicMap__uget_backgroundBasicColor(this)
 }
-def SimpleGeographicMap__m_setBackgroundBasicColor_1__pO(var this : int64; var p_backgroundBasicColor : int64) : int64 {
+def SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor(var this : int64; var p_backgroundBasicColor : int64) : int64 {
     var l_backgroundBasicColor : int64 = p_backgroundBasicColor
         SimpleGeographicMap__uset_backgroundBasicColor(this, l_backgroundBasicColor)
     return 0l

@@ -42,7 +42,7 @@ def NullPlayerGameInputComposite__new_0() : int64 {
 def NullPlayerGameInputComposite__m_getName_0(var this : int64) : int64 {
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
 }
-def NullPlayerGameInputComposite__m_processInput_1__pO(var this : int64; var p_layerManager : int64) : int64 {
+def NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager(var this : int64; var p_layerManager : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     return 0l
 }

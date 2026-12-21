@@ -85,7 +85,7 @@ def SelectedRTSLayersPlayerGameInput__new_5(var p_towerInfoPaintable : int64; va
     }
     return this
 }
-def SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
+def SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
     var l_allBinaryGameLayerManager : int64 = p_allBinaryGameLayerManager
         var l_geographicMapCompositeInterface : int64 = l_allBinaryGameLayerManager
         var l_geographicMapInterface : int64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0l)
@@ -106,9 +106,9 @@ return 0l
 }
     return 0l
 }
-def SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
-        if (jt(jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer))) {
+        if (jt(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer))) {
             return 1l
         } else {
             return 0l
@@ -119,12 +119,12 @@ def SelectedRTSLayersPlayerGameInput__m_upgrade_0(var this : int64) : int64 {
         var l_anyChanged : int64 = 0l
         {
             var l_index : int64 = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1l))
-            var jfirst_N90874 : bool = true
+            var jfirst_N90880 : bool = true
             while (true) {
-                if ((!jfirst_N90874)) {
+                if ((!jfirst_N90880)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N90874 = false
+                jfirst_N90880 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -195,9 +195,9 @@ def SelectedRTSLayersPlayerGameInput__m_downgrade_0(var this : int64) : int64 {
         var l_anyChanged : int64 = 0l
         {
             var l_index : int64 = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this))
-            var jfirst_N91689 : bool = true
+            var jfirst_N91695 : bool = true
             while (true) {
-                jfirst_N91689 = false
+                jfirst_N91695 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
@@ -276,7 +276,7 @@ return 0l
         }
     return 0l
 }
-def SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(var this : int64; var p_layerManager : int64) : int64 {
+def SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(var this : int64; var p_layerManager : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
         while (true) {
             var l_size : int64 = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_list(this))
@@ -286,12 +286,12 @@ break
             var l_key : int64 = 0l
             {
                 var l_index : int64 = 0l
-                var jfirst_N92691 : bool = true
+                var jfirst_N92697 : bool = true
                 while (true) {
-                    if ((!jfirst_N92691)) {
+                    if ((!jfirst_N92697)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N92691 = false
+                    jfirst_N92697 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }
@@ -341,7 +341,7 @@ return 0l
 def SelectedRTSLayersPlayerGameInput__m_getSelectedBasicArrayList_0(var this : int64) : int64 {
         return SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)
 }
-def SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(var this : int64; var p_selectedLayer : int64) : int64 {
+def SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer(var this : int64; var p_selectedLayer : int64) : int64 {
     var l_selectedLayer : int64 = p_selectedLayer
         SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
         if ((jexc != 0l)) {
@@ -357,8 +357,8 @@ return 0l
 return 0l
 }
         } else {
-            if (jt(jnot(jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)))) {
-                jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
+            if (jt(jnot(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)))) {
+                jm_add_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -367,7 +367,7 @@ return 0l
         SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this))
     return 0l
 }
-def SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(var this : int64; var p_selectedLayer : int64) : int64 {
+def SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer(var this : int64; var p_selectedLayer : int64) : int64 {
     var l_selectedLayer : int64 = p_selectedLayer
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -391,7 +391,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_visit_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer)
+        jm_visit_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -416,7 +416,7 @@ return 0l
 }
         }
         if (jt(jb((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0())))) {
-            jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
+            jm_add_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -451,12 +451,12 @@ return 0l
 }
         {
             var l_index : int64 = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1l))
-            var jfirst_N94467 : bool = true
+            var jfirst_N94473 : bool = true
             while (true) {
-                if ((!jfirst_N94467)) {
+                if ((!jfirst_N94473)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N94467 = false
+                jfirst_N94473 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -494,12 +494,12 @@ return 0l
 }
         {
             var l_index : int64 = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1l))
-            var jfirst_N94839 : bool = true
+            var jfirst_N94845 : bool = true
             while (true) {
-                if ((!jfirst_N94839)) {
+                if ((!jfirst_N94845)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N94839 = false
+                jfirst_N94845 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -525,12 +525,12 @@ return 0l
 def SelectedRTSLayersPlayerGameInput__m_deselectAll_0(var this : int64) : int64 {
         {
             var l_index : int64 = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1l))
-            var jfirst_N95070 : bool = true
+            var jfirst_N95076 : bool = true
             while (true) {
-                if ((!jfirst_N95070)) {
+                if ((!jfirst_N95076)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N95070 = false
+                jfirst_N95076 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }

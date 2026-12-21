@@ -45,7 +45,7 @@ def TempExplosionWeaponLayer__new_6(var p_name : int64; var p_movement : int64; 
     }
     return this
 }
-def TempExplosionWeaponLayer__m_processTick_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         if (jt(jm_isTime_1__hL(TempExplosionWeaponLayer__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) {
             jm_collide_2__hOO(jm_getCollidableInferface_0(this), this, this)
@@ -57,7 +57,7 @@ return 0l
 return 0l
 }
         }
-        SimpleWeaponLayer__m_processTick_1__hO(this, l_allBinaryLayerManager)
+        SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if ((jexc != 0l)) {
 return 0l
 }

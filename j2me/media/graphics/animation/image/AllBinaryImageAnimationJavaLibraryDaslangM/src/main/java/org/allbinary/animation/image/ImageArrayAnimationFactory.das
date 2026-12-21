@@ -55,7 +55,7 @@ def ImageArrayAnimationFactory__m_getInstance_1__pI(var this : int64; var p_inst
         }
     return 0l
 }
-def ImageArrayAnimationFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def ImageArrayAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
     return 0l
 }

@@ -52,7 +52,7 @@ def DrawStringUtil__s_getInstance_0() : int64 {
     DrawStringUtil__clinit()
         return DrawStringUtil__sget_instance()
 }
-def DrawStringUtil__m_drawCenterString_6__pOSIIII(var this : int64; var p_graphics : int64; var p_string : int64; var p_offset : int64; var p_length : int64; var p_x : int64; var p_y : int64) : int64 {
+def DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(var this : int64; var p_graphics : int64; var p_string : int64; var p_offset : int64; var p_length : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_string : int64 = p_string
     var l_offset : int64 = p_offset
@@ -83,7 +83,7 @@ return 0l
 }
     return 0l
 }
-def DrawStringUtil__m_drawCenterStrings_6__pOAIIII(var this : int64; var p_graphics : int64; var p_stringArray : int64; var p_maxWidth : int64; var p_charHeight : int64; var p_x : int64; var p_y : int64) : int64 {
+def DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int(var this : int64; var p_graphics : int64; var p_stringArray : int64; var p_maxWidth : int64; var p_charHeight : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_stringArray : int64 = p_stringArray
     var l_maxWidth : int64 = p_maxWidth
@@ -140,7 +140,7 @@ break
                             l_currentLength = l_linePortion
                         }
                     }
-                    jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + jr_postinc(l_extraLines)))) * l_charHeight))))))
+                    jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + jr_postinc(l_extraLines)))) * l_charHeight))))))
                     if ((jexc != 0l)) {
 break
 }

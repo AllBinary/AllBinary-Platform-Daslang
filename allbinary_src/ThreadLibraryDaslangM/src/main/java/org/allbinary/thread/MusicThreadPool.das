@@ -47,29 +47,29 @@ def MusicThreadPool__new_3(var p_poolName : int64; var p_numThreads : int64; var
     }
     return this
 }
-def MusicThreadPool__m_runTask_1__pO(var this : int64; var p_task : int64) : int64 {
+def MusicThreadPool__m_runTask_1__pO__xRunnable(var this : int64; var p_task : int64) : int64 {
     var l_task : int64 = p_task
-        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_ADD_TASK(MusicThreadPool__uget_threadPoolStrings(this)))
+        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_ADD_TASK(MusicThreadPool__uget_threadPoolStrings(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        ThreadPool__m_runTask_1__hO(this, l_task)
-        if ((jexc != 0l)) {
-return 0l
-}
-    return 0l
-}
-def MusicThreadPool__m_startTask_1__pO(var this : int64; var p_task : int64) : int64 {
-    var l_task : int64 = p_task
-        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(MusicThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(MusicThreadPool__uget_commonStrings(this)))
+        ThreadPool__m_runTask_1__hO__xRunnable(this, l_task)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def MusicThreadPool__m_completedTask_1__pO(var this : int64; var p_task : int64) : int64 {
+def MusicThreadPool__m_startTask_1__pO__xRunnable(var this : int64; var p_task : int64) : int64 {
     var l_task : int64 = p_task
-        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(MusicThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(MusicThreadPool__uget_commonStrings(this)))
+        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(MusicThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(MusicThreadPool__uget_commonStrings(this)))
+        if ((jexc != 0l)) {
+return 0l
+}
+    return 0l
+}
+def MusicThreadPool__m_completedTask_1__pO__xRunnable(var this : int64; var p_task : int64) : int64 {
+    var l_task : int64 = p_task
+        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(MusicThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(MusicThreadPool__uget_commonStrings(this)))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -60,7 +60,7 @@ def ExceptionUtil__new_0() : int64 {
     }
     return this
 }
-def ExceptionUtil__m_getStackTrace_1__pO(var this : int64; var p_e : int64) : int64 {
+def ExceptionUtil__m_getStackTrace_1__pO__xThrowable(var this : int64; var p_e : int64) : int64 {
     var l_e : int64 = p_e
         if (jt(jb((l_e != 0l)))) {
             var l_byteArrayOutputStream : int64 = ByteArrayOutputStream__new_0()
@@ -71,7 +71,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_printStackTrace_1__hO(l_e, l_printStream)
+            jm_printStackTrace_1__hO__xPrintStream(l_e, l_printStream)
             if ((jexc != 0l)) {
 return 0l
 }

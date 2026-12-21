@@ -89,7 +89,7 @@ def GameInputMappingInstructionsCanvas__new_2(var p_commandListener : int64; var
     }
     return this
 }
-def GameInputMappingInstructionsCanvas__m_initCommands_1__pO(var this : int64; var p_cmdListener : int64) : int64 {
+def GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener(var this : int64; var p_cmdListener : int64) : int64 {
     var l_cmdListener : int64 = p_cmdListener
         jm_removeAllCommands_0(this)
         if ((jexc != 0l)) {
@@ -99,19 +99,19 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameInputMappingInstructionsCanvas__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -135,7 +135,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+        GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

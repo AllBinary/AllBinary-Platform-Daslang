@@ -82,7 +82,7 @@ def HorizontalScreenPatrolAI__new_3(var p_hashtable : int64; var p_ownerLayerInt
     }
     return this
 }
-def HorizontalScreenPatrolAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         BasicAI__m_processKeyAI_1__hI(this, HorizontalScreenPatrolAI__uget_keyDirection(this))
         if ((jexc != 0l)) {

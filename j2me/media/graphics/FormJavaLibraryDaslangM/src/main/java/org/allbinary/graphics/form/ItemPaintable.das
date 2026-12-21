@@ -28,7 +28,7 @@ def ItemPaintable__new_0() : int64 {
     }
     return this
 }
-def ItemPaintable__m_paint_4__pOIII(var this : int64; var p_graphics : int64; var p_currentIndex : int64; var p_x : int64; var p_y : int64) : int64 {
+def ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int(var this : int64; var p_graphics : int64; var p_currentIndex : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_currentIndex : int64 = p_currentIndex
     var l_x : int64 = p_x

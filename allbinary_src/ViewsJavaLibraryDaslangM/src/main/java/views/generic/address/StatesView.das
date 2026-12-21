@@ -38,7 +38,7 @@ def StatesView__new_0() : int64 {
     }
     return this
 }
-def StatesView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def StatesView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_node : int64 = jm_createElement_1__hS(l_document, StreetAddressData__sget_STATES())
@@ -58,7 +58,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, StreetAddressData__sget_STATE(), l_option))
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_STATE(), l_option))
                 if ((jexc != 0l)) {
 break
 }

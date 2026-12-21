@@ -39,7 +39,7 @@ def NullXmlRpcHandler__new_0() : int64 {
     }
     return this
 }
-def NullXmlRpcHandler__m_execute_2__pSO(var this : int64; var p_method : int64; var p_params : int64) : int64 {
+def NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList(var this : int64; var p_method : int64; var p_params : int64) : int64 {
     var l_method : int64 = p_method
     var l_params : int64 = p_params
         return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())

@@ -49,17 +49,17 @@ def BasicLayerProcessor__new_0() : int64 {
     }
     return this
 }
-def BasicLayerProcessor__m_add_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
-        if (jt(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface)))) {
-            jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface)
+        if (jt(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface)))) {
+            jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def BasicLayerProcessor__m_process_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
         if ((jexc != 0l)) {

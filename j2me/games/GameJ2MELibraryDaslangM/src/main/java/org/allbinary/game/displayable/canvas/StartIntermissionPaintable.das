@@ -69,7 +69,7 @@ def StartIntermissionPaintable__init_4(var this : int64; var p_gameCanvas : int6
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -93,7 +93,7 @@ def StartIntermissionPaintable__new_4(var p_gameCanvas : int64; var p_stringArra
     }
     return this
 }
-def StartIntermissionPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -109,9 +109,9 @@ return 0l
 }
     return 0l
 }
-def StartIntermissionPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def StartIntermissionPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -163,7 +163,7 @@ break
 return 0l
 }
         StartIntermissionPaintable__uset_hasChanged(this, 0l)
-        jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
+        jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -200,7 +200,7 @@ return 0l
 }
     return 0l
 }
-def StartIntermissionPaintable__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         StartIntermissionPaintable__uset_basicColor(this, l_basicColor)
     return 0l

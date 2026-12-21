@@ -56,12 +56,12 @@ def WebCommandProcessor__s_getInstance_0() : int64 {
     WebCommandProcessor__clinit()
         return WebCommandProcessor__sget_instance()
 }
-def WebCommandProcessor__m_process_3__pOOO(var this : int64; var p_midletCommandListener : int64; var p_command : int64; var p_canvas : int64) : int64 {
+def WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(var this : int64; var p_midletCommandListener : int64; var p_command : int64; var p_canvas : int64) : int64 {
     var l_midletCommandListener : int64 = p_midletCommandListener
     var l_command : int64 = p_command
     var l_canvas : int64 = p_canvas
         while (true) {
-            PlayN__s_openURL_1__hO(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0l))
+            PlayN__s_openURL_1__hO__xString(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0l))
             if ((jexc != 0l)) {
 break
 }

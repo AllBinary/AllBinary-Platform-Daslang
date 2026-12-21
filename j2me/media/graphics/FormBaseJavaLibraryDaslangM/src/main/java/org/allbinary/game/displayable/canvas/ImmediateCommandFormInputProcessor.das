@@ -39,10 +39,10 @@ def ImmediateCommandFormInputProcessor__new_4(var p_gameKeyEventList : int64; va
     }
     return this
 }
-def ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
         while (true) {
-            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if ((jexc != 0l)) {
 break
 }
@@ -71,10 +71,10 @@ return 0l
 }
     return 0l
 }
-def ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
         while (true) {
-            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if ((jexc != 0l)) {
 break
 }
@@ -103,10 +103,10 @@ return 0l
 }
     return 0l
 }
-def ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
         while (true) {
-            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if ((jexc != 0l)) {
 break
 }
@@ -135,10 +135,10 @@ return 0l
 }
     return 0l
 }
-def ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(var this : int64; var p_motionGestureEvent : int64) : int64 {
+def ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_motionGestureEvent : int64) : int64 {
     var l_motionGestureEvent : int64 = p_motionGestureEvent
         while (true) {
-            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent)
+            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             if ((jexc != 0l)) {
 break
 }

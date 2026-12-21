@@ -35,7 +35,7 @@ def XmlRpcAbeLicenseRetrievalClient__new_1(var p_clientInfo : int64) : int64 {
     }
     return this
 }
-def XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(var this : int64; var p_anyType : int64; var p_cryptInterface : int64) : int64 {
+def XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO__xAny_CryptInterface(var this : int64; var p_anyType : int64; var p_cryptInterface : int64) : int64 {
     var l_anyType : int64 = p_anyType
     var l_cryptInterface : int64 = p_cryptInterface
         while (true) {
@@ -75,7 +75,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_setClient_1__hO(this, l_xmlRpcClient)
+            jm_setClient_1__hO__xXmlRpcClient(this, l_xmlRpcClient)
             if ((jexc != 0l)) {
 break
 }
@@ -91,7 +91,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_param, l_hashtable)
+            jm_add_1__hO__xABHashtable(l_param, l_hashtable)
             if ((jexc != 0l)) {
 break
 }
@@ -104,12 +104,12 @@ break
 break
 }
             var l_resultHashtable : int64 = l_result
-            if (jt(jnot(AbeClientLicense__s_hasRequiredKeys_1__hO(l_resultHashtable)))) {
+            if (jt(jnot(AbeClientLicense__s_hasRequiredKeys_1__hO__xABHashtable(l_resultHashtable)))) {
                 jm_putF_3__hUOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), XmlRpcAbeLicenseRetrievalClient__uget_INVALID(this), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)))
                 if ((jexc != 0l)) {
 break
 }
-                return jm_tryAnother_1__hO(this, l_anyType)
+                return jm_tryAnother_1__hO__xAny(this, l_anyType)
             }
             var l_abeLicenseInterface : int64 = AbeClientLicense__new_1(l_resultHashtable)
             if ((jexc != 0l)) {
@@ -134,7 +134,7 @@ return 0l
 return 0l
 }
             if (jt(jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED(this))))) {
-                return jm_tryAnother_1__hO(this, l_anyType)
+                return jm_tryAnother_1__hO__xAny(this, l_anyType)
             } else {
                 XmlRpcAbeLicenseRetrievalClient__uset_isOnline(this, 0l)
                 jthrow(Exception__new_1(XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED_MSG(this)))
@@ -149,7 +149,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            return jm_tryAnother_1__hO(this, l_anyType)
+            return jm_tryAnother_1__hO__xAny(this, l_anyType)
         } elif (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e_d2 : int64 = jexc
             jexc = 0l
@@ -157,7 +157,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            return jm_tryAnother_1__hO(this, l_anyType)
+            return jm_tryAnother_1__hO__xAny(this, l_anyType)
         }
         if ((jexc != 0l)) {
 return 0l

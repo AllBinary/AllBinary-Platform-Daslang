@@ -44,22 +44,22 @@ def PathGenerator__new_0() : int64 {
     }
     return this
 }
-def PathGenerator__m_init_2__pOI(var this : int64; var p_geographicMapInterface : int64; var p_totalPaths : int64) : int64 {
+def PathGenerator__m_init_2__pOI__xAny_int(var this : int64; var p_geographicMapInterface : int64; var p_totalPaths : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_totalPaths : int64 = p_totalPaths
     return 0l
 }
-def PathGenerator__m_getInstanceNoCache_3__pOOI(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_totalPaths : int64) : int64 {
+def PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_totalPaths : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_pathFindingInfo : int64 = p_pathFindingInfo
     var l_totalPaths : int64 = p_totalPaths
-        var l_geographicMapCellPositionBasicArrayList : int64 = jm_create_3__hOOI(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
+        var l_geographicMapCellPositionBasicArrayList : int64 = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_geographicMapCellPositionBasicArrayList
 }
-def PathGenerator__m_createList_4__pOOOI(var this : int64; var p_geographicMapInterface : int64; var p_geographicMapCellHistory : int64; var p_pathFindingInfo : int64; var p_totalPaths : int64) : int64 {
+def PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int(var this : int64; var p_geographicMapInterface : int64; var p_geographicMapCellHistory : int64; var p_pathFindingInfo : int64; var p_totalPaths : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_geographicMapCellHistory : int64 = p_geographicMapCellHistory
     var l_pathFindingInfo : int64 = p_pathFindingInfo
@@ -70,7 +70,7 @@ return 0l
 }
     return 0l
 }
-def PathGenerator__m_create_3__pOOI(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_totalPaths : int64) : int64 {
+def PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_totalPaths : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_pathFindingInfo : int64 = p_pathFindingInfo
     var l_totalPaths : int64 = p_totalPaths
@@ -86,13 +86,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_geographicMapCellPositionBasicArrayList : int64 = jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
+        var l_geographicMapCellPositionBasicArrayList : int64 = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_geographicMapCellPositionBasicArrayList
 }
-def PathGenerator__m_createN_4__pOOIO(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_totalPaths : int64; var p_multipassState : int64) : int64 {
+def PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(var this : int64; var p_geographicMapInterface : int64; var p_pathFindingInfo : int64; var p_totalPaths : int64; var p_multipassState : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_pathFindingInfo : int64 = p_pathFindingInfo
     var l_totalPaths : int64 = p_totalPaths
@@ -109,13 +109,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_geographicMapCellPositionBasicArrayList : int64 = jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
+        var l_geographicMapCellPositionBasicArrayList : int64 = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_geographicMapCellPositionBasicArrayList
 }
-def PathGenerator__m_isValid_2__pOO(var this : int64; var p_pathList : int64; var p_geographicMapCellHistory : int64) : int64 {
+def PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory(var this : int64; var p_pathList : int64; var p_geographicMapCellHistory : int64) : int64 {
     var l_pathList : int64 = p_pathList
     var l_geographicMapCellHistory : int64 = p_geographicMapCellHistory
         jthrow(RuntimeException__new_0())

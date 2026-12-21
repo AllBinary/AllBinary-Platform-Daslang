@@ -54,7 +54,7 @@ def CategoryProperties__init_b_1(var this : int64; var p_node : int64) : int64 {
         return 0l
     }
     CategoryProperties__initFields(this)
-        CategoryProperties__uset_category(this, CategoryUtil__s_getNameFromNode_1__hO(l_node))
+        CategoryProperties__uset_category(this, CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -103,7 +103,7 @@ def CategoryProperties__m_getKey_0(var this : int64) : int64 {
 def CategoryProperties__m_getValue_0(var this : int64) : int64 {
         return CategoryProperties__uget_category(this)
 }
-def CategoryProperties__m_getPath_1__pO(var this : int64; var p_categoryHierarchyInterface : int64) : int64 {
+def CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface(var this : int64; var p_categoryHierarchyInterface : int64) : int64 {
     var l_categoryHierarchyInterface : int64 = p_categoryHierarchyInterface
         var l_abPathData : int64 = AbPathData__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -252,7 +252,7 @@ return 0l
 def CategoryProperties__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def CategoryProperties__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def CategoryProperties__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

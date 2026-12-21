@@ -75,7 +75,7 @@ def UserConfiguration__new_1(var p_hashMap : int64) : int64 {
 def UserConfiguration__m_getUserEmailConfigurationInterface_0(var this : int64) : int64 {
         return UserConfiguration__uget_userEmailConfigurationInterface(this)
 }
-def UserConfiguration__m_setUserEmailConfigurationInterface_1__pO(var this : int64; var p_userEmailConfigurationInterface : int64) : int64 {
+def UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface(var this : int64; var p_userEmailConfigurationInterface : int64) : int64 {
     var l_userEmailConfigurationInterface : int64 = p_userEmailConfigurationInterface
         UserConfiguration__uset_userEmailConfigurationInterface(this, l_userEmailConfigurationInterface)
     return 0l
@@ -86,12 +86,12 @@ def UserConfiguration__m_getTimeCreated_0(var this : int64) : int64 {
 def UserConfiguration__m_getTimeLastModified_0(var this : int64) : int64 {
         return UserConfiguration__uget_timeLastModified(this)
 }
-def UserConfiguration__m_setTimeCreated_1__pO(var this : int64; var p_timeCreated : int64) : int64 {
+def UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated(var this : int64; var p_timeCreated : int64) : int64 {
     var l_timeCreated : int64 = p_timeCreated
         UserConfiguration__uset_timeCreated(this, l_timeCreated)
     return 0l
 }
-def UserConfiguration__m_setTimeLastModified_1__pO(var this : int64; var p_timeLastModified : int64) : int64 {
+def UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified(var this : int64; var p_timeLastModified : int64) : int64 {
     var l_timeLastModified : int64 = p_timeLastModified
         UserConfiguration__uset_timeLastModified(this, l_timeLastModified)
     return 0l

@@ -49,7 +49,7 @@ def BasicProfileActionScriptOutput__new_1(var p_label : int64) : int64 {
     }
     return this
 }
-def BasicProfileActionScriptOutput__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def BasicProfileActionScriptOutput__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, GenericProfileActionScriptOutputData__sget_NAME())
         if ((jexc != 0l)) {

@@ -91,7 +91,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_paymentGatewayInterface : int64 = jm_getPaymentGatewayInterface_2__hSO(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this)), l_paymentType)
+                var l_paymentGatewayInterface : int64 = jm_getPaymentGatewayInterface_2__hSO__xString_BasicPaymentType(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this)), l_paymentType)
                 if ((jexc != 0l)) {
 break
 }
@@ -203,7 +203,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_result : int64 = jm_process_2__hSO(OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(OrderHelper__uget_weblisketSession(this)), l_order)
+            var l_result : int64 = jm_process_2__hSO__xString_Order(OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(OrderHelper__uget_weblisketSession(this)), l_order)
             if ((jexc != 0l)) {
 break
 }

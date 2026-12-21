@@ -111,7 +111,7 @@ def MusicManager__m_startNewSong_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_nextSong_3__hOII(this, l_randomSongSound, 0l, 0l)
+            jm_nextSong_3__hOII__xSound_int_int(this, l_randomSongSound, 0l, 0l)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -122,7 +122,7 @@ return 0l
 }
     return 0l
 }
-def MusicManager__m_nextSong_3__pOII(var this : int64; var p_nextSongSound : int64; var p_leftVolume : int64; var p_rightVolume : int64) : int64 {
+def MusicManager__m_nextSong_3__pOII__xSound_int_int(var this : int64; var p_nextSongSound : int64; var p_leftVolume : int64; var p_rightVolume : int64) : int64 {
     var l_nextSongSound : int64 = p_nextSongSound
     var l_leftVolume : int64 = p_leftVolume
     var l_rightVolume : int64 = p_rightVolume
@@ -179,7 +179,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_addPlayerListener_1__hO(jm_getPlayerP_0(MusicManager__uget_currentSongSound(this)), MusicManager__uget_playerListener(this))
+                    jm_addPlayerListener_1__hO__xPlayerListener(jm_getPlayerP_0(MusicManager__uget_currentSongSound(this)), MusicManager__uget_playerListener(this))
                     if ((jexc != 0l)) {
 break
 }
@@ -199,7 +199,7 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        jm_waitForStateChange_2__hOO(this, l_endingCurrentSongSound, l_startingCurrentSongSound)
+                        jm_waitForStateChange_2__hOO__xSound_Sound(this, l_endingCurrentSongSound, l_startingCurrentSongSound)
                         if ((jexc != 0l)) {
 break
 }
@@ -213,7 +213,7 @@ break
                             if ((jexc != 0l)) {
 break
 }
-                            jm_waitForStateChange_2__hOO(this, l_endingCurrentSongSound, l_startingCurrentSongSound)
+                            jm_waitForStateChange_2__hOO__xSound_Sound(this, l_endingCurrentSongSound, l_startingCurrentSongSound)
                             if ((jexc != 0l)) {
 break
 }
@@ -274,7 +274,7 @@ return 0l
 }
     return 0l
 }
-def MusicManager__m_waitForStateChange_2__pOO(var this : int64; var p_endingCurrentSongSound : int64; var p_startingCurrentSongSound : int64) : int64 {
+def MusicManager__m_waitForStateChange_2__pOO__xSound_Sound(var this : int64; var p_endingCurrentSongSound : int64; var p_startingCurrentSongSound : int64) : int64 {
     var l_endingCurrentSongSound : int64 = p_endingCurrentSongSound
     var l_startingCurrentSongSound : int64 = p_startingCurrentSongSound
         while (jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED())))) {
@@ -318,7 +318,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_END(MusicManager__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentSongSound))), this, jgetf_END(MusicManager__uget_commonStrings(this)))
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_END(MusicManager__uget_commonStrings(this))), jm_toString_1__hO__xSound(StringUtil__s_getInstance_0(), l_currentSongSound))), this, jgetf_END(MusicManager__uget_commonStrings(this)))
             if ((jexc != 0l)) {
 break
 }
@@ -331,8 +331,8 @@ break
             if ((jexc != 0l)) {
 return 0l
 }
-            if (jt(jb((l_currentSongSound != NoSound__s_getInstance_0())))) {
-                l_resource = jm_getResource_0(l_currentSongSound)
+            if (jt(jb((MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0())))) {
+                l_resource = jm_getResource_0(MusicManager__uget_currentSongSound(this))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -382,7 +382,7 @@ def MusicManagerPlayerListener__new_2(var p_jouter : int64; var p_musicManager :
     }
     return this
 }
-def MusicManagerPlayerListener__m_playerUpdate_3__pOSO(var this : int64; var p_player : int64; var p_event : int64; var p_eventData : int64) : int64 {
+def MusicManagerPlayerListener__m_playerUpdate_3__pOSO__xPlayer_String_Any(var this : int64; var p_player : int64; var p_event : int64; var p_eventData : int64) : int64 {
     var l_player : int64 = p_player
     var l_event : int64 = p_event
     var l_eventData : int64 = p_eventData

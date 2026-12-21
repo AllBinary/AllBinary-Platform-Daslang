@@ -60,7 +60,7 @@ def InventorySearchUtil__s_getInstance_0() : int64 {
     InventorySearchUtil__clinit()
         return InventorySearchUtil__sget_instance()
 }
-def InventorySearchUtil__m_getBasicItemIdColumn_1__pO(var this : int64; var p_searchRequest : int64) : int64 {
+def InventorySearchUtil__m_getBasicItemIdColumn_1__pO__xSearchRequest(var this : int64; var p_searchRequest : int64) : int64 {
     var l_searchRequest : int64 = p_searchRequest
         var l_inventoryEntityInterface : int64 = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0())
         if ((jexc != 0l)) {
@@ -74,7 +74,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_column : int64 = jm_getColumnWhereLike_3__hOSS(l_inventorySearchUtil, l_inventoryEntityInterface, jm_getCategoryPath_0(l_storeFrontInterface), jgetf_ID(InventorySearchUtil__uget_basicItemData(this)))
+        var l_column : int64 = jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String(l_inventorySearchUtil, l_inventoryEntityInterface, jm_getCategoryPath_0(l_storeFrontInterface), jgetf_ID(InventorySearchUtil__uget_basicItemData(this)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -107,11 +107,11 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_substoreIdColumn : int64 = jm_getColumnWhereLike_3__hOSS(l_inventorySearchUtil, l_inventoryEntityInterface, l_subStore, jgetf_ID(InventorySearchUtil__uget_basicItemData(this)))
+            var l_substoreIdColumn : int64 = jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String(l_inventorySearchUtil, l_inventoryEntityInterface, l_subStore, jgetf_ID(InventorySearchUtil__uget_basicItemData(this)))
             if ((jexc != 0l)) {
 break
 }
-            jm_addAllList_1__hO(l_column, l_substoreIdColumn)
+            jm_addAllList_1__hO__xBasicArrayList(l_column, l_substoreIdColumn)
             if ((jexc != 0l)) {
 break
 }
@@ -128,7 +128,7 @@ return 0l
         }
         return l_column
 }
-def InventorySearchUtil__m_getNoResults_2__pOO(var this : int64; var p_viewDocumentInterface : int64; var p_inventoryNode : int64) : int64 {
+def InventorySearchUtil__m_getNoResults_2__pOO__xTransformDocumentInterface_Node(var this : int64; var p_viewDocumentInterface : int64; var p_inventoryNode : int64) : int64 {
     var l_viewDocumentInterface : int64 = p_viewDocumentInterface
     var l_inventoryNode : int64 = p_inventoryNode
         jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_PAGES(), jgetf_ZERO(InventorySearchUtil__uget_commonPhoneStrings(this))))
@@ -151,7 +151,7 @@ return 0l
         }
         return l_success
 }
-def InventorySearchUtil__m_search_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_searchRequest : int64; var p_column : int64) : int64 {
+def InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList(var this : int64; var p_abeClientInformation : int64; var p_searchRequest : int64; var p_column : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_searchRequest : int64 = p_searchRequest
     var l_column : int64 = p_column
@@ -181,7 +181,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_keyword : int64 = jm_all_1__hO(Replace__new_2(jr_str("-"), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearchUtil__uget_basicItemData(this))))
+            var l_keyword : int64 = jm_all_1__hO__xString(Replace__new_2(jr_str("-"), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearchUtil__uget_basicItemData(this))))
             if ((jexc != 0l)) {
 break
 }
@@ -216,7 +216,7 @@ break
                 var l_lastPage : int64 = ((-1l))
                 var l_numberOfResultsOnCurrentPage : int64 = 0l
                 var l_numberOfResults : int64 = 0l
-                var l_viewDocumentInterface : int64 = TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest)
+                var l_viewDocumentInterface : int64 = TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest)
                 if ((jexc != 0l)) {
 break
 }
@@ -224,7 +224,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hO(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode)
+                jm_appendChild_1__hO__xNode(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -302,7 +302,7 @@ break
 break
 }
                                 l_savedPagesInRange = ji((l_savedPagesInRange + 1l))
-                                l_viewDocumentInterface = TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest)
+                                l_viewDocumentInterface = TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest)
                                 if ((jexc != 0l)) {
 break
 }
@@ -310,7 +310,7 @@ break
                                 if ((jexc != 0l)) {
 break
 }
-                                jm_appendChild_1__hO(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode)
+                                jm_appendChild_1__hO__xNode(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode)
                                 if ((jexc != 0l)) {
 break
 }
@@ -375,11 +375,11 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index_d1), ModDomHelper__s_createNameValueNodes_3__hOSS(l_tempDocument, SearchData__sget_TOTAL_NUMBER_PAGES(), jm_toString_0(Integer__new_1(ji((l_lastPage + 1l))))))
+                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index_d1), ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_tempDocument, SearchData__sget_TOTAL_NUMBER_PAGES(), jm_toString_0(Integer__new_1(ji((l_lastPage + 1l))))))
                         if ((jexc != 0l)) {
 break
 }
-                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index_d1), ModDomHelper__s_createNameValueNodes_3__hOSS(l_tempDocument, SearchData__sget_TOTAL_NUMBER_ITEMS(), jm_toString_0(Integer__new_1(l_numberOfResults))))
+                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index_d1), ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_tempDocument, SearchData__sget_TOTAL_NUMBER_ITEMS(), jm_toString_0(Integer__new_1(l_numberOfResults))))
                         if ((jexc != 0l)) {
 break
 }
@@ -409,12 +409,12 @@ break
 break
 }
                                 }
-                                jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index_d1), ModDomHelper__s_createNameValueNodes_4__hOSSS(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), jm_toString_0(l_stringBuffer)))
+                                jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index_d1), ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), jm_toString_0(l_stringBuffer)))
                                 if ((jexc != 0l)) {
 break
 }
                             } else {
-                                jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index_d1), ModDomHelper__s_createNameValueNodes_4__hOSSS(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), SearchData__sget_SEARCH()))
+                                jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index_d1), ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), SearchData__sget_SEARCH()))
                                 if ((jexc != 0l)) {
 break
 }
@@ -424,7 +424,7 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        var l_success : int64 = XmlDocumentHelper__s_toString_1__hO(l_tempDocument)
+                        var l_success : int64 = XmlDocumentHelper__s_toString_1__hO__xDocument(l_tempDocument)
                         if ((jexc != 0l)) {
 break
 }
@@ -439,7 +439,7 @@ break
 break
 }
                 if (jt(jb((l_savedPagesInRange == 0l)))) {
-                    var l_result : int64 = jm_getNoResults_2__hOO(this, l_viewDocumentInterface, l_inventoryNode)
+                    var l_result : int64 = jm_getNoResults_2__hOO__xTransformDocumentInterface_Node(this, l_viewDocumentInterface, l_inventoryNode)
                     if ((jexc != 0l)) {
 break
 }

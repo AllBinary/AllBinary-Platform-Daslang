@@ -44,8 +44,8 @@ def RTSGameLayerPositionFinder__new_0() : int64 {
     }
     return this
 }
-def RTSGameLayerPositionFinder__m_getLayerInterface_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
-        return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+        return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
 }
 

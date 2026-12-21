@@ -59,7 +59,7 @@ return 0l
 return 0l
 }
         }
-        jm_init_1__hO(this, l_rectangle)
+        jm_init_1__hO__xRectangle(this, l_rectangle)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -74,7 +74,7 @@ def BasicPopupMenuPaintable__new_3(var p_rectangle : int64; var p_backgroundBasi
     }
     return this
 }
-def BasicPopupMenuPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -88,23 +88,23 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_updateMeasurement_2__hOS(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this))
+        jm_updateMeasurement_2__hOS__xGraphics_String(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this))
         if ((jexc != 0l)) {
 return 0l
 }
         var l_BORDER : int64 = 0l
         if (jt(jb((jt(J2MEUtil__s_isHTML_0()) || jt(l_isOpenGL))))) {
-            l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), 2l)
+            l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), 2l)
             if ((jexc != 0l)) {
 return 0l
 }
         } elif (jt(jb((jt(jb((jt(AndroidUtil__s_isAndroid_0()) || jt(J2MEUtil__s_isJ2SE_0())))) || jt(SWTUtil__sget_isSWT()))))) {
-            l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO(l_font)
+            l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)
             if ((jexc != 0l)) {
 return 0l
 }
         } else {
-            l_BORDER = ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * 2l))
+            l_BORDER = ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * 2l))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -141,7 +141,7 @@ return 0l
 }
     return 0l
 }
-def BasicPopupMenuPaintable__m_init_1__pO(var this : int64; var p_rectangle : int64) : int64 {
+def BasicPopupMenuPaintable__m_init_1__pO__xRectangle(var this : int64; var p_rectangle : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
         BasicPopupMenuPaintable__uset_rectangle(this, l_rectangle)
         var l_width : int64 = jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this))
@@ -166,9 +166,9 @@ return 0l
         }
     return 0l
 }
-def BasicPopupMenuPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def BasicPopupMenuPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -192,7 +192,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintXY_3__hOII(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -200,7 +200,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintVerticle_5__hOSIII(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji((l_x + BasicPopupMenuPaintable__uget_BORDER(this))), ji((l_y + BasicPopupMenuPaintable__uget_offset(this))), 0l)
+        jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji((l_x + BasicPopupMenuPaintable__uget_BORDER(this))), ji((l_y + BasicPopupMenuPaintable__uget_offset(this))), 0l)
         if ((jexc != 0l)) {
 return 0l
 }

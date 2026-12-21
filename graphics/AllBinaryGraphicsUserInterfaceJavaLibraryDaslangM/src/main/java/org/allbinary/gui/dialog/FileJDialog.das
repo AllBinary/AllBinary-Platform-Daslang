@@ -69,7 +69,7 @@ def FileJDialog__new_2(var p_parent : int64; var p_modal : int64) : int64 {
     }
     return this
 }
-def FileJDialog__m_addFinishedListener_1__pO(var this : int64; var p_finishedListenerInterface : int64) : int64 {
+def FileJDialog__m_addFinishedListener_1__pO__xFileJDialogListenerInterface(var this : int64; var p_finishedListenerInterface : int64) : int64 {
     var l_finishedListenerInterface : int64 = p_finishedListenerInterface
         FileJDialog__uset_finishedListenerInterface(this, l_finishedListenerInterface)
     return 0l
@@ -83,7 +83,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(FileJDialog__uget_jFileChooser1(this), FileJDialog_1__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(FileJDialog__uget_jFileChooser1(this), FileJDialog_1__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -91,7 +91,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(FileJDialog__u_getContentPane_0(this), l_layout)
+        jm_setLayout_1__hO__xGroupLayout(FileJDialog__u_getContentPane_0(this), l_layout)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -109,7 +109,7 @@ return 0l
 }
     return 0l
 }
-def FileJDialog__m_jFileChooser1ActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_putF_3__hSOS(FileJDialog__uget_logUtil(this), jr_concat(jr_str("Starting Action Command: "), jr_strOf(jm_getActionCommand_0(l_evt))), this, jr_str("ActionPerformed"))
         if ((jexc != 0l)) {
@@ -127,7 +127,7 @@ return 0l
         }
         if (jt(jb((jm_getActionCommand_0(l_evt) == jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this)))))) {
             if (jt(jb((jt(jb((l_files != 0l))) && jt(jb((jr_alen(l_files) > 0l))))))) {
-                jm_onFiles_1__hA(FileJDialog__uget_finishedListenerInterface(this), l_files)
+                jm_onFiles_1__hA__xFileA(FileJDialog__uget_finishedListenerInterface(this), l_files)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -138,7 +138,7 @@ return 0l
 def FileJDialog__s_main_1__pA(var p_args : int64) : int64 {
     FileJDialog__clinit()
     var l_args : int64 = p_args
-        EventQueue__s_invokeLater_1__hO(FileJDialog_2__new_1(0l))
+        EventQueue__s_invokeLater_1__hO__xARunnable(FileJDialog_2__new_1(0l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -147,7 +147,7 @@ return 0l
 def FileJDialog__m_getJFileChooser1_0(var this : int64) : int64 {
         return FileJDialog__uget_jFileChooser1(this)
 }
-def FileJDialog__m_setJFileChooser1_1__pO(var this : int64; var p_jFileChooser1 : int64) : int64 {
+def FileJDialog__m_setJFileChooser1_1__pO__xJFileChooser(var this : int64; var p_jFileChooser1 : int64) : int64 {
     var l_jFileChooser1 : int64 = p_jFileChooser1
         FileJDialog__uset_jFileChooser1(this, l_jFileChooser1)
     return 0l
@@ -174,9 +174,9 @@ def FileJDialog_1__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def FileJDialog_1__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def FileJDialog_1__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU(this, l_evt)
+                FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }

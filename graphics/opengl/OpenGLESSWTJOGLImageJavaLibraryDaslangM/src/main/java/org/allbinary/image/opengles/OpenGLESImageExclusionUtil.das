@@ -53,7 +53,7 @@ def OpenGLESImageExclusionUtil__new_0() : int64 {
     }
     return this
 }
-def OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(var this : int64; var p_image : int64) : int64 {
+def OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         var l_imageName : int64 = jm_getName_0(l_image)
         if ((jexc != 0l)) {
@@ -73,12 +73,12 @@ return 0l
             var l_name : int64 = 0l
             {
                 var l_index : int64 = 0l
-                var jfirst_N70762 : bool = true
+                var jfirst_N70803 : bool = true
                 while (true) {
-                    if ((!jfirst_N70762)) {
+                    if ((!jfirst_N70803)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N70762 = false
+                    jfirst_N70803 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }

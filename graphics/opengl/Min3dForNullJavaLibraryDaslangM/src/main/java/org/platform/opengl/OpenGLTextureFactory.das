@@ -49,7 +49,7 @@ def OpenGLTextureFactory__new_0() : int64 {
     }
     return this
 }
-def OpenGLTextureFactory__m_load_6__pOIIOIZ(var this : int64; var p_gl : int64; var p_target : int64; var p_level : int64; var p_image : int64; var p_border : int64; var p_flip : int64) : int64 {
+def OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean(var this : int64; var p_gl : int64; var p_target : int64; var p_level : int64; var p_image : int64; var p_border : int64; var p_flip : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_target : int64 = p_target
     var l_level : int64 = p_level

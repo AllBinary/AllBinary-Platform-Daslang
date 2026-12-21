@@ -82,14 +82,14 @@ def IndexedAnimation__m_isLastFrame_0(var this : int64) : int64 {
         }
     return 0l
 }
-def IndexedAnimation__m_setSequence_1__pA(var this : int64; var p_sequence : int64) : int64 {
+def IndexedAnimation__m_setSequence_1__pA__xintA(var this : int64; var p_sequence : int64) : int64 {
     var l_sequence : int64 = p_sequence
     return 0l
 }
 def IndexedAnimation__m_getSequence_0(var this : int64) : int64 {
         return PrimitiveIntUtil__s_getArrayInstance_0()
 }
-def IndexedAnimation__m_setState_1__pO(var this : int64; var p_indexedAnimation : int64) : int64 {
+def IndexedAnimation__m_setState_1__pO__xIndexedAnimation(var this : int64; var p_indexedAnimation : int64) : int64 {
     var l_indexedAnimation : int64 = p_indexedAnimation
         jm_setFrame_1__hI(this, jm_getFrame_0(l_indexedAnimation))
         if ((jexc != 0l)) {

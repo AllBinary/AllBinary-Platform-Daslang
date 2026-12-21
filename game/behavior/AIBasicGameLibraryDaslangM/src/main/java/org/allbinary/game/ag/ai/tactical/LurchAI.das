@@ -36,7 +36,7 @@ def LurchAI__new_2(var p_ownerLayerInterface : int64; var p_gameInput : int64) :
     }
     return this
 }
-def LurchAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def LurchAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         if (jt(jb((LurchAI__uget_currentSpeed(this) == ((-1l)))))) {
             LurchAI__uset_currentSpeed(this, 5l)

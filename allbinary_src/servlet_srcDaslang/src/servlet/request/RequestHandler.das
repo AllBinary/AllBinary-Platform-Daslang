@@ -33,9 +33,9 @@ def RequestHandler__new_0() : int64 {
     }
     return this
 }
-def RequestHandler__m_init_1__pO(var this : int64; var p_config : int64) : int64 {
+def RequestHandler__m_init_1__pO__xServletConfig(var this : int64; var p_config : int64) : int64 {
     var l_config : int64 = p_config
-        HttpServlet__m_init_1__hO(this, l_config)
+        HttpServlet__m_init_1__hO__xServletConfig(this, l_config)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -44,7 +44,7 @@ return 0l
 def RequestHandler__m_destroy_0(var this : int64) : int64 {
     return 0l
 }
-def RequestHandler__m_processRequest_2__pOO(var this : int64; var p_request : int64; var p_response : int64) : int64 {
+def RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(var this : int64; var p_request : int64; var p_response : int64) : int64 {
     var l_request : int64 = p_request
     var l_response : int64 = p_response
         while (true) {
@@ -108,19 +108,19 @@ return 0l
 }
     return 0l
 }
-def RequestHandler__m_doGet_2__pOO(var this : int64; var p_request : int64; var p_response : int64) : int64 {
+def RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(var this : int64; var p_request : int64; var p_response : int64) : int64 {
     var l_request : int64 = p_request
     var l_response : int64 = p_response
-        jm_processRequest_2__hOO(this, l_request, l_response)
+        jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def RequestHandler__m_doPost_2__pOO(var this : int64; var p_request : int64; var p_response : int64) : int64 {
+def RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(var this : int64; var p_request : int64; var p_response : int64) : int64 {
     var l_request : int64 = p_request
     var l_response : int64 = p_response
-        jm_processRequest_2__hOO(this, l_request, l_response)
+        jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response)
         if ((jexc != 0l)) {
 return 0l
 }

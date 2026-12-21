@@ -44,7 +44,7 @@ def BasicColorSetUtil__new_0() : int64 {
     }
     return this
 }
-def BasicColorSetUtil__m_setBasicColorP_2__pOO(var this : int64; var p_graphics : int64; var p_basicColor : int64) : int64 {
+def BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor(var this : int64; var p_graphics : int64; var p_basicColor : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_basicColor : int64 = p_basicColor
         jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor))
@@ -53,7 +53,7 @@ return 0l
 }
     return 0l
 }
-def BasicColorSetUtil__m_setBasicColorP3_3__pOOI(var this : int64; var p_graphics : int64; var p_basicColor : int64; var p_value : int64) : int64 {
+def BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int(var this : int64; var p_graphics : int64; var p_basicColor : int64; var p_value : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_basicColor : int64 = p_basicColor
     var l_value : int64 = p_value

@@ -70,10 +70,10 @@ def UserEntity__new_0() : int64 {
     }
     return this
 }
-def UserEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def UserEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         while (true) {
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -103,7 +103,7 @@ return 0l
 def UserEntity__m_getAdministrators_0(var this : int64) : int64 {
         return jm_getUsersWithRole_1__hU(this, jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()))
 }
-def UserEntity__m_getStoreManagers_1__pO(var this : int64; var p_storeFrontInterface : int64) : int64 {
+def UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface(var this : int64; var p_storeFrontInterface : int64) : int64 {
     var l_storeFrontInterface : int64 = p_storeFrontInterface
         var l_keysAndValues : int64 = jm_createHashMap_0(StdUtil__s_getInstance_0())
         if ((jexc != 0l)) {
@@ -121,7 +121,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_usersHashMapVector : int64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues)
+        var l_usersHashMapVector : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -145,7 +145,7 @@ return 0l
 break
 }
             if (jt(jb((l_userHashMap != 0l)))) {
-                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
             if ((jexc != 0l)) {
 break
 }
@@ -160,7 +160,7 @@ return 0l
 def UserEntity__m_getCustomers_0(var this : int64) : int64 {
         return jm_getUsersWithRole_1__hU(this, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0()))
 }
-def UserEntity__m_getUsersWithRole_1__pO(var this : int64; var p_userRole : int64) : int64 {
+def UserEntity__m_getUsersWithRole_1__pO__xUserRole(var this : int64; var p_userRole : int64) : int64 {
     var l_userRole : int64 = p_userRole
         var l_keysAndValues : int64 = jm_createHashMap_0(StdUtil__s_getInstance_0())
         if ((jexc != 0l)) {
@@ -174,7 +174,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_usersHashMapVector : int64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues)
+        var l_usersHashMapVector : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -198,7 +198,7 @@ return 0l
 break
 }
             if (jt(jb((l_userHashMap != 0l)))) {
-                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
             if ((jexc != 0l)) {
 break
 }
@@ -210,7 +210,7 @@ return 0l
 }
         return l_usersVector
 }
-def UserEntity__m_getUsers_1__pO(var this : int64; var p_storeFrontInterface : int64) : int64 {
+def UserEntity__m_getUsers_1__pO__xStoreFrontInterface(var this : int64; var p_storeFrontInterface : int64) : int64 {
     var l_storeFrontInterface : int64 = p_storeFrontInterface
         var l_keysAndValues : int64 = jm_createHashMap_0(StdUtil__s_getInstance_0())
         if ((jexc != 0l)) {
@@ -224,7 +224,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_usersHashMapVector : int64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues)
+        var l_usersHashMapVector : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -248,7 +248,7 @@ return 0l
 break
 }
             if (jt(jb((l_userHashMap != 0l)))) {
-                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
             if ((jexc != 0l)) {
 break
 }
@@ -270,12 +270,12 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_userHashMap : int64 = AbSqlBean__m_getRow_1__hO(this, l_row)
+        var l_userHashMap : int64 = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_row)
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_userHashMap != 0l)))) {
-            return CreateUserFactory__s_getInstance_1__hO(l_userHashMap)
+            return CreateUserFactory__s_getInstance_1__hO__xHashMap(l_userHashMap)
         } else {
             return 0l
         }
@@ -434,10 +434,10 @@ return 0l
 }
     return 0l
 }
-def UserEntity__m_update_2__pSO(var this : int64; var p_userName : int64; var p_updatedValues : int64) : int64 {
+def UserEntity__m_update_2__pSO__xString_HashMap(var this : int64; var p_userName : int64; var p_updatedValues : int64) : int64 {
     var l_userName : int64 = p_userName
     var l_updatedValues : int64 = p_updatedValues
-        AbSqlBean__m_updateWhere_3__hSSO(this, UserData__sget_USERNAME(), l_userName, l_updatedValues)
+        AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, UserData__sget_USERNAME(), l_userName, l_updatedValues)
         if ((jexc != 0l)) {
 return 0l
 }

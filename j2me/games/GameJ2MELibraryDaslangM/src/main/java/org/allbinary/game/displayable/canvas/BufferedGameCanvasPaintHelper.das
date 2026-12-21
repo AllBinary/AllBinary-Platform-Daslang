@@ -86,7 +86,7 @@ return 0l
 }
     return 0l
 }
-def BufferedGameCanvasPaintHelper__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         BufferedGameCanvasPaintHelper__uset_previousImage(this, jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))))
         if ((jexc != 0l)) {

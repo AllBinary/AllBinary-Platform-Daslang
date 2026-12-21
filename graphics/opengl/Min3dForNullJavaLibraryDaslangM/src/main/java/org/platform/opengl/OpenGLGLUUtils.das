@@ -43,7 +43,7 @@ def OpenGLGLUUtils__s_getInstance_0() : int64 {
     OpenGLGLUUtils__clinit()
         return OpenGLGLUUtils__sget_instance()
 }
-def OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(var this : int64; var p_bmp : int64; var p_flip : int64) : int64 {
+def OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean(var this : int64; var p_bmp : int64; var p_flip : int64) : int64 {
     var l_bmp : int64 = p_bmp
     var l_flip : int64 = p_flip
         jthrow(RuntimeException__new_0())
@@ -52,7 +52,7 @@ return 0l
 }
     return 0l
 }
-def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(var this : int64; var p_gl : int64; var p_glVersion : int64; var p_target : int64; var p_level : int64; var p_generateMipMap : int64; var p_openGLESImage : int64; var p_border : int64; var p_flip : int64) : int64 {
+def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(var this : int64; var p_gl : int64; var p_glVersion : int64; var p_target : int64; var p_level : int64; var p_generateMipMap : int64; var p_openGLESImage : int64; var p_border : int64; var p_flip : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_glVersion : int64 = p_glVersion
     var l_target : int64 = p_target
@@ -67,7 +67,7 @@ return 0l
 }
     return 0l
 }
-def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(var this : int64; var p_gl : int64; var p_glVersion : int64; var p_target : int64; var p_level : int64; var p_generateMipMap : int64; var p_bitmap : int64; var p_border : int64; var p_flip : int64) : int64 {
+def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(var this : int64; var p_gl : int64; var p_glVersion : int64; var p_target : int64; var p_level : int64; var p_generateMipMap : int64; var p_bitmap : int64; var p_border : int64; var p_flip : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_glVersion : int64 = p_glVersion
     var l_target : int64 = p_target

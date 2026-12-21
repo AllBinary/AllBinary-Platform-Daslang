@@ -55,7 +55,7 @@ def GenericProfileActionScriptJPanel__m_updateJTree_0(var this : int64) : int64 
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setModel_1__hO(jm_getActionScriptJTree_0(this), l_defaultTreeModel)
+        jm_setModel_1__hO__xDefaultTreeModel(jm_getActionScriptJTree_0(this), l_defaultTreeModel)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -72,7 +72,7 @@ return 0l
 def GenericProfileActionScriptJPanel__m_getGenericProfileActionScript_0(var this : int64) : int64 {
         return GenericProfileActionScriptJPanel__uget_genericProfileActionScript(this)
 }
-def GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO(var this : int64; var p_genericProfileActionScript : int64) : int64 {
+def GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript(var this : int64; var p_genericProfileActionScript : int64) : int64 {
     var l_genericProfileActionScript : int64 = p_genericProfileActionScript
         GenericProfileActionScriptJPanel__uset_genericProfileActionScript(this, l_genericProfileActionScript)
     return 0l
@@ -80,7 +80,7 @@ def GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO(var 
 def GenericProfileActionScriptJPanel__m_getActionScriptJTree_0(var this : int64) : int64 {
         return GenericProfileActionScriptJPanel__uget_actionScriptJTree(this)
 }
-def GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO(var this : int64; var p_actionScriptJTree : int64) : int64 {
+def GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO__xJTree(var this : int64; var p_actionScriptJTree : int64) : int64 {
     var l_actionScriptJTree : int64 = p_actionScriptJTree
         GenericProfileActionScriptJPanel__uset_actionScriptJTree(this, l_actionScriptJTree)
     return 0l
@@ -94,15 +94,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        GenericProfileActionScriptJPanel__u_setLayout_1__hO(this, GridLayout__new_2(1l, 0l))
+        GenericProfileActionScriptJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_2(1l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setPreferredSize_1__hO(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this), Dimension__new_2(500l, 500l))
+        jm_setPreferredSize_1__hO__xDimension(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this), Dimension__new_2(500l, 500l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addMouseListener_1__hO(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this), GenericProfileActionScriptJPanel_1__new_1(this))
+        jm_addMouseListener_1__hO__xMouseAdapter(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this), GenericProfileActionScriptJPanel_1__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -116,7 +116,7 @@ return 0l
 }
     return 0l
 }
-def GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO(var this : int64; var p_evt : int64) : int64 {
+def GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         var l_button : int64 = jm_getButton_0(l_evt)
         if ((jexc != 0l)) {
@@ -147,7 +147,7 @@ return 0l
         }
     return 0l
 }
-def GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO(var this : int64; var p_evt : int64) : int64 {
+def GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
@@ -173,17 +173,17 @@ def GenericProfileActionScriptJPanel_1__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO(var this : int64; var p_evt : int64) : int64 {
+def GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU(this, l_evt)
+                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU__xMouseEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO(var this : int64; var p_evt : int64) : int64 {
+def GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO__xMouseEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU(this, l_evt)
+                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU__xMouseEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }

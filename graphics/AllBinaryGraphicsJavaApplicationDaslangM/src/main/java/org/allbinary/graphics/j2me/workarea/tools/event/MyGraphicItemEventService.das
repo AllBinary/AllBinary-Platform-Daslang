@@ -98,7 +98,7 @@ def MyGraphicItemEventService__new_0() : int64 {
 def MyGraphicItemEventService__s_addListener_1__pO(var p_listener : int64) : int64 {
     MyGraphicItemEventService__clinit()
     var l_listener : int64 = p_listener
-        jm_add_2__hOO(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
+        jm_add_2__hOO__xClass_EventListener(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -107,7 +107,7 @@ return 0l
 def MyGraphicItemEventService__s_removeListener_1__pO(var p_listener : int64) : int64 {
     MyGraphicItemEventService__clinit()
     var l_listener : int64 = p_listener
-        jm_remove_2__hOO(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
+        jm_remove_2__hOO__xClass_EventListener(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -133,27 +133,27 @@ return 0l
                 }
             if (jt(jb((jr_aget(l_listeners, l_i) == jr_classNameOf(jr_aget(l_listeners, ji((l_i + 1l)))))))) {
                 if (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_SELECT()) == 0l)))) {
-                    jm_highlight_1__hO((jr_aget(l_listeners, ji((l_i + 1l)))), l_evt)
+                    jm_highlight_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1l)))), l_evt)
                     if ((jexc != 0l)) {
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DESELECT()) == 0l)))) {
-                    jm_deselect_1__hO((jr_aget(l_listeners, ji((l_i + 1l)))), l_evt)
+                    jm_deselect_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1l)))), l_evt)
                     if ((jexc != 0l)) {
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DELETE()) == 0l)))) {
-                    jm_delete_1__hO((jr_aget(l_listeners, ji((l_i + 1l)))), l_evt)
+                    jm_delete_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1l)))), l_evt)
                     if ((jexc != 0l)) {
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DUPLICATE()) == 0l)))) {
-                    jm_duplicate_1__hO((jr_aget(l_listeners, ji((l_i + 1l)))), l_evt)
+                    jm_duplicate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1l)))), l_evt)
                     if ((jexc != 0l)) {
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_ROTATE()) == 0l)))) {
-                    jm_rotate_1__hO((jr_aget(l_listeners, ji((l_i + 1l)))), l_evt)
+                    jm_rotate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1l)))), l_evt)
                     if ((jexc != 0l)) {
 break
 }

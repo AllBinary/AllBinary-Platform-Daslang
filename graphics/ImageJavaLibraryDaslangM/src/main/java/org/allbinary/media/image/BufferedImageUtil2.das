@@ -48,7 +48,7 @@ def BufferedImageUtil2__s_getInstance_0() : int64 {
     BufferedImageUtil2__clinit()
         return BufferedImageUtil2__sget_instance()
 }
-def BufferedImageUtil2__m_createSpriteImage_1__pA(var this : int64; var p_bufferedImageArray : int64) : int64 {
+def BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA(var this : int64; var p_bufferedImageArray : int64) : int64 {
     var l_bufferedImageArray : int64 = p_bufferedImageArray
         var l_columns : int64 = jr_alen(l_bufferedImageArray)
         var l_max : int64 = l_columns

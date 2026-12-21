@@ -20,7 +20,7 @@ def PaymentGateway__init_1(var this : int64; var p_hashMap : int64) : int64 {
         return 0l
     }
     PaymentGateway__initFields(this)
-        jm_getFormData_1__hO(this, l_hashMap)
+        jm_getFormData_1__hO__xHashMap(this, l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -35,7 +35,7 @@ def PaymentGateway__new_1(var p_hashMap : int64) : int64 {
     }
     return this
 }
-def PaymentGateway__m_getFormData_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def PaymentGateway__m_getFormData_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         var l_stringUtil : int64 = StringUtil__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -50,27 +50,27 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        PaymentGateway__uset_enable(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(jgetf_ENABLE(EntryData__s_getInstance_0())))))
+        PaymentGateway__uset_enable(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(jgetf_ENABLE(EntryData__s_getInstance_0())))))
         if ((jexc != 0l)) {
 return 0l
 }
-        PaymentGateway__uset_paymentMethod(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentData__sget_METHOD()))))
+        PaymentGateway__uset_paymentMethod(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentData__sget_METHOD()))))
         if ((jexc != 0l)) {
 return 0l
 }
-        PaymentGateway__uset_mode(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_MODE()))))
+        PaymentGateway__uset_mode(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_MODE()))))
         if ((jexc != 0l)) {
 return 0l
 }
-        PaymentGateway__uset_testProtocol(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPROTOCOL()))))
+        PaymentGateway__uset_testProtocol(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPROTOCOL()))))
         if ((jexc != 0l)) {
 return 0l
 }
-        PaymentGateway__uset_testServer(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTSERVER()))))
+        PaymentGateway__uset_testServer(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTSERVER()))))
         if ((jexc != 0l)) {
 return 0l
 }
-        PaymentGateway__uset_testPort(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPORT()))))
+        PaymentGateway__uset_testPort(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPORT()))))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -38,11 +38,11 @@ def InputAutomationServiceConsumer__init_3(var this : int64; var p_registryName 
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBundleContext_1__hO(this, l_bundleContext)
+        jm_setBundleContext_1__hO__xBundleContext(this, l_bundleContext)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setOsgiServiceVisitorInterface_1__hO(this, l_osgiServiceVisitorInterface)
+        jm_setOsgiServiceVisitorInterface_1__hO__xOSGIServiceVisitorInterface(this, l_osgiServiceVisitorInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -90,7 +90,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jnot(jm_visit_1__hO(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface)))) {
+            if (jt(jnot(jm_visit_1__hO__xOSGIServiceInterface(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface)))) {
                 jthrow(Exception__new_1(jr_concat(jr_str("Unable to process service: "), jr_strOf(l_osgiServiceInterface))))
                 if ((jexc != 0l)) {
 break
@@ -109,7 +109,7 @@ def InputAutomationServiceConsumer__m_getServiceReferences_0(var this : int64) :
 def InputAutomationServiceConsumer__m_getBundleContext_0(var this : int64) : int64 {
         return InputAutomationServiceConsumer__uget_bundleContext(this)
 }
-def InputAutomationServiceConsumer__m_setBundleContext_1__pO(var this : int64; var p_aBundleContext : int64) : int64 {
+def InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext(var this : int64; var p_aBundleContext : int64) : int64 {
     var l_aBundleContext : int64 = p_aBundleContext
         InputAutomationServiceConsumer__uset_bundleContext(this, l_aBundleContext)
     return 0l
@@ -125,7 +125,7 @@ def InputAutomationServiceConsumer__m_setRegistryName_1__pS(var this : int64; va
 def InputAutomationServiceConsumer__m_getOsgiServiceVisitorInterface_0(var this : int64) : int64 {
         return InputAutomationServiceConsumer__uget_osgiServiceVisitorInterface(this)
 }
-def InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO(var this : int64; var p_osgiServiceVisitorInterface : int64) : int64 {
+def InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface(var this : int64; var p_osgiServiceVisitorInterface : int64) : int64 {
     var l_osgiServiceVisitorInterface : int64 = p_osgiServiceVisitorInterface
         InputAutomationServiceConsumer__uset_osgiServiceVisitorInterface(this, l_osgiServiceVisitorInterface)
     return 0l

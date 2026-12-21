@@ -56,7 +56,7 @@ def CountedPickedUpLayerInterfaceFactory__new_3(var p_pickeUpLayerType : int64; 
     }
     return this
 }
-def CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(var this : int64; var p_hashtable : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(var this : int64; var p_hashtable : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_hashtable : int64 = p_hashtable
     var l_x : int64 = p_x
     var l_y : int64 = p_y

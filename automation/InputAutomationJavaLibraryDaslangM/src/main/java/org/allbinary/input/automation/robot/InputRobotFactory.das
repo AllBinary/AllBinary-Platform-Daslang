@@ -75,7 +75,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_put_2__hSO(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface)
+                jm_put_2__hSO__xString_InputRobotInterface(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface)
                 if ((jexc != 0l)) {
 break
 }
@@ -112,18 +112,18 @@ def InputRobotFactory__new_0() : int64 {
     }
     return this
 }
-def InputRobotFactory__m_addListener_1__pO(var this : int64; var p_helpSetListenerInterface : int64) : int64 {
+def InputRobotFactory__m_addListener_1__pO__xHelpSetListener(var this : int64; var p_helpSetListenerInterface : int64) : int64 {
     var l_helpSetListenerInterface : int64 = p_helpSetListenerInterface
         InputRobotFactory__uset_helpSetListenerInterface(this, l_helpSetListenerInterface)
     return 0l
 }
-def InputRobotFactory__m_add_1__pO(var this : int64; var p_inputRobotInterface : int64) : int64 {
+def InputRobotFactory__m_add_1__pO__xInputRobotInterface(var this : int64; var p_inputRobotInterface : int64) : int64 {
     var l_inputRobotInterface : int64 = p_inputRobotInterface
         jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str("Adding InputRobotInterface: "), jm_getName_0(l_inputRobotInterface)), this, jr_str("add"))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hSO(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface)
+        jm_put_2__hSO__xString_InputRobotInterface(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -133,12 +133,12 @@ return 0l
 }
         if (jt(jb((InputRobotFactory__uget_helpSetListenerInterface(this) != 0l)))) {
             if (jt(jb((l_helpSet != 0l)))) {
-                if (jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet)))) {
+                if (jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet)))) {
                     var l_helpSetEvent : int64 = HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED())
                     if ((jexc != 0l)) {
 return 0l
 }
-                    jm_helpSetAdded_1__hO(InputRobotFactory__uget_helpSetListenerInterface(this), l_helpSetEvent)
+                    jm_helpSetAdded_1__hO__xHelpSetEvent(InputRobotFactory__uget_helpSetListenerInterface(this), l_helpSetEvent)
                     if ((jexc != 0l)) {
 return 0l
 }
@@ -182,11 +182,11 @@ return 0l
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            var l_inputRobotInterface : int64 = jm_get_1__hO(InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray, l_index))
+            var l_inputRobotInterface : int64 = jm_get_1__hO__xString(InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray, l_index))
             if ((jexc != 0l)) {
 break
 }
-            InputRobotFactory__s_loadLibrary_1__hO(l_inputRobotInterface)
+            InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(l_inputRobotInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -213,7 +213,7 @@ return 0l
 return 0l
 }
         while (jt(jm_hasNext_0(l_iterator))) {
-            InputRobotFactory__s_loadLibrary_1__hO(jm_next_0(l_iterator))
+            InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(jm_next_0(l_iterator))
             if ((jexc != 0l)) {
 break
 }
@@ -230,7 +230,7 @@ def InputRobotFactory__s_loadLibrary_1__pO(var p_inputRobotInterface : int64) : 
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(InterfaceUtil__s_isImplemented_2__hUO(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface))) {
+        if (jt(InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface))) {
             jm_putF_3__hSSS(l_logUtil, jr_concat(jr_str("Loading Library: "), jm_getName_0(l_inputRobotInterface)), jr_str("InputRobotFactory"), jr_str("loadLibraries"))
             if ((jexc != 0l)) {
 return 0l
@@ -269,11 +269,11 @@ return 0l
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            l_inputRobotInterface = jm_get_1__hO(this, jr_aget(l_inputRobotArray, l_index))
+            l_inputRobotInterface = jm_get_1__hO__xString(this, jr_aget(l_inputRobotArray, l_index))
             if ((jexc != 0l)) {
 break
 }
-            if (jt(InterfaceUtil__s_isImplemented_2__hUO(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface))) {
+            if (jt(InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface))) {
                 jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str("Unloading Library: "), jm_getName_0(l_inputRobotInterface)), this, jr_str("unloadLibraries"))
                 if ((jexc != 0l)) {
 break

@@ -75,7 +75,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_length : int64 = jm_read_1__hA(l_idFile, l_bytes)
+            var l_length : int64 = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -135,7 +135,7 @@ def GenericProfiles__new_1(var p_fileName : int64) : int64 {
     }
     return this
 }
-def GenericProfiles__m_initProfiles_1__pO(var this : int64; var p_node : int64) : int64 {
+def GenericProfiles__m_initProfiles_1__pO__xNode(var this : int64; var p_node : int64) : int64 {
     var l_node : int64 = p_node
         var l_nodeList : int64 = jm_getChildNodes_0(l_node)
         if ((jexc != 0l)) {
@@ -161,7 +161,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_put_2__hSO(GenericProfiles__uget_hashMap(this), jm_getName_0(l_genericProfile), l_genericProfile)
+                jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this), jm_getName_0(l_genericProfile), l_genericProfile)
                 if ((jexc != 0l)) {
 break
 }
@@ -200,7 +200,7 @@ return 0l
 }
 def GenericProfiles__m_add_1__pS(var this : int64; var p_name : int64) : int64 {
     var l_name : int64 = p_name
-        jm_put_2__hSO(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_1(l_name))
+        jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_1(l_name))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -238,7 +238,7 @@ return 0l
 }
     return 0l
 }
-def GenericProfiles__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def GenericProfiles__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, GenericProfilesData__sget_NAME())
         if ((jexc != 0l)) {
@@ -264,11 +264,11 @@ return 0l
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            var l_genericProfile : int64 = jm_get_1__hO(GenericProfiles__uget_hashMap(this), jr_aget(l_nameArray, l_index))
+            var l_genericProfile : int64 = jm_get_1__hO__xString(GenericProfiles__uget_hashMap(this), jr_aget(l_nameArray, l_index))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_genericProfile, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfile, l_document))
             if ((jexc != 0l)) {
 break
 }
@@ -284,11 +284,11 @@ def GenericProfiles__m_toXmlDoc_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_node : int64 = jm_toXmlNode_1__hO(this, l_document)
+        var l_node : int64 = jm_toXmlNode_1__hO__xDocument(this, l_document)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_document, l_node)
+        jm_appendChild_1__hO__xNode(l_document, l_node)
         if ((jexc != 0l)) {
 return 0l
 }

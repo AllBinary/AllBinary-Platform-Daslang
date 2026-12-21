@@ -43,9 +43,9 @@ def TechRTSFormInput__new_1(var p_groupInterface : int64) : int64 {
     }
     return this
 }
-def TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
+def TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
     var l_allBinaryGameLayerManager : int64 = p_allBinaryGameLayerManager
-        RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+        RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -60,13 +60,13 @@ return 0l
 }
     return 0l
 }
-def TechRTSFormInput__m_processGameSpecific_5__pOOOOI(var this : int64; var p_associatedRtsLayer : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_item : int64; var p_itemIndex : int64) : int64 {
+def TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(var this : int64; var p_associatedRtsLayer : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_item : int64; var p_itemIndex : int64) : int64 {
     var l_associatedRtsLayer : int64 = p_associatedRtsLayer
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
     var l_layerManager : int64 = p_layerManager
     var l_item : int64 = p_item
     var l_itemIndex : int64 = p_itemIndex
-        RTSFormInput__m_process_1__hO(this, l_layerManager)
+        RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -30,9 +30,9 @@ def StoreThemeCategoryPathView__new_1(var p_categoryInterface : int64) : int64 {
     }
     return this
 }
-def StoreThemeCategoryPathView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def StoreThemeCategoryPathView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = CategoryView__m_toXmlNode_1__hO(this, l_document)
+        var l_node : int64 = CategoryView__m_toXmlNode_1__hO__xDocument(this, l_document)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -64,7 +64,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_domNodeInterface, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document))
             if ((jexc != 0l)) {
 break
 }

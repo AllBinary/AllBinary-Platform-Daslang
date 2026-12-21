@@ -43,12 +43,12 @@ def FullScreenUtil__s_getInstance_0() : int64 {
     FullScreenUtil__clinit()
         return FullScreenUtil__sget_instance()
 }
-def FullScreenUtil__m_initOnRun_2__pOO(var this : int64; var p_fullScreenInterface : int64; var p_commandListener : int64) : int64 {
+def FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener(var this : int64; var p_fullScreenInterface : int64; var p_commandListener : int64) : int64 {
     var l_fullScreenInterface : int64 = p_fullScreenInterface
     var l_commandListener : int64 = p_commandListener
     return 0l
 }
-def FullScreenUtil__m_init_1__pO(var this : int64; var p_fullScreenInterface : int64) : int64 {
+def FullScreenUtil__m_init_1__pO__xCanvas(var this : int64; var p_fullScreenInterface : int64) : int64 {
     var l_fullScreenInterface : int64 = p_fullScreenInterface
     return 0l
 }
@@ -56,7 +56,7 @@ def FullScreenUtil__m_isScreenChange_1__pZ(var this : int64; var p_isFullScreen 
     var l_isFullScreen : int64 = p_isFullScreen
         return 0l
 }
-def FullScreenUtil__m_isScreenChangeCanvas_1__pO(var this : int64; var p_fullScreenInterface : int64) : int64 {
+def FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(var this : int64; var p_fullScreenInterface : int64) : int64 {
     var l_fullScreenInterface : int64 = p_fullScreenInterface
         return jm_isScreenChange_1__hZ(this, jm_isFullScreenMode_0(l_fullScreenInterface))
 }

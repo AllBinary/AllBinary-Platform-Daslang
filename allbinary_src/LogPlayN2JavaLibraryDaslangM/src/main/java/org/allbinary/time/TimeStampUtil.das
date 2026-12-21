@@ -53,6 +53,6 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_format_1__hO(l_simpleDataFormat, l_date)
+        return jm_format_1__hO__xDate(l_simpleDataFormat, l_date)
 }
 

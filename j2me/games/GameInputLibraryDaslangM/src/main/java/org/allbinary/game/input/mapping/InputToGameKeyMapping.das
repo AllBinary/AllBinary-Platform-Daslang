@@ -109,7 +109,7 @@ return 0l
 }
     return 0l
 }
-def InputToGameKeyMapping__m_addMapping_1__pO(var this : int64; var p_inputToGameKeyMapping : int64) : int64 {
+def InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping(var this : int64; var p_inputToGameKeyMapping : int64) : int64 {
     var l_inputToGameKeyMapping : int64 = p_inputToGameKeyMapping
         {
             var l_index : int64 = ji((jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1l))
@@ -127,7 +127,7 @@ def InputToGameKeyMapping__m_addMapping_1__pO(var this : int64; var p_inputToGam
 break
 }
             if (jt(jb((l_input != jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)))))) {
-                jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input))
+                jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input))
                 if ((jexc != 0l)) {
 break
 }
@@ -139,7 +139,7 @@ return 0l
 }
     return 0l
 }
-def InputToGameKeyMapping__m_addAll_2__pOO(var this : int64; var p_input : int64; var p_list : int64) : int64 {
+def InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList(var this : int64; var p_input : int64; var p_list : int64) : int64 {
     var l_input : int64 = p_input
     var l_list : int64 = p_list
         {
@@ -157,7 +157,7 @@ def InputToGameKeyMapping__m_addAll_2__pOO(var this : int64; var p_input : int64
             if ((jexc != 0l)) {
 break
 }
-            jm_add_2__hOO(this, l_input, l_mappedToInput)
+            jm_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
             if ((jexc != 0l)) {
 break
 }
@@ -168,27 +168,27 @@ return 0l
 }
     return 0l
 }
-def InputToGameKeyMapping__m_add_2__pOO(var this : int64; var p_input : int64; var p_mappedToInput : int64) : int64 {
+def InputToGameKeyMapping__m_add_2__pOO__xInput_Input(var this : int64; var p_input : int64; var p_mappedToInput : int64) : int64 {
     var l_input : int64 = p_input
     var l_mappedToInput : int64 = p_mappedToInput
-        InputMapping__m_add_2__hOO(this, l_input, l_mappedToInput)
+        InputMapping__m_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_set_2__hOO(this, l_input, l_mappedToInput)
+        jm_set_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputToGameKeyMapping__m_remove_2__pOO(var this : int64; var p_input : int64; var p_mappedToInput : int64) : int64 {
+def InputToGameKeyMapping__m_remove_2__pOO__xInput_Input(var this : int64; var p_input : int64; var p_mappedToInput : int64) : int64 {
     var l_input : int64 = p_input
     var l_mappedToInput : int64 = p_mappedToInput
-        jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(" == ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str("InputToGameKeyMapping::remove"))
+        jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(" == ")), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str("InputToGameKeyMapping::remove"))
         if ((jexc != 0l)) {
 return 0l
 }
-        InputMapping__m_remove_2__hOO(this, l_input, l_mappedToInput)
+        InputMapping__m_remove_2__hOO__xInput_Input(this, l_input, l_mappedToInput)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -198,7 +198,7 @@ return 0l
 }
     return 0l
 }
-def InputToGameKeyMapping__m_set_2__pOO(var this : int64; var p_input : int64; var p_mappedToInput : int64) : int64 {
+def InputToGameKeyMapping__m_set_2__pOO__xInput_Input(var this : int64; var p_input : int64; var p_mappedToInput : int64) : int64 {
     var l_input : int64 = p_input
     var l_mappedToInput : int64 = p_mappedToInput
         var l_id : int64 = jm_getId_0(l_mappedToInput)
@@ -243,7 +243,7 @@ return 0l
 break
 }
                 if (jt(jb((l_input != 0l)))) {
-                    jm_add_1__hO(l_list, l_input)
+                    jm_add_1__hO__xInput(l_list, l_input)
                     if ((jexc != 0l)) {
 break
 }
@@ -256,7 +256,7 @@ return 0l
 }
         return l_list
 }
-def InputToGameKeyMapping__m_initGameKey_2__pOO(var this : int64; var p_canvas : int64; var p_gameKey : int64) : int64 {
+def InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey(var this : int64; var p_canvas : int64; var p_gameKey : int64) : int64 {
     var l_canvas : int64 = p_canvas
     var l_gameKey : int64 = p_gameKey
         var l_key : int64 = jm_getKeyCode_1__hI(l_canvas, jm_getId_0(l_gameKey))
@@ -283,7 +283,7 @@ return 0l
         }
     return 0l
 }
-def InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(var this : int64; var p_canvas : int64) : int64 {
+def InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas(var this : int64; var p_canvas : int64) : int64 {
     var l_canvas : int64 = p_canvas
         var l_nextKey : int64 = 0l
         var l_smallestKey : int64 = 0l
@@ -309,14 +309,14 @@ return 0l
 }
         return l_smallestKey
 }
-def InputToGameKeyMapping__m_init_1__pO(var this : int64; var p_canvas : int64) : int64 {
+def InputToGameKeyMapping__m_init_1__pO__xCanvas(var this : int64; var p_canvas : int64) : int64 {
     var l_canvas : int64 = p_canvas
         while (true) {
             var l_negativePlatformToGameKeyMapping : int64 = jr_newArray(0l)
             if ((jexc != 0l)) {
 break
 }
-            var l_smallestKey : int64 = jm_getSmallestCanvasGameKeyCode_1__hO(this, l_canvas)
+            var l_smallestKey : int64 = jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this, l_canvas)
             if ((jexc != 0l)) {
 break
 }
@@ -380,7 +380,7 @@ return 0l
 }
     return 0l
 }
-def InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI(var this : int64; var p_canvas : int64; var p_id : int64) : int64 {
+def InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int(var this : int64; var p_canvas : int64; var p_id : int64) : int64 {
     var l_canvas : int64 = p_canvas
     var l_id : int64 = p_id
         if (jt(jb((jt(jb((l_id >= 0l))) && jt(jb((l_id < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this))))))))) {

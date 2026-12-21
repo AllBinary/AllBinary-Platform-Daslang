@@ -37,7 +37,7 @@ return 0l
 return 0l
 }
         GameNotificationEvent__uset_seconds(this, l_seconds)
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -70,7 +70,7 @@ def GameNotificationEvent__m_setString_1__pS(var this : int64; var p_string : in
         GameNotificationEvent__uset_string(this, l_string)
     return 0l
 }
-def GameNotificationEvent__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         GameNotificationEvent__uset_basicColor(this, l_basicColor)
     return 0l

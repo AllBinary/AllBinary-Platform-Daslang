@@ -40,7 +40,7 @@ def LayerManagerEvent__new_2(var p_layerManager : int64; var p_crud : int64) : i
 def LayerManagerEvent__m_getLayerInterface_0(var this : int64) : int64 {
         return LayerManagerEvent__uget_layerInterface(this)
 }
-def LayerManagerEvent__m_setLayerInterface_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         LayerManagerEvent__uset_layerInterface(this, l_layerInterface)
     return 0l

@@ -43,7 +43,7 @@ def ItemIndexDx__s_getInstance_0() : int64 {
     ItemIndexDx__clinit()
         return ItemIndexDx__sget_instance()
 }
-def ItemIndexDx__m_getDx_4__pIOII(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(var this : int64; var p_index : int64; var p_item : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_index : int64 = p_index
     var l_item : int64 = p_item
     var l_dx : int64 = p_dx

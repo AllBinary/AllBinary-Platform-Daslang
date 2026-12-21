@@ -64,7 +64,7 @@ return 0l
         }
         return l_keyDirection
 }
-def BasicDirectionAIHelper__m_getAIKeyPressed_1__pO(var this : int64; var p_frame : int64) : int64 {
+def BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         var l_angle : int64 = jr_i16(jm_getFrameAngle_1__hI(jm_getAngleIncrementInfo_0(BasicDirectionAIHelper__uget_angleInfo(this)), jm_intValue_0(l_frame)))
         if ((jexc != 0l)) {
@@ -77,7 +77,7 @@ return 0l
         }
     return 0l
 }
-def BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO(var this : int64; var p_geographicMapDirectionData : int64) : int64 {
+def BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection(var this : int64; var p_geographicMapDirectionData : int64) : int64 {
     var l_geographicMapDirectionData : int64 = p_geographicMapDirectionData
         var l_keyDirection : int64 = ((-1l))
         var l_angleIncrementInfo : int64 = jm_getAngleIncrementInfo_0(BasicDirectionAIHelper__uget_angleInfo(this))

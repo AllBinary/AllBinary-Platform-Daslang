@@ -72,7 +72,7 @@ def BasicAI__new_2(var p_ownerLayerInterface : int64; var p_gameInput : int64) :
     }
     return this
 }
-def BasicAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))))
         if ((jexc != 0l)) {

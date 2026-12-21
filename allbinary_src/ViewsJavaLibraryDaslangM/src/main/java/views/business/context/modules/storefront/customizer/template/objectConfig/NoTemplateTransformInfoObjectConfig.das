@@ -82,9 +82,9 @@ def NoTemplateTransformInfoObjectConfig__new_3(var p_transformInfoInterface : in
     }
     return this
 }
-def NoTemplateTransformInfoObjectConfig__m_generate_1__pO(var this : int64; var p_objectConfigDocument : int64) : int64 {
+def NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument(var this : int64; var p_objectConfigDocument : int64) : int64 {
     var l_objectConfigDocument : int64 = p_objectConfigDocument
-        var l_docString : int64 = XmlDocumentHelper__s_toString_1__hO(l_objectConfigDocument)
+        var l_docString : int64 = XmlDocumentHelper__s_toString_1__hO__xDocument(l_objectConfigDocument)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -135,7 +135,7 @@ return 0l
 return 0l
 }
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
-            jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("Final ObjectConfig: "), XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument)), this, jr_str("generate()"))
+            jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("Final ObjectConfig: "), XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument)), this, jr_str("generate()"))
             if ((jexc != 0l)) {
 return 0l
 }

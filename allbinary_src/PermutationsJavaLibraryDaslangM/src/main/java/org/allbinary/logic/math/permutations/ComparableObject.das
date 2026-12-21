@@ -28,11 +28,11 @@ def ComparableObject__new_0() : int64 {
     }
     return this
 }
-def ComparableObject__m_compareTo_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def ComparableObject__m_compareTo_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
-        if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))))) {
+        if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType))))) {
             return ((-1l))
-        } elif (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))))) {
+        } elif (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType))))) {
             return 1l
         }
         return 0l

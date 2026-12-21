@@ -126,10 +126,10 @@ return 0l
 }
         return l_files
 }
-def GitProcessHelper__m_isTracked_1__pO(var this : int64; var p_file : int64) : int64 {
+def GitProcessHelper__m_isTracked_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
         while (true) {
-            var l_nativeFile : int64 = AbFileNativeUtil__s_get_1__hO(l_file)
+            var l_nativeFile : int64 = AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)
             if ((jexc != 0l)) {
 break
 }

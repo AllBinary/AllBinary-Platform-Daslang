@@ -48,7 +48,7 @@ def ABStringComponent__new_2(var p_backgroundBasicColor : int64; var p_foregroun
 def ABStringComponent__m_getForegroundBasicColor_0(var this : int64) : int64 {
         return jgetf_WHITE(BasicColorFactory__s_getInstance_0())
 }
-def ABStringComponent__m_setForegroundBasicColor_1__pO(var this : int64; var p_foregroundBasicColor : int64) : int64 {
+def ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor(var this : int64; var p_foregroundBasicColor : int64) : int64 {
     var l_foregroundBasicColor : int64 = p_foregroundBasicColor
     return 0l
 }

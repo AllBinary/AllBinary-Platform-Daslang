@@ -32,7 +32,7 @@ def TenderType__new_1(var p_name : int64) : int64 {
     }
     return this
 }
-def TenderType__m_isEqual_1__pO(var this : int64; var p_tenderType : int64) : int64 {
+def TenderType__m_isEqual_1__pO__xTenderType(var this : int64; var p_tenderType : int64) : int64 {
     var l_tenderType : int64 = p_tenderType
         if (jt(jb((jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_tenderType)) == 0l)))) {
             return 1l

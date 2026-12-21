@@ -60,7 +60,7 @@ return 0l
 }
     return 0l
 }
-def GeographicMapCellPositionAreaBase__m_update_1__pO(var this : int64; var p_geographicMapInterface : int64) : int64 {
+def GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap(var this : int64; var p_geographicMapInterface : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

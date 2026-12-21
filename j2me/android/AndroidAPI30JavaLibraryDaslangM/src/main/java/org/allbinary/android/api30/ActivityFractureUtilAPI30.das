@@ -43,7 +43,7 @@ def ActivityFractureUtilAPI30__s_getInstance_0() : int64 {
     ActivityFractureUtilAPI30__clinit()
         return ActivityFractureUtilAPI30__sget_instance30()
 }
-def ActivityFractureUtilAPI30__m_setFullScreen_1__pO(var this : int64; var p_activity : int64) : int64 {
+def ActivityFractureUtilAPI30__m_setFullScreen_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
         var l_window : int64 = jm_getWindow_0(l_activity)
         if ((jexc != 0l)) {

@@ -43,7 +43,7 @@ def TileLayerPositionIntoViewPosition__m_getY_0(var this : int64) : int64 {
 def TileLayerPositionIntoViewPosition__m_getZ_0(var this : int64) : int64 {
         return ji((ViewPosition__m_getZ_0(this) - jm_getZP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this))))
 }
-def TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO(var this : int64; var p_tiledLayer : int64) : int64 {
+def TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer(var this : int64; var p_tiledLayer : int64) : int64 {
     var l_tiledLayer : int64 = p_tiledLayer
         TileLayerPositionIntoViewPosition__uset_tiledLayer(this, l_tiledLayer)
     return 0l

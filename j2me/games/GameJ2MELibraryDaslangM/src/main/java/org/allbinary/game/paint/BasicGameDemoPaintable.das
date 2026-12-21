@@ -64,9 +64,9 @@ return 0l
         }
     return 0l
 }
-def BasicGameDemoPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def BasicGameDemoPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paint_1__hO(jm_getCurrentStatePaintable_0(this), l_graphics)
+        jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -75,7 +75,7 @@ return 0l
 def BasicGameDemoPaintable__m_getHelpPaintableInterface_0(var this : int64) : int64 {
         return BasicGameDemoPaintable__uget_helpPaintableInterface(this)
 }
-def BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO(var this : int64; var p_currentStatePaintable : int64) : int64 {
+def BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable(var this : int64; var p_currentStatePaintable : int64) : int64 {
     var l_currentStatePaintable : int64 = p_currentStatePaintable
         BasicGameDemoPaintable__uset_currentStatePaintable(this, l_currentStatePaintable)
     return 0l

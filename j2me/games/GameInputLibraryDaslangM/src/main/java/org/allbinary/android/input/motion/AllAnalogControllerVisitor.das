@@ -28,7 +28,7 @@ def AllAnalogControllerVisitor__new_0() : int64 {
     }
     return this
 }
-def AllAnalogControllerVisitor__m_process_2__pOO(var this : int64; var p_allbinaryLayerManager : int64; var p_analogLocationInputProcessor : int64) : int64 {
+def AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(var this : int64; var p_allbinaryLayerManager : int64; var p_analogLocationInputProcessor : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_analogLocationInputProcessor : int64 = p_analogLocationInputProcessor
         var l_analogLocationInputList : int64 = jm_getList_0(AnalogLocationInputFactory__s_getInstance_0())
@@ -51,7 +51,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+            jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
             if ((jexc != 0l)) {
 break
 }

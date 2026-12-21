@@ -44,7 +44,7 @@ def GeographicPathFinderBase__new_0() : int64 {
     }
     return this
 }
-def GeographicPathFinderBase__m_searchTotalPath_3__pOOI(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_totalPaths : int64) : int64 {
+def GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_totalPaths : int64) : int64 {
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
     var l_totalPaths : int64 = p_totalPaths
@@ -54,7 +54,7 @@ return 0l
 }
     return 0l
 }
-def GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_totalPaths : int64; var p_multipassState : int64) : int64 {
+def GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_totalPaths : int64; var p_multipassState : int64) : int64 {
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
     var l_totalPaths : int64 = p_totalPaths

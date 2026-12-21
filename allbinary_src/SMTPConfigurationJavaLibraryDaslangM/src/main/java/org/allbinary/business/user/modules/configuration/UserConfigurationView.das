@@ -28,7 +28,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_emailConfigurationNode : int64 = DomSearchHelper__s_getNode_2__hSO(UserEmailConfigurationData__sget_NAME(), l_childNodeList)
+        var l_emailConfigurationNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(UserEmailConfigurationData__sget_NAME(), l_childNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -40,11 +40,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setUserEmailConfigurationInterface_1__hO(UserConfigurationView__uget_userConfigurationInterface(this), l_userEmailConfigurationInterface)
+        jm_setUserEmailConfigurationInterface_1__hO__xUserEmailConfigurationInterface(UserConfigurationView__uget_userConfigurationInterface(this), l_userEmailConfigurationInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_timeCreatedNode : int64 = DomSearchHelper__s_getNode_2__hSO(jgetf_TIMECREATED(EntryData__s_getInstance_0()), l_childNodeList)
+        var l_timeCreatedNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_TIMECREATED(EntryData__s_getInstance_0()), l_childNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -56,7 +56,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_timeLastModifiedNode : int64 = DomSearchHelper__s_getNode_2__hSO(jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_childNodeList)
+        var l_timeLastModifiedNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_childNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -101,7 +101,7 @@ def UserConfigurationView__new_b_1(var p_userConfigurationInterface : int64) : i
 def UserConfigurationView__m_getUserConfigurationInterface_0(var this : int64) : int64 {
         return UserConfigurationView__uget_userConfigurationInterface(this)
 }
-def UserConfigurationView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def UserConfigurationView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, UserConfigurationData__sget_NAME())
         if ((jexc != 0l)) {
@@ -111,7 +111,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailConfigurationView, l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailConfigurationView, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -119,7 +119,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_timeCreatedView, l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_timeCreatedView, l_document))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -127,7 +127,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_timeLastModifiedView, l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_timeLastModifiedView, l_document))
         if ((jexc != 0l)) {
 return 0l
 }

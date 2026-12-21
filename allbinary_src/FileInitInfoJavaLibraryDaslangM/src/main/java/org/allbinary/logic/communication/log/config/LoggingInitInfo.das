@@ -83,11 +83,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_document : int64 = DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(l_file))
+        var l_document : int64 = DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(l_file))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -158,7 +158,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo)
+                jm_add_1__hO__xLogConfig(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo)
                 if ((jexc != 0l)) {
 break
 }
@@ -264,7 +264,7 @@ break
 break
 }
             if (jt(jm_isEnabled_0(l_logConfigInfo))) {
-                jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector)
+                jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector)
                 if ((jexc != 0l)) {
 break
 }
@@ -310,7 +310,7 @@ break
 break
 }
             if (jt(jm_isEnabled_0(l_logConfigInfo))) {
-                jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector)
+                jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector)
                 if ((jexc != 0l)) {
 break
 }
@@ -331,7 +331,7 @@ def LoggingInitInfo__m_toString_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            return XmlDocumentHelper__s_toString_1__hO(l_document)
+            return XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc

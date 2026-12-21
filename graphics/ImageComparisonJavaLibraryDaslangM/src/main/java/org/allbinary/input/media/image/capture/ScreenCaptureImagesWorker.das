@@ -64,7 +64,7 @@ def ScreenCaptureImagesWorker__m_setRunning_1__pZ(var this : int64; var p_runnin
         ScreenCaptureImagesWorker__uset_running(this, l_running)
     return 0l
 }
-def ScreenCaptureImagesWorker__m_setThread_1__pO(var this : int64; var p_thread : int64) : int64 {
+def ScreenCaptureImagesWorker__m_setThread_1__pO__xThread(var this : int64; var p_thread : int64) : int64 {
     var l_thread : int64 = p_thread
     return 0l
 }
@@ -96,7 +96,7 @@ break
 break
 }
                 ScreenCaptureImagesWorker__sset_index(jladd(ScreenCaptureImagesWorker__sget_index(), 1l))
-                jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame))
+                jm_add_1__hO__xBufferedImageFrameCacheable(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame))
                 if ((jexc != 0l)) {
 break
 }
@@ -104,7 +104,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                ScreenCaptureImagesWorker__u_fireEvent_1__hO(this, l_capturedImageEvent)
+                ScreenCaptureImagesWorker__u_fireEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_capturedImageEvent)
                 if ((jexc != 0l)) {
 break
 }

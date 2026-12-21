@@ -317,7 +317,7 @@ def AuthenticationHelper__m_isAuthenticated_0(var this : int64) : int64 {
         }
     return 0l
 }
-def AuthenticationHelper__m_isAuthenticationSessionValid_1__pO(var this : int64; var p_roles : int64) : int64 {
+def AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicArrayList(var this : int64; var p_roles : int64) : int64 {
     var l_roles : int64 = p_roles
         while (true) {
             if (jt(jb((AuthenticationHelper__uget_role(this) != 0l)))) {
@@ -347,7 +347,7 @@ break
                             if ((jexc != 0l)) {
 break
 }
-                            if (jt(jm_equals_1__hO(l_basicUserRole, l_mustBeOfRole))) {
+                            if (jt(jm_equals_1__hO__xBasicUserRole(l_basicUserRole, l_mustBeOfRole))) {
                                 if (jt(jm_equals_1__hU(l_basicUserRole, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0())))) {
                                     var l_userEntityInterface : int64 = UserEntityFactory__s_getInstance_0()
                                     if ((jexc != 0l)) {
@@ -399,12 +399,12 @@ return 0l
 }
 def AuthenticationHelper__m_nextAttempt_0(var this : int64) : int64 {
         if (jt(jb((jt(jb((AuthenticationHelper__uget_attemptsInteger(this) != 0l))) && jt(jb((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) > 0l))))))) {
-            jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(ji((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) + 1l))))
+            jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(ji((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) + 1l))))
             if ((jexc != 0l)) {
 return 0l
 }
         } else {
-            jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(1l))
+            jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(1l))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -437,7 +437,7 @@ break
 break
 }
                     if (jt(jm_booleanValue_0(jm_isSessionValid_0(l_userInterface)))) {
-                        jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(0l))
+                        jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(0l))
                         if ((jexc != 0l)) {
 break
 }

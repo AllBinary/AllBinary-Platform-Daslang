@@ -82,7 +82,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jr_aset(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), 1l, jm_createImageForRotation_1__hO(ImageCopyUtil__s_getInstance_0(), l_image))
+        jr_aset(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), 1l, jm_createImageForRotation_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_image))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -97,13 +97,13 @@ def AllBinaryJ2SEImageRotationAnimation__new_5(var p_originalImage : int64; var 
     }
     return this
 }
-def AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         var l_changed : int64 = 0l
         if (jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0l))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor)))))))) {
             l_changed = 1l
         }
-        ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+        ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -119,13 +119,13 @@ return 0l
         }
     return 0l
 }
-def AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         var l_changed : int64 = 0l
         if (jt(jb((jt(jb((jm_getChangeBasicColor_0(this) == 0l))) || jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor)))))))) {
             l_changed = 1l
         }
-        ImageBaseRotationAnimation__m_changeBasicColor_1__hO(this, l_basicColor)
+        ImageBaseRotationAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -266,7 +266,7 @@ return 0l
         }
     return 0l
 }
-def AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -288,12 +288,12 @@ return 0l
         var l_size2 : int64 = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N77895 : bool = true
+            var jfirst_N77936 : bool = true
             while (true) {
-                if ((!jfirst_N77895)) {
+                if ((!jfirst_N77936)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N77895 = false
+                jfirst_N77936 = false
                 if ((!jt(jb((l_index < l_size2))))) {
                     break
                 }
@@ -309,12 +309,12 @@ return 0l
         var l_size : int64 = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this))
         {
             var l_index_d1 : int64 = 0l
-            var jfirst_N78064 : bool = true
+            var jfirst_N78105 : bool = true
             while (true) {
-                if ((!jfirst_N78064)) {
+                if ((!jfirst_N78105)) {
                     l_index_d1 = ji((l_index_d1 + 1l))
                 }
-                jfirst_N78064 = false
+                jfirst_N78105 = false
                 if ((!jt(jb((l_index_d1 < l_size))))) {
                     break
                 }
@@ -349,12 +349,12 @@ return 0l
         var l_size2 : int64 = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N78413 : bool = true
+            var jfirst_N78454 : bool = true
             while (true) {
-                if ((!jfirst_N78413)) {
+                if ((!jfirst_N78454)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N78413 = false
+                jfirst_N78454 = false
                 if ((!jt(jb((l_index < l_size2))))) {
                     break
                 }
@@ -370,12 +370,12 @@ return 0l
         var l_size : int64 = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this))
         {
             var l_index_d1 : int64 = 0l
-            var jfirst_N78582 : bool = true
+            var jfirst_N78623 : bool = true
             while (true) {
-                if ((!jfirst_N78582)) {
+                if ((!jfirst_N78623)) {
                     l_index_d1 = ji((l_index_d1 + 1l))
                 }
-                jfirst_N78582 = false
+                jfirst_N78623 = false
                 if ((!jt(jb((l_index_d1 < l_size))))) {
                     break
                 }

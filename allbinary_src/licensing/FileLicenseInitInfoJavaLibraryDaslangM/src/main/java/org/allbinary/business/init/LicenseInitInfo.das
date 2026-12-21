@@ -80,7 +80,7 @@ return 0l
 def LicenseInitInfo__m_getServerList_0(var this : int64) : int64 {
         return LicenseInitInfo__uget_serverVector(this)
 }
-def LicenseInitInfo__m_setServerList_1__pO(var this : int64; var p_servers : int64) : int64 {
+def LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList(var this : int64; var p_servers : int64) : int64 {
     var l_servers : int64 = p_servers
         if (jt(jb((DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0())))) {
             LicenseInitInfo__uset_serverVector(this, l_servers)

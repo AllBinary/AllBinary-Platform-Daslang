@@ -49,7 +49,7 @@ def OSGIServiceUtil__new_0() : int64 {
     }
     return this
 }
-def OSGIServiceUtil__m_getServicesObjectVector_2__pOA(var this : int64; var p_bundleContext : int64; var p_serviceReferences : int64) : int64 {
+def OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA(var this : int64; var p_bundleContext : int64; var p_serviceReferences : int64) : int64 {
     var l_bundleContext : int64 = p_bundleContext
     var l_serviceReferences : int64 = p_serviceReferences
         var l_vector : int64 = BasicArrayListD__new_0()
@@ -78,7 +78,7 @@ return 0l
 break
 }
                 if (jt(jb((l_serviceReference != 0l)))) {
-                    var l_osgiServiceInterface : int64 = jm_getService_1__hO(l_bundleContext, l_serviceReference)
+                    var l_osgiServiceInterface : int64 = jm_getService_1__hO__xServiceReference(l_bundleContext, l_serviceReference)
                     if ((jexc != 0l)) {
 break
 }
@@ -88,7 +88,7 @@ break
 break
 }
                     }
-                    jm_add_1__hO(l_vector, l_osgiServiceInterface)
+                    jm_add_1__hO__xOSGIServiceInterface(l_vector, l_osgiServiceInterface)
                     if ((jexc != 0l)) {
 break
 }

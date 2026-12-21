@@ -106,7 +106,7 @@ def ProgressCanvas__new_3(var p_title : int64; var p_backgroundBasicColor : int6
     }
     return this
 }
-def ProgressCanvas__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ProgressCanvas__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -122,16 +122,16 @@ return 0l
 }
     return 0l
 }
-def ProgressCanvas__m_init_1__pO(var this : int64; var p_gameMidlet : int64) : int64 {
+def ProgressCanvas__m_init_1__pO__xAllBinaryMidlet(var this : int64; var p_gameMidlet : int64) : int64 {
     var l_gameMidlet : int64 = p_gameMidlet
         ProgressCanvas__uset_allbinaryMidlet(this, l_gameMidlet)
     return 0l
 }
-def ProgressCanvas__m_update_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ProgressCanvas__m_update_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
-def ProgressCanvas__m_initCommands_1__pO(var this : int64; var p_cmdListener : int64) : int64 {
+def ProgressCanvas__m_initCommands_1__pO__xCommandListener(var this : int64; var p_cmdListener : int64) : int64 {
     var l_cmdListener : int64 = p_cmdListener
     return 0l
 }
@@ -321,17 +321,17 @@ return 0l
 }
     return 0l
 }
-def ProgressCanvas__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ProgressCanvas__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paint_1__hO(ProgressCanvas__uget_paintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ProgressCanvas__m_paint2_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ProgressCanvas__m_paint2_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -343,14 +343,14 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintXY_3__hOII(ProgressCanvas__uget_gauge(this), l_graphics, 0l, 0l)
+        jm_paintXY_3__hOII__xGraphics_int_int(ProgressCanvas__uget_gauge(this), l_graphics, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
         ProgressCanvas__uset_hasPainted(this, 1l)
     return 0l
 }
-def ProgressCanvas__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ProgressCanvas__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

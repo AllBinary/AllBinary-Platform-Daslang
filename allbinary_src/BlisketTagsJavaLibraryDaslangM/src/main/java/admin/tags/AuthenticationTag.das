@@ -60,7 +60,7 @@ def AuthenticationTag__m_setNewPassword_1__pS(var this : int64; var p_value : in
         AuthenticationTag__uset_newPassword(this, l_value)
     return 0l
 }
-def AuthenticationTag__m_setRoles_1__pO(var this : int64; var p_values : int64) : int64 {
+def AuthenticationTag__m_setRoles_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         AuthenticationTag__uset_roles(this, l_values)
     return 0l
@@ -251,12 +251,12 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_method : int64 = jm_getMethod_2__hSA(l_addressHelperClass, jr_str("isRoleValid"), l_methodParams)
+            var l_method : int64 = jm_getMethod_2__hSA__xString_ClassA(l_addressHelperClass, jr_str("isRoleValid"), l_methodParams)
             if ((jexc != 0l)) {
 break
 }
             var l_methodArgs : int64 = jr_arrayOf([AuthenticationTag__uget_userName(this), AuthenticationTag__uget_password(this), AuthenticationTag__uget_roles(this)])
-            var l_resultBoolean : int64 = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
+            var l_resultBoolean : int64 = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
             if ((jexc != 0l)) {
 break
 }
@@ -387,12 +387,12 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_method : int64 = jm_getMethod_2__hSA(l_addressHelperClass, jr_str("isAuthenticationSessionValid"), l_methodParams)
+            var l_method : int64 = jm_getMethod_2__hSA__xString_ClassA(l_addressHelperClass, jr_str("isAuthenticationSessionValid"), l_methodParams)
             if ((jexc != 0l)) {
 break
 }
             var l_methodArgs : int64 = jr_arrayOf([AuthenticationTag__uget_roles(this)])
-            var l_resultBoolean : int64 = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
+            var l_resultBoolean : int64 = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
             if ((jexc != 0l)) {
 break
 }
@@ -435,12 +435,12 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_method : int64 = jm_getMethod_2__hSA(l_helperClass, jr_str("processIfNewLogin"), l_methodParams)
+            var l_method : int64 = jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str("processIfNewLogin"), l_methodParams)
             if ((jexc != 0l)) {
 break
 }
             var l_methodArgs : int64 = jr_arrayOf([AuthenticationTag__uget_userName(this), AuthenticationTag__uget_password(this)])
-            var l_resultBoolean : int64 = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
+            var l_resultBoolean : int64 = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
             if ((jexc != 0l)) {
 break
 }

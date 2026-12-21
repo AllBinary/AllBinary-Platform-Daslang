@@ -48,14 +48,14 @@ def DisposalUtil__s_getInstance_0() : int64 {
     DisposalUtil__clinit()
         return DisposalUtil__sget_instance()
 }
-def DisposalUtil__m_disposeImage_1__pO(var this : int64; var p_image : int64) : int64 {
+def DisposalUtil__m_disposeImage_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         if (jt(jb((l_image == 0l)))) {
             return 0l
         }
         if (jt(jm_isMutable_0(l_image))) {
             var l_mutableImage : int64 = l_image
-            jm_disposeResource_1__hO(this, jm_getImage_0(l_mutableImage))
+            jm_disposeResource_1__hO__xResource(this, jm_getImage_0(l_mutableImage))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -63,7 +63,7 @@ return 0l
         }
     return 0l
 }
-def DisposalUtil__m_disposeResource_1__pO(var this : int64; var p_resource : int64) : int64 {
+def DisposalUtil__m_disposeResource_1__pO__xResource(var this : int64; var p_resource : int64) : int64 {
     var l_resource : int64 = p_resource
         if (jt(jnot(jm_isDisposed_0(l_resource)))) {
             jr_println(jgetf_CLOSE(DisposalUtil__uget_commonStrings(this)))

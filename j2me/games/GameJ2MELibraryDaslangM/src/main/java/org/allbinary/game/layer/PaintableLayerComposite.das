@@ -32,7 +32,7 @@ def PaintableLayerComposite__new_1(var p_paintableArray : int64) : int64 {
     }
     return this
 }
-def PaintableLayerComposite__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def PaintableLayerComposite__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         {
             var l_index : int64 = jr_alen(PaintableLayerComposite__uget_paintableArray(this))
@@ -42,7 +42,7 @@ def PaintableLayerComposite__m_paint_1__pO(var this : int64; var p_graphics : in
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
-            jm_paint_1__hO(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics)
+            jm_paint_1__hO__xGraphics(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics)
             if ((jexc != 0l)) {
 break
 }
@@ -53,7 +53,7 @@ return 0l
 }
     return 0l
 }
-def PaintableLayerComposite__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def PaintableLayerComposite__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_paintableInterface : int64 = 0l
         {
@@ -68,7 +68,7 @@ def PaintableLayerComposite__m_paintThreed_1__pO(var this : int64; var p_graphic
             if ((jexc != 0l)) {
 break
 }
-            jm_paintThreed_1__hO(l_paintableInterface, l_graphics)
+            jm_paintThreed_1__hO__xGraphics(l_paintableInterface, l_graphics)
             if ((jexc != 0l)) {
 break
 }

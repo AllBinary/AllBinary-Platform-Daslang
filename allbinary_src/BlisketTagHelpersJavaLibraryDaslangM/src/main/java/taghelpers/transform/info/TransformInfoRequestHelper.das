@@ -47,7 +47,7 @@ def TransformInfoRequestHelper__m_update_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            jm_update_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), l_hashMapData)
+            jm_update_1__hO__xHashMap(TransformInfoEntityBuilder__s_getInstance_0(), l_hashMapData)
             if ((jexc != 0l)) {
 break
 }
@@ -83,7 +83,7 @@ def TransformInfoRequestHelper__m_insert_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            jm_insert_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), l_values)
+            jm_insert_1__hO__xBasicArrayList(TransformInfoEntityBuilder__s_getInstance_0(), l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -115,7 +115,7 @@ return 0l
 def TransformInfoRequestHelper__m_delete_0(var this : int64) : int64 {
         while (true) {
             var l_success : int64 = jr_str("Delete Successfully")
-            jm_delete_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(TransformInfoRequestHelper__uget_transformInfoInterface(this)))
+            jm_delete_1__hO__xString(TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(TransformInfoRequestHelper__uget_transformInfoInterface(this)))
             if ((jexc != 0l)) {
 break
 }

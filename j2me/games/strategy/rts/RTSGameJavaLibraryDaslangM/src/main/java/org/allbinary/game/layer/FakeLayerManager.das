@@ -42,7 +42,7 @@ def FakeLayerManager__new_1(var p_gameInfo : int64) : int64 {
 def FakeLayerManager__m_getGeographicMapInterface_0(var this : int64) : int64 {
         return FakeLayerManager__uget_geographicMapInterfaceArray(this)
 }
-def FakeLayerManager__m_setGeographicMapInterface_1__pA(var this : int64; var p_geographicMapInterfaceArray : int64) : int64 {
+def FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA(var this : int64; var p_geographicMapInterfaceArray : int64) : int64 {
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
         FakeLayerManager__uset_geographicMapInterfaceArray(this, l_geographicMapInterfaceArray)
         FakeLayerManager__uset_cachedGeographicMapCellTypes(this, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this))))

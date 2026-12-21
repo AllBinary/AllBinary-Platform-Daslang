@@ -76,17 +76,17 @@ def HtmlForm__m_setGet_0(var this : int64) : int64 {
         HtmlForm__uset_method(this, HtmlForm__uget_GET(this))
     return 0l
 }
-def HtmlForm__m_addInput_1__pO(var this : int64; var p_htmlInput : int64) : int64 {
+def HtmlForm__m_addInput_1__pO__xHtmlInput(var this : int64; var p_htmlInput : int64) : int64 {
     var l_htmlInput : int64 = p_htmlInput
-        jm_add_1__hO(HtmlForm__uget_inputs(this), l_htmlInput)
+        jm_add_1__hO__xHtmlInput(HtmlForm__uget_inputs(this), l_htmlInput)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def HtmlForm__m_addTable_1__pO(var this : int64; var p_htmlTable : int64) : int64 {
+def HtmlForm__m_addTable_1__pO__xHtmlTable(var this : int64; var p_htmlTable : int64) : int64 {
     var l_htmlTable : int64 = p_htmlTable
-        jm_add_1__hO(HtmlForm__uget_inputs(this), l_htmlTable)
+        jm_add_1__hO__xHtmlTable(HtmlForm__uget_inputs(this), l_htmlTable)
         if ((jexc != 0l)) {
 return 0l
 }

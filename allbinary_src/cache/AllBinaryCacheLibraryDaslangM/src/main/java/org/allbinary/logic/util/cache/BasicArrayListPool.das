@@ -37,7 +37,7 @@ return 0l
 }
     return 0l
 }
-def BasicArrayListPool__m_remove_1__pO(var this : int64; var p_key : int64) : int64 {
+def BasicArrayListPool__m_remove_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
         var l_size : int64 = jm_size_0(BasicArrayListPool__uget_buffers(this))
         if ((jexc != 0l)) {
@@ -46,11 +46,11 @@ return 0l
         if (jt(jb((l_size > 0l)))) {
             return jm_removeAt_1__hI(BasicArrayListPool__uget_buffers(this), ji((l_size - 1l)))
         } else {
-            return jm_getInstance_1__hO(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key)
+            return jm_getInstance_1__hO__xAny(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key)
         }
     return 0l
 }
-def BasicArrayListPool__m_addAll_1__pO(var this : int64; var p_usedList : int64) : int64 {
+def BasicArrayListPool__m_addAll_1__pO__xBasicArrayList(var this : int64; var p_usedList : int64) : int64 {
     var l_usedList : int64 = p_usedList
         {
             var l_index : int64 = jm_size_0(l_usedList)
@@ -64,7 +64,7 @@ def BasicArrayListPool__m_addAll_1__pO(var this : int64; var p_usedList : int64)
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(this, l_anyType)
+            jm_add_1__hO__xCacheableInterface(this, l_anyType)
             if ((jexc != 0l)) {
 break
 }
@@ -79,7 +79,7 @@ return 0l
 }
     return 0l
 }
-def BasicArrayListPool__m_releaseUsedBackToPool_1__pO(var this : int64; var p_usedList : int64) : int64 {
+def BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList(var this : int64; var p_usedList : int64) : int64 {
     var l_usedList : int64 = p_usedList
         {
             var l_index : int64 = jm_size_0(l_usedList)
@@ -98,7 +98,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(this, l_list)
+                jm_add_1__hO__xBasicArrayListCacheable(this, l_list)
                 if ((jexc != 0l)) {
 break
 }

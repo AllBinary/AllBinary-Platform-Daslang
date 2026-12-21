@@ -48,7 +48,7 @@ def ScreenListenerHandler__s_getInstance_0() : int64 {
     ScreenListenerHandler__clinit()
         return ScreenListenerHandler__sget_instance()
 }
-def ScreenListenerHandler__m_setListener_1__pO(var this : int64; var p_screenListenerInterface : int64) : int64 {
+def ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface(var this : int64; var p_screenListenerInterface : int64) : int64 {
     var l_screenListenerInterface : int64 = p_screenListenerInterface
         ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface)
     return 0l

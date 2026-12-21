@@ -49,7 +49,7 @@ def EmailEventHandlerUtil__new_0() : int64 {
     }
     return this
 }
-def EmailEventHandlerUtil__m_getEventHandler_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_userEmailEventNameData : int64; var p_userVector : int64) : int64 {
+def EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList(var this : int64; var p_abeClientInformation : int64; var p_userEmailEventNameData : int64; var p_userVector : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_userEmailEventNameData : int64 = p_userEmailEventNameData
     var l_userVector : int64 = p_userVector
@@ -79,7 +79,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addListener_1__hO(l_userEmailEventHandler, LogUserEmailEventListenerModule__new_0())
+        jm_addListener_1__hO__xLogUserEmailEventListenerModule(l_userEmailEventHandler, LogUserEmailEventListenerModule__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -102,11 +102,11 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_vector : int64 = EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO(l_abeClientInformation, l_userEmailEventNameData, l_userInterface)
+            var l_vector : int64 = EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(l_abeClientInformation, l_userEmailEventNameData, l_userInterface)
             if ((jexc != 0l)) {
 break
 }
-            jm_addListener_1__hO(l_userEmailEventHandler, l_vector)
+            jm_addListener_1__hO__xBasicArrayList(l_userEmailEventHandler, l_vector)
             if ((jexc != 0l)) {
 break
 }
@@ -134,7 +134,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_userEmailEventListenerInterface : int64 = jm_getEventListener_3__hOOO(l_userEmailEventsConfigurationInterface, l_abeClientInformation, l_userEmailEventNameData, l_userInterface)
+        var l_userEmailEventListenerInterface : int64 = jm_getEventListener_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(l_userEmailEventsConfigurationInterface, l_abeClientInformation, l_userEmailEventNameData, l_userInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -142,7 +142,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(l_vector, l_userEmailEventListenerInterface)
+        jm_add_1__hO__xUserEmailEventListenerInterface(l_vector, l_userEmailEventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }

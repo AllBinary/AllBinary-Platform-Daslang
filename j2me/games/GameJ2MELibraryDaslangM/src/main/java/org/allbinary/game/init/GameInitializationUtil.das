@@ -44,7 +44,7 @@ def GameInitializationUtil__new_0() : int64 {
     }
     return this
 }
-def GameInitializationUtil__m_initDemo_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_canvas : int64; var p_gameInitializationInterfaceFactoryInterface : int64) : int64 {
+def GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(var this : int64; var p_abeClientInformation : int64; var p_canvas : int64; var p_gameInitializationInterfaceFactoryInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_canvas : int64 = p_canvas
     var l_gameInitializationInterfaceFactoryInterface : int64 = p_gameInitializationInterfaceFactoryInterface
@@ -62,7 +62,7 @@ return 0l
 return 0l
 }
             if (jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory)))) {
-                jm_initGame_3__hOOO(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
+                jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -92,7 +92,7 @@ return 0l
         }
     return 0l
 }
-def GameInitializationUtil__m_initGame_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_canvas : int64; var p_gameInitializationInterfaceFactoryInterface : int64) : int64 {
+def GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(var this : int64; var p_abeClientInformation : int64; var p_canvas : int64; var p_gameInitializationInterfaceFactoryInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_canvas : int64 = p_canvas
     var l_gameInitializationInterfaceFactoryInterface : int64 = p_gameInitializationInterfaceFactoryInterface

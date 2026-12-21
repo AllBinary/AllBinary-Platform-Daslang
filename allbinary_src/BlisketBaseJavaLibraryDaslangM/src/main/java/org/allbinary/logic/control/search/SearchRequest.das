@@ -41,12 +41,12 @@ def SearchRequest__new_6(var p_storeFront : int64; var p_searchParams : int64; v
     }
     return this
 }
-def SearchRequest__m_setStoreFront_1__pO(var this : int64; var p_storeFront : int64) : int64 {
+def SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface(var this : int64; var p_storeFront : int64) : int64 {
     var l_storeFront : int64 = p_storeFront
         SearchRequest__uset_storeFront(this, l_storeFront)
     return 0l
 }
-def SearchRequest__m_setParams_1__pO(var this : int64; var p_searchParams : int64) : int64 {
+def SearchRequest__m_setParams_1__pO__xSearchParams(var this : int64; var p_searchParams : int64) : int64 {
     var l_searchParams : int64 = p_searchParams
         SearchRequest__uset_searchParams(this, l_searchParams)
     return 0l
@@ -81,7 +81,7 @@ def SearchRequest__m_getFileBaseName_0(var this : int64) : int64 {
 def SearchRequest__m_getContentType_0(var this : int64) : int64 {
         return SearchRequest__uget_contentType(this)
 }
-def SearchRequest__m_getFileBaseNameNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def SearchRequest__m_getFileBaseNameNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this))
 }

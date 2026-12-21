@@ -43,7 +43,7 @@ def ScreenRelationalUtil__s_getInstance_0() : int64 {
     ScreenRelationalUtil__clinit()
         return ScreenRelationalUtil__sget_instance()
 }
-def ScreenRelationalUtil__m_getScaleImage_1__pO(var this : int64; var p_image : int64) : int64 {
+def ScreenRelationalUtil__m_getScaleImage_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         return jm_getScaleWH_2__hII(this, jm_getWidth_0(l_image), jm_getHeight_0(l_image))
 }

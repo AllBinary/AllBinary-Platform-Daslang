@@ -84,12 +84,12 @@ def BaseRaceTrackGeographicMap__new_7(var p_raceTrackInfo : int64; var p_raceTra
 def BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0(var this : int64) : int64 {
         return BaseRaceTrackGeographicMap__uget_raceTrackInfo(this)
 }
-def BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(var this : int64; var p_aRaceTrackInfo : int64) : int64 {
+def BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(var this : int64; var p_aRaceTrackInfo : int64) : int64 {
     var l_aRaceTrackInfo : int64 = p_aRaceTrackInfo
         BaseRaceTrackGeographicMap__uset_raceTrackInfo(this, l_aRaceTrackInfo)
     return 0l
 }
-def BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO(var this : int64; var p_miniBasicGeographicMap : int64) : int64 {
+def BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap(var this : int64; var p_miniBasicGeographicMap : int64) : int64 {
     var l_miniBasicGeographicMap : int64 = p_miniBasicGeographicMap
         BaseRaceTrackGeographicMap__uset_miniGeographicMap(this, l_miniBasicGeographicMap)
     return 0l
@@ -100,7 +100,7 @@ def BaseRaceTrackGeographicMap__m_getMiniBasicGeographicMap_0(var this : int64) 
 def BaseRaceTrackGeographicMap__m_getRaceTrackData_0(var this : int64) : int64 {
         return BaseRaceTrackGeographicMap__uget_raceTrackData(this)
 }
-def BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO(var this : int64; var p_raceTrackData : int64) : int64 {
+def BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(var this : int64; var p_raceTrackData : int64) : int64 {
     var l_raceTrackData : int64 = p_raceTrackData
         BaseRaceTrackGeographicMap__uset_raceTrackData(this, l_raceTrackData)
     return 0l
@@ -125,9 +125,9 @@ def BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(var this :
     var l_cellTypeId : int64 = p_cellTypeId
         return BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this, l_cellTypeId)
 }
-def BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(var this : int64; var p_cellPosition : int64) : int64 {
+def BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(var this : int64; var p_cellPosition : int64) : int64 {
     var l_cellPosition : int64 = p_cellPosition
-        return BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+        return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
 }
 def BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0(var this : int64) : int64 {
         return BasicGeographicMap__m_getForegroundBasicColor_0(this)

@@ -59,7 +59,7 @@ def HelpPaintable__new_3(var p_title : int64; var p_backgroundBasicColor : int64
     }
     return this
 }
-def HelpPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def HelpPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -100,7 +100,7 @@ return 0l
 }
     return 0l
 }
-def HelpPaintable__m_setInputInfoP_1__pA(var this : int64; var p_inputInfo : int64) : int64 {
+def HelpPaintable__m_setInputInfoP_1__pA__xStringA(var this : int64; var p_inputInfo : int64) : int64 {
     var l_inputInfo : int64 = p_inputInfo
         HelpPaintable__uset_inputInfo(this, l_inputInfo)
         HelpPaintable__uset_beginWidthArray(this, jr_newArray(jr_alen(HelpPaintable__uget_inputInfo(this))))
@@ -110,9 +110,9 @@ return 0l
         HelpPaintable__uset_myFontProcessor(this, HelpPaintable__uget_updateMyFontProcessor(this))
     return 0l
 }
-def HelpPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def HelpPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

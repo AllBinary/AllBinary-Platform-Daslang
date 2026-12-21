@@ -46,7 +46,7 @@ def OrderItemsEntity__new_0() : int64 {
     }
     return this
 }
-def OrderItemsEntity__m_insert_2__pSO(var this : int64; var p_userName : int64; var p_order : int64) : int64 {
+def OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface(var this : int64; var p_userName : int64; var p_order : int64) : int64 {
     var l_userName : int64 = p_userName
     var l_order : int64 = p_order
         var l_vector : int64 = BasicArrayListD__new_0()
@@ -274,7 +274,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_insert_1__hO(this, l_vector)
+                jm_insert_1__hO__xBasicArrayList(this, l_vector)
                 if ((jexc != 0l)) {
 break
 }
@@ -331,7 +331,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_updateWhere_2__hOO(this, l_whereHashMap, l_updateHashMap)
+            AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereHashMap, l_updateHashMap)
             if ((jexc != 0l)) {
 break
 }
@@ -419,7 +419,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_items : int64 = AbSqlBean__m_getRows_1__hO(this, l_keyValues)
+            var l_items : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keyValues)
             if ((jexc != 0l)) {
 break
 }
@@ -488,7 +488,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_addItem_1__hO(l_basketReview, l_item)
+                    jm_addItem_1__hO__xItem(l_basketReview, l_item)
                     if ((jexc != 0l)) {
 break
 }
@@ -904,9 +904,9 @@ def OrderItemsEntity__m_createTable_0(var this : int64) : int64 {
 def OrderItemsEntity__m_dropTable_0(var this : int64) : int64 {
         return AbSqlBean__m_dropTable_0(this)
 }
-def OrderItemsEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def OrderItemsEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
-        AbSqlBean__m_insert_1__hO(this, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
         if ((jexc != 0l)) {
 return 0l
 }

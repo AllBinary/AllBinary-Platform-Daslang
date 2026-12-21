@@ -37,7 +37,7 @@ def InterfaceCastProxy__s_newInstance_1__pO(var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         return Proxy__s_newProxyInstance_3__hUUO(jm_getClassLoader_0(jr_classNameOf(l_anyType)), jm_getInterfaces_0(jr_classNameOf(l_anyType)), InterfaceCastProxy__new_1(l_anyType))
 }
-def InterfaceCastProxy__m_invoke_3__pOOA(var this : int64; var p_proxyObject : int64; var p_proxyMethod : int64; var p_proxyArgs : int64) : int64 {
+def InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA(var this : int64; var p_proxyObject : int64; var p_proxyMethod : int64; var p_proxyArgs : int64) : int64 {
     var l_proxyObject : int64 = p_proxyObject
     var l_proxyMethod : int64 = p_proxyMethod
     var l_proxyArgs : int64 = p_proxyArgs

@@ -186,18 +186,18 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glColorPointer_4__pIIIO(var this : int64; var p_size : int64; var p_type : int64; var p_stride : int64; var p_pointer : int64) : int64 {
+def JOGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer(var this : int64; var p_size : int64; var p_type : int64; var p_stride : int64; var p_pointer : int64) : int64 {
     var l_size : int64 = p_size
     var l_type : int64 = p_type
     var l_stride : int64 = p_stride
     var l_pointer : int64 = p_pointer
-        jm_glColorPointer_4__hIIIO(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer)
+        jm_glColorPointer_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(var this : int64; var p_target : int64; var p_level : int64; var p_internalformat : int64; var p_width : int64; var p_height : int64; var p_border : int64; var p_imageSize : int64; var p_data : int64) : int64 {
+def JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer(var this : int64; var p_target : int64; var p_level : int64; var p_internalformat : int64; var p_width : int64; var p_height : int64; var p_border : int64; var p_imageSize : int64; var p_data : int64) : int64 {
     var l_target : int64 = p_target
     var l_level : int64 = p_level
     var l_internalformat : int64 = p_internalformat
@@ -206,13 +206,13 @@ def JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(var this : int64; var p_target
     var l_border : int64 = p_border
     var l_imageSize : int64 = p_imageSize
     var l_data : int64 = p_data
-        jm_glCompressedTexImage2D_8__hIIIIIIIO(JOGL10__uget_gl10(this), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_imageSize, l_data)
+        jm_glCompressedTexImage2D_8__hIIIIIIIO__xint_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_imageSize, l_data)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(var this : int64; var p_target : int64; var p_level : int64; var p_xoffset : int64; var p_yoffset : int64; var p_width : int64; var p_height : int64; var p_format : int64; var p_imageSize : int64; var p_data : int64) : int64 {
+def JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(var this : int64; var p_target : int64; var p_level : int64; var p_xoffset : int64; var p_yoffset : int64; var p_width : int64; var p_height : int64; var p_format : int64; var p_imageSize : int64; var p_data : int64) : int64 {
     var l_target : int64 = p_target
     var l_level : int64 = p_level
     var l_xoffset : int64 = p_xoffset
@@ -222,7 +222,7 @@ def JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(var this : int64; var p_ta
     var l_format : int64 = p_format
     var l_imageSize : int64 = p_imageSize
     var l_data : int64 = p_data
-        jm_glCompressedTexSubImage2D_9__hIIIIIIIIO(JOGL10__uget_gl10(this), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_imageSize, l_data)
+        jm_glCompressedTexSubImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_imageSize, l_data)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -266,20 +266,20 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glDeleteTextures_3__pIAI(var this : int64; var p_n : int64; var p_textures : int64; var p_offset : int64) : int64 {
+def JOGL10__m_glDeleteTextures_3__pIAI__xint_intA_int(var this : int64; var p_n : int64; var p_textures : int64; var p_offset : int64) : int64 {
     var l_n : int64 = p_n
     var l_textures : int64 = p_textures
     var l_offset : int64 = p_offset
-        jm_glDeleteTextures_3__hIAI(JOGL10__uget_gl10(this), l_n, l_textures, l_offset)
+        jm_glDeleteTextures_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this), l_n, l_textures, l_offset)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glDeleteTextures_2__pIO(var this : int64; var p_n : int64; var p_textures : int64) : int64 {
+def JOGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer(var this : int64; var p_n : int64; var p_textures : int64) : int64 {
     var l_n : int64 = p_n
     var l_textures : int64 = p_textures
-        jm_glDeleteTextures_2__hIO(JOGL10__uget_gl10(this), l_n, l_textures)
+        jm_glDeleteTextures_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this), l_n, l_textures)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -336,12 +336,12 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glDrawElements_4__pIIIO(var this : int64; var p_mode : int64; var p_count : int64; var p_type : int64; var p_indices : int64) : int64 {
+def JOGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer(var this : int64; var p_mode : int64; var p_count : int64; var p_type : int64; var p_indices : int64) : int64 {
     var l_mode : int64 = p_mode
     var l_count : int64 = p_count
     var l_type : int64 = p_type
     var l_indices : int64 = p_indices
-        jm_glDrawElements_4__hIIIO(JOGL10__uget_gl10(this), l_mode, l_count, l_type, l_indices)
+        jm_glDrawElements_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this), l_mode, l_count, l_type, l_indices)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -386,20 +386,20 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glFogfv_3__pIAI(var this : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
+def JOGL10__m_glFogfv_3__pIAI__xint_floatA_int(var this : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
     var l_offset : int64 = p_offset
-        jm_glFogfv_3__hIAI(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
+        jm_glFogfv_3__hIAI__xint_floatA_int(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glFogfv_2__pIO(var this : int64; var p_pname : int64; var p_params : int64) : int64 {
+def JOGL10__m_glFogfv_2__pIO__xint_FloatBuffer(var this : int64; var p_pname : int64; var p_params : int64) : int64 {
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
-        jm_glFogfv_2__hIO(JOGL10__uget_gl10(this), l_pname, l_params)
+        jm_glFogfv_2__hIO__xint_FloatBuffer(JOGL10__uget_gl10(this), l_pname, l_params)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -426,20 +426,20 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glGenTextures_3__pIAI(var this : int64; var p_n : int64; var p_textures : int64; var p_offset : int64) : int64 {
+def JOGL10__m_glGenTextures_3__pIAI__xint_intA_int(var this : int64; var p_n : int64; var p_textures : int64; var p_offset : int64) : int64 {
     var l_n : int64 = p_n
     var l_textures : int64 = p_textures
     var l_offset : int64 = p_offset
-        jm_glGenTextures_3__hIAI(JOGL10__uget_gl10(this), l_n, l_textures, l_offset)
+        jm_glGenTextures_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this), l_n, l_textures, l_offset)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glGenTextures_2__pIO(var this : int64; var p_n : int64; var p_textures : int64) : int64 {
+def JOGL10__m_glGenTextures_2__pIO__xint_IntBuffer(var this : int64; var p_n : int64; var p_textures : int64) : int64 {
     var l_n : int64 = p_n
     var l_textures : int64 = p_textures
-        jm_glGenTextures_2__hIO(JOGL10__uget_gl10(this), l_n, l_textures)
+        jm_glGenTextures_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this), l_n, l_textures)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -448,20 +448,20 @@ return 0l
 def JOGL10__m_glGetError_0(var this : int64) : int64 {
         return jm_glGetError_0(JOGL10__uget_gl10(this))
 }
-def JOGL10__m_glGetIntegerv_3__pIAI(var this : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
+def JOGL10__m_glGetIntegerv_3__pIAI__xint_intA_int(var this : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
     var l_offset : int64 = p_offset
-        jm_glGetIntegerv_3__hIAI(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
+        jm_glGetIntegerv_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glGetIntegerv_2__pIO(var this : int64; var p_pname : int64; var p_params : int64) : int64 {
+def JOGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer(var this : int64; var p_pname : int64; var p_params : int64) : int64 {
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
-        jm_glGetIntegerv_2__hIO(JOGL10__uget_gl10(this), l_pname, l_params)
+        jm_glGetIntegerv_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this), l_pname, l_params)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -489,20 +489,20 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glLightModelfv_3__pIAI(var this : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
+def JOGL10__m_glLightModelfv_3__pIAI__xint_floatA_int(var this : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
     var l_offset : int64 = p_offset
-        jm_glLightModelfv_3__hIAI(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
+        jm_glLightModelfv_3__hIAI__xint_floatA_int(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glLightModelfv_2__pIO(var this : int64; var p_pname : int64; var p_params : int64) : int64 {
+def JOGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer(var this : int64; var p_pname : int64; var p_params : int64) : int64 {
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
-        jm_glLightModelfv_2__hIO(JOGL10__uget_gl10(this), l_pname, l_params)
+        jm_glLightModelfv_2__hIO__xint_FloatBuffer(JOGL10__uget_gl10(this), l_pname, l_params)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -518,22 +518,22 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glLightfv_4__pIIAI(var this : int64; var p_light : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
+def JOGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int(var this : int64; var p_light : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
     var l_light : int64 = p_light
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
     var l_offset : int64 = p_offset
-        jm_glLightfv_4__hIIAI(JOGL10__uget_gl10(this), l_light, l_pname, l_params, l_offset)
+        jm_glLightfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this), l_light, l_pname, l_params, l_offset)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glLightfv_3__pIIO(var this : int64; var p_light : int64; var p_pname : int64; var p_params : int64) : int64 {
+def JOGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer(var this : int64; var p_light : int64; var p_pname : int64; var p_params : int64) : int64 {
     var l_light : int64 = p_light
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
-        jm_glLightfv_3__hIIO(JOGL10__uget_gl10(this), l_light, l_pname, l_params)
+        jm_glLightfv_3__hIIO__xint_int_FloatBuffer(JOGL10__uget_gl10(this), l_light, l_pname, l_params)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -554,18 +554,18 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glLoadMatrixf_2__pAI(var this : int64; var p_m : int64; var p_offset : int64) : int64 {
+def JOGL10__m_glLoadMatrixf_2__pAI__xfloatA_int(var this : int64; var p_m : int64; var p_offset : int64) : int64 {
     var l_m : int64 = p_m
     var l_offset : int64 = p_offset
-        jm_glLoadMatrixf_2__hAI(JOGL10__uget_gl10(this), l_m, l_offset)
+        jm_glLoadMatrixf_2__hAI__xfloatA_int(JOGL10__uget_gl10(this), l_m, l_offset)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glLoadMatrixf_1__pO(var this : int64; var p_m : int64) : int64 {
+def JOGL10__m_glLoadMatrixf_1__pO__xFloatBuffer(var this : int64; var p_m : int64) : int64 {
     var l_m : int64 = p_m
-        jm_glLoadMatrixf_1__hO(JOGL10__uget_gl10(this), l_m)
+        jm_glLoadMatrixf_1__hO__xFloatBuffer(JOGL10__uget_gl10(this), l_m)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -589,22 +589,22 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glMaterialfv_4__pIIAI(var this : int64; var p_face : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
+def JOGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int(var this : int64; var p_face : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
     var l_face : int64 = p_face
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
     var l_offset : int64 = p_offset
-        jm_glMaterialfv_4__hIIAI(JOGL10__uget_gl10(this), l_face, l_pname, l_params, l_offset)
+        jm_glMaterialfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this), l_face, l_pname, l_params, l_offset)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glMaterialfv_3__pIIO(var this : int64; var p_face : int64; var p_pname : int64; var p_params : int64) : int64 {
+def JOGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer(var this : int64; var p_face : int64; var p_pname : int64; var p_params : int64) : int64 {
     var l_face : int64 = p_face
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
-        jm_glMaterialfv_3__hIIO(JOGL10__uget_gl10(this), l_face, l_pname, l_params)
+        jm_glMaterialfv_3__hIIO__xint_int_FloatBuffer(JOGL10__uget_gl10(this), l_face, l_pname, l_params)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -618,18 +618,18 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glMultMatrixf_2__pAI(var this : int64; var p_m : int64; var p_offset : int64) : int64 {
+def JOGL10__m_glMultMatrixf_2__pAI__xfloatA_int(var this : int64; var p_m : int64; var p_offset : int64) : int64 {
     var l_m : int64 = p_m
     var l_offset : int64 = p_offset
-        jm_glMultMatrixf_2__hAI(JOGL10__uget_gl10(this), l_m, l_offset)
+        jm_glMultMatrixf_2__hAI__xfloatA_int(JOGL10__uget_gl10(this), l_m, l_offset)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glMultMatrixf_1__pO(var this : int64; var p_m : int64) : int64 {
+def JOGL10__m_glMultMatrixf_1__pO__xFloatBuffer(var this : int64; var p_m : int64) : int64 {
     var l_m : int64 = p_m
-        jm_glMultMatrixf_1__hO(JOGL10__uget_gl10(this), l_m)
+        jm_glMultMatrixf_1__hO__xFloatBuffer(JOGL10__uget_gl10(this), l_m)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -657,11 +657,11 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glNormalPointer_3__pIIO(var this : int64; var p_type : int64; var p_stride : int64; var p_pointer : int64) : int64 {
+def JOGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer(var this : int64; var p_type : int64; var p_stride : int64; var p_pointer : int64) : int64 {
     var l_type : int64 = p_type
     var l_stride : int64 = p_stride
     var l_pointer : int64 = p_pointer
-        jm_glNormalPointer_3__hIIO(JOGL10__uget_gl10(this), l_type, l_stride, l_pointer)
+        jm_glNormalPointer_3__hIIO__xint_int_Buffer(JOGL10__uget_gl10(this), l_type, l_stride, l_pointer)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -720,7 +720,7 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glReadPixels_7__pIIIIIIO(var this : int64; var p_x : int64; var p_y : int64; var p_width : int64; var p_height : int64; var p_format : int64; var p_type : int64; var p_pixels : int64) : int64 {
+def JOGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer(var this : int64; var p_x : int64; var p_y : int64; var p_width : int64; var p_height : int64; var p_format : int64; var p_type : int64; var p_pixels : int64) : int64 {
     var l_x : int64 = p_x
     var l_y : int64 = p_y
     var l_width : int64 = p_width
@@ -728,7 +728,7 @@ def JOGL10__m_glReadPixels_7__pIIIIIIO(var this : int64; var p_x : int64; var p_
     var l_format : int64 = p_format
     var l_type : int64 = p_type
     var l_pixels : int64 = p_pixels
-        jm_glReadPixels_7__hIIIIIIO(JOGL10__uget_gl10(this), l_x, l_y, l_width, l_height, l_format, l_type, l_pixels)
+        jm_glReadPixels_7__hIIIIIIO__xint_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this), l_x, l_y, l_width, l_height, l_format, l_type, l_pixels)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -832,12 +832,12 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glTexCoordPointer_4__pIIIO(var this : int64; var p_size : int64; var p_type : int64; var p_stride : int64; var p_pointer : int64) : int64 {
+def JOGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer(var this : int64; var p_size : int64; var p_type : int64; var p_stride : int64; var p_pointer : int64) : int64 {
     var l_size : int64 = p_size
     var l_type : int64 = p_type
     var l_stride : int64 = p_stride
     var l_pointer : int64 = p_pointer
-        jm_glTexCoordPointer_4__hIIIO(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer)
+        jm_glTexCoordPointer_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -853,28 +853,28 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glTexEnvfv_4__pIIAI(var this : int64; var p_target : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
+def JOGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int(var this : int64; var p_target : int64; var p_pname : int64; var p_params : int64; var p_offset : int64) : int64 {
     var l_target : int64 = p_target
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
     var l_offset : int64 = p_offset
-        jm_glTexEnvfv_4__hIIAI(JOGL10__uget_gl10(this), l_target, l_pname, l_params, l_offset)
+        jm_glTexEnvfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this), l_target, l_pname, l_params, l_offset)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glTexEnvfv_3__pIIO(var this : int64; var p_target : int64; var p_pname : int64; var p_params : int64) : int64 {
+def JOGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer(var this : int64; var p_target : int64; var p_pname : int64; var p_params : int64) : int64 {
     var l_target : int64 = p_target
     var l_pname : int64 = p_pname
     var l_params : int64 = p_params
-        jm_glTexEnvfv_3__hIIO(JOGL10__uget_gl10(this), l_target, l_pname, l_params)
+        jm_glTexEnvfv_3__hIIO__xint_int_FloatBuffer(JOGL10__uget_gl10(this), l_target, l_pname, l_params)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def JOGL10__m_glTexImage2D_9__pIIIIIIIIO(var this : int64; var p_target : int64; var p_level : int64; var p_internalformat : int64; var p_width : int64; var p_height : int64; var p_border : int64; var p_format : int64; var p_type : int64; var p_pixels : int64) : int64 {
+def JOGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(var this : int64; var p_target : int64; var p_level : int64; var p_internalformat : int64; var p_width : int64; var p_height : int64; var p_border : int64; var p_format : int64; var p_type : int64; var p_pixels : int64) : int64 {
     var l_target : int64 = p_target
     var l_level : int64 = p_level
     var l_internalformat : int64 = p_internalformat
@@ -884,7 +884,7 @@ def JOGL10__m_glTexImage2D_9__pIIIIIIIIO(var this : int64; var p_target : int64;
     var l_format : int64 = p_format
     var l_type : int64 = p_type
     var l_pixels : int64 = p_pixels
-        jm_glTexImage2D_9__hIIIIIIIIO(JOGL10__uget_gl10(this), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_format, l_type, l_pixels)
+        jm_glTexImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_format, l_type, l_pixels)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -910,7 +910,7 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO(var this : int64; var p_target : int64; var p_level : int64; var p_xoffset : int64; var p_yoffset : int64; var p_width : int64; var p_height : int64; var p_format : int64; var p_type : int64; var p_pixels : int64) : int64 {
+def JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(var this : int64; var p_target : int64; var p_level : int64; var p_xoffset : int64; var p_yoffset : int64; var p_width : int64; var p_height : int64; var p_format : int64; var p_type : int64; var p_pixels : int64) : int64 {
     var l_target : int64 = p_target
     var l_level : int64 = p_level
     var l_xoffset : int64 = p_xoffset
@@ -920,7 +920,7 @@ def JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO(var this : int64; var p_target : int
     var l_format : int64 = p_format
     var l_type : int64 = p_type
     var l_pixels : int64 = p_pixels
-        jm_glTexSubImage2D_9__hIIIIIIIIO(JOGL10__uget_gl10(this), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_type, l_pixels)
+        jm_glTexSubImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_type, l_pixels)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -936,12 +936,12 @@ return 0l
 }
     return 0l
 }
-def JOGL10__m_glVertexPointer_4__pIIIO(var this : int64; var p_size : int64; var p_type : int64; var p_stride : int64; var p_pointer : int64) : int64 {
+def JOGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer(var this : int64; var p_size : int64; var p_type : int64; var p_stride : int64; var p_pointer : int64) : int64 {
     var l_size : int64 = p_size
     var l_type : int64 = p_type
     var l_stride : int64 = p_stride
     var l_pointer : int64 = p_pointer
-        jm_glVertexPointer_4__hIIIO(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer)
+        jm_glVertexPointer_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer)
         if ((jexc != 0l)) {
 return 0l
 }

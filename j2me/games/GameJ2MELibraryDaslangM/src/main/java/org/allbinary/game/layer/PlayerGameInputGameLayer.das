@@ -49,11 +49,11 @@ def PlayerGameInputGameLayer__m_getPlayerGameInput_0(var this : int64) : int64 {
 def PlayerGameInputGameLayer__m_initInputProcessors_0(var this : int64) : int64 {
     return 0l
 }
-def PlayerGameInputGameLayer__m_processInput_1__pO(var this : int64; var p_myManager : int64) : int64 {
+def PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(var this : int64; var p_myManager : int64) : int64 {
     var l_myManager : int64 = p_myManager
     return 0l
 }
-def PlayerGameInputGameLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def PlayerGameInputGameLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

@@ -42,7 +42,7 @@ def NullReader__new_0() : int64 {
 def NullReader__m_read_0(var this : int64) : int64 {
         return ((-1l))
 }
-def NullReader__m_read_3__pAII(var this : int64; var p_cbuf : int64; var p_off : int64; var p_len : int64) : int64 {
+def NullReader__m_read_3__pAII__xcharA_int_int(var this : int64; var p_cbuf : int64; var p_off : int64; var p_len : int64) : int64 {
     var l_cbuf : int64 = p_cbuf
     var l_off : int64 = p_off
     var l_len : int64 = p_len

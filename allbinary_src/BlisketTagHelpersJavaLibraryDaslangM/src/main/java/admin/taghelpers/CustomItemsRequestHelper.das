@@ -136,7 +136,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_insert_1__hO(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), l_values)
+            jm_insert_1__hO__xBasicArrayList(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -205,7 +205,7 @@ def CustomItemsRequestHelper__m_update_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            jm_update_1__hO(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), l_values)
+            jm_update_1__hO__xHashMap(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), l_values)
             if ((jexc != 0l)) {
 break
 }

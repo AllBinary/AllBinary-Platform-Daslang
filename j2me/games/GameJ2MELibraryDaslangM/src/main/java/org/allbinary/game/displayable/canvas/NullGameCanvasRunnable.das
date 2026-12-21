@@ -72,7 +72,7 @@ def NullGameCanvasRunnable__m_processGameOver_0(var this : int64) : int64 {
 def NullGameCanvasRunnable__m_isGameOver_0(var this : int64) : int64 {
         return 0l
 }
-def NullGameCanvasRunnable__m_initCommands_1__pO(var this : int64; var p_cmdListener : int64) : int64 {
+def NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener(var this : int64; var p_cmdListener : int64) : int64 {
     var l_cmdListener : int64 = p_cmdListener
     return 0l
 }
@@ -82,29 +82,29 @@ def NullGameCanvasRunnable__m_getCurrentStateHashtable_0(var this : int64) : int
 def NullGameCanvasRunnable__m_getLoadStateHashtable_0(var this : int64) : int64 {
         return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
 }
-def NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(var this : int64; var p_hashtable : int64) : int64 {
+def NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable(var this : int64; var p_hashtable : int64) : int64 {
     var l_hashtable : int64 = p_hashtable
     return 0l
 }
 def NullGameCanvasRunnable__m_getType_0(var this : int64) : int64 {
         return ((-1l))
 }
-def NullGameCanvasRunnable__m_setGameState_1__pO(var this : int64; var p_gameState : int64) : int64 {
+def NullGameCanvasRunnable__m_setGameState_1__pO__xGameState(var this : int64; var p_gameState : int64) : int64 {
     var l_gameState : int64 = p_gameState
     return 0l
 }
 def NullGameCanvasRunnable__m_getGameState_0(var this : int64) : int64 {
         return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this))
 }
-def NullGameCanvasRunnable__m_itemStateChanged_1__pO(var this : int64; var p_item : int64) : int64 {
+def NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem(var this : int64; var p_item : int64) : int64 {
     var l_item : int64 = p_item
     return 0l
 }
-def NullGameCanvasRunnable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def NullGameCanvasRunnable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
-def NullGameCanvasRunnable__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
@@ -115,7 +115,7 @@ def NullGameCanvasRunnable__m_setRunning_1__pZ(var this : int64; var p_isRunning
     var l_isRunning : int64 = p_isRunning
     return 0l
 }
-def NullGameCanvasRunnable__m_setThread_1__pO(var this : int64; var p_thread : int64) : int64 {
+def NullGameCanvasRunnable__m_setThread_1__pO__xThread(var this : int64; var p_thread : int64) : int64 {
     var l_thread : int64 = p_thread
     return 0l
 }

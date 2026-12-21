@@ -54,19 +54,19 @@ def FileAuthenticationTag__m_setNewPassword_1__pS(var this : int64; var p_value 
         FileAuthenticationTag__uset_newPassword(this, l_value)
     return 0l
 }
-def FileAuthenticationTag__m_setRoles_1__pO(var this : int64; var p_values : int64) : int64 {
+def FileAuthenticationTag__m_setRoles_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         FileAuthenticationTag__uset_roles(this, l_values)
     return 0l
 }
-def FileAuthenticationTag__m_makeSessionValid_2__pOS(var this : int64; var p_storedRole : int64; var p_userName : int64) : int64 {
+def FileAuthenticationTag__m_makeSessionValid_2__pOS__xBasicUserRole_String(var this : int64; var p_storedRole : int64; var p_userName : int64) : int64 {
     var l_storedRole : int64 = p_storedRole
     var l_userName : int64 = p_userName
         jm_setAuthenticated_0(FileAuthenticationTag__uget_weblisketSession(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setRole_1__hO(FileAuthenticationTag__uget_weblisketSession(this), l_storedRole)
+        jm_setRole_1__hO__xBasicUserRole(FileAuthenticationTag__uget_weblisketSession(this), l_storedRole)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -109,12 +109,12 @@ return 0l
 }
 def FileAuthenticationTag__m_nextAttempt_0(var this : int64) : int64 {
         if (jt(jb((jt(jb((FileAuthenticationTag__uget_attemptsInteger(this) != 0l))) && jt(jb((jm_intValue_0(FileAuthenticationTag__uget_attemptsInteger(this)) > 0l))))))) {
-            jm_setAttempts_1__hO(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1(ji((jm_intValue_0(FileAuthenticationTag__uget_attemptsInteger(this)) + 1l))))
+            jm_setAttempts_1__hO__xInteger(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1(ji((jm_intValue_0(FileAuthenticationTag__uget_attemptsInteger(this)) + 1l))))
             if ((jexc != 0l)) {
 return 0l
 }
         } else {
-            jm_setAttempts_1__hO(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1(1l))
+            jm_setAttempts_1__hO__xInteger(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1(1l))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -474,7 +474,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    if (jt(jb((jt(jb((FileAuthenticationTag__uget_sessionUserName(this) != 0l))) && jt(jm_equals_1__hO(FileAuthenticationTag__uget_role(this), l_mustBeOfRole)))))) {
+                    if (jt(jb((jt(jb((FileAuthenticationTag__uget_sessionUserName(this) != 0l))) && jt(jm_equals_1__hO__xBasicUserRole(FileAuthenticationTag__uget_role(this), l_mustBeOfRole)))))) {
                         return jm_booleanValue_0(1l)
                     }
                     }
@@ -522,7 +522,7 @@ break
                     l_login = GLOBALS2__sget_LOGINFAILED()
                 }
                 if (jt(jb((jm_compareTo_1__hS(l_login, GLOBALS2__sget_LOGINSUCCESS()) == 0l)))) {
-                    jm_setAttempts_1__hO(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1(0l))
+                    jm_setAttempts_1__hO__xInteger(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1(0l))
                     if ((jexc != 0l)) {
 break
 }

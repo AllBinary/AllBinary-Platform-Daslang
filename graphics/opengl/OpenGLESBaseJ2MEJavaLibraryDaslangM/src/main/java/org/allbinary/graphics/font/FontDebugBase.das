@@ -48,19 +48,19 @@ def FontDebugBase__s_getInstance_0() : int64 {
     FontDebugBase__clinit()
         return FontDebugBase__sget_instanceBase()
 }
-def FontDebugBase__m_debugMetrics_4__pODOO(var this : int64; var p_currentFont : int64; var p_convertedTextSize : int64; var p_displayMetrics : int64; var p_stringBuffer : int64) : int64 {
+def FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker(var this : int64; var p_currentFont : int64; var p_convertedTextSize : int64; var p_displayMetrics : int64; var p_stringBuffer : int64) : int64 {
     var l_currentFont : int64 = p_currentFont
     var l_convertedTextSize : int64 = p_convertedTextSize
     var l_displayMetrics : int64 = p_displayMetrics
     var l_stringBuffer : int64 = p_stringBuffer
     return 0l
 }
-def FontDebugBase__m_debugDpi_2__pIO(var this : int64; var p_densityDpi : int64; var p_stringBuffer : int64) : int64 {
+def FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker(var this : int64; var p_densityDpi : int64; var p_stringBuffer : int64) : int64 {
     var l_densityDpi : int64 = p_densityDpi
     var l_stringBuffer : int64 = p_stringBuffer
     return 0l
 }
-def FontDebugBase__m_debugDimension_4__pODIO(var this : int64; var p_currentFont : int64; var p_convertedTextSize : int64; var p_longestDimensionTotalPixels : int64; var p_stringBuffer : int64) : int64 {
+def FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker(var this : int64; var p_currentFont : int64; var p_convertedTextSize : int64; var p_longestDimensionTotalPixels : int64; var p_stringBuffer : int64) : int64 {
     var l_currentFont : int64 = p_currentFont
     var l_convertedTextSize : int64 = p_convertedTextSize
     var l_longestDimensionTotalPixels : int64 = p_longestDimensionTotalPixels

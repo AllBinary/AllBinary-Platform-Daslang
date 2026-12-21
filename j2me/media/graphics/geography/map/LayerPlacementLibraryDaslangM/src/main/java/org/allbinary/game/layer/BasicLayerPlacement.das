@@ -45,7 +45,7 @@ def BasicLayerPlacement__m_getHeight_0(var this : int64) : int64 {
 def BasicLayerPlacement__m_getLayerType_0(var this : int64) : int64 {
         return BasicLayerPlacement__uget_layerType(this)
 }
-def BasicLayerPlacement__m_setLayerType_1__pO(var this : int64; var p_layerType : int64) : int64 {
+def BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType(var this : int64; var p_layerType : int64) : int64 {
     var l_layerType : int64 = p_layerType
         BasicLayerPlacement__uset_layerType(this, l_layerType)
     return 0l

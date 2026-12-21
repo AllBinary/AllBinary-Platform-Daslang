@@ -28,7 +28,7 @@ def ImageArrayRotationAnimationCacheableInterfaceFactory__new_0() : int64 {
     }
     return this
 }
-def ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO(var this : int64; var p_key : int64) : int64 {
+def ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
         return ImageArrayRotationAnimationCacheable__new_2(l_key, AnimationBehavior__s_getInstance_0())
 }

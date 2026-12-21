@@ -48,7 +48,7 @@ def SpriteFactory__s_getInstance_0() : int64 {
     SpriteFactory__clinit()
         return SpriteFactory__sget_instance()
 }
-def SpriteFactory__m_createSprite_3__pOII(var this : int64; var p_image : int64; var p_frameWidth : int64; var p_frameHeight : int64) : int64 {
+def SpriteFactory__m_createSprite_3__pOII__xImage_int_int(var this : int64; var p_image : int64; var p_frameWidth : int64; var p_frameHeight : int64) : int64 {
     var l_image : int64 = p_image
     var l_frameWidth : int64 = p_frameWidth
     var l_frameHeight : int64 = p_frameHeight

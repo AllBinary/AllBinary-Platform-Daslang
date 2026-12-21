@@ -64,7 +64,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jr_aset(l_bufferedImageArray, l_index, jm_createScreenCapture_1__hO(l_inputRobotInterface, l_rectScreenSize))
+        jr_aset(l_bufferedImageArray, l_index, jm_createScreenCapture_1__hO__xRectangle(l_inputRobotInterface, l_rectScreenSize))
         if ((jexc != 0l)) {
 return 0l
 }

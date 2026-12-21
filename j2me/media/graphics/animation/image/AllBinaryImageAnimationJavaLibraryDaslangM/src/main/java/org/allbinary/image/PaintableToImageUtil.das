@@ -52,7 +52,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(l_paintableInterface, l_graphics)
+        jm_paint_1__hO__xGraphics(l_paintableInterface, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -39,11 +39,11 @@ def InputPersistance__new_1(var p_name : int64) : int64 {
     }
     return this
 }
-def InputPersistance__m_loadAll_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         var l_recordStore : int64 = NullRecordStore__sget_NULL_RECORD_STORE()
         while (true) {
-            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1l)
+            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1l)
             if ((jexc != 0l)) {
 break
 }
@@ -92,7 +92,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                l_recordAsBytes = jm_getRecord_2__hOI(InputPersistance__uget_tsUtil(this), l_recordStore, l_id)
+                l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(InputPersistance__uget_tsUtil(this), l_recordStore, l_id)
                 if ((jexc != 0l)) {
 break
 }
@@ -192,7 +192,7 @@ break
                             }
                         } else {
                         }
-                        jm_put_2__hOO(l_hashtable, l_input, l_gameActionInput)
+                        jm_put_2__hOO__xInput_Input(l_hashtable, l_input, l_gameActionInput)
                         if ((jexc != 0l)) {
 break
 }
@@ -200,7 +200,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_add_1__hO(InputPersistance__uget_valueList(this), l_hashtable)
+                    jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable)
                     if ((jexc != 0l)) {
 break
 }
@@ -246,7 +246,7 @@ return 0l
 }
     return 0l
 }
-def InputPersistance__m_save_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_hashtable : int64) : int64 {
+def InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(var this : int64; var p_abeClientInformation : int64; var p_hashtable : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_hashtable : int64 = p_hashtable
         var l_recordStore : int64 = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -255,11 +255,11 @@ def InputPersistance__m_save_2__pOO(var this : int64; var p_abeClientInformation
             if ((jexc != 0l)) {
 break
 }
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
             if ((jexc != 0l)) {
 break
 }
-            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1l)
+            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1l)
             if ((jexc != 0l)) {
 break
 }
@@ -283,7 +283,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_inputObjectArray : int64 = jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(this), l_hashtable)
+            var l_inputObjectArray : int64 = jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(this), l_hashtable)
             if ((jexc != 0l)) {
 break
 }
@@ -303,7 +303,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                l_list = jm_get_1__hO(l_hashtable, jr_aget(l_inputObjectArray, l_index))
+                l_list = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_inputObjectArray, l_index))
                 if ((jexc != 0l)) {
 break
 }
@@ -356,7 +356,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0l, jr_alen(l_savedGameBytes))
+            jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0l, jr_alen(l_savedGameBytes))
             if ((jexc != 0l)) {
 break
 }

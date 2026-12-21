@@ -40,7 +40,7 @@ def HudGraphicsPosition__init_2(var this : int64; var p_point : int64; var p_anc
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setPoint_1__hO(this, l_point)
+        jm_setPoint_1__hO__xGPoint(this, l_point)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -66,7 +66,7 @@ def HudGraphicsPosition__m_setAnchor_1__pI(var this : int64; var p_anchor : int6
 def HudGraphicsPosition__m_getPoint_0(var this : int64) : int64 {
         return HudGraphicsPosition__uget_point(this)
 }
-def HudGraphicsPosition__m_setPoint_1__pO(var this : int64; var p_point : int64) : int64 {
+def HudGraphicsPosition__m_setPoint_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         HudGraphicsPosition__uset_point(this, l_point)
     return 0l

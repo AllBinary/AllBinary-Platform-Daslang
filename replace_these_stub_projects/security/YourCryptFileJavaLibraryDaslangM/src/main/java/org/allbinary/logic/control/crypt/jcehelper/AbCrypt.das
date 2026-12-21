@@ -31,15 +31,15 @@ def AbCrypt__new_2(var p_algorithm : int64; var p_key : int64) : int64 {
     }
     return this
 }
-def AbCrypt__m_encrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def AbCrypt__m_encrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         return 0l
 }
-def AbCrypt__m_decrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def AbCrypt__m_decrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         return 0l
 }
-def AbCrypt__m_mutilate_1__pA(var this : int64; var p_array : int64) : int64 {
+def AbCrypt__m_mutilate_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         return 0l
 }

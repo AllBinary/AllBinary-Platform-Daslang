@@ -50,11 +50,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0l), jr_str("shutdown"))
+        jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0l), jr_str("shutdown"))
         if ((jexc != 0l)) {
 return 0l
 }
-        AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface)
+        AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }

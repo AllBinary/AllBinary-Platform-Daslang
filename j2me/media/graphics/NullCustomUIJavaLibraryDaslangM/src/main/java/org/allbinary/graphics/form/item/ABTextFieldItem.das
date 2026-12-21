@@ -62,11 +62,11 @@ def ABTextFieldItem__m_setFocus_1__pZ(var this : int64; var p_state : int64) : i
 def ABTextFieldItem__m_getFontHeight_0(var this : int64) : int64 {
         return jm_getHeight_0(ABTextFieldItem__uget_font(this))
 }
-def ABTextFieldItem__m_setBackgroundBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
     return 0l
 }
-def ABTextFieldItem__m_setForegroundBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
     return 0l
 }

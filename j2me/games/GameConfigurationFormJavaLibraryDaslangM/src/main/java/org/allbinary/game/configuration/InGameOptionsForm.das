@@ -71,7 +71,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -86,7 +86,7 @@ def InGameOptionsForm__new_4(var p_commandListener : int64; var p_title : int64;
     }
     return this
 }
-def InGameOptionsForm__m_initCommands_1__pO(var this : int64; var p_cmdListener : int64) : int64 {
+def InGameOptionsForm__m_initCommands_1__pO__xCommandListener(var this : int64; var p_cmdListener : int64) : int64 {
     var l_cmdListener : int64 = p_cmdListener
         jm_removeAllCommands_0(this)
         if ((jexc != 0l)) {
@@ -100,7 +100,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if ((jexc != 0l)) {
 return 0l
 }

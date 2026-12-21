@@ -41,7 +41,7 @@ def FlockingAI__new_3(var p_hashtable : int64; var p_ownerLayerInterface : int64
     }
     return this
 }
-def FlockingAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         var l_maxDistance : int64 = 0l
         var l_farAllbinaryLayer : int64 = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
@@ -61,12 +61,12 @@ return 0l
         var l_ownerLayerInterface : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N80907 : bool = true
+            var jfirst_N80913 : bool = true
             while (true) {
-                if ((!jfirst_N80907)) {
+                if ((!jfirst_N80913)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N80907 = false
+                jfirst_N80913 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -75,7 +75,7 @@ return 0l
 break
 }
             if (jt(jb((jm_getType_0(l_allBinaryLayer) != WeaponLayer__s_getStaticType_0())))) {
-                var l_distance : int64 = jm_getXYDistance_1__hO(this, l_allBinaryLayer)
+                var l_distance : int64 = jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer)
                 if ((jexc != 0l)) {
 break
 }
@@ -123,7 +123,7 @@ return 0l
         }
     return 0l
 }
-def FlockingAI__m_getXYDistance_1__pO(var this : int64; var p_allBinaryLayer : int64) : int64 {
+def FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer(var this : int64; var p_allBinaryLayer : int64) : int64 {
     var l_allBinaryLayer : int64 = p_allBinaryLayer
         var l_ownerLayerInterface : int64 = jm_getOwnerLayerInterface_0(this)
         if ((jexc != 0l)) {

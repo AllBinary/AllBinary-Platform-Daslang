@@ -50,7 +50,7 @@ def AbstractInputAutomationFactory__init_2(var this : int64; var p_name : int64;
         if ((jexc != 0l)) {
 return 0l
 }
-        AbstractInputAutomationFactory__uset_helpSet(this, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url))
+        AbstractInputAutomationFactory__uset_helpSet(this, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -98,7 +98,7 @@ def TextNotificationUtil__m_fire_1__pS(var this : int64; var p_message : int64) 
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent)
+        jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent)
         if ((jexc != 0l)) {
 return 0l
 }

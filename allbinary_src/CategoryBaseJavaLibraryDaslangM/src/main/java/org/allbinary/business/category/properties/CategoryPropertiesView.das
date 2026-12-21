@@ -32,7 +32,7 @@ def CategoryPropertiesView__new_1(var p_categoryPropertiesInterface : int64) : i
     }
     return this
 }
-def CategoryPropertiesView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def CategoryPropertiesView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_categoryNode : int64 = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0()))
         if ((jexc != 0l)) {

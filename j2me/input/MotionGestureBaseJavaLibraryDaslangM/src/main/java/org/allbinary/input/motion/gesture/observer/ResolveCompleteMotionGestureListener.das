@@ -31,7 +31,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
+        jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -46,7 +46,7 @@ def ResolveCompleteMotionGestureListener__new_0() : int64 {
     }
     return this
 }
-def ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(var this : int64; var p_list : int64) : int64 {
+def ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_configuration : int64 = MotionGestureConfigurationFactory__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -75,12 +75,12 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jb((jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1l)))) {
+            if (jt(jb((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) == 1l)))) {
                 var l_completeMotionGestureInputEvent : int64 = jm_getCommandAction_0(l_association)
                 if ((jexc != 0l)) {
 break
 }
-                jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
+                jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
                 if ((jexc != 0l)) {
 break
 }

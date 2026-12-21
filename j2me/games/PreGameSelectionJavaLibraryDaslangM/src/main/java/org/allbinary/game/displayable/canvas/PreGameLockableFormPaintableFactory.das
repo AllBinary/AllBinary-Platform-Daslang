@@ -32,7 +32,7 @@ def PreGameLockableFormPaintableFactory__new_1(var p_lockedIndex : int64) : int6
     }
     return this
 }
-def PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(var this : int64; var p_paintableForm : int64) : int64 {
+def PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(var this : int64; var p_paintableForm : int64) : int64 {
     var l_paintableForm : int64 = p_paintableForm
         return PreGameLockablePaintable__new_2(l_paintableForm, PreGameLockableFormPaintableFactory__uget_lockedIndex(this))
 }

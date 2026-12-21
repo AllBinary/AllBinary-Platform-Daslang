@@ -44,7 +44,7 @@ def MultiPlayerGameFeatureFactory__new_0() : int64 {
     }
     return this
 }
-def MultiPlayerGameFeatureFactory__m_addCommands_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
     return 0l
 }

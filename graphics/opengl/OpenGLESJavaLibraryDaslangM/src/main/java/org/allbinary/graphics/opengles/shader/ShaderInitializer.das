@@ -48,7 +48,7 @@ def ShaderInitializer__s_getInstance_0() : int64 {
     ShaderInitializer__clinit()
         return ShaderInitializer__sget_instance()
 }
-def ShaderInitializer__m_init_3__pOAA(var this : int64; var p_gl : int64; var p_shader : int64; var p_attributeArray : int64) : int64 {
+def ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA(var this : int64; var p_gl : int64; var p_shader : int64; var p_attributeArray : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_shader : int64 = p_shader
     var l_attributeArray : int64 = p_attributeArray

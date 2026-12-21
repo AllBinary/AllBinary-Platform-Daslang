@@ -50,7 +50,7 @@ def FullScreenPaintable__new_0() : int64 {
     }
     return this
 }
-def FullScreenPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def FullScreenPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -70,9 +70,9 @@ return 0l
 }
     return 0l
 }
-def FullScreenPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def FullScreenPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(FullScreenPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(FullScreenPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

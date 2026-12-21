@@ -44,11 +44,11 @@ def ScrollMapEventHandler__s_getInstance_0() : int64 {
     ScrollMapEventHandler__clinit()
         return ScrollMapEventHandler__sget_SINGLETON()
 }
-def ScrollMapEventHandler__m_process_2__pOO(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
+def ScrollMapEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     var l_eventListenerInterface : int64 = p_eventListenerInterface
         var l_scrollMapEventListenerInterface : int64 = (l_eventListenerInterface)
-        jm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface, l_eventObject)
+        jm_onMoveEvent_1__hO__xScrollMapEvent(l_scrollMapEventListenerInterface, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }

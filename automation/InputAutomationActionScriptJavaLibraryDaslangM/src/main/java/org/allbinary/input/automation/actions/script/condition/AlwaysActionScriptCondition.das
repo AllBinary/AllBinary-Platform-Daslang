@@ -60,7 +60,7 @@ return 0l
 break
 }
                 if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), AlwaysActionScriptConditionData__sget_IS_ON()) == 0l)))) {
-                    var l_booleanString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_booleanString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -158,9 +158,9 @@ return 0l
 }
         return l_hashMap
 }
-def AlwaysActionScriptCondition__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this, l_document)
+        var l_node : int64 = BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this, l_document)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -170,10 +170,10 @@ return 0l
 }
         return l_node
 }
-def AlwaysActionScriptCondition__m_shouldProcess_1__pO(var this : int64; var p_frame : int64) : int64 {
+def AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         if (jt(jm_isIsOn_0(this))) {
-            return BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this, l_frame)
+            return BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this, l_frame)
         }
         return 0l
 }

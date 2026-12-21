@@ -28,7 +28,7 @@ def TileMapPlacementVisitor__new_0() : int64 {
     }
     return this
 }
-def TileMapPlacementVisitor__m_visit_2__pOA(var this : int64; var p_lastMap : int64; var p_mapData : int64) : int64 {
+def TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(var this : int64; var p_lastMap : int64; var p_mapData : int64) : int64 {
     var l_lastMap : int64 = p_lastMap
     var l_mapData : int64 = p_mapData
     return 0l

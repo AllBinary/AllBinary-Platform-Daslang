@@ -126,7 +126,7 @@ return 0l
 }
     return 0l
 }
-def InitInfo__m_set_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def InitInfo__m_set_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         while (true) {
             InitInfo__uset_testing(this, jm_get_1__hS(l_hashMap, InitInfo__uget_TESTING(this)))
@@ -281,21 +281,21 @@ def InitInfo__m_setTesting_1__pS(var this : int64; var p_value : int64) : int64 
         InitInfo__uset_testing(this, l_value)
     return 0l
 }
-def InitInfo__m_setTestHtmlPath_1__pO(var this : int64; var p_value : int64) : int64 {
+def InitInfo__m_setTestHtmlPath_1__pO__xAbPath(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         InitInfo__uset_testHtmlPath(this, l_value)
     return 0l
 }
-def InitInfo__m_setMainPath_1__pO(var this : int64; var p_value : int64) : int64 {
+def InitInfo__m_setMainPath_1__pO__xAbPath(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         InitInfo__uset_mainPath(this, l_value)
     return 0l
 }
-def InitInfo__m_isMainPathValid_1__pO(var this : int64; var p_abPath : int64) : int64 {
+def InitInfo__m_isMainPathValid_1__pO__xAbPath(var this : int64; var p_abPath : int64) : int64 {
     var l_abPath : int64 = p_abPath
         return 1l
 }
-def InitInfo__m_isTestHtmlPathValid_1__pO(var this : int64; var p_abPath : int64) : int64 {
+def InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath(var this : int64; var p_abPath : int64) : int64 {
     var l_abPath : int64 = p_abPath
         return 1l
 }

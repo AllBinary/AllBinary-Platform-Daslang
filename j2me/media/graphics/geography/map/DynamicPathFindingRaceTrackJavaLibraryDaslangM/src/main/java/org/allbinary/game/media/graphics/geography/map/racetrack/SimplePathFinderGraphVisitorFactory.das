@@ -36,7 +36,7 @@ def SimplePathFinderGraphVisitorFactory__new_3(var p_edgeMinimum : int64; var p_
     }
     return this
 }
-def SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO(var this : int64; var p_geographicMapInterface : int64) : int64 {
+def SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap(var this : int64; var p_geographicMapInterface : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
         return BasePathFinderGraphVisitor__new_4(l_geographicMapInterface, SimplePathFinderGraphVisitorFactory__uget_edgeMinimum(this), SimplePathFinderGraphVisitorFactory__uget_minPathWeight(this), SimplePathFinderGraphVisitorFactory__uget_maxPathWeight(this))
 }

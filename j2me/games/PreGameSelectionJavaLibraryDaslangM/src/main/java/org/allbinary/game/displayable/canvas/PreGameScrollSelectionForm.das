@@ -34,7 +34,7 @@ def PreGameScrollSelectionForm__new_5(var p_title : int64; var p_items : int64; 
     }
     return this
 }
-def PreGameScrollSelectionForm__m_init_1__pO(var this : int64; var p_rectangle : int64) : int64 {
+def PreGameScrollSelectionForm__m_init_1__pO__xRectangle(var this : int64; var p_rectangle : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
         ScrollCurrentSelectionForm__m_init_2__hOU(this, l_rectangle, jgetf_TEMP_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()))
         if ((jexc != 0l)) {

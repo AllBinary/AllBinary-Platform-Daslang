@@ -136,9 +136,9 @@ return 0l
         }
     return 0l
 }
-def HealthHudWidget__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def HealthHudWidget__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -154,7 +154,7 @@ return 0l
                     break
                 }
             if (jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this))))) {
-                jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
+                jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
                 if ((jexc != 0l)) {
 break
 }
@@ -166,7 +166,7 @@ return 0l
 }
     return 0l
 }
-def HealthHudWidget__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def HealthHudWidget__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

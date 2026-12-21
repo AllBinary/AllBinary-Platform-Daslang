@@ -43,16 +43,16 @@ def PreResourceImageUtil__s_getInstance_0() : int64 {
     PreResourceImageUtil__clinit()
         return PreResourceImageUtil__sget_instance()
 }
-def PreResourceImageUtil__m_encapsulate_1__pO(var this : int64; var p_image : int64) : int64 {
+def PreResourceImageUtil__m_encapsulate_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         return l_image
 }
-def PreResourceImageUtil__m_updateGL_2__pOO(var this : int64; var p_gl : int64; var p_image : int64) : int64 {
+def PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image(var this : int64; var p_gl : int64; var p_image : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_image : int64 = p_image
     return 0l
 }
-def PreResourceImageUtil__m_update_2__pOO(var this : int64; var p_graphics : int64; var p_image : int64) : int64 {
+def PreResourceImageUtil__m_update_2__pOO__xGraphics_Image(var this : int64; var p_graphics : int64; var p_image : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_image : int64 = p_image
     return 0l

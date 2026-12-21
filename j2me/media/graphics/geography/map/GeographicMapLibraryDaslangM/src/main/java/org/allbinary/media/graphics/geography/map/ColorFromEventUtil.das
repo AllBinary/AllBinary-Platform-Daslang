@@ -52,7 +52,7 @@ def ColorFromEventUtil__s_getInstance_0() : int64 {
     ColorFromEventUtil__clinit()
         return ColorFromEventUtil__sget_instance()
 }
-def ColorFromEventUtil__m_getForegroundColor_1__pO(var this : int64; var p_gameCanvasInterface : int64) : int64 {
+def ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas(var this : int64; var p_gameCanvasInterface : int64) : int64 {
     var l_gameCanvasInterface : int64 = p_gameCanvasInterface
         var l_color : int64 = ColorFromEventUtil__uget_YELLOW(this)
         var l_geographicMapCompositeInterface : int64 = jm_getLayerManager_0(l_gameCanvasInterface)

@@ -43,7 +43,7 @@ def AnimationFrameToImageUtil__s_getInstance_0() : int64 {
     AnimationFrameToImageUtil__clinit()
         return AnimationFrameToImageUtil__sget_instance()
 }
-def AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(var this : int64; var p_width : int64; var p_height : int64; var p_animationInterface : int64) : int64 {
+def AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(var this : int64; var p_width : int64; var p_height : int64; var p_animationInterface : int64) : int64 {
     var l_width : int64 = p_width
     var l_height : int64 = p_height
     var l_animationInterface : int64 = p_animationInterface
@@ -61,7 +61,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0l, 0l)
+        jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -71,7 +71,7 @@ return 0l
 }
         return l_image
 }
-def AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(var this : int64; var p_width : int64; var p_height : int64; var p_animationInterface : int64) : int64 {
+def AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(var this : int64; var p_width : int64; var p_height : int64; var p_animationInterface : int64) : int64 {
     var l_width : int64 = p_width
     var l_height : int64 = p_height
     var l_animationInterface : int64 = p_animationInterface
@@ -83,7 +83,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0l, 0l)
+        jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0l, 0l)
         if ((jexc != 0l)) {
 return 0l
 }

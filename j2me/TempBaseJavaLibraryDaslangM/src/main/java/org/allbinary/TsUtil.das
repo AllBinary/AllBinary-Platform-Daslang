@@ -51,11 +51,11 @@ def TsUtil__m_intBitsToFloat_1__pI(var this : int64; var p_bits : int64) : int64
     var l_bits : int64 = p_bits
         return Float__s_intBitsToFloat_1__hI(l_bits)
 }
-def TsUtil__m_hashCode_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def TsUtil__m_hashCode_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         return jm_hashCode_0(l_anyType)
 }
-def TsUtil__m_waitFor_2__pOL(var this : int64; var p_any : int64; var p_timeoutMillis : int64) : int64 {
+def TsUtil__m_waitFor_2__pOL__xAny_long(var this : int64; var p_any : int64; var p_timeoutMillis : int64) : int64 {
     var l_any : int64 = p_any
     var l_timeoutMillis : int64 = p_timeoutMillis
         var l_anyType : int64 = l_any

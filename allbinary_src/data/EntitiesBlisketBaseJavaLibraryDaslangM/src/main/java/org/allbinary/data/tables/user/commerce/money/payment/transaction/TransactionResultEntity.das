@@ -50,7 +50,7 @@ def TransactionResultEntity__m_remove_2__pSS(var this : int64; var p_userName : 
             if ((jexc != 0l)) {
 break
 }
-            jm_put_2__hSO(l_whereHashMap, OrderData__sget_ID(), l_orderNumber)
+            jm_put_2__hSO__xString_String(l_whereHashMap, OrderData__sget_ID(), l_orderNumber)
             if ((jexc != 0l)) {
 break
 }
@@ -58,7 +58,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap)
+            AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_whereHashMap)
             if ((jexc != 0l)) {
 break
 }
@@ -85,7 +85,7 @@ return 0l
 }
     return 0l
 }
-def TransactionResultEntity__m_add_3__pSSO(var this : int64; var p_userName : int64; var p_orderNumber : int64; var p_transactionResultInterface : int64) : int64 {
+def TransactionResultEntity__m_add_3__pSSO__xString_String_TransactionResultInterface(var this : int64; var p_userName : int64; var p_orderNumber : int64; var p_transactionResultInterface : int64) : int64 {
     var l_userName : int64 = p_userName
     var l_orderNumber : int64 = p_orderNumber
     var l_transactionResultInterface : int64 = p_transactionResultInterface
@@ -122,7 +122,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -164,7 +164,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_resultHashMap = AbSqlBean__m_getRow_1__hO(this, l_updateKeyAndValue)
+            l_resultHashMap = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_updateKeyAndValue)
             if ((jexc != 0l)) {
 break
 }

@@ -43,7 +43,7 @@ def NullWriter__m_write_1__pI(var this : int64; var p_c : int64) : int64 {
     var l_c : int64 = p_c
     return 0l
 }
-def NullWriter__m_write_3__pAII(var this : int64; var p_cbuf : int64; var p_off : int64; var p_len : int64) : int64 {
+def NullWriter__m_write_3__pAII__xcharA_int_int(var this : int64; var p_cbuf : int64; var p_off : int64; var p_len : int64) : int64 {
     var l_cbuf : int64 = p_cbuf
     var l_off : int64 = p_off
     var l_len : int64 = p_len

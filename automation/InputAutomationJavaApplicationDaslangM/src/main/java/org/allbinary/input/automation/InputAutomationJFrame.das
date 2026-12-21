@@ -57,7 +57,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        InputAutomationJFrame__uset_helpSet(this, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url))
+        InputAutomationJFrame__uset_helpSet(this, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -88,7 +88,7 @@ def InputAutomationJFrame__new_0() : int64 {
     }
     return this
 }
-def InputAutomationJFrame__m_helpSetAdded_1__pO(var this : int64; var p_helpSetEvent : int64) : int64 {
+def InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent(var this : int64; var p_helpSetEvent : int64) : int64 {
     var l_helpSetEvent : int64 = p_helpSetEvent
         jm_add_1__hU(InputAutomationJFrame__uget_helpSet(this), jm_getHelpSet_0(l_helpSetEvent))
         if ((jexc != 0l)) {
@@ -96,7 +96,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_helpSetRemoved_1__pO(var this : int64; var p_helpSetEvent : int64) : int64 {
+def InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent(var this : int64; var p_helpSetEvent : int64) : int64 {
     var l_helpSetEvent : int64 = p_helpSetEvent
         jm_remove_1__hU(InputAutomationJFrame__uget_helpSet(this), jm_getHelpSet_0(l_helpSetEvent))
         if ((jexc != 0l)) {
@@ -219,7 +219,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), Dimension__new_2(200l, 100l))
+        jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), Dimension__new_2(200l, 100l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -231,11 +231,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(jm_getContentPane_0(InputAutomationJFrame__uget_noModuleSelectedJDialog(this)), l_noModuleSelectedJDialogLayout)
+        jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(InputAutomationJFrame__uget_noModuleSelectedJDialog(this)), l_noModuleSelectedJDialogLayout)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setHorizontalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout)), InputAutomationJFrame__uget_noModuleSelectedJLabel(this)), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())))
+        jm_setHorizontalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_1__hO__xJLabel(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout)), InputAutomationJFrame__uget_noModuleSelectedJLabel(this)), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -247,7 +247,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMinimumSize_1__hO(this, Dimension__new_2(325l, 215l))
+        jm_setMinimumSize_1__hO__xDimension(this, Dimension__new_2(325l, 215l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -255,23 +255,23 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        InputAutomationJFrame__u_addWindowFocusListener_1__hO(this, InputAutomationJFrame_1__new_1(this))
+        InputAutomationJFrame__u_addWindowFocusListener_1__hO__xWindowFocusListener(this, InputAutomationJFrame_1__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        InputAutomationJFrame__u_addFocusListener_1__hO(this, InputAutomationJFrame_2__new_1(this))
+        InputAutomationJFrame__u_addFocusListener_1__hO__xFocusAdapter(this, InputAutomationJFrame_2__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), Dimension__new_2(320l, 200l))
+        jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), Dimension__new_2(320l, 200l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJList(this), Dimension__new_2(200l, 0l))
+        jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_inputAutomationModuleJList(this), Dimension__new_2(200l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addListSelectionListener_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJList(this), InputAutomationJFrame_3__new_1(this))
+        jm_addListSelectionListener_1__hO__xListSelectionListener(InputAutomationJFrame__uget_inputAutomationModuleJList(this), InputAutomationJFrame_3__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -283,7 +283,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJPanel(this), l_inputAutomationModuleJPanelLayout)
+        jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__uget_inputAutomationModuleJPanel(this), l_inputAutomationModuleJPanelLayout)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -295,7 +295,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addTab_2__hSO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str("Modules"), InputAutomationJFrame__uget_inputAutomationModuleJPanel(this))
+        jm_addTab_2__hSO__xString_JPanel(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str("Modules"), InputAutomationJFrame__uget_inputAutomationModuleJPanel(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -303,7 +303,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this), l_automationModuleConfigurationJPanelLayout)
+        jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this), l_automationModuleConfigurationJPanelLayout)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -315,7 +315,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addTab_2__hSO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str("Configuration"), InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this))
+        jm_addTab_2__hSO__xString_JPanel(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str("Configuration"), InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -331,7 +331,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(InputAutomationJFrame__uget_startJMenuItem(this), InputAutomationJFrame_4__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_startJMenuItem(this), InputAutomationJFrame_4__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -343,7 +343,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(InputAutomationJFrame__uget_stopJMenuItem(this), InputAutomationJFrame_5__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_stopJMenuItem(this), InputAutomationJFrame_5__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -359,7 +359,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(InputAutomationJFrame__uget_optionsJMenu(this), InputAutomationJFrame_6__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_optionsJMenu(this), InputAutomationJFrame_6__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -375,7 +375,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this), InputAutomationJFrame_7__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this), InputAutomationJFrame_7__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -395,7 +395,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(InputAutomationJFrame__uget_helpJMenuItem(this), InputAutomationJFrame_8__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_helpJMenuItem(this), InputAutomationJFrame_8__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -407,7 +407,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(InputAutomationJFrame__uget_updatesJMenuItem(this), InputAutomationJFrame_9__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_updatesJMenuItem(this), InputAutomationJFrame_9__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -419,7 +419,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(InputAutomationJFrame__uget_subscriptionJMenuItem(this), InputAutomationJFrame_10__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_subscriptionJMenuItem(this), InputAutomationJFrame_10__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -431,7 +431,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(InputAutomationJFrame__uget_modulesJMenuItem(this), InputAutomationJFrame_11__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_modulesJMenuItem(this), InputAutomationJFrame_11__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -443,7 +443,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(InputAutomationJFrame__uget_aboutJMenuItem(this), InputAutomationJFrame_12__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_aboutJMenuItem(this), InputAutomationJFrame_12__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -463,7 +463,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(InputAutomationJFrame__u_getContentPane_0(this), l_layout)
+        jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__u_getContentPane_0(this), l_layout)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -481,7 +481,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
             jm_browse_1__hO(Desktop__s_getDesktop_0(), InputAutomationJFrame__uget_uri(this))
@@ -503,7 +503,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
             jm_browse_1__hO(Desktop__s_getDesktop_0(), InputAutomationJFrame__uget_uri(this))
@@ -525,7 +525,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         var l_textJDialog : int64 = BasicTextJDialog__new_1(jr_str("Copyright (c) 2002-2007 AllBinary"))
         if ((jexc != 0l)) {
@@ -541,7 +541,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
             jm_start_0(DesktopBundle__new_0())
@@ -563,7 +563,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_show_1__hO(JavaHelpUtil__s_getInstance_0(), InputAutomationJFrame__uget_helpSet(this))
         if ((jexc != 0l)) {
@@ -571,15 +571,15 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def InputAutomationJFrame__m_formWindowLostFocus_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_str("Nothing"), this, jr_str("focusLost"))
         if ((jexc != 0l)) {
@@ -587,7 +587,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_formWindowGainedFocus_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         if (jt(jm_isSelected_0(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this)))) {
             jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_str("Stopping"), this, jr_str("focusGained"))
@@ -603,15 +603,15 @@ return 0l
         }
     return 0l
 }
-def InputAutomationJFrame__m_formFocusLost_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def InputAutomationJFrame__m_formFocusGained_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
-def InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
             var l_gameAutomationRobotModuleNameString : int64 = jm_getSelectedValue_0(InputAutomationJFrame__uget_inputAutomationModuleJList(this))
@@ -672,7 +672,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         if (jt(jb((InputAutomationJFrame__uget_runnableInterface(this) != 0l)))) {
             jm_setRunning_1__hZ(InputAutomationJFrame__uget_runnableInterface(this), 0l)
@@ -691,7 +691,7 @@ return 0l
         }
     return 0l
 }
-def InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         while (true) {
             jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_str("Starting"), this, jr_str("startJMenuItemActionPerformed"))
@@ -786,7 +786,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        URLGLOBALS__s_init_1__hO(l_appUrlGlobals)
+        URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -794,7 +794,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        EventQueue__s_invokeLater_1__hO(InputAutomationJFrame_13__new_2(0l, l_inputAutomationBundleActivatorListenerInterface))
+        EventQueue__s_invokeLater_1__hO__xARunnable(InputAutomationJFrame_13__new_2(0l, l_inputAutomationBundleActivatorListenerInterface))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -812,12 +812,12 @@ return 0l
 def InputAutomationJFrame__m_getAutomationModuleConfigurationJPanel_0(var this : int64) : int64 {
         return InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this)
 }
-def InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO(var this : int64; var p_automationModuleConfigurationJPanel : int64) : int64 {
+def InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel(var this : int64; var p_automationModuleConfigurationJPanel : int64) : int64 {
     var l_automationModuleConfigurationJPanel : int64 = p_automationModuleConfigurationJPanel
         InputAutomationJFrame__uset_automationModuleConfigurationJPanel(this, l_automationModuleConfigurationJPanel)
     return 0l
 }
-def InputAutomationJFrame__m_onAdd_1__pO(var this : int64; var p_inputAutomationRobotChangeEvent : int64) : int64 {
+def InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent(var this : int64; var p_inputAutomationRobotChangeEvent : int64) : int64 {
     var l_inputAutomationRobotChangeEvent : int64 = p_inputAutomationRobotChangeEvent
         while (true) {
             jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str("onAdd"))
@@ -843,7 +843,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_onRemove_1__pO(var this : int64; var p_inputAutomationRobotChangeEvent : int64) : int64 {
+def InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent(var this : int64; var p_inputAutomationRobotChangeEvent : int64) : int64 {
     var l_inputAutomationRobotChangeEvent : int64 = p_inputAutomationRobotChangeEvent
         while (true) {
             jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str("onRemove"))
@@ -869,7 +869,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_onAdd_1__pO(var this : int64; var p_inputAutomationConfigurationChangeEvent : int64) : int64 {
+def InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent(var this : int64; var p_inputAutomationConfigurationChangeEvent : int64) : int64 {
     var l_inputAutomationConfigurationChangeEvent : int64 = p_inputAutomationConfigurationChangeEvent
         while (true) {
             jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str("onAdd"))
@@ -899,7 +899,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationJFrame__m_onRemove_1__pO(var this : int64; var p_inputAutomationConfigurationChangeEvent : int64) : int64 {
+def InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent(var this : int64; var p_inputAutomationConfigurationChangeEvent : int64) : int64 {
     var l_inputAutomationConfigurationChangeEvent : int64 = p_inputAutomationConfigurationChangeEvent
         while (true) {
             jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str("onRemove"))
@@ -981,17 +981,17 @@ def InputAutomationJFrame_1__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_1__m_windowGainedFocus_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU(this, l_evt)
+                InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputAutomationJFrame_1__m_windowLostFocus_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_1__u_formWindowLostFocus_1__hU(this, l_evt)
+                InputAutomationJFrame_1__u_formWindowLostFocus_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1019,17 +1019,17 @@ def InputAutomationJFrame_2__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_2__m_focusGained_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_2__u_formFocusGained_1__hU(this, l_evt)
+                InputAutomationJFrame_2__u_formFocusGained_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputAutomationJFrame_2__m_focusLost_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_2__u_formFocusLost_1__hU(this, l_evt)
+                InputAutomationJFrame_2__u_formFocusLost_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1057,9 +1057,9 @@ def InputAutomationJFrame_3__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_3__m_valueChanged_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU(this, l_evt)
+                InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1087,9 +1087,9 @@ def InputAutomationJFrame_4__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_4__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU(this, l_evt)
+                InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1117,9 +1117,9 @@ def InputAutomationJFrame_5__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_5__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU(this, l_evt)
+                InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1147,9 +1147,9 @@ def InputAutomationJFrame_6__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_6__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU(this, l_evt)
+                InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1177,9 +1177,9 @@ def InputAutomationJFrame_7__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_7__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU(this, l_evt)
+                InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1207,9 +1207,9 @@ def InputAutomationJFrame_8__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_8__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU(this, l_evt)
+                InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1237,9 +1237,9 @@ def InputAutomationJFrame_9__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_9__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU(this, l_evt)
+                InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1267,9 +1267,9 @@ def InputAutomationJFrame_10__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_10__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU(this, l_evt)
+                InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1297,9 +1297,9 @@ def InputAutomationJFrame_11__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_11__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU(this, l_evt)
+                InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -1327,9 +1327,9 @@ def InputAutomationJFrame_12__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def InputAutomationJFrame_12__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU(this, l_evt)
+                InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }

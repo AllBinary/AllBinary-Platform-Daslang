@@ -39,7 +39,7 @@ def SimpleGeographicMapCellPositionFactory__new_0() : int64 {
     }
     return this
 }
-def SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(var this : int64; var p_geographicMapInterface : int64; var p_i_column : int64; var p_i_row : int64; var p_columns : int64; var p_rows : int64; var p_width : int64; var p_height : int64) : int64 {
+def SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int(var this : int64; var p_geographicMapInterface : int64; var p_i_column : int64; var p_i_row : int64; var p_columns : int64; var p_rows : int64; var p_width : int64; var p_height : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_i_column : int64 = p_i_column
     var l_i_row : int64 = p_i_row

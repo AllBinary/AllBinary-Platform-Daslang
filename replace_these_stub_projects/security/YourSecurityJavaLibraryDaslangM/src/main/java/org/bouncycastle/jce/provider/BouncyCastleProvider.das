@@ -51,7 +51,7 @@ def BouncyCastleProvider__new_0() : int64 {
     }
     return this
 }
-def BouncyCastleProvider__m_setParameter_2__pSO(var this : int64; var p_parameterName : int64; var p_parameter : int64) : int64 {
+def BouncyCastleProvider__m_setParameter_2__pSO__xString_Any(var this : int64; var p_parameterName : int64; var p_parameter : int64) : int64 {
     var l_parameterName : int64 = p_parameterName
     var l_parameter : int64 = p_parameter
     return 0l

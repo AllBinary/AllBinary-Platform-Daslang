@@ -28,7 +28,7 @@ def HighScoresCanvasNoInputProcessorFactory__new_0() : int64 {
     }
     return this
 }
-def HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO(var this : int64; var p_highScoresCanvas : int64) : int64 {
+def HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas(var this : int64; var p_highScoresCanvas : int64) : int64 {
     var l_highScoresCanvas : int64 = p_highScoresCanvas
         return HighScoresCanvasInputProcessor__new_1(l_highScoresCanvas)
 }

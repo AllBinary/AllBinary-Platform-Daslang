@@ -52,7 +52,7 @@ def ZipFileUtil__s_getInstance_0() : int64 {
     ZipFileUtil__clinit()
         return ZipFileUtil__sget_instance()
 }
-def ZipFileUtil__m_create_2__pSO(var this : int64; var p_outFilename : int64; var p_fileBasicArrayList : int64) : int64 {
+def ZipFileUtil__m_create_2__pSO__xString_BasicArrayList(var this : int64; var p_outFilename : int64; var p_fileBasicArrayList : int64) : int64 {
     var l_outFilename : int64 = p_outFilename
     var l_fileBasicArrayList : int64 = p_fileBasicArrayList
         while (true) {
@@ -70,7 +70,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_outputStream : int64 = ZipOutputStream__new_1(AbFileOutputStream__s_createFromAbFile_1__hO(l_zipFile))
+            var l_outputStream : int64 = ZipOutputStream__new_1(AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_zipFile))
             if ((jexc != 0l)) {
 break
 }
@@ -130,15 +130,15 @@ break
 break
 }
                     while (true) {
-                        l_fileInputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+                        l_fileInputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
                         if ((jexc != 0l)) {
 break
 }
-                        jm_putNextEntry_1__hO(l_outputStream, ZipEntry__new_1(jm_getPath_0(l_file)))
+                        jm_putNextEntry_1__hO__xZipEntry(l_outputStream, ZipEntry__new_1(jm_getPath_0(l_file)))
                         if ((jexc != 0l)) {
 break
 }
-                        jm_get_3__hOOA(l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray)
+                        jm_get_3__hOOA__xAbFileInputStream_ZipOutputStream_byteA(l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray)
                         if ((jexc != 0l)) {
 break
 }
@@ -146,7 +146,7 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        jm_close_1__hO(l_streamUtil, l_fileInputStream)
+                        jm_close_1__hO__xAbFileInputStream(l_streamUtil, l_fileInputStream)
                         if ((jexc != 0l)) {
 break
 }
@@ -170,7 +170,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_close_1__hO(l_streamUtil, l_outputStream)
+            jm_close_1__hO__xZipOutputStream(l_streamUtil, l_outputStream)
             if ((jexc != 0l)) {
 break
 }
@@ -189,7 +189,7 @@ return 0l
 }
     return 0l
 }
-def ZipFileUtil__m_unzip_3__pSOS(var this : int64; var p_path : int64; var p_zipFile : int64; var p_fileName : int64) : int64 {
+def ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String(var this : int64; var p_path : int64; var p_zipFile : int64; var p_fileName : int64) : int64 {
     var l_path : int64 = p_path
     var l_zipFile : int64 = p_zipFile
     var l_fileName : int64 = p_fileName
@@ -199,7 +199,7 @@ return 0l
 }
         var l_inputStream : int64 = 0l
         while (true) {
-            l_inputStream = ZipInputStream__new_1(AbFileInputStream__s_createFromAbFile_1__hO(l_zipFile))
+            l_inputStream = ZipInputStream__new_1(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_zipFile))
             if ((jexc != 0l)) {
 break
 }
@@ -263,11 +263,11 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_entryFile)
+                    var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_entryFile)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_write_3__hOOA(l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer)
+                    jm_write_3__hOOA__xZipInputStream_AbDataOutputStream_byteA(l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer)
                     if ((jexc != 0l)) {
 break
 }
@@ -285,7 +285,7 @@ break
         {
             var jsave_N73424 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream)
+            jm_close_1__hO__xZipInputStream(StreamUtil__s_getInstance_0(), l_inputStream)
             if ((jexc != 0l)) {
 return 0l
 }

@@ -49,7 +49,7 @@ def StylesValidationFactory__new_0() : int64 {
     }
     return this
 }
-def StylesValidationFactory__m_getInstance_1__pO(var this : int64; var p_document : int64) : int64 {
+def StylesValidationFactory__m_getInstance_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -60,7 +60,7 @@ return 0l
 return 0l
 }
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
-            jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str("Style Present: "), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jgetf_GET_INSTANCE(l_commonStrings))
+            jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str("Style Present: "), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)), this, jgetf_GET_INSTANCE(l_commonStrings))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -121,7 +121,7 @@ break
 break
 }
                 }
-                return CssElementsValidationFactory__s_getInstance_1__hO(l_cssElementStyleNodeList)
+                return CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeList)
                 }
             }
             if ((jexc != 0l)) {
@@ -140,13 +140,13 @@ return 0l
         }
         return BasicArrayListD__new_0()
 }
-def StylesValidationFactory__s_getInstance_1__pO(var p_hashMap : int64) : int64 {
+def StylesValidationFactory__s_getInstance_1__pO__xHashMap(var p_hashMap : int64) : int64 {
     StylesValidationFactory__clinit()
     var l_hashMap : int64 = p_hashMap
         var l_stylesDocument : int64 = jm_get_1__hS(l_hashMap, NameSpaceRequestParamData__sget_DOCUMENT())
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_getInstance_1__hO(StylesValidationFactory__s_getInstance_0(), l_stylesDocument)
+        return jm_getInstance_1__hO__xDocument(StylesValidationFactory__s_getInstance_0(), l_stylesDocument)
 }
 

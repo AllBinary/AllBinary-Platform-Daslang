@@ -34,7 +34,7 @@ return 0l
 }
         if (jt(jb((l_keyValue != 0l)))) {
             if (jt(jb(jisa(jclass(l_keyValue), jcid_String)))) {
-                jm_put_2__hSO(AbeClientLicense__uget_hashtable(this), jgetf_KEY(l_abeClientInformationData), l_keyValue)
+                jm_put_2__hSO__xString_Any(AbeClientLicense__uget_hashtable(this), jgetf_KEY(l_abeClientInformationData), l_keyValue)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -80,11 +80,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setSpecial_1__hS(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData))))
+        jm_setSpecial_1__hS(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData))))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_licenseTypeString : int64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData)))
+        var l_licenseTypeString : int64 = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData)))
         if ((jexc != 0l)) {
 return 0l
 }

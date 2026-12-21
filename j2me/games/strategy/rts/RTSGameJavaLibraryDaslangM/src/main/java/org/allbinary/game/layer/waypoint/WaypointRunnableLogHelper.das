@@ -43,11 +43,11 @@ def WaypointRunnableLogHelper__s_getInstance_0() : int64 {
     WaypointRunnableLogHelper__clinit()
         return WaypointRunnableLogHelper__sget_instance()
 }
-def WaypointRunnableLogHelper__m_start_1__pO(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
+def WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
     var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
     return 0l
 }
-def WaypointRunnableLogHelper__m_end_1__pO(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
+def WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
     var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
     return 0l
 }

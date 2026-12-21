@@ -58,7 +58,7 @@ def SavedCaptureImagesWorker__new_1(var p_savedCaptureGenericProfileDataWorkerTy
     }
     return this
 }
-def SavedCaptureImagesWorker__m_setThread_1__pO(var this : int64; var p_thread : int64) : int64 {
+def SavedCaptureImagesWorker__m_setThread_1__pO__xThread(var this : int64; var p_thread : int64) : int64 {
     var l_thread : int64 = p_thread
     return 0l
 }
@@ -122,12 +122,12 @@ break
 break
 }
                 if (jt(jm_isFile_0(l_file))) {
-                    var l_bufferedImage : int64 = ImageIO__s_read_1__hO(l_file)
+                    var l_bufferedImage : int64 = ImageIO__s_read_1__hO__xFile(l_file)
                     if ((jexc != 0l)) {
 break
 }
                     SavedCaptureImagesWorker__sset_index(jladd(SavedCaptureImagesWorker__sget_index(), 1l))
-                    jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame))
+                    jm_add_1__hO__xBufferedImageFrameCacheable(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame))
                     if ((jexc != 0l)) {
 break
 }
@@ -135,7 +135,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_fireEvent_1__hO(this, l_capturedImageEvent)
+                    jm_fireEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_capturedImageEvent)
                     if ((jexc != 0l)) {
 break
 }

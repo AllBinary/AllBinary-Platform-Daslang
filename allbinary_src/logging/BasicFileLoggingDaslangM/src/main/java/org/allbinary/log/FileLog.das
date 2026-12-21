@@ -345,7 +345,7 @@ break
 break
 }
             }
-            var l_message : int64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+            var l_message : int64 = jm_get_4__hSSSO__xString_String_String_Throwable(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
             if ((jexc != 0l)) {
 break
 }
@@ -417,7 +417,7 @@ break
 break
 }
             }
-            var l_message : int64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+            var l_message : int64 = jm_get_4__hSSSO__xString_String_String_Exception(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
             if ((jexc != 0l)) {
 break
 }

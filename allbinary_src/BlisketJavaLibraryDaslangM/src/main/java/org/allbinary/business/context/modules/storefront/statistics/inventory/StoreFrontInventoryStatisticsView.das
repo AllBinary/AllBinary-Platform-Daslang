@@ -32,13 +32,13 @@ def StoreFrontInventoryStatisticsView__new_1(var p_storeFrontInventoryStatistics
     }
     return this
 }
-def StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_hashMap : int64 = jm_toHashMap_0(StoreFrontInventoryStatisticsView__uget_storeFrontInventoryStatisticsInterface(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(StoreFrontInventoryStatisticsData__s_getInstance_0()), l_hashMap)
+        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(StoreFrontInventoryStatisticsData__s_getInstance_0()), l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }

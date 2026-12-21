@@ -42,12 +42,12 @@ def StaticPathGenerator__new_0() : int64 {
     }
     return this
 }
-def StaticPathGenerator__m_init_2__pOI(var this : int64; var p_geographicMapInterface : int64; var p_totalPaths : int64) : int64 {
+def StaticPathGenerator__m_init_2__pOI__xAny_int(var this : int64; var p_geographicMapInterface : int64; var p_totalPaths : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_totalPaths : int64 = p_totalPaths
     return 0l
 }
-def StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO(var this : int64; var p_geographicMapCellPositionFactory : int64; var p_pathList : int64) : int64 {
+def StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(var this : int64; var p_geographicMapCellPositionFactory : int64; var p_pathList : int64) : int64 {
     var l_geographicMapCellPositionFactory : int64 = p_geographicMapCellPositionFactory
     var l_pathList : int64 = p_pathList
         var l_list : int64 = BasicArrayListD__new_0()
@@ -79,7 +79,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_list, l_geographicMapCellPosition)
+            jm_add_1__hO__xGeographicMapCellPosition(l_list, l_geographicMapCellPosition)
             if ((jexc != 0l)) {
 break
 }
@@ -90,7 +90,7 @@ return 0l
 }
         return l_list
 }
-def StaticPathGenerator__m_createList_4__pOOOI(var this : int64; var p_geographicMapInterface : int64; var p_geographicMapCellHistory : int64; var p_pathFindingInfo : int64; var p_totalPaths : int64) : int64 {
+def StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int(var this : int64; var p_geographicMapInterface : int64; var p_geographicMapCellHistory : int64; var p_pathFindingInfo : int64; var p_totalPaths : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_geographicMapCellHistory : int64 = p_geographicMapCellHistory
     var l_pathFindingInfo : int64 = p_pathFindingInfo
@@ -108,7 +108,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_list : int64 = jm_getOrCreate_1__hO(l_pathCacheFactory, l_mapIdInteger)
+            var l_list : int64 = jm_getOrCreate_1__hO__xInteger(l_pathCacheFactory, l_mapIdInteger)
             if ((jexc != 0l)) {
 break
 }
@@ -149,11 +149,11 @@ break
                         if ((!jt(jb((l_index < l_size))))) {
                             break
                         }
-                    l_pathList = jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO(this, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index))
+                    l_pathList = jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(this, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index))
                     if ((jexc != 0l)) {
 break
 }
-                    jm_add_1__hO(l_list, l_pathList)
+                    jm_add_1__hO__xBasicArrayList(l_list, l_pathList)
                     if ((jexc != 0l)) {
 break
 }
@@ -162,7 +162,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_2__hOO(l_pathCacheFactory, l_mapIdInteger, l_list)
+                jm_add_2__hOO__xInteger_BasicArrayList(l_pathCacheFactory, l_mapIdInteger, l_list)
                 if ((jexc != 0l)) {
 break
 }
@@ -171,7 +171,7 @@ break
 break
 }
             }
-            jm_putF_3__hSOS(StaticPathGenerator__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Using Cached Path(s): ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_list))), this, jgetf_GET_INSTANCE(l_commonStrings))
+            jm_putF_3__hSOS(StaticPathGenerator__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Using Cached Path(s): ")), jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), l_list))), this, jgetf_GET_INSTANCE(l_commonStrings))
             if ((jexc != 0l)) {
 break
 }

@@ -34,7 +34,7 @@ def UserEmailEventHandler__new_0() : int64 {
     }
     return this
 }
-def UserEmailEventHandler__m_receiveEmailInfo_2__pOO(var this : int64; var p_userEmailEventNameData : int64; var p_emailInfo : int64) : int64 {
+def UserEmailEventHandler__m_receiveEmailInfo_2__pOO__xUserEmailEventNameData_EmailInfo(var this : int64; var p_userEmailEventNameData : int64; var p_emailInfo : int64) : int64 {
     var l_userEmailEventNameData : int64 = p_userEmailEventNameData
     var l_emailInfo : int64 = p_emailInfo
         UserEmailEventHandler__uset_userEmailEventNameData(this, l_userEmailEventNameData)
@@ -45,7 +45,7 @@ return 0l
 }
     return 0l
 }
-def UserEmailEventHandler__m_addListener_1__pO(var this : int64; var p_vector : int64) : int64 {
+def UserEmailEventHandler__m_addListener_1__pO__xBasicArrayList(var this : int64; var p_vector : int64) : int64 {
     var l_vector : int64 = p_vector
         var l_size : int64 = jm_size_0(l_vector)
         if ((jexc != 0l)) {
@@ -66,7 +66,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_addListener_1__hO(this, l_userEmailEventListenerInterface)
+            jm_addListener_1__hO__xUserEmailEventListenerInterface(this, l_userEmailEventListenerInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -77,17 +77,17 @@ return 0l
 }
     return 0l
 }
-def UserEmailEventHandler__m_addListener_1__pO(var this : int64; var p_emailEventListenerInterface : int64) : int64 {
+def UserEmailEventHandler__m_addListener_1__pO__xUserEmailEventListenerInterface(var this : int64; var p_emailEventListenerInterface : int64) : int64 {
     var l_emailEventListenerInterface : int64 = p_emailEventListenerInterface
-        jm_add_1__hO(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface)
+        jm_add_1__hO__xUserEmailEventListenerInterface(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def UserEmailEventHandler__m_removeListener_1__pO(var this : int64; var p_emailEventListenerInterface : int64) : int64 {
+def UserEmailEventHandler__m_removeListener_1__pO__xUserEmailEventListenerInterface(var this : int64; var p_emailEventListenerInterface : int64) : int64 {
     var l_emailEventListenerInterface : int64 = p_emailEventListenerInterface
-        jm_remove_1__hO(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface)
+        jm_remove_1__hO__xUserEmailEventListenerInterface(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -117,7 +117,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_onEmailSendRequest_1__hO(l_emailEventListenerInterface, l_emailEvent)
+            jm_onEmailSendRequest_1__hO__xEmailEvent(l_emailEventListenerInterface, l_emailEvent)
             if ((jexc != 0l)) {
 break
 }

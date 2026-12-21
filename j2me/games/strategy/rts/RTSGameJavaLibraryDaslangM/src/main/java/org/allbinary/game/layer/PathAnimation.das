@@ -54,7 +54,7 @@ def PathAnimation__new_2(var p_pathFindingLayer : int64; var p_linePathAnimation
     }
     return this
 }
-def PathAnimation__m_setAllBinaryGameLayerManager_1__pO(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
+def PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
     var l_allBinaryGameLayerManager : int64 = p_allBinaryGameLayerManager
         PathAnimation__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
     return 0l
@@ -62,7 +62,7 @@ def PathAnimation__m_setAllBinaryGameLayerManager_1__pO(var this : int64; var p_
 def PathAnimation__m_nextFrame_0(var this : int64) : int64 {
     return 0l
 }
-def PathAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def PathAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -100,12 +100,12 @@ break
                     var l_start : int64 = ji((l_size - 2l))
                     {
                         var l_index : int64 = 0l
-                        var jfirst_N76938 : bool = true
+                        var jfirst_N76944 : bool = true
                         while (true) {
-                            if ((!jfirst_N76938)) {
+                            if ((!jfirst_N76944)) {
                                 l_index = ji((l_index + 1l))
                             }
-                            jfirst_N76938 = false
+                            jfirst_N76944 = false
                             if ((!jt(jb((l_index < ji((l_size - 1l))))))) {
                                 break
                             }
@@ -118,7 +118,7 @@ break
                             if ((jexc != 0l)) {
 break
 }
-                        } elif (jt(jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition))) {
+                        } elif (jt(jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition))) {
                             jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this))
                             if ((jexc != 0l)) {
 break
@@ -153,7 +153,7 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
+                        jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
                         if ((jexc != 0l)) {
 break
 }

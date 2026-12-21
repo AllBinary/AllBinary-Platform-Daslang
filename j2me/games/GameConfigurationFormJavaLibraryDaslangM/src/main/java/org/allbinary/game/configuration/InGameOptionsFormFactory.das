@@ -58,7 +58,7 @@ return 0l
         }
         return InGameOptionsFormFactory__sget_instance()
 }
-def InGameOptionsFormFactory__m_init_5__pOOSOO(var this : int64; var p_commandListener : int64; var p_initInterface : int64; var p_title : int64; var p_backgrounBasicColor : int64; var p_foregroundBasicColor : int64) : int64 {
+def InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor(var this : int64; var p_commandListener : int64; var p_initInterface : int64; var p_title : int64; var p_backgrounBasicColor : int64; var p_foregroundBasicColor : int64) : int64 {
     var l_commandListener : int64 = p_commandListener
     var l_initInterface : int64 = p_initInterface
     var l_title : int64 = p_title

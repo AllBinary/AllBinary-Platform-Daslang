@@ -63,7 +63,7 @@ return 0l
 }
         return this
 }
-def StringMaker__m_appendCharArray_3__pAII(var this : int64; var p_charArray : int64; var p_start : int64; var p_end : int64) : int64 {
+def StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(var this : int64; var p_charArray : int64; var p_start : int64; var p_end : int64) : int64 {
     var l_charArray : int64 = p_charArray
     var l_start : int64 = p_start
     var l_end : int64 = p_end

@@ -43,7 +43,7 @@ def HtmlLengthInput__new_5(var p_before : int64; var p_type : int64; var p_name 
     }
     return this
 }
-def HtmlLengthInput__m_setMaxLength_1__pO(var this : int64; var p_length : int64) : int64 {
+def HtmlLengthInput__m_setMaxLength_1__pO__xInteger(var this : int64; var p_length : int64) : int64 {
     var l_length : int64 = p_length
         HtmlLengthInput__uset_length(this, jr_newString1(jm_toString_0(l_length)))
         if ((jexc != 0l)) {
@@ -55,7 +55,7 @@ return 0l
 }
     return 0l
 }
-def HtmlLengthInput__m_setSize_1__pO(var this : int64; var p_size : int64) : int64 {
+def HtmlLengthInput__m_setSize_1__pO__xInteger(var this : int64; var p_size : int64) : int64 {
     var l_size : int64 = p_size
         HtmlLengthInput__uset_size(this, jr_newString1(jm_toString_0(l_size)))
         if ((jexc != 0l)) {

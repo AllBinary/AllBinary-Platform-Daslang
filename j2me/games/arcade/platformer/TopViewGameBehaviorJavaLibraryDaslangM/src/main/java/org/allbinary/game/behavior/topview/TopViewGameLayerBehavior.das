@@ -55,7 +55,7 @@ def TopViewGameLayerBehavior__m_gravity_0(var this : int64) : int64 {
         }
     return 0l
 }
-def TopViewGameLayerBehavior__m_land_1__pO(var this : int64; var p_velocityProperties : int64) : int64 {
+def TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties(var this : int64; var p_velocityProperties : int64) : int64 {
     var l_velocityProperties : int64 = p_velocityProperties
         jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0l)
         if ((jexc != 0l)) {
@@ -74,7 +74,7 @@ def TopViewGameLayerBehavior__m_landReset_0(var this : int64) : int64 {
         TopViewGameLayerBehavior__uset_isJumpOver(this, 0l)
     return 0l
 }
-def TopViewGameLayerBehavior__m_up_4__pOOOI(var this : int64; var p_velocityProperties : int64; var p_acceleration : int64; var p_jumpBehavior : int64; var p_accelerationMultiplier : int64) : int64 {
+def TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int(var this : int64; var p_velocityProperties : int64; var p_acceleration : int64; var p_jumpBehavior : int64; var p_accelerationMultiplier : int64) : int64 {
     var l_velocityProperties : int64 = p_velocityProperties
     var l_acceleration : int64 = p_acceleration
     var l_jumpBehavior : int64 = p_jumpBehavior
@@ -107,7 +107,7 @@ return 0l
         }
     return 0l
 }
-def TopViewGameLayerBehavior__m_inputFrames_1__pO(var this : int64; var p_velocityProperties : int64) : int64 {
+def TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties(var this : int64; var p_velocityProperties : int64) : int64 {
     var l_velocityProperties : int64 = p_velocityProperties
         if (jt(jb((jt(jb((TopViewGameLayerBehavior__uget_gravityActionIndex(this) > 0l))) && jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) > 0l))))))) {
             TopViewGameLayerBehavior__uset_isJumpOver(this, 1l)

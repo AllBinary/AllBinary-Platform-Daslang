@@ -35,7 +35,7 @@ def UsersView__new_1(var p_transformInfoInterface : int64) : int64 {
     }
     return this
 }
-def UsersView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def UsersView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_usersNode : int64 = jm_createElement_1__hS(l_document, UsersData__sget_NAME())
@@ -62,11 +62,11 @@ break
 break
 }
                 if (jt(jb((l_userInterface != 0l)))) {
-                    var l_node : int64 = jm_toXmlNode_1__hO(UserDomNode__new_1(l_userInterface), l_document)
+                    var l_node : int64 = jm_toXmlNode_1__hO__xDocument(UserDomNode__new_1(l_userInterface), l_document)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_appendChild_1__hO(l_usersNode, l_node)
+                    jm_appendChild_1__hO__xNode(l_usersNode, l_node)
                     if ((jexc != 0l)) {
 break
 }
@@ -100,7 +100,7 @@ return 0l
     return 0l
 }
 def UsersView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

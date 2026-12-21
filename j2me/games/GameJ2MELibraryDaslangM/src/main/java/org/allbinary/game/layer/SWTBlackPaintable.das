@@ -37,7 +37,7 @@ def SWTBlackPaintable__new_0() : int64 {
     }
     return this
 }
-def SWTBlackPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def SWTBlackPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this))
         if ((jexc != 0l)) {

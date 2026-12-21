@@ -72,7 +72,7 @@ def Cpu__m_init_1__pS(var this : int64; var p_filePath : int64) : int64 {
     var l_filePath : int64 = p_filePath
         var l_lineNumberReader : int64 = 0l
         while (true) {
-            jm_init_2__hOS(this, l_lineNumberReader, l_filePath)
+            jm_init_2__hOS__xLineNumberReader_String(this, l_lineNumberReader, l_filePath)
             if ((jexc != 0l)) {
 break
 }
@@ -97,7 +97,7 @@ return 0l
 }
     return 0l
 }
-def Cpu__m_init_2__pOS(var this : int64; var p_lineNumberReader : int64; var p_filePath : int64) : int64 {
+def Cpu__m_init_2__pOS__xLineNumberReader_String(var this : int64; var p_lineNumberReader : int64; var p_filePath : int64) : int64 {
     var l_lineNumberReader : int64 = p_lineNumberReader
     var l_filePath : int64 = p_filePath
         while (true) {
@@ -257,11 +257,11 @@ def Cpu__m_getCpuSpeed_0(var this : int64) : int64 {
 def Cpu__m_getCacheSize_0(var this : int64) : int64 {
         return jm_get_1__hU(Cpu__uget_cpuHashMap(this), CpuInfo__sget_CACHESIZE())
 }
-def Cpu__m_compareTo_1__pO(var this : int64; var p_cpuInterface : int64) : int64 {
+def Cpu__m_compareTo_1__pO__xCpuInterface(var this : int64; var p_cpuInterface : int64) : int64 {
     var l_cpuInterface : int64 = p_cpuInterface
         return 1l
 }
-def Cpu__m_compareTo_1__pO(var this : int64; var p_componentInterface : int64) : int64 {
+def Cpu__m_compareTo_1__pO__xHardwareComponentInterface(var this : int64; var p_componentInterface : int64) : int64 {
     var l_componentInterface : int64 = p_componentInterface
         return 1l
 }

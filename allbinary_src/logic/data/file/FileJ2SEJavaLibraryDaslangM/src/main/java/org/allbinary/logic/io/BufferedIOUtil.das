@@ -36,11 +36,11 @@ def BufferedIOUtil__s_copy_2__pOO(var p_backupFile : int64; var p_backupFileBak 
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_tmpOut : int64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)))
+        var l_tmpOut : int64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFileBak)))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_tmpIn : int64 = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)))
+        var l_tmpIn : int64 = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFile)))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -116,7 +116,7 @@ return 0l
 return 0l
 }
         } else {
-            jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
+            jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -208,7 +208,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+            jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -219,7 +219,7 @@ return 0l
 }
         return l_lastIndex
 }
-def CommandFormInputProcessor__m_processMotionInput_1__pO(var this : int64; var p_motionGestureEvent : int64) : int64 {
+def CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(var this : int64; var p_motionGestureEvent : int64) : int64 {
     var l_motionGestureEvent : int64 = p_motionGestureEvent
         var l_touchMotionGestureFactory : int64 = TouchMotionGestureFactory__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -234,8 +234,8 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            if (jt(jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point))) {
-                var l_index : int64 = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point)
+            if (jt(jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point))) {
+                var l_index : int64 = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)
                 if ((jexc != 0l)) {
 return 0l
 }

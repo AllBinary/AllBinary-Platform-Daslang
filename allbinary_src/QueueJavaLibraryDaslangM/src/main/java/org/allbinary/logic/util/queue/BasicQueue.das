@@ -34,17 +34,17 @@ def BasicQueue__new_0() : int64 {
     }
     return this
 }
-def BasicQueue__m_offer_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def BasicQueue__m_offer_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
-        jm_add_1__hO(BasicQueue__uget_queueVector(this), l_anyType)
+        jm_add_1__hO__xAny(BasicQueue__uget_queueVector(this), l_anyType)
         if ((jexc != 0l)) {
 return 0l
 }
         return 1l
 }
-def BasicQueue__m_remove_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def BasicQueue__m_remove_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
-        jm_remove_1__hO(BasicQueue__uget_queueVector(this), l_anyType)
+        jm_remove_1__hO__xAny(BasicQueue__uget_queueVector(this), l_anyType)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -55,7 +55,7 @@ def BasicQueue__m_removeLast_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_remove_1__hO(BasicQueue__uget_queueVector(this), l_anyType)
+        jm_remove_1__hO__xAny(BasicQueue__uget_queueVector(this), l_anyType)
         if ((jexc != 0l)) {
 return 0l
 }

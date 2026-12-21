@@ -52,7 +52,7 @@ def CanvasExpandUtil__s_getInstance_0() : int64 {
     CanvasExpandUtil__clinit()
         return CanvasExpandUtil__sget_instance()
 }
-def CanvasExpandUtil__m_process_4__pOIIO(var this : int64; var p_imageProcessorInput : int64; var p_increaseX : int64; var p_increaseY : int64; var p_visitor : int64) : int64 {
+def CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor(var this : int64; var p_imageProcessorInput : int64; var p_increaseX : int64; var p_increaseY : int64; var p_visitor : int64) : int64 {
     var l_imageProcessorInput : int64 = p_imageProcessorInput
     var l_increaseX : int64 = p_increaseX
     var l_increaseY : int64 = p_increaseY
@@ -86,7 +86,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jr_aset(l_subBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(l_imageUtil, l_bufferedImage, ji((jm_getWidth_0(l_bufferedImage) + l_increaseX)), ji((jm_getHeight_0(l_bufferedImage) + l_increaseY)), 0l))
+            jr_aset(l_subBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(l_imageUtil, l_bufferedImage, ji((jm_getWidth_0(l_bufferedImage) + l_increaseX)), ji((jm_getHeight_0(l_bufferedImage) + l_increaseY)), 0l))
             if ((jexc != 0l)) {
 break
 }

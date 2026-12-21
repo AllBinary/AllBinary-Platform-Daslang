@@ -24,7 +24,7 @@ def DirectoryDataModel__init_1(var this : int64; var p_file : int64) : int64 {
         return 0l
     }
     DirectoryDataModel__initFields(this)
-        DirectoryDataModel__uset_fileBasicArrayList(this, jm_search_1__hO(Directory__s_getInstance_0(), l_file))
+        DirectoryDataModel__uset_fileBasicArrayList(this, jm_search_1__hO__xAbFile(Directory__s_getInstance_0(), l_file))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -49,7 +49,7 @@ def DirectoryDataModel__m_getTypeId_0(var this : int64) : int64 {
 def DirectoryDataModel__m_getTransformInfoInterface_0(var this : int64) : int64 {
         return 0l
 }
-def DirectoryDataModel__m_setTransformDocumentInterface_1__pO(var this : int64; var p_transformDocumentInterface : int64) : int64 {
+def DirectoryDataModel__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(var this : int64; var p_transformDocumentInterface : int64) : int64 {
     var l_transformDocumentInterface : int64 = p_transformDocumentInterface
         DirectoryDataModel__uset_transformDocumentInterface(this, l_transformDocumentInterface)
     return 0l
@@ -57,7 +57,7 @@ def DirectoryDataModel__m_setTransformDocumentInterface_1__pO(var this : int64; 
 def DirectoryDataModel__m_getTransformDocumentInterface_0(var this : int64) : int64 {
         return DirectoryDataModel__uget_transformDocumentInterface(this)
 }
-def DirectoryDataModel__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def DirectoryDataModel__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_dirNode : int64 = jm_createElement_1__hS(l_document, jr_str("dir"))
         if ((jexc != 0l)) {
@@ -84,11 +84,11 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            l_fileNode = jm_toXmlNode_1__hO(FileDomDataModel__new_1(l_nextFile), l_document)
+            l_fileNode = jm_toXmlNode_1__hO__xDocument(FileDomDataModel__new_1(l_nextFile), l_document)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_dirNode, l_fileNode)
+            jm_appendChild_1__hO__xNode(l_dirNode, l_fileNode)
             if ((jexc != 0l)) {
 break
 }
@@ -107,7 +107,7 @@ def DirectoryDataModel__m_view_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_node)
+        jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_node)
         if ((jexc != 0l)) {
 return 0l
 }

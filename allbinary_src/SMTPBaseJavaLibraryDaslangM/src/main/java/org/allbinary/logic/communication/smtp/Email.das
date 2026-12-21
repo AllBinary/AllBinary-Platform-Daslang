@@ -220,7 +220,7 @@ return 0l
 }
     return 0l
 }
-def Email__m_init_8__pSOAAAASA(var this : int64; var p_server : int64; var p_authenticator : int64; var p_addresses_from : int64; var p_addresses_to : int64; var p_addresses_cc : int64; var p_addresses_bcc : int64; var p_subject : int64; var p_mimeBodyParts : int64) : int64 {
+def Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_InternetAddressA_InternetAddressA_String_MimeBodyPartA(var this : int64; var p_server : int64; var p_authenticator : int64; var p_addresses_from : int64; var p_addresses_to : int64; var p_addresses_cc : int64; var p_addresses_bcc : int64; var p_subject : int64; var p_mimeBodyParts : int64) : int64 {
     var l_server : int64 = p_server
     var l_authenticator : int64 = p_authenticator
     var l_addresses_from : int64 = p_addresses_from
@@ -296,7 +296,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setDebugOut_1__hO(l_session, l_printStream)
+            jm_setDebugOut_1__hO__xPrintStream(l_session, l_printStream)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -305,19 +305,19 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addFrom_1__hA(Email__uget_msg(this), l_addresses_from)
+        jm_addFrom_1__hA__xInternetAddressA(Email__uget_msg(this), l_addresses_from)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setRecipients_2__hSA(Email__uget_msg(this), jgetf_TO(Message__sget_RecipientType()), l_addresses_to)
+        jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this), jgetf_TO(Message__sget_RecipientType()), l_addresses_to)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setRecipients_2__hSA(Email__uget_msg(this), jgetf_CC(Message__sget_RecipientType()), l_addresses_cc)
+        jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this), jgetf_CC(Message__sget_RecipientType()), l_addresses_cc)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setRecipients_2__hSA(Email__uget_msg(this), jgetf_BCC(Message__sget_RecipientType()), l_addresses_bcc)
+        jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this), jgetf_BCC(Message__sget_RecipientType()), l_addresses_bcc)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -349,7 +349,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setContent_1__hO(Email__uget_msg(this), l_mimeMultipart)
+        jm_setContent_1__hO__xMimeMultipart(Email__uget_msg(this), l_mimeMultipart)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -375,7 +375,7 @@ def Email__m_toHashMap_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            jm_put_2__hSO(l_hashMap, EmailData__sget_SERVER(), jm_get_1__hS(Email__uget_properties(this), Email__sget_SMTP_HOST()))
+            jm_put_2__hSO__xString_String(l_hashMap, EmailData__sget_SERVER(), jm_get_1__hS(Email__uget_properties(this), Email__sget_SMTP_HOST()))
             if ((jexc != 0l)) {
 break
 }
@@ -538,7 +538,7 @@ return 0l
 }
     return 0l
 }
-def Email__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def Email__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, EmailData__sget_NAME(), jm_toHashMap_0(this))
         if ((jexc != 0l)) {

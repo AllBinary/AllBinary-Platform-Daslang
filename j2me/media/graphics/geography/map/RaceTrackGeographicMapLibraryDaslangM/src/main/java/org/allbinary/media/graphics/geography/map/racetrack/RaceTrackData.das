@@ -84,7 +84,7 @@ def RaceTrackData__new_7(var p_id : int64; var p_cellWidth : int64; var p_cellHe
     }
     return this
 }
-def RaceTrackData__m_setMapArray_1__pA(var this : int64; var p_mapArray : int64) : int64 {
+def RaceTrackData__m_setMapArray_1__pA__xintAA(var this : int64; var p_mapArray : int64) : int64 {
     var l_mapArray : int64 = p_mapArray
         RaceTrackData__uset_mapArray(this, l_mapArray)
     return 0l
@@ -92,7 +92,7 @@ def RaceTrackData__m_setMapArray_1__pA(var this : int64; var p_mapArray : int64)
 def RaceTrackData__m_getMapArray_0(var this : int64) : int64 {
         return RaceTrackData__uget_mapArray(this)
 }
-def RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA(var this : int64; var p_cellTypeIdToGeographicMapCellTypeArray : int64) : int64 {
+def RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA(var this : int64; var p_cellTypeIdToGeographicMapCellTypeArray : int64) : int64 {
     var l_cellTypeIdToGeographicMapCellTypeArray : int64 = p_cellTypeIdToGeographicMapCellTypeArray
         RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray(this, l_cellTypeIdToGeographicMapCellTypeArray)
     return 0l
@@ -119,7 +119,7 @@ def RaceTrackData__m_getCellHeight_0(var this : int64) : int64 {
 def RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0(var this : int64) : int64 {
         return RaceTrackData__uget_overPassGeographicMapCellPositionArray(this)
 }
-def RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA(var this : int64; var p_overPassGeographicMapCellPositionArray : int64) : int64 {
+def RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA(var this : int64; var p_overPassGeographicMapCellPositionArray : int64) : int64 {
     var l_overPassGeographicMapCellPositionArray : int64 = p_overPassGeographicMapCellPositionArray
         RaceTrackData__uset_overPassGeographicMapCellPositionArray(this, l_overPassGeographicMapCellPositionArray)
     return 0l
@@ -127,7 +127,7 @@ def RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA(var this : 
 def RaceTrackData__m_getTileSetImage_0(var this : int64) : int64 {
         return RaceTrackData__uget_tileSetImage(this)
 }
-def RaceTrackData__m_setTileSetImage_1__pO(var this : int64; var p_tileSetImage : int64) : int64 {
+def RaceTrackData__m_setTileSetImage_1__pO__xImage(var this : int64; var p_tileSetImage : int64) : int64 {
     var l_tileSetImage : int64 = p_tileSetImage
         RaceTrackData__uset_tileSetImage(this, l_tileSetImage)
     return 0l
@@ -135,7 +135,7 @@ def RaceTrackData__m_setTileSetImage_1__pO(var this : int64; var p_tileSetImage 
 def RaceTrackData__m_getMiniTileSetImage_0(var this : int64) : int64 {
         return RaceTrackData__uget_miniTileSetImage(this)
 }
-def RaceTrackData__m_setMiniTileSetImage_1__pO(var this : int64; var p_miniTileSetImage : int64) : int64 {
+def RaceTrackData__m_setMiniTileSetImage_1__pO__xImage(var this : int64; var p_miniTileSetImage : int64) : int64 {
     var l_miniTileSetImage : int64 = p_miniTileSetImage
         RaceTrackData__uset_miniTileSetImage(this, l_miniTileSetImage)
     return 0l
@@ -156,7 +156,7 @@ def RaceTrackData__m_setMiniCellHeight_1__pI(var this : int64; var p_miniCellHei
         RaceTrackData__uset_miniCellHeight(this, l_miniCellHeight)
     return 0l
 }
-def RaceTrackData__m_setId_1__pO(var this : int64; var p_id : int64) : int64 {
+def RaceTrackData__m_setId_1__pO__xInteger(var this : int64; var p_id : int64) : int64 {
     var l_id : int64 = p_id
         RaceTrackData__uset_id(this, l_id)
     return 0l

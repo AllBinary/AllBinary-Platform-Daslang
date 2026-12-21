@@ -89,7 +89,7 @@ def PersistentInputMapping__m_isDefaultNew_0(var this : int64) : int64 {
 def PersistentInputMapping__m_getDefault_0(var this : int64) : int64 {
         return InputToGameKeyMapping__s_getNullInstance_0()
 }
-def PersistentInputMapping__m_setDefault_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         jm_removeAll_0(jm_getInputMapping_0(this))
         if ((jexc != 0l)) {
@@ -99,25 +99,25 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_save_1__hO(this, l_abeClientInformation)
+        jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PersistentInputMapping__m_update_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
-        jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+        jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_save_1__hO(this, l_abeClientInformation)
+        jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PersistentInputMapping__m_save_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)))
         if ((jexc != 0l)) {
@@ -135,14 +135,14 @@ return 0l
         }
     return 0l
 }
-def PersistentInputMapping__m_init_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
         if ((jexc != 0l)) {
 return 0l
 }
         while (true) {
-            jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+            jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
             if ((jexc != 0l)) {
 break
 }
@@ -155,15 +155,15 @@ break
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+            jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setDefault_1__hO(this, l_abeClientInformation)
+            jm_setDefault_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+            jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -203,17 +203,17 @@ break
             if ((jexc != 0l)) {
 break
 }
-            while (jt(jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration))) {
-                l_mappedToInput = jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)
+            while (jt(jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration))) {
+                l_mappedToInput = jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)
                 if ((jexc != 0l)) {
 break
 }
-                l_gameActionInput = jm_get_1__hO(l_hashtable, l_mappedToInput)
+                l_gameActionInput = jm_get_1__hO__xInput(l_hashtable, l_mappedToInput)
                 if ((jexc != 0l)) {
 break
 }
                 l_totalMappedTo = ji((l_totalMappedTo + 1l))
-                jm_add_2__hOO(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
+                jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
                 if ((jexc != 0l)) {
 break
 }
@@ -252,7 +252,7 @@ return 0l
 }
     return 0l
 }
-def PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(var this : int64; var p_inputMappingEventListenerInterface : int64) : int64 {
+def PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface(var this : int64; var p_inputMappingEventListenerInterface : int64) : int64 {
     var l_inputMappingEventListenerInterface : int64 = p_inputMappingEventListenerInterface
         PersistentInputMapping__uset_inputMappingEventListenerInterface(this, l_inputMappingEventListenerInterface)
     return 0l
@@ -263,7 +263,7 @@ def PersistentInputMapping__m_getInputMappingEventListenerInterface_0(var this :
 def PersistentInputMapping__m_getInputMapping_0(var this : int64) : int64 {
         return PersistentInputMapping__uget_inputMapping(this)
 }
-def PersistentInputMapping__m_isDelete_1__pO(var this : int64; var p_input : int64) : int64 {
+def PersistentInputMapping__m_isDelete_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))
         if ((jexc != 0l)) {
@@ -271,7 +271,7 @@ return 0l
 }
     return 0l
 }
-def PersistentInputMapping__m_isSystemInput_1__pO(var this : int64; var p_input : int64) : int64 {
+def PersistentInputMapping__m_isSystemInput_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))
         if ((jexc != 0l)) {

@@ -75,7 +75,7 @@ return 0l
 }
     return 0l
 }
-def DomHelper__m_createDocument_1__pO(var this : int64; var p_xmlFile : int64) : int64 {
+def DomHelper__m_createDocument_1__pO__xFile(var this : int64; var p_xmlFile : int64) : int64 {
     var l_xmlFile : int64 = p_xmlFile
         while (true) {
             var l_factory : int64 = DocumentBuilderFactory__s_newInstance_0()
@@ -86,7 +86,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_document : int64 = jm_parse_1__hO(l_builder, l_xmlFile)
+            var l_document : int64 = jm_parse_1__hO__xFile(l_builder, l_xmlFile)
             if ((jexc != 0l)) {
 break
 }
@@ -105,7 +105,7 @@ return 0l
 }
     return 0l
 }
-def DomHelper__m_toString_1__pO(var this : int64; var p_document : int64) : int64 {
+def DomHelper__m_toString_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_domSource : int64 = DOMSource__new_1(l_document)
@@ -128,7 +128,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult)
+            jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult)
             if ((jexc != 0l)) {
 break
 }
@@ -147,7 +147,7 @@ return 0l
 }
     return 0l
 }
-def DomHelper__m_save_2__pOO(var this : int64; var p_file : int64; var p_document : int64) : int64 {
+def DomHelper__m_save_2__pOO__xFile_Document(var this : int64; var p_file : int64; var p_document : int64) : int64 {
     var l_file : int64 = p_file
     var l_document : int64 = p_document
         while (true) {
@@ -171,7 +171,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult)
+            jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult)
             if ((jexc != 0l)) {
 break
 }
@@ -190,7 +190,7 @@ return 0l
 }
     return 0l
 }
-def DomHelper__m_getChildNodeList_2__pSO(var this : int64; var p_nodeName : int64; var p_nodeList : int64) : int64 {
+def DomHelper__m_getChildNodeList_2__pSO__xString_NodeList(var this : int64; var p_nodeName : int64; var p_nodeList : int64) : int64 {
     var l_nodeName : int64 = p_nodeName
     var l_nodeList : int64 = p_nodeList
         var l_numberOfNodes : int64 = jm_getLength_0(l_nodeList)
@@ -226,14 +226,14 @@ return 0l
 }
     return 0l
 }
-def DomHelper__m_getChildrenWithoutTextNodes_2__pSO(var this : int64; var p_nodeName : int64; var p_nodeList : int64) : int64 {
+def DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList(var this : int64; var p_nodeName : int64; var p_nodeList : int64) : int64 {
     var l_nodeName : int64 = p_nodeName
     var l_nodeList : int64 = p_nodeList
         var l_list : int64 = BasicArrayListD__new_0()
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_childNodeList : int64 = jm_getChildNodeList_2__hSO(this, l_nodeName, l_nodeList)
+        var l_childNodeList : int64 = jm_getChildNodeList_2__hSO__xString_NodeList(this, l_nodeName, l_nodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -257,7 +257,7 @@ return 0l
 break
 }
             if (jt(jb((jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE())))) {
-                jm_add_1__hO(l_list, l_node)
+                jm_add_1__hO__xNode(l_list, l_node)
                 if ((jexc != 0l)) {
 break
 }
@@ -269,7 +269,7 @@ return 0l
 }
         return l_list
 }
-def DomHelper__m_getWithoutTextNodes_1__pO(var this : int64; var p_nodeList : int64) : int64 {
+def DomHelper__m_getWithoutTextNodes_1__pO__xNodeList(var this : int64; var p_nodeList : int64) : int64 {
     var l_nodeList : int64 = p_nodeList
         var l_list : int64 = BasicArrayListD__new_0()
         if ((jexc != 0l)) {
@@ -295,7 +295,7 @@ return 0l
 break
 }
             if (jt(jb((jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE())))) {
-                jm_add_1__hO(l_list, l_node)
+                jm_add_1__hO__xNode(l_list, l_node)
                 if ((jexc != 0l)) {
 break
 }
@@ -307,7 +307,7 @@ return 0l
 }
         return l_list
 }
-def DomHelper__m_searchNodeList_2__pSO(var this : int64; var p_nodeName : int64; var p_nodeList : int64) : int64 {
+def DomHelper__m_searchNodeList_2__pSO__xString_NodeList(var this : int64; var p_nodeName : int64; var p_nodeList : int64) : int64 {
     var l_nodeName : int64 = p_nodeName
     var l_nodeList : int64 = p_nodeList
         var l_numberOfNodes : int64 = jm_getLength_0(l_nodeList)
@@ -347,7 +347,7 @@ return 0l
 }
     return 0l
 }
-def DomHelper__m_searchNodeList_2__pSO(var this : int64; var p_nodeName : int64; var p_nodeList : int64) : int64 {
+def DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList(var this : int64; var p_nodeName : int64; var p_nodeList : int64) : int64 {
     var l_nodeName : int64 = p_nodeName
     var l_nodeList : int64 = p_nodeList
         var l_numberOfNodes : int64 = jm_size_0(l_nodeList)

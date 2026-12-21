@@ -21,7 +21,7 @@ def PaymentProcessHelper__init_2(var this : int64; var p_propertiesHashMap : int
         return 0l
     }
     PaymentProcessHelper__initFields(this)
-        var l_transformInfoInterface : int64 = TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext)
+        var l_transformInfoInterface : int64 = TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext(l_propertiesHashMap, l_pageContext)
         if ((jexc != 0l)) {
 return 0l
 }

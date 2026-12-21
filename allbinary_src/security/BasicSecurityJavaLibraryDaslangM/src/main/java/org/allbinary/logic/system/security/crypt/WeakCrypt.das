@@ -90,7 +90,7 @@ def WeakCrypt__m_encrypt_1__pS(var this : int64; var p_value : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            return DatabaseEncoder__s_encode_1__hA(l_crypted)
+            return DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted)
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc

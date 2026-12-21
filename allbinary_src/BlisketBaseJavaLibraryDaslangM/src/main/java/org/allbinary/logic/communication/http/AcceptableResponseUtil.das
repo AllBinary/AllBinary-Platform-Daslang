@@ -19,10 +19,12 @@ def AcceptableResponseUtil__clinit() : int64 {
     AcceptableResponseUtil__sinit = 1l
     Object__clinit()
     AcceptableResponseUtil__sv_instance = AcceptableResponseUtil__new_0()
+    {
         jm_hashCode_1__hU(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0()))
         if ((jexc != 0l)) {
 return 0l
 }
+    }
     return 0l
 }
 def AcceptableResponseUtil__initFields(var this : int64) : int64 {

@@ -43,7 +43,7 @@ def AlphaBaseProcessor__s_getInstance_0() : int64 {
     AlphaBaseProcessor__clinit()
         return AlphaBaseProcessor__sget_instance()
 }
-def AlphaBaseProcessor__m_setAlpha_4__pOOOI(var this : int64; var p_imageModifierUtil : int64; var p_originalImage : int64; var p_imageToShow : int64; var p_alpha : int64) : int64 {
+def AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int(var this : int64; var p_imageModifierUtil : int64; var p_originalImage : int64; var p_imageToShow : int64; var p_alpha : int64) : int64 {
     var l_imageModifierUtil : int64 = p_imageModifierUtil
     var l_originalImage : int64 = p_originalImage
     var l_imageToShow : int64 = p_imageToShow

@@ -19,6 +19,7 @@ def ConsolidatedMotionRectanglesResultsCacheSingleton__clinit() : int64 {
     ConsolidatedMotionRectanglesResultsCacheSingleton__sinit = 1l
     Object__clinit()
     ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = 0l
+    {
         var l_logUtil : int64 = LogUtil__s_getInstance_0()
         if ((jexc != 0l)) {
 return 0l
@@ -55,6 +56,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
+    }
     return 0l
 }
 def ConsolidatedMotionRectanglesResultsCacheSingleton__initFields(var this : int64) : int64 {

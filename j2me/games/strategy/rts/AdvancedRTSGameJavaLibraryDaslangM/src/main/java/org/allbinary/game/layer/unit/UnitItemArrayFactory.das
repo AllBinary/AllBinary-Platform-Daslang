@@ -51,7 +51,7 @@ def UnitItemArrayFactory__new_1(var p_resources : int64) : int64 {
     }
     return this
 }
-def UnitItemArrayFactory__m_createFlagItem_2__pOO(var this : int64; var p_flagResources : int64; var p_layerInterfaceFactoryInterface : int64) : int64 {
+def UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface(var this : int64; var p_flagResources : int64; var p_layerInterfaceFactoryInterface : int64) : int64 {
     var l_flagResources : int64 = p_flagResources
     var l_layerInterfaceFactoryInterface : int64 = p_layerInterfaceFactoryInterface
         var l_name : int64 = jgetf_NAME(l_flagResources)
@@ -65,9 +65,9 @@ return 0l
 return 0l
 }
         }
-        return jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
+        return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
 }
-def UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(var this : int64; var p_flagResources : int64; var p_name : int64; var p_layerInterfaceFactoryInterface : int64) : int64 {
+def UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(var this : int64; var p_flagResources : int64; var p_name : int64; var p_layerInterfaceFactoryInterface : int64) : int64 {
     var l_flagResources : int64 = p_flagResources
     var l_name : int64 = p_name
     var l_layerInterfaceFactoryInterface : int64 = p_layerInterfaceFactoryInterface
@@ -91,16 +91,16 @@ def UnitItemArrayFactory__m_getItems_0(var this : int64) : int64 {
 def UnitItemArrayFactory__m_getResources_0(var this : int64) : int64 {
         return UnitItemArrayFactory__uget_resources(this)
 }
-def UnitItemArrayFactory__m_indexOf_1__pO(var this : int64; var p_basicGameResources : int64) : int64 {
+def UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources(var this : int64; var p_basicGameResources : int64) : int64 {
     var l_basicGameResources : int64 = p_basicGameResources
         {
             var l_index : int64 = ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1l))
-            var jfirst_N78902 : bool = true
+            var jfirst_N79080 : bool = true
             while (true) {
-                if ((!jfirst_N78902)) {
+                if ((!jfirst_N79080)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N78902 = false
+                jfirst_N79080 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }

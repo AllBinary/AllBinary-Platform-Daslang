@@ -43,7 +43,7 @@ def SWTRunnableProcessor__s_getInstance_0() : int64 {
     SWTRunnableProcessor__clinit()
         return SWTRunnableProcessor__sget_instanceR()
 }
-def SWTRunnableProcessor__m_process_1__pO(var this : int64; var p_display : int64) : int64 {
+def SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(var this : int64; var p_display : int64) : int64 {
     var l_display : int64 = p_display
     return 0l
 }

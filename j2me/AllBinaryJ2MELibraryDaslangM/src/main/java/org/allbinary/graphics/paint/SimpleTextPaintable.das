@@ -58,7 +58,7 @@ def SimpleTextPaintable__new_2(var p_text : int64; var p_basicColor : int64) : i
     }
     return this
 }
-def SimpleTextPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -78,9 +78,9 @@ return 0l
 }
     return 0l
 }
-def SimpleTextPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def SimpleTextPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -98,7 +98,7 @@ return 0l
 }
     return 0l
 }
-def SimpleTextPaintable__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         SimpleTextPaintable__uset_basicColor(this, l_basicColor)
     return 0l

@@ -48,7 +48,7 @@ def RTSLayerCompositePaintable__new_1(var p_upgradableRTSLayerHudPaintable : int
     }
     return this
 }
-def RTSLayerCompositePaintable__m_update_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         if (jt(jm_isUpgradeable_0(l_rtsLayer))) {
             jm_setUpgradeCost_1__hS(this, jm_toString_0(jm_appendint_1__hU(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_UPGRADE(this)), ji(jm_getUpgradeCost_0(l_rtsLayer)))))
@@ -74,7 +74,7 @@ return 0l
         }
     return 0l
 }
-def RTSLayerCompositePaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def RTSLayerCompositePaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_drawString_4__hOIII(l_graphics, jm_getDownGradeCost_0(this), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY1(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), 0l)
         if ((jexc != 0l)) {

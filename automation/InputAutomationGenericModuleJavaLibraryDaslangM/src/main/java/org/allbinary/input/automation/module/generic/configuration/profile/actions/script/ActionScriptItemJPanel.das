@@ -37,7 +37,7 @@ def ActionScriptItemJPanel__new_0() : int64 {
 def ActionScriptItemJPanel__m_getNewActionScriptInputJPanel_0(var this : int64) : int64 {
         return ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this)
 }
-def ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO(var this : int64; var p_newActionScriptInputJPanel : int64) : int64 {
+def ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO__xJPanel(var this : int64; var p_newActionScriptInputJPanel : int64) : int64 {
     var l_newActionScriptInputJPanel : int64 = p_newActionScriptInputJPanel
         ActionScriptItemJPanel__uset_newActionScriptInputJPanel(this, l_newActionScriptInputJPanel)
     return 0l
@@ -45,7 +45,7 @@ def ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO(var this : int
 def ActionScriptItemJPanel__m_getRemoveJPanel_0(var this : int64) : int64 {
         return ActionScriptItemJPanel__uget_removeJPanel(this)
 }
-def ActionScriptItemJPanel__m_setRemoveJPanel_1__pO(var this : int64; var p_removeJPanel : int64) : int64 {
+def ActionScriptItemJPanel__m_setRemoveJPanel_1__pO__xJPanel(var this : int64; var p_removeJPanel : int64) : int64 {
     var l_removeJPanel : int64 = p_removeJPanel
         ActionScriptItemJPanel__uset_removeJPanel(this, l_removeJPanel)
     return 0l
@@ -53,7 +53,7 @@ def ActionScriptItemJPanel__m_setRemoveJPanel_1__pO(var this : int64; var p_remo
 def ActionScriptItemJPanel__m_getScriptItemJPanel_0(var this : int64) : int64 {
         return ActionScriptItemJPanel__uget_scriptItemJPanel(this)
 }
-def ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO(var this : int64; var p_scriptItemJPanel : int64) : int64 {
+def ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO__xJPanel(var this : int64; var p_scriptItemJPanel : int64) : int64 {
     var l_scriptItemJPanel : int64 = p_scriptItemJPanel
         ActionScriptItemJPanel__uset_scriptItemJPanel(this, l_scriptItemJPanel)
     return 0l
@@ -61,7 +61,7 @@ def ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO(var this : int64; var p_
 def ActionScriptItemJPanel__m_getNewActionScriptConditionJPanel_0(var this : int64) : int64 {
         return ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this)
 }
-def ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO(var this : int64; var p_newActionScriptConditionJPanel : int64) : int64 {
+def ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO__xJPanel(var this : int64; var p_newActionScriptConditionJPanel : int64) : int64 {
     var l_newActionScriptConditionJPanel : int64 = p_newActionScriptConditionJPanel
         ActionScriptItemJPanel__uset_newActionScriptConditionJPanel(this, l_newActionScriptConditionJPanel)
     return 0l
@@ -69,7 +69,7 @@ def ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO(var this :
 def ActionScriptItemJPanel__m_getChildActionScriptConditionJPanel_0(var this : int64) : int64 {
         return ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this)
 }
-def ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO(var this : int64; var p_childActionScriptConditionJPanel : int64) : int64 {
+def ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO__xJPanel(var this : int64; var p_childActionScriptConditionJPanel : int64) : int64 {
     var l_childActionScriptConditionJPanel : int64 = p_childActionScriptConditionJPanel
         ActionScriptItemJPanel__uset_childActionScriptConditionJPanel(this, l_childActionScriptConditionJPanel)
     return 0l
@@ -95,7 +95,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GridLayout__new_2(1l, 0l))
+        jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GridLayout__new_2(1l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -103,7 +103,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), l_childActionScriptConditionJPanelLayout)
+        jm_setLayout_1__hO__xGroupLayout(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), l_childActionScriptConditionJPanelLayout)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -115,19 +115,19 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GridLayout__new_2(1l, 0l))
+        jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GridLayout__new_2(1l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_scriptItemJPanel(this), GridLayout__new_2(1l, 1l))
+        jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_scriptItemJPanel(this), GridLayout__new_2(1l, 1l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(ActionScriptItemJPanel__uget_removeJPanel(this), GridLayout__new_2(1l, 1l))
+        jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_removeJPanel(this), GridLayout__new_2(1l, 1l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMinimumSize_1__hO(ActionScriptItemJPanel__uget_removeJPanel(this), Dimension__new_2(30l, 20l))
+        jm_setMinimumSize_1__hO__xDimension(ActionScriptItemJPanel__uget_removeJPanel(this), Dimension__new_2(30l, 20l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -135,7 +135,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(this, l_layout)
+        jm_setLayout_1__hO__xGroupLayout(this, l_layout)
         if ((jexc != 0l)) {
 return 0l
 }

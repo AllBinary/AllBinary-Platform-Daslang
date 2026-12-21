@@ -25,7 +25,7 @@ def ImageComparatorConstraints__init_1(var this : int64; var p_doImageComparison
     }
     ImageComparatorConstraints__initFields(this)
         ImageComparatorConstraints__uset_doImageComparisonEveryNthFrame(this, l_doImageComparisonEveryNthFrame)
-        jm_setAvoidVector_1__hO(this, BasicArrayListD__new_0())
+        jm_setAvoidVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -43,7 +43,7 @@ def ImageComparatorConstraints__new_1(var p_doImageComparisonEveryNthFrame : int
 def ImageComparatorConstraints__m_getAvoidVector_0(var this : int64) : int64 {
         return ImageComparatorConstraints__uget_avoidVector(this)
 }
-def ImageComparatorConstraints__m_isColorAllowed_3__pIOO(var this : int64; var p_frame : int64; var p_point : int64; var p_color : int64) : int64 {
+def ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color(var this : int64; var p_frame : int64; var p_point : int64; var p_color : int64) : int64 {
     var l_frame : int64 = p_frame
     var l_point : int64 = p_point
     var l_color : int64 = p_color
@@ -53,7 +53,7 @@ return 0l
 }
     return 0l
 }
-def ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(var this : int64; var p_rectangle : int64) : int64 {
+def ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle(var this : int64; var p_rectangle : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
         var l_isCollsionWithAvoidRectangles : int64 = 0l
         var l_avoidVector : int64 = jm_getAvoidVector_0(this)
@@ -79,7 +79,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(RectangleCollisionUtil__s_isCollision_2__hOO(l_avoidRectangle, l_rectangle))) {
+            if (jt(RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_Rectangle(l_avoidRectangle, l_rectangle))) {
                 l_isCollsionWithAvoidRectangles = 1l
             }
             }
@@ -89,7 +89,7 @@ return 0l
 }
         return l_isCollsionWithAvoidRectangles
 }
-def ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(var this : int64; var p_point : int64) : int64 {
+def ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         var l_isCollsionWithAvoidRectangles : int64 = 0l
         var l_avoidVector : int64 = jm_getAvoidVector_0(this)
@@ -115,7 +115,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(RectangleCollisionUtil__s_isCollision_2__hOO(l_avoidRectangle, l_point))) {
+            if (jt(RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_GPoint(l_avoidRectangle, l_point))) {
                 l_isCollsionWithAvoidRectangles = 1l
                 break
             }
@@ -126,7 +126,7 @@ return 0l
 }
         return l_isCollsionWithAvoidRectangles
 }
-def ImageComparatorConstraints__m_setAvoidVector_1__pO(var this : int64; var p_avoidVector : int64) : int64 {
+def ImageComparatorConstraints__m_setAvoidVector_1__pO__xBasicArrayList(var this : int64; var p_avoidVector : int64) : int64 {
     var l_avoidVector : int64 = p_avoidVector
         ImageComparatorConstraints__uset_avoidVector(this, l_avoidVector)
     return 0l
@@ -153,7 +153,7 @@ return 0l
         }
     return 0l
 }
-def ImageComparatorConstraints__m_isImageValid_1__pO(var this : int64; var p_bufferedImage : int64) : int64 {
+def ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage(var this : int64; var p_bufferedImage : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

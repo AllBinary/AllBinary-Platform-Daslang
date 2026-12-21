@@ -54,10 +54,10 @@ def WorkFlowEntity__new_0() : int64 {
     }
     return this
 }
-def WorkFlowEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def WorkFlowEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         while (true) {
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -100,7 +100,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_deleteWhere_1__hO(this, l_keysAndValues)
+            AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_keysAndValues)
             if ((jexc != 0l)) {
 break
 }
@@ -143,7 +143,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_hashMap : int64 = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues)
+            var l_hashMap : int64 = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues)
             if ((jexc != 0l)) {
 break
 }
@@ -196,7 +196,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_hashMapVector : int64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues)
+            var l_hashMapVector : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues)
             if ((jexc != 0l)) {
 break
 }
@@ -220,7 +220,7 @@ break
 break
 }
                 if (jt(jb((l_workFlowHashMap != 0l)))) {
-                    jm_add_1__hU(l_workFlowsVector, jm_getInstance_2__hOO(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_workFlowHashMap))
+                    jm_add_1__hU(l_workFlowsVector, jm_getInstance_2__hOO__xAbeClientInformationInterface_HashMap(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_workFlowHashMap))
                     if ((jexc != 0l)) {
 break
 }
@@ -248,22 +248,22 @@ return 0l
 }
     return 0l
 }
-def WorkFlowEntity__m_update_1__pO(var this : int64; var p_updatedValues : int64) : int64 {
+def WorkFlowEntity__m_update_1__pO__xHashMap(var this : int64; var p_updatedValues : int64) : int64 {
     var l_updatedValues : int64 = p_updatedValues
         while (true) {
             var l_wherekeysAndValues : int64 = jm_createHashMap_0(StdUtil__s_getInstance_0())
             if ((jexc != 0l)) {
 break
 }
-            jm_put_2__hSO(l_wherekeysAndValues, jgetf_NAME(WorkFlowData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(WorkFlowData__s_getInstance_0())))
+            jm_put_2__hSO__xString_String(l_wherekeysAndValues, jgetf_NAME(WorkFlowData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(WorkFlowData__s_getInstance_0())))
             if ((jexc != 0l)) {
 break
 }
-            jm_put_2__hSO(l_wherekeysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+            jm_put_2__hSO__xString_String(l_wherekeysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0())))
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_updateWhere_2__hOO(this, l_wherekeysAndValues, l_updatedValues)
+            AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_wherekeysAndValues, l_updatedValues)
             if ((jexc != 0l)) {
 break
 }

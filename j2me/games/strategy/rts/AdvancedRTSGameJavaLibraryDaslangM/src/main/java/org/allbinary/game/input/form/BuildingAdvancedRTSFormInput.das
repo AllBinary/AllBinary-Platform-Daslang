@@ -44,9 +44,9 @@ def BuildingAdvancedRTSFormInput__new_2(var p_groupInterface : int64; var p_isUn
     }
     return this
 }
-def BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
+def BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
     var l_allBinaryGameLayerManager : int64 = p_allBinaryGameLayerManager
-        BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+        BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -69,7 +69,7 @@ def BuildingAdvancedRTSFormInput__m_isPositionBlocked_0(var this : int64) : int6
         }
     return 0l
 }
-def BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(var this : int64; var p_rtsPlayerLayerInterface : int64; var p_layerInterface : int64) : int64 {
+def BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer(var this : int64; var p_rtsPlayerLayerInterface : int64; var p_layerInterface : int64) : int64 {
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
     var l_layerInterface : int64 = p_layerInterface
         var l_advancedRTSPlayerLayerInterface : int64 = l_rtsPlayerLayerInterface
@@ -94,13 +94,13 @@ return 0l
             }
             return 0l
         }
-        return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this, l_rtsPlayerLayerInterface, l_layerInterface)
+        return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerInterface)
 }
-def BuildingAdvancedRTSFormInput__m_add_3__pOOO(var this : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_layerInterface : int64) : int64 {
+def BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(var this : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_layerInterface : int64) : int64 {
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
     var l_layerManager : int64 = p_layerManager
     var l_layerInterface : int64 = p_layerInterface
-        jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface)
+        jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -114,7 +114,7 @@ return 0l
 return 0l
 }
         }
-        BuildingRTSFormInput__m_add_3__hOOO(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
+        BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
         if ((jexc != 0l)) {
 return 0l
 }

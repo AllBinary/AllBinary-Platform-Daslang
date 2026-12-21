@@ -419,7 +419,7 @@ return 0l
 }
     return 0l
 }
-def GameMidlet__m_commandAction_2__pOO(var this : int64; var p_command : int64; var p_displayable : int64) : int64 {
+def GameMidlet__m_commandAction_2__pOO__xCommand_Displayable(var this : int64; var p_command : int64; var p_displayable : int64) : int64 {
     var l_command : int64 = p_command
     var l_displayable : int64 = p_displayable
         while (true) {
@@ -449,7 +449,7 @@ break
             var l_gameCanvasRunnableInterface : int64 = l_allbinaryGameCanvasRunnableInterface
             if (jt(jb((l_command == jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory))))) {
                 if (jt(jb((jt(jb((jm_getCurrent_0(jm_getDisplay_0(this)) != l_gameCanvasRunnableInterface))) && jt(jb((jm_getType_0(l_allbinaryGameCanvasRunnableInterface) != jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE())))))))) {
-                    jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface)
+                    jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface)
                     if ((jexc != 0l)) {
 break
 }
@@ -464,7 +464,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface)
+                jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface)
                 if ((jexc != 0l)) {
 break
 }
@@ -479,7 +479,7 @@ break
 break
 }
                 }
-                jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
+                jm_fireEvent_1__hO__xDemoGameMidletEvent(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
                 if ((jexc != 0l)) {
 break
 }
@@ -532,8 +532,8 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                if (jt(jb((jt(jb((jm_size_0(l_list) > 0l))) && jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature))))))) {
-                    jm_purchase_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)
+                if (jt(jb((jt(jb((jm_size_0(l_list) > 0l))) && jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature))))))) {
+                    jm_purchase_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)
                     if ((jexc != 0l)) {
 break
 }
@@ -580,7 +580,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setDisplay_1__hO(this, l_displayable)
+                jm_setDisplay_1__hO__xDisplayable(this, l_displayable)
                 if ((jexc != 0l)) {
 break
 }
@@ -594,7 +594,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setDisplay_1__hO(this, l_displayable)
+                jm_setDisplay_1__hO__xDisplayable(this, l_displayable)
                 if ((jexc != 0l)) {
 break
 }
@@ -637,7 +637,7 @@ break
             } elif (jt(jb((l_command == jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory))))) {
                 var l_tempDisplayable : int64 = l_displayable
                 if (jt(jb(jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm)))) {
-                    jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
+                    jm_setDefault_1__hO__xCommandForm(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
                     if ((jexc != 0l)) {
 break
 }
@@ -655,11 +655,11 @@ break
                 if ((jexc != 0l)) {
 break
 }
-            } elif (jt(jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command))) {
+            } elif (jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoreCommandsFactory__s_getInstance_0(), l_command))) {
                 var l_tempDisplayable_d2 : int64 = l_displayable
                 if (jt(jb(jisa(jclass(l_tempDisplayable_d2), jcid_HighScoresCanvas)))) {
                     var l_highScoresCanvas : int64 = l_tempDisplayable_d2
-                    jm_updateCommand_1__hO(l_highScoresCanvas, l_command)
+                    jm_updateCommand_1__hO__xCommand(l_highScoresCanvas, l_command)
                     if ((jexc != 0l)) {
 break
 }
@@ -728,7 +728,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setItemStateListener_1__hO(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
+                jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
                 if ((jexc != 0l)) {
 break
 }
@@ -741,7 +741,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm_d1)
+                jm_setDefault_1__hO__xInGameOptionsForm(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm_d1)
                 if ((jexc != 0l)) {
 break
 }
@@ -843,7 +843,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_setLoadGameForm_1__hO(this, LoadGameForm__new_4(this, jr_str("Load Game"), jm_getBackgroundBasicColor_0(l_layerManager_d1), jm_getForegroundBasicColor_0(l_layerManager_d1)))
+                    jm_setLoadGameForm_1__hO__xLoadGameForm(this, LoadGameForm__new_4(this, jr_str("Load Game"), jm_getBackgroundBasicColor_0(l_layerManager_d1), jm_getForegroundBasicColor_0(l_layerManager_d1)))
                     if ((jexc != 0l)) {
 break
 }
@@ -1048,7 +1048,7 @@ return 0l
         }
     return 0l
 }
-def GameMidlet__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -1163,7 +1163,7 @@ return 0l
 def GameMidlet__m_getGameCanvasRunnableInterface_0(var this : int64) : int64 {
         return GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this)
 }
-def GameMidlet__m_setGameCanvasRunnableInterface_1__pO(var this : int64; var p_gameCanvasRunnableInterface : int64) : int64 {
+def GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface(var this : int64; var p_gameCanvasRunnableInterface : int64) : int64 {
     var l_gameCanvasRunnableInterface : int64 = p_gameCanvasRunnableInterface
         GameMidlet__uset_allbinaryGameCanvasRunnableInterface(this, l_gameCanvasRunnableInterface)
     return 0l
@@ -1216,12 +1216,12 @@ return 0l
 return 0l
 }
             var l_key : int64 = 0l
-            while (jt(jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration))) {
-                l_key = jm_nextElement_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration)
+            while (jt(jm_hasMoreElements_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration))) {
+                l_key = jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration)
                 if ((jexc != 0l)) {
 break
 }
-                jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO(l_currentHashtable, l_key))
+                jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO__xAny(l_currentHashtable, l_key))
                 if ((jexc != 0l)) {
 break
 }
@@ -1232,7 +1232,7 @@ return 0l
         }
         return l_hashtable
 }
-def GameMidlet__m_setLoadGameForm_1__pO(var this : int64; var p_loadGameForm : int64) : int64 {
+def GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm(var this : int64; var p_loadGameForm : int64) : int64 {
     var l_loadGameForm : int64 = p_loadGameForm
         GameMidlet__uset_loadGameForm(this, l_loadGameForm)
     return 0l

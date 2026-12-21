@@ -44,7 +44,7 @@ def CategoryComponent__m_getTransformDocumentInterface_0(var this : int64) : int
 def CategoryComponent__m_getTransformInfoInterface_0(var this : int64) : int64 {
         return 0l
 }
-def CategoryComponent__m_setTransformDocumentInterface_1__pO(var this : int64; var p_viewDocumentInterface : int64) : int64 {
+def CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(var this : int64; var p_viewDocumentInterface : int64) : int64 {
     var l_viewDocumentInterface : int64 = p_viewDocumentInterface
     return 0l
 }
@@ -53,7 +53,7 @@ def CategoryComponent__m_toXmlDoc_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(CategoryView__new_1(jm_getCategoryInterface_0(this)), l_document))
+        jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(CategoryView__new_1(jm_getCategoryInterface_0(this)), l_document))
         if ((jexc != 0l)) {
 return 0l
 }

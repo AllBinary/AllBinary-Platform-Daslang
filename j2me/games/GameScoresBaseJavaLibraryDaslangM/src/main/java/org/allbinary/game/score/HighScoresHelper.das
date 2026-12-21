@@ -37,9 +37,9 @@ def HighScoresHelper__new_0() : int64 {
     }
     return this
 }
-def HighScoresHelper__m_setHighScoresArray_1__pA(var this : int64; var p_highScoresArrayP : int64) : int64 {
+def HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA(var this : int64; var p_highScoresArrayP : int64) : int64 {
     var l_highScoresArrayP : int64 = p_highScoresArrayP
-        HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP)
+        HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP)
         if ((jexc != 0l)) {
 return 0l
 }

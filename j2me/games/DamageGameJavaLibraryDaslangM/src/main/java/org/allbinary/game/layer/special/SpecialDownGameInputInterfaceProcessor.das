@@ -30,7 +30,7 @@ def SpecialDownGameInputInterfaceProcessor__new_1(var p_collidableDestroyableDam
     }
     return this
 }
-def SpecialDownGameInputInterfaceProcessor__m_processEvent_2__pOO(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def SpecialDownGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
         jm_down_0(SpecialDownGameInputInterfaceProcessor__uget_specialGameInputInterface(this))

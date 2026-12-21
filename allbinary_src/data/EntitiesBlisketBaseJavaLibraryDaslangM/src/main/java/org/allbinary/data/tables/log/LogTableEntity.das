@@ -65,9 +65,9 @@ return 0l
 }
     return 0l
 }
-def LogTableEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def LogTableEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
-        AbSqlBean__m_insert_1__hO(this, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
         if ((jexc != 0l)) {
 return 0l
 }

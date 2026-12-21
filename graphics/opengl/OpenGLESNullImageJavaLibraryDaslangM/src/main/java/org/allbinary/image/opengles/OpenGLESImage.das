@@ -71,7 +71,7 @@ def OpenGLESImage__init_3(var this : int64; var p_image : int64; var p_bitmapFac
         return 0l
     }
     OpenGLESImage__initFields(this)
-        OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image))
+        OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -87,7 +87,7 @@ def OpenGLESImage__new_3(var p_image : int64; var p_bitmapFactory : int64; var p
     }
     return this
 }
-def OpenGLESImage__m_set_1__pO(var this : int64; var p_gl : int64) : int64 {
+def OpenGLESImage__m_set_1__pO__xGL(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this))))
         if ((jexc != 0l)) {
@@ -95,11 +95,11 @@ return 0l
 }
     return 0l
 }
-def OpenGLESImage__m_initTexture_1__pO(var this : int64; var p_gl : int64) : int64 {
+def OpenGLESImage__m_initTexture_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
         return 0l
 }
-def OpenGLESImage__m_drawRegion_9__pOIDDDDIII(var this : int64; var p_gl : int64; var p_viewHeight : int64; var p_x_src : int64; var p_y_src : int64; var p_width : int64; var p_height : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(var this : int64; var p_gl : int64; var p_viewHeight : int64; var p_x_src : int64; var p_y_src : int64; var p_width : int64; var p_height : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_viewHeight : int64 = p_viewHeight
     var l_x_src : int64 = p_x_src
@@ -111,7 +111,7 @@ def OpenGLESImage__m_drawRegion_9__pOIDDDDIII(var this : int64; var p_gl : int64
     var l_z : int64 = p_z
     return 0l
 }
-def OpenGLESImage__m_draw_4__pOIII(var this : int64; var p_gl : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int(var this : int64; var p_gl : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_x : int64 = p_x
     var l_y : int64 = p_y

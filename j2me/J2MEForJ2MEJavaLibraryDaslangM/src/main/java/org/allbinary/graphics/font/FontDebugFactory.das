@@ -43,10 +43,10 @@ def FontDebugFactory__s_getInstance_0() : int64 {
     FontDebugFactory__clinit()
         return FontDebugFactory__sget_instance()
 }
-def FontDebugFactory__m_setFont_2__pOO(var this : int64; var p_font : int64; var p_graphics : int64) : int64 {
+def FontDebugFactory__m_setFont_2__pOO__xFont_Graphics(var this : int64; var p_font : int64; var p_graphics : int64) : int64 {
     var l_font : int64 = p_font
     var l_graphics : int64 = p_graphics
-        jm_setFont_1__hO(l_graphics, l_font)
+        jm_setFont_1__hO__xFont(l_graphics, l_font)
         if ((jexc != 0l)) {
 return 0l
 }

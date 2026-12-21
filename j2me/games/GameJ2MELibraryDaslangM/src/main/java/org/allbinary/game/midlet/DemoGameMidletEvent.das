@@ -33,15 +33,15 @@ def DemoGameMidletEvent__new_2(var p_anyType : int64; var p_demoGameMidletState 
     }
     return this
 }
-def DemoGameMidletEvent__m_init_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def DemoGameMidletEvent__m_init_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
-        jm_setSource_1__hO(this, l_anyType)
+        jm_setSource_1__hO__xAny(this, l_anyType)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def DemoGameMidletEvent__m_setDemoGameMidletState_1__pO(var this : int64; var p_demoGameMidletState : int64) : int64 {
+def DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState(var this : int64; var p_demoGameMidletState : int64) : int64 {
     var l_demoGameMidletState : int64 = p_demoGameMidletState
         DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState)
     return 0l

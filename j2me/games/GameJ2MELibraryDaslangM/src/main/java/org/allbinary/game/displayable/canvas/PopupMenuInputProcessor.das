@@ -47,7 +47,7 @@ def PopupMenuInputProcessor__new_4(var p_gameKeyEventList : int64; var p_playerI
     }
     return this
 }
-def PopupMenuInputProcessor__m_init_1__pO(var this : int64; var p_rectangle : int64) : int64 {
+def PopupMenuInputProcessor__m_init_1__pO__xRectangle(var this : int64; var p_rectangle : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
         PopupMenuInputProcessor__uset_rectangle(this, l_rectangle)
     return 0l
@@ -147,7 +147,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+            jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -158,7 +158,7 @@ return 0l
 }
         return l_lastIndex
 }
-def PopupMenuInputProcessor__m_processMotionInput_1__pO(var this : int64; var p_motionGestureEvent : int64) : int64 {
+def PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(var this : int64; var p_motionGestureEvent : int64) : int64 {
     var l_motionGestureEvent : int64 = p_motionGestureEvent
         if (jt(jb((l_motionGestureEvent == 0l)))) {
             jm_putF_3__hSOS(PopupMenuInputProcessor__uget_logUtil(this), jr_str("Exception: Bug"), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this)))

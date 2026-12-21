@@ -67,7 +67,7 @@ return 0l
 }
     return 0l
 }
-def NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA(var this : int64; var p_layer : int64; var p_currentCellPositionArray : int64; var p_cellPositionArray : int64) : int64 {
+def NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA(var this : int64; var p_layer : int64; var p_currentCellPositionArray : int64; var p_cellPositionArray : int64) : int64 {
     var l_layer : int64 = p_layer
     var l_currentCellPositionArray : int64 = p_currentCellPositionArray
     var l_cellPositionArray : int64 = p_cellPositionArray
@@ -112,7 +112,7 @@ return 0l
 }
     return 0l
 }
-def NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -155,7 +155,7 @@ return 0l
 }
     return 0l
 }
-def NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(var this : int64; var p_aRaceTrackInfo : int64) : int64 {
+def NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(var this : int64; var p_aRaceTrackInfo : int64) : int64 {
     var l_aRaceTrackInfo : int64 = p_aRaceTrackInfo
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -170,7 +170,7 @@ return 0l
 }
     return 0l
 }
-def NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO(var this : int64; var p_raceTrackData : int64) : int64 {
+def NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(var this : int64; var p_raceTrackData : int64) : int64 {
     var l_raceTrackData : int64 = p_raceTrackData
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

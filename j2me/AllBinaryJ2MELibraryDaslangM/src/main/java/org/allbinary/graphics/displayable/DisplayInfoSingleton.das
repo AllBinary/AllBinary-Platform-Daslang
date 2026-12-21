@@ -165,12 +165,12 @@ def DisplayInfoSingleton__init_0(var this : int64) : int64 {
         var l_size : int64 = jr_alen(DisplayInfoSingleton__uget_last(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N78942 : bool = true
+            var jfirst_N79040 : bool = true
             while (true) {
-                if ((!jfirst_N78942)) {
+                if ((!jfirst_N79040)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N78942 = false
+                jfirst_N79040 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -404,7 +404,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this))
+        jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -478,7 +478,7 @@ return 0l
 }
     return 0l
 }
-def DisplayInfoSingleton__m_update_2__pOS(var this : int64; var p_displayable : int64; var p_reason : int64) : int64 {
+def DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(var this : int64; var p_displayable : int64; var p_reason : int64) : int64 {
     var l_displayable : int64 = p_displayable
     var l_reason : int64 = p_reason
         var l_aLastWidth : int64 = jm_getWidth_0(l_displayable)
@@ -643,9 +643,9 @@ def DisplayInfoSingleton__m_toString_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_toStringAppend_1__hO(this, l_stringBuffer)
+        return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
 }
-def DisplayInfoSingleton__m_toStringAppend_1__pO(var this : int64; var p_stringBuffer : int64) : int64 {
+def DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(var this : int64; var p_stringBuffer : int64) : int64 {
     var l_stringBuffer : int64 = p_stringBuffer
         jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this))
         if ((jexc != 0l)) {
@@ -804,7 +804,7 @@ return 0l
 }
     return 0l
 }
-def DisplayInfoSingleton__m_setScalableListener_1__pO(var this : int64; var p_scalableListener : int64) : int64 {
+def DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(var this : int64; var p_scalableListener : int64) : int64 {
     var l_scalableListener : int64 = p_scalableListener
         DisplayInfoSingleton__uset_scalableListener(this, l_scalableListener)
     return 0l

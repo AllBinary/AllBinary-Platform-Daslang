@@ -63,7 +63,7 @@ def AdminUserEmailEventHandlerSingletons__new_0() : int64 {
     }
     return this
 }
-def AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_userEmailEventNameData : int64) : int64 {
+def AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO__xAbeClientInformationInterface_UserEmailEventNameData(var this : int64; var p_abeClientInformation : int64; var p_userEmailEventNameData : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_userEmailEventNameData : int64 = p_userEmailEventNameData
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -72,7 +72,7 @@ def AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO(var this : int64;
 return 0l
 }
         }
-        var l_userEmailEventHandler : int64 = jm_get_1__hO(AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData)
+        var l_userEmailEventHandler : int64 = jm_get_1__hO__xUserEmailEventNameData(AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -87,11 +87,11 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_newUserEmailEventHandler : int64 = jm_getEventHandler_3__hOOO(EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation, l_userEmailEventNameData, l_userVector)
+            var l_newUserEmailEventHandler : int64 = jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList(EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation, l_userEmailEventNameData, l_userVector)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_put_2__hOO(AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData, l_newUserEmailEventHandler)
+            jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler(AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData, l_newUserEmailEventHandler)
             if ((jexc != 0l)) {
 return 0l
 }

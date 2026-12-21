@@ -102,7 +102,7 @@ def ShaderComposite__new_8(var p_requiresOpenGLVersion : int64; var p_shaderArra
     }
     return this
 }
-def ShaderComposite__m_init_1__pO(var this : int64; var p_gl : int64) : int64 {
+def ShaderComposite__m_init_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
         ShaderComposite__uset_programHandle(this, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jm_getArrayInstance_0(StringUtil__s_getInstance_0())))
         if ((jexc != 0l)) {

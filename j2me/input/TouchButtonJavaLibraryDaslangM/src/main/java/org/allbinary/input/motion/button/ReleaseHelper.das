@@ -32,7 +32,7 @@ def ReleaseHelper__new_1(var p_touchButtonRecognizer : int64) : int64 {
     }
     return this
 }
-def ReleaseHelper__m_release_2__pOI(var this : int64; var p_touchButtonInput : int64; var p_deviceId : int64) : int64 {
+def ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(var this : int64; var p_touchButtonInput : int64; var p_deviceId : int64) : int64 {
     var l_touchButtonInput : int64 = p_touchButtonInput
     var l_deviceId : int64 = p_deviceId
         var l_nextTouchButtonInput : int64 = 0l
@@ -56,11 +56,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent)
             if ((jexc != 0l)) {
 break
 }
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent)
             if ((jexc != 0l)) {
 break
 }

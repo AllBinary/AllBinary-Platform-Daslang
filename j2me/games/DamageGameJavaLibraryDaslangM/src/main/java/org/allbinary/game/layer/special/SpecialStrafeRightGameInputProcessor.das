@@ -30,7 +30,7 @@ def SpecialStrafeRightGameInputProcessor__new_1(var p_collidableDestroyableDamag
     }
     return this
 }
-def SpecialStrafeRightGameInputProcessor__m_processEvent_2__pOO(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def SpecialStrafeRightGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
         jm_strafeRight_0(SpecialStrafeRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this))

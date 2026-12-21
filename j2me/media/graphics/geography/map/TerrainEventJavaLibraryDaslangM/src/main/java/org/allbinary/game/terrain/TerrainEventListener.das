@@ -33,7 +33,7 @@ def TerrainEventListener__new_0() : int64 {
     }
     return this
 }
-def TerrainEventListener__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -41,13 +41,13 @@ return 0l
 }
     return 0l
 }
-def TerrainEventListener__m_onTerrainEvent_1__pO(var this : int64; var p_terrainEvent : int64) : int64 {
+def TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent(var this : int64; var p_terrainEvent : int64) : int64 {
     var l_terrainEvent : int64 = p_terrainEvent
         jm_clear_0(TerrainEventListener__uget_list(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(TerrainEventListener__uget_list(this), l_terrainEvent)
+        jm_add_1__hO__xTerrainEvent(TerrainEventListener__uget_list(this), l_terrainEvent)
         if ((jexc != 0l)) {
 return 0l
 }

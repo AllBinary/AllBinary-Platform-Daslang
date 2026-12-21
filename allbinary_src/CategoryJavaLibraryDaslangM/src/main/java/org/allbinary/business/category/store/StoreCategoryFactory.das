@@ -66,10 +66,10 @@ return 0l
 }
     return 0l
 }
-def StoreCategoryFactory__m_getRootInstance_1__pO(var this : int64; var p_categoryPath : int64) : int64 {
+def StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath(var this : int64; var p_categoryPath : int64) : int64 {
     var l_categoryPath : int64 = p_categoryPath
         while (true) {
-            var l_level : int64 = CategoryUtil__s_getPathLevel_1__hO(l_categoryPath)
+            var l_level : int64 = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath)
             if ((jexc != 0l)) {
 break
 }
@@ -95,18 +95,18 @@ return 0l
 }
     return 0l
 }
-def StoreCategoryFactory__m_getRootInstanceFromNode_1__pO(var this : int64; var p_node : int64) : int64 {
+def StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode(var this : int64; var p_node : int64) : int64 {
     var l_node : int64 = p_node
         while (true) {
             var l_categoryPropertiesFactoryInterface : int64 = RootStoreCategoryPropertiesFactory__new_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_node)
             if ((jexc != 0l)) {
 break
 }
-            var l_categoryPath : int64 = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+            var l_categoryPath : int64 = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
             if ((jexc != 0l)) {
 break
 }
-            var l_level : int64 = CategoryUtil__s_getPathLevel_1__hO(l_categoryPath)
+            var l_level : int64 = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath)
             if ((jexc != 0l)) {
 break
 }

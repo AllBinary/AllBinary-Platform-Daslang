@@ -34,7 +34,7 @@ def AuthenticationHelperFactory__new_0() : int64 {
     }
     return this
 }
-def AuthenticationHelperFactory__m_getInstance_2__pOO(var this : int64; var p_hashMap : int64; var p_pageContext : int64) : int64 {
+def AuthenticationHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(var this : int64; var p_hashMap : int64; var p_pageContext : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
     var l_pageContext : int64 = p_pageContext
         while (true) {
@@ -56,7 +56,7 @@ return 0l
 }
     return 0l
 }
-def AuthenticationHelperFactory__m_getInstance_2__pOO(var this : int64; var p_hashMap : int64; var p_httpServletRequest : int64) : int64 {
+def AuthenticationHelperFactory__m_getInstance_2__pOO__xHashMap_HttpServletRequest(var this : int64; var p_hashMap : int64; var p_httpServletRequest : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
     var l_httpServletRequest : int64 = p_httpServletRequest
         while (true) {

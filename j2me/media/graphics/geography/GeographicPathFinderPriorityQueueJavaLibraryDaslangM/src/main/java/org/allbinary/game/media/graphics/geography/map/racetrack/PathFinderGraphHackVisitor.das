@@ -33,49 +33,49 @@ def PathFinderGraphHackVisitor__new_4(var p_geographicMapInterface : int64; var 
     }
     return this
 }
-def PathFinderGraphHackVisitor__m_visit_3__pOOO(var this : int64; var p_graph : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64) : int64 {
+def PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(var this : int64; var p_graph : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64) : int64 {
     var l_graph : int64 = p_graph
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
-        jm_fixStart_2__hOO(this, l_graph, l_startPathFindingNodeList)
+        jm_fixStart_2__hOO__xAny_BasicArrayList(this, l_graph, l_startPathFindingNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fixEnd_2__hOO(this, l_graph, l_endPathFindingNodeList)
+        jm_fixEnd_2__hOO__xAny_BasicArrayList(this, l_graph, l_endPathFindingNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fixOverPassEdges_1__hO(this, l_graph)
+        jm_fixOverPassEdges_1__hO__xAny(this, l_graph)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PathFinderGraphHackVisitor__m_fixStart_2__pOO(var this : int64; var p_graph : int64; var p_startPathFindingNodeList : int64) : int64 {
+def PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList(var this : int64; var p_graph : int64; var p_startPathFindingNodeList : int64) : int64 {
     var l_graph : int64 = p_graph
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
     return 0l
 }
-def PathFinderGraphHackVisitor__m_fixEnd_2__pOO(var this : int64; var p_graph : int64; var p_endPathFindingNodeList : int64) : int64 {
+def PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList(var this : int64; var p_graph : int64; var p_endPathFindingNodeList : int64) : int64 {
     var l_graph : int64 = p_graph
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
     return 0l
 }
-def PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(var this : int64; var p_graph : int64) : int64 {
+def PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny(var this : int64; var p_graph : int64) : int64 {
     var l_graph : int64 = p_graph
     return 0l
 }
-def PathFinderGraphHackVisitor__m_fixPath_3__pOOO(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_pathList : int64) : int64 {
+def PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_pathList : int64) : int64 {
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
     var l_pathList : int64 = p_pathList
     return 0l
 }
-def PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(var this : int64; var p_pathList : int64) : int64 {
+def PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList(var this : int64; var p_pathList : int64) : int64 {
     var l_pathList : int64 = p_pathList
     return 0l
 }
-def PathFinderGraphHackVisitor__m_isValid_1__pO(var this : int64; var p_graphPath : int64) : int64 {
+def PathFinderGraphHackVisitor__m_isValid_1__pO__xAny(var this : int64; var p_graphPath : int64) : int64 {
     var l_graphPath : int64 = p_graphPath
         return 0l
 }

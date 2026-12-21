@@ -43,9 +43,9 @@ def AdvancedRTSLayerUtil__s_getInstance_0() : int64 {
     AdvancedRTSLayerUtil__clinit()
         return AdvancedRTSLayerUtil__sget_instance()
 }
-def AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(var this : int64; var p_baseRaceTrackGeographicMap : int64) : int64 {
+def AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap(var this : int64; var p_baseRaceTrackGeographicMap : int64) : int64 {
     var l_baseRaceTrackGeographicMap : int64 = p_baseRaceTrackGeographicMap
-        var l_hashtable : int64 = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
+        var l_hashtable : int64 = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
         if ((jexc != 0l)) {
 return 0l
 }

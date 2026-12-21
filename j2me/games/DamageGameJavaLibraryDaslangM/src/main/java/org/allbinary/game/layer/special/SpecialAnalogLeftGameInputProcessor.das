@@ -30,7 +30,7 @@ def SpecialAnalogLeftGameInputProcessor__new_1(var p_collidableDestroyableDamage
     }
     return this
 }
-def SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64; var p_xAnalogValue : int64) : int64 {
+def SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64; var p_xAnalogValue : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     var l_xAnalogValue : int64 = p_xAnalogValue

@@ -43,7 +43,7 @@ def ResizableListenerHandler__s_getInstance_0() : int64 {
     ResizableListenerHandler__clinit()
         return ResizableListenerHandler__sget_instance()
 }
-def ResizableListenerHandler__m_setListener_1__pO(var this : int64; var p_resizableListenerInterface : int64) : int64 {
+def ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface(var this : int64; var p_resizableListenerInterface : int64) : int64 {
     var l_resizableListenerInterface : int64 = p_resizableListenerInterface
     return 0l
 }

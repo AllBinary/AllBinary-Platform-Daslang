@@ -28,7 +28,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_itemVector : int64 = jm_getItems_1__hO(l_inventoryEntityInterface, l_storeFrontInterface)
+        var l_itemVector : int64 = jm_getItems_1__hO__xStoreFrontInterface(l_inventoryEntityInterface, l_storeFrontInterface)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -44,7 +44,7 @@ def ContextConfigurationInterfaceFactory__new_0() : int64 {
     }
     return this
 }
-def ContextConfigurationInterfaceFactory__m_getInstance_1__pO(var this : int64; var p_document : int64) : int64 {
+def ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_contextConfigurationData : int64 = ContextConfigurationData__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -66,7 +66,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_documentString : int64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath)
+        var l_documentString : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -74,6 +74,6 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_getInstance_1__hO(this, l_document)
+        return jm_getInstance_1__hO__xDocument(this, l_document)
 }
 

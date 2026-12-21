@@ -18,6 +18,7 @@ def BufferedImagePoolSingleton__clinit() : int64 {
     BufferedImagePoolSingleton__sinit = 1l
     Object__clinit()
     BufferedImagePoolSingleton__sv_poolInterface = 0l
+    {
         var l_logUtil : int64 = LogUtil__s_getInstance_0()
         if ((jexc != 0l)) {
 return 0l
@@ -54,6 +55,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
+    }
     return 0l
 }
 def BufferedImagePoolSingleton__initFields(var this : int64) : int64 {

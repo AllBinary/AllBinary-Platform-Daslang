@@ -41,7 +41,7 @@ def WorkWaypoint__new_1(var p_ownerLayer : int64) : int64 {
     }
     return this
 }
-def WorkWaypoint__m_visit_1__pO(var this : int64; var p_unitLayer : int64) : int64 {
+def WorkWaypoint__m_visit_1__pO__xUnitLayer(var this : int64; var p_unitLayer : int64) : int64 {
     var l_unitLayer : int64 = p_unitLayer
         if (jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0l) != jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this)), 0l))))) {
             return 0l
@@ -60,9 +60,9 @@ return 0l
             var l_geologicalResource : int64 = 0l
             {
                 var l_index : int64 = jm_size_0(l_occupyList)
-                var jfirst_N79346 : bool = true
+                var jfirst_N79352 : bool = true
                 while (true) {
-                    jfirst_N79346 = false
+                    jfirst_N79352 = false
                     if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                         break
                     }
@@ -116,12 +116,12 @@ return 0l
 break
 }
                     if (jt(jm_isDestroyed_0(l_rtsLayer))) {
-                        jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer)
+                        jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer)
                         if ((jexc != 0l)) {
 break
 }
                     } else {
-                        jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0l, l_rtsLayer)
+                        jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0l, l_rtsLayer)
                         if ((jexc != 0l)) {
 break
 }

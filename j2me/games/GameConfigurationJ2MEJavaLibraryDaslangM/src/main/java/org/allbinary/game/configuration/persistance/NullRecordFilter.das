@@ -39,7 +39,7 @@ def NullRecordFilter__new_0() : int64 {
     }
     return this
 }
-def NullRecordFilter__m_matches_1__pA(var this : int64; var p_candidate : int64) : int64 {
+def NullRecordFilter__m_matches_1__pA__xbyteA(var this : int64; var p_candidate : int64) : int64 {
     var l_candidate : int64 = p_candidate
         return 1l
 }

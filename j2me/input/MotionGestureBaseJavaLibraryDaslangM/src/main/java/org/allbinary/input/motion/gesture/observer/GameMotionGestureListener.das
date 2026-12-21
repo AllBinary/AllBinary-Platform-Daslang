@@ -52,7 +52,7 @@ def GameMotionGestureListener__new_1(var p_signed : int64) : int64 {
     }
     return this
 }
-def GameMotionGestureListener__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(GameMotionGestureListener__uget_commonStrings(this)), this)
         if ((jexc != 0l)) {
@@ -60,71 +60,71 @@ return 0l
 }
     return 0l
 }
-def GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(var this : int64; var p_ev : int64) : int64 {
+def GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_ev : int64) : int64 {
     var l_ev : int64 = p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(var this : int64; var p_ev : int64) : int64 {
+def GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_ev : int64) : int64 {
     var l_ev : int64 = p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(var this : int64; var p_ev : int64) : int64 {
+def GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_ev : int64) : int64 {
     var l_ev : int64 = p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(var this : int64; var p_ev : int64) : int64 {
+def GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_ev : int64) : int64 {
     var l_ev : int64 = p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(var this : int64; var p_ev : int64) : int64 {
+def GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_ev : int64) : int64 {
     var l_ev : int64 = p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(var this : int64; var p_ev : int64) : int64 {
+def GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_ev : int64) : int64 {
     var l_ev : int64 = p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(var this : int64; var p_ev : int64) : int64 {
+def GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_ev : int64) : int64 {
     var l_ev : int64 = p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(var this : int64; var p_ev : int64) : int64 {
+def GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_ev : int64) : int64 {
     var l_ev : int64 = p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(var this : int64; var p_ev : int64) : int64 {
+def GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_ev : int64) : int64 {
     var l_ev : int64 = p_ev
         jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
         if ((jexc != 0l)) {
@@ -132,7 +132,7 @@ return 0l
 }
     return 0l
 }
-def GameMotionGestureListener__m_released_1__pO(var this : int64; var p_ev : int64) : int64 {
+def GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent(var this : int64; var p_ev : int64) : int64 {
     var l_ev : int64 = p_ev
         while (true) {
             jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
@@ -174,11 +174,11 @@ return 0l
 }
     return 0l
 }
-def GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(var this : int64; var p_motionGestureEvent : int64) : int64 {
+def GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_motionGestureEvent : int64) : int64 {
     var l_motionGestureEvent : int64 = p_motionGestureEvent
     return 0l
 }
-def GameMotionGestureListener__m_onMotionGestureEvent_1__pO(var this : int64; var p_ev : int64) : int64 {
+def GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_ev : int64) : int64 {
     var l_ev : int64 = p_ev
         while (true) {
             var l_motionGestureInput : int64 = jm_getMotionGesture_0(l_ev)
@@ -186,17 +186,17 @@ def GameMotionGestureListener__m_onMotionGestureEvent_1__pO(var this : int64; va
 break
 }
             if (jt(jb((l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()))))) {
-                jm_onPressedMotionGestureEvent_1__hO(this, l_ev)
+                jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
                 if ((jexc != 0l)) {
 break
 }
             } elif (jt(jb((l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()))))) {
-                jm_released_1__hO(this, l_ev)
+                jm_released_1__hO__xMotionGestureEvent(this, l_ev)
                 if ((jexc != 0l)) {
 break
 }
             } else {
-                jm_add_1__hO(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput)
+                jm_add_1__hO__xMotionGestureInput(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput)
                 if ((jexc != 0l)) {
 break
 }

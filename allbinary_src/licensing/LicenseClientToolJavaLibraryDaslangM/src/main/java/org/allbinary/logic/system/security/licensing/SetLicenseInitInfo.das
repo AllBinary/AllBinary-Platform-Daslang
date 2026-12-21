@@ -82,7 +82,7 @@ return 0l
         }
     return 0l
 }
-def SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO(var this : int64; var p_licenceServerVector : int64) : int64 {
+def SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList(var this : int64; var p_licenceServerVector : int64) : int64 {
     var l_licenceServerVector : int64 = p_licenceServerVector
         while (true) {
             if (jt(jb((l_licenceServerVector == 0l)))) {
@@ -124,7 +124,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_write_1__hO(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo)
+            jm_write_1__hO__xLicenseInitInfo(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo)
             if ((jexc != 0l)) {
 break
 }
@@ -158,7 +158,7 @@ def SetLicenseInitInfo__s_main_1__pA(var p_args : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_createNewLicenseInitInfo_1__hO(l_initInfo, BasicArrayListD__new_0())
+        jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD(l_initInfo, BasicArrayListD__new_0())
         if ((jexc != 0l)) {
 return 0l
 }

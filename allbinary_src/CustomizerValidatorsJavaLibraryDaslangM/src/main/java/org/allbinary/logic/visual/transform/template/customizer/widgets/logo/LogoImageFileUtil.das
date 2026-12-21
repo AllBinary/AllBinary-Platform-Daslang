@@ -38,7 +38,7 @@ def LogoImageFileUtil__new_2(var p_imageAbPath : int64; var p_imageFile : int64)
     }
     return this
 }
-def LogoImageFileUtil__m_saveFiles_1__pO(var this : int64; var p_fileItem : int64) : int64 {
+def LogoImageFileUtil__m_saveFiles_1__pO__xFileItem(var this : int64; var p_fileItem : int64) : int64 {
     var l_fileItem : int64 = p_fileItem
         if (jt(jb((LogoImageFileUtil__uget_fileName(this) == 0l)))) {
             jthrow(Exception__new_1(jr_str("Image File Name Was Null")))
@@ -60,7 +60,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(jm_get_0(l_fileItem)), l_originalImageFile)
+        jm_write_2__hOO__xByteArrayInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(jm_get_0(l_fileItem)), l_originalImageFile)
         if ((jexc != 0l)) {
 return 0l
 }

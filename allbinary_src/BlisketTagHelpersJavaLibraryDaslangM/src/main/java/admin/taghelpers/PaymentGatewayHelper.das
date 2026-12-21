@@ -78,7 +78,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface)
+            jm_add_1__hO__xPaymentGatewayInterface(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -144,7 +144,7 @@ break
 break
 }
             }
-            jm_update_1__hO(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface)
+            jm_update_1__hO__xPaymentGatewayInterface(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface)
             if ((jexc != 0l)) {
 break
 }

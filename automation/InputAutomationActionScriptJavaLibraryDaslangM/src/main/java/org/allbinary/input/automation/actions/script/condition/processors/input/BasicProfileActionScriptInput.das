@@ -33,7 +33,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_inputTypeString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_actionNode)
+        var l_inputTypeString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_actionNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -42,7 +42,7 @@ return 0l
 return 0l
 }
         if (jt(jb((l_timeNode != 0l)))) {
-            var l_delayString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_timeNode)
+            var l_delayString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_timeNode)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -98,7 +98,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setInputRobotInterface_1__hU(this, jm_get_1__hO(l_inputRobotFactory, jm_next_0(l_iterator)))
+        jm_setInputRobotInterface_1__hU(this, jm_get_1__hO__xString(l_inputRobotFactory, jm_next_0(l_iterator)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -144,7 +144,7 @@ return 0l
 }
         return l_hashMap
 }
-def BasicProfileActionScriptInput__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, GenericProfileActionScriptInputData__sget_NAME(), jm_BasicProfileActionScriptInput_toHashMap_0(this))
         if ((jexc != 0l)) {
@@ -152,7 +152,7 @@ return 0l
 }
         return l_node
 }
-def BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO(var this : int64; var p_inputRobotInterface : int64) : int64 {
+def BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface(var this : int64; var p_inputRobotInterface : int64) : int64 {
     var l_inputRobotInterface : int64 = p_inputRobotInterface
         BasicProfileActionScriptInput__uset_inputRobotInterface(this, l_inputRobotInterface)
     return 0l

@@ -78,79 +78,79 @@ def BasicVelocityProperties__m_getVelocityYBasicDecimalP_0(var this : int64) : i
 def BasicVelocityProperties__m_getVelocityZBasicDecimalP_0(var this : int64) : int64 {
         return BasicVelocityProperties__uget_velocityZBasicDecimal(this)
 }
-def BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(var this : int64; var p_magnitudeBasicDecimal : int64; var p_direction : int64; var p_otherDirection : int64) : int64 {
+def BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(var this : int64; var p_magnitudeBasicDecimal : int64; var p_direction : int64; var p_otherDirection : int64) : int64 {
     var l_magnitudeBasicDecimal : int64 = p_magnitudeBasicDecimal
     var l_direction : int64 = p_direction
     var l_otherDirection : int64 = p_otherDirection
-        var l_angle : int64 = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction)
+        var l_angle : int64 = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_otherAngle : int64 = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
+        var l_otherAngle : int64 = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
+        jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(var this : int64; var p_magnitude : int64; var p_direction : int64; var p_otherDirection : int64) : int64 {
+def BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction(var this : int64; var p_magnitude : int64; var p_direction : int64; var p_otherDirection : int64) : int64 {
     var l_magnitude : int64 = p_magnitude
     var l_direction : int64 = p_direction
     var l_otherDirection : int64 = p_otherDirection
-        var l_angle : int64 = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction)
+        var l_angle : int64 = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_otherAngle : int64 = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
+        var l_otherAngle : int64 = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+        jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(var this : int64; var p_magnitudeBasicDecimal : int64; var p_direction : int64; var p_otherDirection : int64) : int64 {
+def BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(var this : int64; var p_magnitudeBasicDecimal : int64; var p_direction : int64; var p_otherDirection : int64) : int64 {
     var l_magnitudeBasicDecimal : int64 = p_magnitudeBasicDecimal
     var l_direction : int64 = p_direction
     var l_otherDirection : int64 = p_otherDirection
-        var l_angle : int64 = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction)
+        var l_angle : int64 = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_otherAngle : int64 = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
+        var l_otherAngle : int64 = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
+        jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(var this : int64; var p_magnitude : int64; var p_direction : int64; var p_otherDirection : int64) : int64 {
+def BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction(var this : int64; var p_magnitude : int64; var p_direction : int64; var p_otherDirection : int64) : int64 {
     var l_magnitude : int64 = p_magnitude
     var l_direction : int64 = p_direction
     var l_otherDirection : int64 = p_otherDirection
-        var l_angle : int64 = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction)
+        var l_angle : int64 = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_otherAngle : int64 = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
+        var l_otherAngle : int64 = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+        jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(var this : int64; var p_magnitudeBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
+def BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(var this : int64; var p_magnitudeBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
     var l_magnitudeBasicDecimal : int64 = p_magnitudeBasicDecimal
     var l_angle : int64 = p_angle
     var l_otherAngle : int64 = p_otherAngle
@@ -158,13 +158,13 @@ def BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(var this : int6
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+        jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(var this : int64; var p_magnitudeBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
+def BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(var this : int64; var p_magnitudeBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
     var l_magnitudeBasicDecimal : int64 = p_magnitudeBasicDecimal
     var l_angle : int64 = p_angle
     var l_otherAngle : int64 = p_otherAngle
@@ -172,13 +172,13 @@ def BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(var this : int6
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle)
+        jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicVelocityProperties__m_setVelocity_3__pLOO(var this : int64; var p_magnitude : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
+def BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle(var this : int64; var p_magnitude : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
     var l_magnitude : int64 = p_magnitude
     var l_angle : int64 = p_angle
     var l_otherAngle : int64 = p_otherAngle
@@ -188,7 +188,7 @@ return 0l
 }
     return 0l
 }
-def BasicVelocityProperties__m_addVelocity_3__pLOO(var this : int64; var p_magnitude : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
+def BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle(var this : int64; var p_magnitude : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
     var l_magnitude : int64 = p_magnitude
     var l_angle : int64 = p_angle
     var l_otherAngle : int64 = p_otherAngle

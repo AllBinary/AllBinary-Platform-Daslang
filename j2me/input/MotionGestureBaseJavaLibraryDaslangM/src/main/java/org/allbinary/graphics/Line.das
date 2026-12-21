@@ -26,11 +26,11 @@ def Line__init_2(var this : int64; var p_p1 : int64; var p_p2 : int64) : int64 {
 return 0l
 }
         Line__uset_p2(this, Line__uget_p1(this))
-        jm_setP1_1__hO(this, l_p1)
+        jm_setP1_1__hO__xGPoint(this, l_p1)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setP2_1__hO(this, l_p2)
+        jm_setP2_1__hO__xGPoint(this, l_p2)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -71,7 +71,7 @@ def Line__m_getP1_0(var this : int64) : int64 {
 def Line__m_getP2_0(var this : int64) : int64 {
         return Line__uget_p2(this)
 }
-def Line__m_setP1_1__pO(var this : int64; var p_p1 : int64) : int64 {
+def Line__m_setP1_1__pO__xGPoint(var this : int64; var p_p1 : int64) : int64 {
     var l_p1 : int64 = p_p1
         Line__uset_p1(this, l_p1)
         jm_update_0(this)
@@ -80,7 +80,7 @@ return 0l
 }
     return 0l
 }
-def Line__m_setP2_1__pO(var this : int64; var p_p2 : int64) : int64 {
+def Line__m_setP2_1__pO__xGPoint(var this : int64; var p_p2 : int64) : int64 {
     var l_p2 : int64 = p_p2
         Line__uset_p2(this, l_p2)
         jm_update_0(this)

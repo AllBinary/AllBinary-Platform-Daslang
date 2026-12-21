@@ -70,7 +70,7 @@ def QuoteRequestHelper__m_insert_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            jm_insert_1__hO(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), l_values)
+            jm_insert_1__hO__xBasicArrayList(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -106,7 +106,7 @@ def QuoteRequestHelper__m_update_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            jm_update_2__hSO(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), jm_getUserName_0(QuoteRequestHelper__uget_quoteRequest(this)), l_values)
+            jm_update_2__hSO__xString_HashMap(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), jm_getUserName_0(QuoteRequestHelper__uget_quoteRequest(this)), l_values)
             if ((jexc != 0l)) {
 break
 }

@@ -75,7 +75,7 @@ def User__init_b_1(var this : int64; var p_userHashMap : int64) : int64 {
         return 0l
     }
     User__initFields(this)
-        jm_getFormData_1__hO(this, l_userHashMap)
+        jm_getFormData_1__hO__xHashMap(this, l_userHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -94,7 +94,7 @@ def User__new_b_1(var p_userHashMap : int64) : int64 {
     }
     return this
 }
-def User__m_getFormData_1__pO(var this : int64; var p_userHashMap : int64) : int64 {
+def User__m_getFormData_1__pO__xHashMap(var this : int64; var p_userHashMap : int64) : int64 {
     var l_userHashMap : int64 = p_userHashMap
         User__uset_userName(this, jm_get_0(UserName__new_1(l_userHashMap)))
         if ((jexc != 0l)) {
@@ -104,7 +104,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_passwordString : int64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD()))
+        var l_passwordString : int64 = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD()))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -113,20 +113,20 @@ return 0l
 return 0l
 }
         if (jt(jb((jt(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_userName(this))) && jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_passwordString)))))) {
-            User__uset_userName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME())))
+            User__uset_userName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME())))
             if ((jexc != 0l)) {
 return 0l
 }
-            l_passwordString = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD()))
+            l_passwordString = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD()))
             if ((jexc != 0l)) {
 return 0l
 }
         }
-        var l_encryption : int64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0())))
+        var l_encryption : int64 = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0())))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_secret : int64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET()))
+        var l_secret : int64 = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET()))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -134,83 +134,83 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_prefixName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME())))
+        User__uset_prefixName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_firstName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME())))
+        User__uset_firstName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_lastName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME())))
+        User__uset_lastName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_middleName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME())))
+        User__uset_middleName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_suffixName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME())))
+        User__uset_suffixName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_company(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY())))
+        User__uset_company(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_positionAtCompany(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY())))
+        User__uset_positionAtCompany(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_mainEmail(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL())))
+        User__uset_mainEmail(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_secondaryEmail(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL())))
+        User__uset_secondaryEmail(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_homePhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE())))
+        User__uset_homePhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_cellPhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE())))
+        User__uset_cellPhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_workPhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE())))
+        User__uset_workPhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_otherContact(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT())))
+        User__uset_otherContact(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_electronicDevice(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE())))
+        User__uset_electronicDevice(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_fax(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX())))
+        User__uset_fax(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX())))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_role(this, UserRoleB__s_getRole_1__hO(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME()))))
+        User__uset_role(this, UserRoleB__s_getRole_1__hO__xString(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME()))))
         if ((jexc != 0l)) {
 return 0l
 }
-        User__uset_permissions(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS())))
+        User__uset_permissions(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS())))
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_permissions(this)))) && jt(jb((jm_compareTo_1__hS(User__uget_permissions(this), jgetf_NAME(StoreFrontData__s_getInstance_0())) == 0l))))))) {
-            User__uset_permissions(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))))
+            User__uset_permissions(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))))
         if ((jexc != 0l)) {
 return 0l
 }
         } elif (jt(jb((User__uget_permissions(this) == 0l)))) {
             User__uset_permissions(this, jr_str("No Permissions"))
         }
-        User__uset_enable(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0()))))
+        User__uset_enable(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0()))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -394,7 +394,7 @@ def User__m_setFax_1__pS(var this : int64; var p_value : int64) : int64 {
         User__uset_fax(this, l_value)
     return 0l
 }
-def User__m_setRole_1__pO(var this : int64; var p_role : int64) : int64 {
+def User__m_setRole_1__pO__xUserRole(var this : int64; var p_role : int64) : int64 {
     var l_role : int64 = p_role
         User__uset_role(this, l_role)
     return 0l
@@ -727,7 +727,7 @@ return 0l
 def User__m_toPasswordHashMap_0(var this : int64) : int64 {
         return jm_toHashMap_1__hS(User__uget_password(this), User__uget_secret(this))
 }
-def User__m_validateSession_1__pO(var this : int64; var p_weblisketSession : int64) : int64 {
+def User__m_validateSession_1__pO__xWeblisketSessionInterface(var this : int64; var p_weblisketSession : int64) : int64 {
     var l_weblisketSession : int64 = p_weblisketSession
         jm_setAuthenticated_0(l_weblisketSession)
         if ((jexc != 0l)) {
@@ -743,7 +743,7 @@ return 0l
 }
     return 0l
 }
-def User__m_updateSession_1__pO(var this : int64; var p_weblisketSession : int64) : int64 {
+def User__m_updateSession_1__pO__xWeblisketSessionInterface(var this : int64; var p_weblisketSession : int64) : int64 {
     var l_weblisketSession : int64 = p_weblisketSession
     return 0l
 }
@@ -756,14 +756,14 @@ def User__m_getKey_0(var this : int64) : int64 {
 def User__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def User__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def User__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }
 def User__m_getUserConfigurationInterface_0(var this : int64) : int64 {
         return User__uget_userConfigurationInterface(this)
 }
-def User__m_setUserConfigurationInterface_1__pO(var this : int64; var p_userConfigurationInterface : int64) : int64 {
+def User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface(var this : int64; var p_userConfigurationInterface : int64) : int64 {
     var l_userConfigurationInterface : int64 = p_userConfigurationInterface
         User__uset_userConfigurationInterface(this, l_userConfigurationInterface)
     return 0l

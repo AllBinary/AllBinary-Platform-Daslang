@@ -34,7 +34,7 @@ def SpinnerAI__new_3(var p_direction : int64; var p_ownerLayerInterface : int64;
     }
     return this
 }
-def SpinnerAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         if (jt(SpinnerAI__uget_isEven(this))) {
             BasicAI__m_processKeyAI_1__hI(this, jr_aget(SpinnerAI__uget_direction(this), 0l))

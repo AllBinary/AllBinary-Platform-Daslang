@@ -109,17 +109,17 @@ return 0l
 def GlobalsValidation__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def GlobalsValidation__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def GlobalsValidation__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }
-def GlobalsValidation__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def GlobalsValidation__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, GlobalsData__sget_NAME())
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(StoreFrontView__new_1(GlobalsValidation__uget_storeFrontInterface(this)), l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(StoreFrontView__new_1(GlobalsValidation__uget_storeFrontInterface(this)), l_document))
         if ((jexc != 0l)) {
 return 0l
 }

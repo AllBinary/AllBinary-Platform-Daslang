@@ -44,7 +44,7 @@ def PickupLayerCircularStaticPool__s_getInstance_0() : int64 {
     PickupLayerCircularStaticPool__clinit()
         return PickupLayerCircularStaticPool__sget_SINGLETON()
 }
-def PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(var this : int64; var p_pickedUpLayerInterfaceFactoryInterface : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(var this : int64; var p_pickedUpLayerInterfaceFactoryInterface : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_pickedUpLayerInterfaceFactoryInterface : int64 = p_pickedUpLayerInterfaceFactoryInterface
     var l_x : int64 = p_x
     var l_y : int64 = p_y

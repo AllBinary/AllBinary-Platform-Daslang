@@ -53,17 +53,17 @@ def ImageFactory__m_createImage_3__pSII(var this : int64; var p_caller : int64; 
     var l_height : int64 = p_height
         return Image__s_createImageWH_2__hII(l_width, l_height)
 }
-def ImageFactory__m_createImageFromInputStream_2__pOO(var this : int64; var p_key : int64; var p_inputStream : int64) : int64 {
+def ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(var this : int64; var p_key : int64; var p_inputStream : int64) : int64 {
     var l_key : int64 = p_key
     var l_inputStream : int64 = p_inputStream
-        var l_image : int64 = Image__s_createImageFromInputStream_1__hO(l_inputStream)
+        var l_image : int64 = Image__s_createImageFromInputStream_1__hO__xInputStream(l_inputStream)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_image
 }
-def ImageFactory__m_createImageFromInputStream_1__pO(var this : int64; var p_inputStream : int64) : int64 {
+def ImageFactory__m_createImageFromInputStream_1__pO__xInputStream(var this : int64; var p_inputStream : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
-        return Image__s_createImageFromInputStream_1__hO(l_inputStream)
+        return Image__s_createImageFromInputStream_1__hO__xInputStream(l_inputStream)
 }
 

@@ -49,9 +49,9 @@ def GeologicalResourceInfoHudPaintable__new_0() : int64 {
     }
     return this
 }
-def GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+        WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -78,9 +78,9 @@ return 0l
         var l_total : int64 = 0l
         {
             var l_index : int64 = jm_size_0(l_list)
-            var jfirst_N77138 : bool = true
+            var jfirst_N77144 : bool = true
             while (true) {
-                jfirst_N77138 = false
+                jfirst_N77144 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
@@ -103,9 +103,9 @@ return 0l
 }
     return 0l
 }
-def GeologicalResourceInfoHudPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        WaypointInfoHudPaintable__m_paint_1__hO(this, l_graphics)
+        WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

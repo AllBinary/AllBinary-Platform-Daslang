@@ -102,7 +102,7 @@ def RequestParams__new_b_1(var p_pageContext : int64) : int64 {
     }
     return this
 }
-def RequestParams__m_setMap_1__pO(var this : int64; var p_map : int64) : int64 {
+def RequestParams__m_setMap_1__pO__xMap(var this : int64; var p_map : int64) : int64 {
     var l_map : int64 = p_map
         RequestParams__uset_map(this, l_map)
     return 0l
@@ -110,7 +110,7 @@ def RequestParams__m_setMap_1__pO(var this : int64; var p_map : int64) : int64 {
 def RequestParams__m_getMap_0(var this : int64) : int64 {
         return RequestParams__uget_map(this)
 }
-def RequestParams__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def RequestParams__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_node : int64 = jm_createElement_1__hS(l_document, RequestData__sget_REQUEST())
@@ -173,7 +173,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_4__hOSOO(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l))))
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l))))
                 if ((jexc != 0l)) {
 break
 }
@@ -235,7 +235,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l)))
+            jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l)))
             if ((jexc != 0l)) {
 break
 }

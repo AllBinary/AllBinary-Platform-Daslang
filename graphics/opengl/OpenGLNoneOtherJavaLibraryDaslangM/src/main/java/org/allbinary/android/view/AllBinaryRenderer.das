@@ -43,7 +43,7 @@ def AllBinaryRenderer__s_getInstance_0() : int64 {
     AllBinaryRenderer__clinit()
         return AllBinaryRenderer__sget_instance()
 }
-def AllBinaryRenderer__m_setRunnable_1__pO(var this : int64; var p_runnable : int64) : int64 {
+def AllBinaryRenderer__m_setRunnable_1__pO__xRunnable(var this : int64; var p_runnable : int64) : int64 {
     var l_runnable : int64 = p_runnable
     return 0l
 }

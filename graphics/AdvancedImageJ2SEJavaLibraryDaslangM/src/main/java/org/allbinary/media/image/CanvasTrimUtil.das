@@ -52,7 +52,7 @@ def CanvasTrimUtil__s_getInstance_0() : int64 {
     CanvasTrimUtil__clinit()
         return CanvasTrimUtil__sget_instance()
 }
-def CanvasTrimUtil__m_process_6__pOIIIIO(var this : int64; var p_imageProcessorInput : int64; var p_cutCanvasFromLeftReduction : int64; var p_cutCanvasFromTopReduction : int64; var p_cutCanvasFromRightReduction : int64; var p_cutCanvasFromBottomReduction : int64; var p_visitor : int64) : int64 {
+def CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor(var this : int64; var p_imageProcessorInput : int64; var p_cutCanvasFromLeftReduction : int64; var p_cutCanvasFromTopReduction : int64; var p_cutCanvasFromRightReduction : int64; var p_cutCanvasFromBottomReduction : int64; var p_visitor : int64) : int64 {
     var l_imageProcessorInput : int64 = p_imageProcessorInput
     var l_cutCanvasFromLeftReduction : int64 = p_cutCanvasFromLeftReduction
     var l_cutCanvasFromTopReduction : int64 = p_cutCanvasFromTopReduction

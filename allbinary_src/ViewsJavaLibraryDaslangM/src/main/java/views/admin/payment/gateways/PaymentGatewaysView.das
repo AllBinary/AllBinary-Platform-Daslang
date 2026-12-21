@@ -37,7 +37,7 @@ def PaymentGatewaysView__new_2(var p_transformInfoInterface : int64; var p_gatew
     }
     return this
 }
-def PaymentGatewaysView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def PaymentGatewaysView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_storeName : int64 = jm_getStoreName_0(jm_getTransformInfoInterface_0(this))
@@ -75,11 +75,11 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_paymentGatewayNode : int64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap)
+                var l_paymentGatewayNode : int64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap)
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hO(l_paymentGatewaysNode, l_paymentGatewayNode)
+                jm_appendChild_1__hO__xNode(l_paymentGatewaysNode, l_paymentGatewayNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -110,7 +110,7 @@ return 0l
     return 0l
 }
 def PaymentGatewaysView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

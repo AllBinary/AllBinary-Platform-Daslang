@@ -96,11 +96,11 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_path)
+                var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path)
                 if ((jexc != 0l)) {
 break
 }
-                var l_fileBasicArrayList : int64 = jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1l)
+                var l_fileBasicArrayList : int64 = jm_search_2__hOZ__xAbFile_boolean(Directory__s_getInstance_0(), l_file, 1l)
                 if ((jexc != 0l)) {
 break
 }
@@ -172,7 +172,7 @@ break
 }
                     if (jt(jm_isDirectory_0(l_nextFile))) {
                     } else {
-                        jm_copyToCloud_6__hOOOSZZ(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll)
+                        jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll)
                         if ((jexc != 0l)) {
 break
 }

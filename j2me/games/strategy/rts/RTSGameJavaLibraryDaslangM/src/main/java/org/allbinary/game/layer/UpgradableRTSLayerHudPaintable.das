@@ -57,9 +57,9 @@ def UpgradableRTSLayerHudPaintable__new_0() : int64 {
     }
     return this
 }
-def UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+        SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -71,7 +71,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        UpgradableRTSLayerHudPaintable__uset_charWidth(this, MyFontProcessor__s_defaultCharWidth_1__hO(l_font))
+        UpgradableRTSLayerHudPaintable__uset_charWidth(this, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -111,7 +111,7 @@ def UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0(var this : int64) : 
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_update_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_rtsLayer)
+        jm_update_1__hO__xRTSLayer(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_rtsLayer)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -151,13 +151,13 @@ return 0l
 }
     return 0l
 }
-def UpgradableRTSLayerHudPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+        SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_graphics)
+        jm_paint_1__hO__xGraphics(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -175,7 +175,7 @@ return 0l
 }
     return 0l
 }
-def UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         UpgradableRTSLayerHudPaintable__uset_rtsLayer(this, l_rtsLayer)
     return 0l

@@ -63,7 +63,7 @@ def AllBinaryPreloaderActivator__s_getBundleContext_0() : int64 {
     AllBinaryPreloaderActivator__clinit()
         return AllBinaryPreloaderActivator__sget_context()
 }
-def AllBinaryPreloaderActivator__m_start_1__pO(var this : int64; var p_context : int64) : int64 {
+def AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext(var this : int64; var p_context : int64) : int64 {
     var l_context : int64 = p_context
         while (true) {
             jm_putF_3__hSOS(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_str("start"))
@@ -99,7 +99,7 @@ def AllBinaryPreloaderActivator__m_registerAsService_0(var this : int64) : int64
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_serviceRegistration : int64 = jm_registerService_3__hSOO(AllBinaryPreloaderActivator__sget_context(), AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this), CryptServiceFactory__new_0(), l_properties)
+        var l_serviceRegistration : int64 = jm_registerService_3__hSOO__xString_CryptServiceFactory_ABHashtable(AllBinaryPreloaderActivator__sget_context(), AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this), CryptServiceFactory__new_0(), l_properties)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -119,7 +119,7 @@ return 0l
         }
     return 0l
 }
-def AllBinaryPreloaderActivator__m_stop_1__pO(var this : int64; var p_context : int64) : int64 {
+def AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext(var this : int64; var p_context : int64) : int64 {
     var l_context : int64 = p_context
         jm_putF_3__hSOS(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_str("stop"))
         if ((jexc != 0l)) {

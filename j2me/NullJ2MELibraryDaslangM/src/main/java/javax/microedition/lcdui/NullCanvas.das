@@ -56,7 +56,7 @@ return 0l
 }
     return 0l
 }
-def NullCanvas__m_isCommand_1__pO(var this : int64; var p_command : int64) : int64 {
+def NullCanvas__m_isCommand_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -64,18 +64,18 @@ return 0l
 }
     return 0l
 }
-def NullCanvas__m_addCommand_1__pO(var this : int64; var p_command : int64) : int64 {
+def NullCanvas__m_addCommand_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
     return 0l
 }
-def NullCanvas__m_removeCommand_1__pO(var this : int64; var p_command : int64) : int64 {
+def NullCanvas__m_removeCommand_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
     return 0l
 }
 def NullCanvas__m_removeAllCommands_0(var this : int64) : int64 {
     return 0l
 }
-def NullCanvas__m_setCommandListener_1__pO(var this : int64; var p_l : int64) : int64 {
+def NullCanvas__m_setCommandListener_1__pO__xCommandListener(var this : int64; var p_l : int64) : int64 {
     var l_l : int64 = p_l
     return 0l
 }
@@ -105,7 +105,7 @@ def NullCanvas__m_unPause_0(var this : int64) : int64 {
 def NullCanvas__m_process_0(var this : int64) : int64 {
     return 0l
 }
-def NullCanvas__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def NullCanvas__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

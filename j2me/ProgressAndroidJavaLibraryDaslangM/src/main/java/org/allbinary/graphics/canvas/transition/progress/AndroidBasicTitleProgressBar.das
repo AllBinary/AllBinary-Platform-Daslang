@@ -90,12 +90,12 @@ return 0l
         var l_size : int64 = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N86668 : bool = true
+            var jfirst_N86709 : bool = true
             while (true) {
-                if ((!jfirst_N86668)) {
+                if ((!jfirst_N86709)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N86668 = false
+                jfirst_N86709 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -122,7 +122,7 @@ def AndroidBasicTitleProgressBar__new_3(var p_title : int64; var p_backgroundBas
 def AndroidBasicTitleProgressBar__m_init_0(var this : int64) : int64 {
         while (true) {
             if (jt(jb((AndroidBasicTitleProgressBar__sget_background() != 0l)))) {
-                jm_addResource_2__hSO(ResourceUtil__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE(), Integer__new_1(AndroidBasicTitleProgressBar__sget_background()))
+                jm_addResource_2__hSO__xString_Integer(ResourceUtil__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE(), Integer__new_1(AndroidBasicTitleProgressBar__sget_background()))
                 if ((jexc != 0l)) {
 break
 }
@@ -150,7 +150,7 @@ return 0l
 }
     return 0l
 }
-def AndroidBasicTitleProgressBar__m_initActivity_1__pO(var this : int64; var p_activity : int64) : int64 {
+def AndroidBasicTitleProgressBar__m_initActivity_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
         while (true) {
             if (jt(jb((AndroidBasicTitleProgressBar__uget_midletActivity(this) != l_activity)))) {
@@ -246,7 +246,7 @@ return 0l
 }
     return 0l
 }
-def AndroidBasicTitleProgressBar__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def AndroidBasicTitleProgressBar__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -254,7 +254,7 @@ return 0l
 }
     return 0l
 }
-def AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO(var this : int64; var p_displayChangeEvent : int64) : int64 {
+def AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(var this : int64; var p_displayChangeEvent : int64) : int64 {
     var l_displayChangeEvent : int64 = p_displayChangeEvent
         while (true) {
             jm_loadProgressImages_0(this)
@@ -547,7 +547,7 @@ return 0l
         }
     return 0l
 }
-def AndroidBasicTitleProgressBar__m_initOpenGL_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this)))
         if ((jexc != 0l)) {
@@ -564,12 +564,12 @@ return 0l
         var l_size : int64 = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N91994 : bool = true
+            var jfirst_N92035 : bool = true
             while (true) {
-                if ((!jfirst_N91994)) {
+                if ((!jfirst_N92035)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N91994 = false
+                jfirst_N92035 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -590,13 +590,13 @@ return 0l
 }
     return 0l
 }
-def AndroidBasicTitleProgressBar__m_update_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_UPDATE(AndroidBasicTitleProgressBar__uget_commonStrings(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_initOpenGL_1__hO(this, l_graphics)
+        jm_initOpenGL_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -611,12 +611,12 @@ return 0l
         var l_size : int64 = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N92509 : bool = true
+            var jfirst_N92550 : bool = true
             while (true) {
-                if ((!jfirst_N92509)) {
+                if ((!jfirst_N92550)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N92509 = false
+                jfirst_N92550 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -649,14 +649,14 @@ return 0l
         }
         return l_image
 }
-def AndroidBasicTitleProgressBar__m_paint2_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AndroidBasicTitleProgressBar__m_paint2_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         while (true) {
-            jm_paintXY_3__hOII(AndroidBasicTitleProgressBar__uget_animation(this), l_graphics, 0l, 20l)
+            jm_paintXY_3__hOII__xGraphics_int_int(AndroidBasicTitleProgressBar__uget_animation(this), l_graphics, 0l, 20l)
             if ((jexc != 0l)) {
 break
 }
-            ProgressCanvas__m_paint2_1__hO(this, l_graphics)
+            ProgressCanvas__m_paint2_1__hO__xGraphics(this, l_graphics)
             if ((jexc != 0l)) {
 break
 }

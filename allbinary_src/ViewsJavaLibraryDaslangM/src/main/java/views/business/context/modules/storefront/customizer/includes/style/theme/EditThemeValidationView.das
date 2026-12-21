@@ -42,7 +42,7 @@ def EditThemeValidationView__m_isValid_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            var l_categoryLoaderInterface : int64 = CategoryLoaderFactory__s_getInstance_1__hO(l_categoryFactoryInterface)
+            var l_categoryLoaderInterface : int64 = CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface(l_categoryFactoryInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -50,7 +50,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_storeThemeCategoryInterface : int64 = jm_getAll_1__hO(l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface)
+            var l_storeThemeCategoryInterface : int64 = jm_getAll_1__hO__xCategoryInterface(l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -67,11 +67,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(l_domNodeInterface, l_document))
+            jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document))
             if ((jexc != 0l)) {
 break
 }
-            var l_documentString : int64 = XmlDocumentHelper__s_toString_1__hO(l_document)
+            var l_documentString : int64 = XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)
             if ((jexc != 0l)) {
 break
 }
@@ -134,7 +134,7 @@ return 0l
 def EditThemeValidationView__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def EditThemeValidationView__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

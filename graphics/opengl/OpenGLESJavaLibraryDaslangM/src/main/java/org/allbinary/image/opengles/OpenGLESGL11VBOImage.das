@@ -108,10 +108,10 @@ return 0l
 }
     return 0l
 }
-def OpenGLESGL11VBOImage__m_set_1__pO(var this : int64; var p_gl : int64) : int64 {
+def OpenGLESGL11VBOImage__m_set_1__pO__xGL(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
         var l_gl10 : int64 = l_gl
-        if (jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl10))) {
+        if (jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10))) {
             jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0l, this, 0l, 1l)
             if ((jexc != 0l)) {
 return 0l
@@ -127,7 +127,7 @@ return 0l
         }
     return 0l
 }
-def OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(var this : int64; var p_gl : int64; var p_viewHeight : int64; var p_x_src : int64; var p_y_src : int64; var p_width : int64; var p_height : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(var this : int64; var p_gl : int64; var p_viewHeight : int64; var p_x_src : int64; var p_y_src : int64; var p_width : int64; var p_height : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_viewHeight : int64 = p_viewHeight
     var l_x_src : int64 = p_x_src
@@ -251,7 +251,7 @@ return 0l
 }
     return 0l
 }
-def OpenGLESGL11VBOImage__m_draw_4__pOIII(var this : int64; var p_gl : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int(var this : int64; var p_gl : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_x : int64 = p_x
     var l_y : int64 = p_y

@@ -52,19 +52,19 @@ def ImagePersistanceUtil__s_getInstance_0() : int64 {
     ImagePersistanceUtil__clinit()
         return ImagePersistanceUtil__sget_instance()
 }
-def ImagePersistanceUtil__m_saveWithBatik_2__pOO(var this : int64; var p_file : int64; var p_bufferedImage : int64) : int64 {
+def ImagePersistanceUtil__m_saveWithBatik_2__pOO__xAbFile_BufferedImage(var this : int64; var p_file : int64; var p_bufferedImage : int64) : int64 {
     var l_file : int64 = p_file
     var l_bufferedImage : int64 = p_bufferedImage
         var l_batikPNGImageWriter : int64 = PNGImageWriter__new_0()
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_fileOutputStream : int64 = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+        var l_fileOutputStream : int64 = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
         if ((jexc != 0l)) {
 return 0l
 }
         while (true) {
-            jm_writeImage_2__hOO(l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream)
+            jm_writeImage_2__hOO__xBufferedImage_AbFileOutputStream(l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream)
             if ((jexc != 0l)) {
 break
 }
@@ -77,7 +77,7 @@ break
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+            jm_close_1__hO__xAbFileOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -94,16 +94,16 @@ return 0l
 }
     return 0l
 }
-def ImagePersistanceUtil__m_saveWithImageIO_2__pSO(var this : int64; var p_filePath : int64; var p_bufferedImage : int64) : int64 {
+def ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage(var this : int64; var p_filePath : int64; var p_bufferedImage : int64) : int64 {
     var l_filePath : int64 = p_filePath
     var l_bufferedImage : int64 = p_bufferedImage
-        jm_saveWithImageIO_2__hOO(this, File__new_1(l_filePath), l_bufferedImage)
+        jm_saveWithImageIO_2__hOO__xFile_BufferedImage(this, File__new_1(l_filePath), l_bufferedImage)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ImagePersistanceUtil__m_saveWithImageIO_2__pOO(var this : int64; var p_file : int64; var p_bufferedImage : int64) : int64 {
+def ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage(var this : int64; var p_file : int64; var p_bufferedImage : int64) : int64 {
     var l_file : int64 = p_file
     var l_bufferedImage : int64 = p_bufferedImage
         var l_writer : int64 = 0l
@@ -124,11 +124,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_ios = ImageIO__s_createImageOutputStream_1__hO(l_file)
+            l_ios = ImageIO__s_createImageOutputStream_1__hO__xFile(l_file)
             if ((jexc != 0l)) {
 break
 }
-            jm_setOutput_1__hO(l_writer, l_ios)
+            jm_setOutput_1__hO__xImageOutputStream(l_writer, l_ios)
             if ((jexc != 0l)) {
 break
 }
@@ -173,7 +173,7 @@ break
 }
                     while (true) {
                         if (jt(jb((l_ios != 0l)))) {
-                            jm_putF_3__hSOS(ImagePersistanceUtil__uget_logUtil(this), jm_toString_0(l_ios), l_ios, jgetf_CLOSE(ImagePersistanceUtil__uget_commonStrings(this)))
+                            jm_putF_3__hSOS__xString_ImageOutputStream_String(ImagePersistanceUtil__uget_logUtil(this), jm_toString_0(l_ios), l_ios, jgetf_CLOSE(ImagePersistanceUtil__uget_commonStrings(this)))
                             if ((jexc != 0l)) {
 break
 }

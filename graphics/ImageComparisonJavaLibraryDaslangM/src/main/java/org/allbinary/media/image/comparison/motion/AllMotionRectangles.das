@@ -30,7 +30,7 @@ def AllMotionRectangles__init_1(var this : int64; var p_imageComparisonResult : 
 return 0l
 }
         AllMotionRectangles__initFields(this)
-        jm_createMotionRectangles_1__hO(this, l_imageComparisonResult)
+        jm_createMotionRectangles_1__hO__xImageComparisonResult(this, l_imageComparisonResult)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -45,7 +45,7 @@ def AllMotionRectangles__new_1(var p_imageComparisonResult : int64) : int64 {
     }
     return this
 }
-def AllMotionRectangles__m_createMotionRectangles_1__pO(var this : int64; var p_imageComparisonInfo : int64) : int64 {
+def AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult(var this : int64; var p_imageComparisonInfo : int64) : int64 {
     var l_imageComparisonInfo : int64 = p_imageComparisonInfo
         var l_vector : int64 = jm_getNonMatchingPixelVector_0(l_imageComparisonInfo)
         if ((jexc != 0l)) {
@@ -70,7 +70,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_addPixelDeltaToAMotionRectangle_1__hO(this, l_pixelDelta)
+            jm_addPixelDeltaToAMotionRectangle_1__hO__xPixelDelta(this, l_pixelDelta)
             if ((jexc != 0l)) {
 break
 }
@@ -81,7 +81,7 @@ return 0l
 }
     return 0l
 }
-def AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO(var this : int64; var p_pixelDelta : int64) : int64 {
+def AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta(var this : int64; var p_pixelDelta : int64) : int64 {
     var l_pixelDelta : int64 = p_pixelDelta
         var l_vector : int64 = jm_getVector_0(this)
         if ((jexc != 0l)) {
@@ -106,7 +106,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO(this, l_motionRectangle, l_pixelDelta))) {
+            if (jt(AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta(this, l_motionRectangle, l_pixelDelta))) {
                 var l_newWidth : int64 = ji((jm_getX_0(jm_getPoint_0(l_pixelDelta)) - jgetf_x(jm_getRectangle_0(l_motionRectangle))))
                 if ((jexc != 0l)) {
 break
@@ -140,9 +140,9 @@ return 0l
 }
         return 0l
 }
-def AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO(var this : int64; var p_pixelDelta : int64) : int64 {
+def AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta(var this : int64; var p_pixelDelta : int64) : int64 {
     var l_pixelDelta : int64 = p_pixelDelta
-        if (jt(jnot(AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO(this, l_pixelDelta)))) {
+        if (jt(jnot(AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO__xPixelDelta(this, l_pixelDelta)))) {
             var l_newRectangle : int64 = Rectangle__new_4(jm_getX_0(jm_getPoint_0(l_pixelDelta)), jm_getY_0(jm_getPoint_0(l_pixelDelta)), 1l, 1l)
             if ((jexc != 0l)) {
 return 0l
@@ -151,18 +151,18 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_add_1__hO(jm_getPixelDeltaVector_0(l_motionRectangle), l_pixelDelta)
+            jm_add_1__hO__xPixelDelta(jm_getPixelDeltaVector_0(l_motionRectangle), l_pixelDelta)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_add_1__hO(jm_getVector_0(this), l_motionRectangle)
+            jm_add_1__hO__xMotionRectangle(jm_getVector_0(this), l_motionRectangle)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO(var this : int64; var p_motionRectangle : int64; var p_pixelDelta : int64) : int64 {
+def AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta(var this : int64; var p_motionRectangle : int64; var p_pixelDelta : int64) : int64 {
     var l_motionRectangle : int64 = p_motionRectangle
     var l_pixelDelta : int64 = p_pixelDelta
         var l_isPixelLeftOfTheRectangle : int64 = 0l
@@ -176,11 +176,11 @@ return 0l
             l_isPixelLeftOfTheRectangle = 1l
         }
         if (jt(jnot(l_isPixelLeftOfTheRectangle))) {
-            return jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO(this, l_motionRectangle, l_pixelDelta)
+            return jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta(this, l_motionRectangle, l_pixelDelta)
         }
         return 0l
 }
-def AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO(var this : int64; var p_motionRectangle : int64; var p_pixelDelta : int64) : int64 {
+def AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta(var this : int64; var p_motionRectangle : int64; var p_pixelDelta : int64) : int64 {
     var l_motionRectangle : int64 = p_motionRectangle
     var l_pixelDelta : int64 = p_pixelDelta
         var l_maxX : int64 = ji((jgetf_x(jm_getRectangle_0(l_motionRectangle)) + jgetf_width(jm_getRectangle_0(l_motionRectangle))))

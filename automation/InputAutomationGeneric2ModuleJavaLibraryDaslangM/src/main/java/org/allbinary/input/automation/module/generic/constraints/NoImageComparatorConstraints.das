@@ -33,13 +33,13 @@ def NoImageComparatorConstraints__new_0() : int64 {
     }
     return this
 }
-def NoImageComparatorConstraints__m_isColorAllowed_3__pIOO(var this : int64; var p_frame : int64; var p_point : int64; var p_color : int64) : int64 {
+def NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color(var this : int64; var p_frame : int64; var p_point : int64; var p_color : int64) : int64 {
     var l_frame : int64 = p_frame
     var l_point : int64 = p_point
     var l_color : int64 = p_color
         return 1l
 }
-def NoImageComparatorConstraints__m_isImageValid_1__pO(var this : int64; var p_bufferedImage : int64) : int64 {
+def NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage(var this : int64; var p_bufferedImage : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
         return 1l
 }

@@ -59,13 +59,13 @@ return 0l
 }
     return 0l
 }
-def LockedFeatureNotificationUtil__m_fireWithColor_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }

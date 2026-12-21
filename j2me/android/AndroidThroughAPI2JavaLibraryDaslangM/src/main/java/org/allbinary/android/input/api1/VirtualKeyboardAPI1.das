@@ -52,17 +52,17 @@ def VirtualKeyboardAPI1__new_1(var p_activity : int64) : int64 {
     }
     return this
 }
-def VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO(var this : int64; var p_virtualKeyboardEvent : int64) : int64 {
+def VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(var this : int64; var p_virtualKeyboardEvent : int64) : int64 {
     var l_virtualKeyboardEvent : int64 = p_virtualKeyboardEvent
-        VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO(this, l_virtualKeyboardEvent)
+        VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(this, l_virtualKeyboardEvent)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def VirtualKeyboardAPI1__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def VirtualKeyboardAPI1__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
-        VirtualKeyboard__m_onEvent_1__hO(this, l_eventObject)
+        VirtualKeyboard__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }

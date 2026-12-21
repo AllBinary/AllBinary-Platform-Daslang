@@ -64,7 +64,7 @@ def AnimationFactorySpriteScaleUtil__s_getInstance_0() : int64 {
     AnimationFactorySpriteScaleUtil__clinit()
         return AnimationFactorySpriteScaleUtil__sget_instance()
 }
-def AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(var this : int64; var p_image : int64; var p_width : int64; var p_height : int64; var p_scaleWidth : int64; var p_scaleHeight : int64) : int64 {
+def AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(var this : int64; var p_image : int64; var p_width : int64; var p_height : int64; var p_scaleWidth : int64; var p_scaleHeight : int64) : int64 {
     var l_image : int64 = p_image
     var l_width : int64 = p_width
     var l_height : int64 = p_height
@@ -80,16 +80,16 @@ return 0l
             var l_scaleX : int64 = jd2f(jd(jr_ddiv(jf((jd2f(jl2d(l_scaleWidth)))), jf((jd2f(jl2d(l_width)))))))
             var l_scaleY : int64 = jd2f(jd(jr_ddiv(jf((jd2f(jl2d(l_scaleHeight)))), jf((jd2f(jl2d(l_height)))))))
             if (jt(jb((jt((jb((jt(jb((jf(l_scaleX) == jf(jd(1.0lf))))) && jt(jb((jf(l_scaleY) == jf(jd(1.0lf))))))))) || jt((jb((jt(jb((jf(l_scaleX) == jf(jd(0.0lf))))) || jt(jb((jf(l_scaleY) == jf(jd(0.0lf))))))))))))) {
-                l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
+                l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
                 if ((jexc != 0l)) {
 return 0l
 }
-                l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height)
+                l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, l_width, l_height)
                 if ((jexc != 0l)) {
 return 0l
 }
             } else {
-                if (jt(jm_isCustomScaling_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image))) {
+                if (jt(jm_isCustomScaling_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image))) {
                     var l_width2 : int64 = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d((l_scaleWidth)))) - jf(jd(0.5lf))))))
                     if ((jexc != 0l)) {
 return 0l
@@ -115,17 +115,17 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY)))))))
+                l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY)))))))
                 if ((jexc != 0l)) {
 return 0l
 }
             }
         } else {
-            l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
+            l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image)
             if ((jexc != 0l)) {
 return 0l
 }
-            l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height)
+            l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, l_width, l_height)
             if ((jexc != 0l)) {
 return 0l
 }

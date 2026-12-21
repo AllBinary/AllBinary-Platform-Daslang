@@ -40,7 +40,7 @@ def ImageArrayRotationAnimationInfo__new_5(var p_imageArray : int64; var p_angle
     }
     return this
 }
-def ImageArrayRotationAnimationInfo__m_setImageArray_1__pA(var this : int64; var p_imageArray : int64) : int64 {
+def ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA(var this : int64; var p_imageArray : int64) : int64 {
     var l_imageArray : int64 = p_imageArray
         ImageArrayRotationAnimationInfo__uset_imageArray(this, l_imageArray)
     return 0l

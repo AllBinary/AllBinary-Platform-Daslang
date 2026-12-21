@@ -70,10 +70,10 @@ return 0l
 }
     return 0l
 }
-def StoreThemeCategoryFactory__m_getRootInstance_1__pO(var this : int64; var p_categoryAbPath : int64) : int64 {
+def StoreThemeCategoryFactory__m_getRootInstance_1__pO__xAbPath(var this : int64; var p_categoryAbPath : int64) : int64 {
     var l_categoryAbPath : int64 = p_categoryAbPath
         while (true) {
-            var l_level : int64 = CategoryUtil__s_getPathLevel_1__hO(l_categoryAbPath)
+            var l_level : int64 = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryAbPath)
             if ((jexc != 0l)) {
 break
 }
@@ -99,18 +99,18 @@ return 0l
 }
     return 0l
 }
-def StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO(var this : int64; var p_node : int64) : int64 {
+def StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode(var this : int64; var p_node : int64) : int64 {
     var l_node : int64 = p_node
         while (true) {
             var l_categoryPropertiesFactoryInterface : int64 = RootStoreThemeCategoryPropertiesFactory__new_2(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node)
             if ((jexc != 0l)) {
 break
 }
-            var l_categoryPath : int64 = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+            var l_categoryPath : int64 = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
             if ((jexc != 0l)) {
 break
 }
-            var l_level : int64 = CategoryUtil__s_getPathLevel_1__hO(l_categoryPath)
+            var l_level : int64 = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath)
             if ((jexc != 0l)) {
 break
 }
@@ -158,7 +158,7 @@ return 0l
 }
     return 0l
 }
-def StoreThemeCategoryFactory__m_getInstance_3__pOOS(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_categoryPath : int64) : int64 {
+def StoreThemeCategoryFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_categoryPath : int64) : int64 {
     var l_rootCategoryInterface : int64 = p_rootCategoryInterface
     var l_parentCategoryInterface : int64 = p_parentCategoryInterface
     var l_categoryPath : int64 = p_categoryPath
@@ -185,7 +185,7 @@ return 0l
 }
     return 0l
 }
-def StoreThemeCategoryFactory__m_getInstance_2__pOI(var this : int64; var p_node : int64; var p_level : int64) : int64 {
+def StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int(var this : int64; var p_node : int64; var p_level : int64) : int64 {
     var l_node : int64 = p_node
     var l_level : int64 = p_level
         while (true) {
@@ -211,7 +211,7 @@ return 0l
 }
     return 0l
 }
-def StoreThemeCategoryFactory__m_getInstance_3__pOOO(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_node : int64) : int64 {
+def StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_node : int64) : int64 {
     var l_rootCategoryInterface : int64 = p_rootCategoryInterface
     var l_parentCategoryInterface : int64 = p_parentCategoryInterface
     var l_node : int64 = p_node
@@ -238,7 +238,7 @@ return 0l
 }
     return 0l
 }
-def StoreThemeCategoryFactory__m_getInstance_2__pOI(var this : int64; var p_categoryPropertiesHashMap : int64; var p_level : int64) : int64 {
+def StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int(var this : int64; var p_categoryPropertiesHashMap : int64; var p_level : int64) : int64 {
     var l_categoryPropertiesHashMap : int64 = p_categoryPropertiesHashMap
     var l_level : int64 = p_level
         while (true) {
@@ -264,7 +264,7 @@ return 0l
 }
     return 0l
 }
-def StoreThemeCategoryFactory__m_getInstance_3__pOOO(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_categoryPropertiesHashMap : int64) : int64 {
+def StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap(var this : int64; var p_rootCategoryInterface : int64; var p_parentCategoryInterface : int64; var p_categoryPropertiesHashMap : int64) : int64 {
     var l_rootCategoryInterface : int64 = p_rootCategoryInterface
     var l_parentCategoryInterface : int64 = p_parentCategoryInterface
     var l_categoryPropertiesHashMap : int64 = p_categoryPropertiesHashMap

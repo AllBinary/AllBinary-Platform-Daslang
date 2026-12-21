@@ -199,7 +199,7 @@ return 0l
 def Health__m_getHealth_0(var this : int64) : int64 {
         return Health__uget_health(this)
 }
-def Health__m_addListener_1__pO(var this : int64; var p_healthGraphic : int64) : int64 {
+def Health__m_addListener_1__pO__xHealthListenerInterface(var this : int64; var p_healthGraphic : int64) : int64 {
     var l_healthGraphic : int64 = p_healthGraphic
         Health__uset_healthListenerInterface(this, l_healthGraphic)
     return 0l

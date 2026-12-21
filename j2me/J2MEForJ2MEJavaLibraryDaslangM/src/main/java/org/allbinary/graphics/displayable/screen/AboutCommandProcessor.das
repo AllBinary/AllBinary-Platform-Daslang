@@ -43,11 +43,11 @@ def AboutCommandProcessor__s_getInstance_0() : int64 {
     AboutCommandProcessor__clinit()
         return AboutCommandProcessor__sget_instance()
 }
-def AboutCommandProcessor__m_process_3__pOOO(var this : int64; var p_midletCommandListener : int64; var p_command : int64; var p_canvas : int64) : int64 {
+def AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(var this : int64; var p_midletCommandListener : int64; var p_command : int64; var p_canvas : int64) : int64 {
     var l_midletCommandListener : int64 = p_midletCommandListener
     var l_command : int64 = p_command
     var l_canvas : int64 = p_canvas
-        jm_commandAction_2__hOO(l_midletCommandListener, l_command, l_canvas)
+        jm_commandAction_2__hOO__xCommand_Canvas(l_midletCommandListener, l_command, l_canvas)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -43,7 +43,7 @@ def EditValidationView__m_isValid_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        EditValidationView__uset_streetAddress(this, jm_get_1__hO(l_billingAddressesEntity, Integer__new_1(EditValidationView__uget_value(this))))
+        EditValidationView__uset_streetAddress(this, jm_get_1__hO__xInteger(l_billingAddressesEntity, Integer__new_1(EditValidationView__uget_value(this))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -58,7 +58,7 @@ def EditValidationView__m_validationInfo_0(var this : int64) : int64 {
 def EditValidationView__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def EditValidationView__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def EditValidationView__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

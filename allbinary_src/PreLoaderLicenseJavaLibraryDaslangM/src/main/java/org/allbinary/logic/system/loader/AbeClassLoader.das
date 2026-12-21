@@ -142,7 +142,7 @@ break
 break
 }
                 }
-                l_myClass = AbeClassLoader__u_defineClass_4__hSAII(this, l_name, l_classBytes, 0l, jr_alen(l_classBytes))
+                l_myClass = AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this, l_name, l_classBytes, 0l, jr_alen(l_classBytes))
                 if ((jexc != 0l)) {
 break
 }
@@ -152,7 +152,7 @@ break
 break
 }
                 }
-                jm_put_2__hSO(AbeClassLoader__sget_classes(), l_name, l_myClass)
+                jm_put_2__hSO__xString_Class(AbeClassLoader__sget_classes(), l_name, l_myClass)
                 if ((jexc != 0l)) {
 break
 }
@@ -162,7 +162,7 @@ break
 break
 }
             }
-            AbeClassLoader__u_resolveClass_1__hO(this, l_myClass)
+            AbeClassLoader__u_resolveClass_1__hO__xClass(this, l_myClass)
             if ((jexc != 0l)) {
 break
 }
@@ -204,7 +204,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_decrypted : int64 = jm_decrypt_2__hOS(AbeClassLoader__uget_abCryptUtil(this), l_in, AbeClassLoader__uget_key(this))
+            var l_decrypted : int64 = jm_decrypt_2__hOS__xFileInputStream_String(AbeClassLoader__uget_abCryptUtil(this), l_in, AbeClassLoader__uget_key(this))
             if ((jexc != 0l)) {
 break
 }
@@ -219,7 +219,7 @@ break
 return 0l
 }
             }
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_in)
+            jm_close_1__hO__xFileInputStream(StreamUtil__s_getInstance_0(), l_in)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -312,7 +312,7 @@ break
 break
 }
                 }
-                l_myClass = AbeClassLoader__u_defineClass_4__hSAII(this, l_name, l_classBytes, 0l, jr_alen(l_classBytes))
+                l_myClass = AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this, l_name, l_classBytes, 0l, jr_alen(l_classBytes))
                 if ((jexc != 0l)) {
 break
 }
@@ -322,7 +322,7 @@ break
 break
 }
                 }
-                jm_put_2__hSO(AbeClassLoader__sget_classes(), l_name, l_myClass)
+                jm_put_2__hSO__xString_Class(AbeClassLoader__sget_classes(), l_name, l_myClass)
                 if ((jexc != 0l)) {
 break
 }
@@ -334,7 +334,7 @@ break
 }
                 }
             }
-            AbeClassLoader__u_resolveClass_1__hO(this, l_myClass)
+            AbeClassLoader__u_resolveClass_1__hO__xClass(this, l_myClass)
             if ((jexc != 0l)) {
 break
 }

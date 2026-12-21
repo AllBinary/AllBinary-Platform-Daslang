@@ -44,7 +44,7 @@ def ScreenRepaintProcessorFactory__new_0() : int64 {
     }
     return this
 }
-def ScreenRepaintProcessorFactory__m_create_1__pO(var this : int64; var p_displayable : int64) : int64 {
+def ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable(var this : int64; var p_displayable : int64) : int64 {
     var l_displayable : int64 = p_displayable
         if (jt(jnot(J2MEUtil__s_isJ2ME_0()))) {
             return ScreenRepaintProcessor__new_1(l_displayable)

@@ -36,7 +36,7 @@ def ObjectPermutationVisitor__new_1(var p_data : int64) : int64 {
     }
     return this
 }
-def ObjectPermutationVisitor__m_visit_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def ObjectPermutationVisitor__m_visit_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         jm_delete_2__hII(ObjectPermutationVisitor__uget_stringBuilder(this), 0l, jm_length_0(ObjectPermutationVisitor__uget_stringBuilder(this)))
         if ((jexc != 0l)) {
@@ -48,19 +48,19 @@ return 0l
 }
         return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
 }
-def ObjectPermutationVisitor__m_print_1__pA(var this : int64; var p_data : int64) : int64 {
+def ObjectPermutationVisitor__m_print_1__pA__xAnyA(var this : int64; var p_data : int64) : int64 {
     var l_data : int64 = p_data
         var l_stringBuilder : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_print_2__hAO(this, l_data, l_stringBuilder)
+        jm_print_2__hAO__xAnyA_StringMaker(this, l_data, l_stringBuilder)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ObjectPermutationVisitor__m_print_2__pAO(var this : int64; var p_data : int64; var p_stringBuilder : int64) : int64 {
+def ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker(var this : int64; var p_data : int64; var p_stringBuilder : int64) : int64 {
     var l_data : int64 = p_data
     var l_stringBuilder : int64 = p_stringBuilder
         var l_tsUtil : int64 = TsUtil__s_getInstance_0()

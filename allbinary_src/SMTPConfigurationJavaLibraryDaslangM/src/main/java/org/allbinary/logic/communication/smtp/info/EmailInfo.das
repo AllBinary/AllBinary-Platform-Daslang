@@ -83,7 +83,7 @@ def EmailInfo__new_3(var p_basicEmailInfo : int64; var p_htmlAttachment : int64;
     }
     return this
 }
-def EmailInfo__m_init_3__pOSS(var this : int64; var p_basicEmailInfo : int64; var p_htmlAttachment : int64; var p_contentBase : int64) : int64 {
+def EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String(var this : int64; var p_basicEmailInfo : int64; var p_htmlAttachment : int64; var p_contentBase : int64) : int64 {
     var l_basicEmailInfo : int64 = p_basicEmailInfo
     var l_htmlAttachment : int64 = p_htmlAttachment
     var l_contentBase : int64 = p_contentBase

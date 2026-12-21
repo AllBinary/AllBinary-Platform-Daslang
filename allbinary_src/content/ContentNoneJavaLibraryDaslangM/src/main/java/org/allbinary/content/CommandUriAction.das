@@ -48,12 +48,12 @@ def CommandUriAction__s_getInstance_0() : int64 {
     CommandUriAction__clinit()
         return CommandUriAction__sget_instance()
 }
-def CommandUriAction__m_add_2__pOS(var this : int64; var p_command : int64; var p_url : int64) : int64 {
+def CommandUriAction__m_add_2__pOS__xCommand_String(var this : int64; var p_command : int64; var p_url : int64) : int64 {
     var l_command : int64 = p_command
     var l_url : int64 = p_url
     return 0l
 }
-def CommandUriAction__m_process_1__pO(var this : int64; var p_command : int64) : int64 {
+def CommandUriAction__m_process_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
     return 0l
 }

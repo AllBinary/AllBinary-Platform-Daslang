@@ -92,7 +92,7 @@ def TransformInfoObjectConfig__init_2(var this : int64; var p_transformInfoInter
 return 0l
 }
         if (jt(jb((l_node != 0l)))) {
-            jm_setOutputTypeName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_node))
+            jm_setOutputTypeName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -167,7 +167,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_objectConfigNode, l_configNameAttr)
+        jm_appendChild_1__hO__xAttr(l_objectConfigNode, l_configNameAttr)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -224,7 +224,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(TransformInfoObjectConfig__uget_document(this), l_objectConfigNode)
+        jm_appendChild_1__hO__xNode(TransformInfoObjectConfig__uget_document(this), l_objectConfigNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -236,12 +236,12 @@ def TransformInfoObjectConfig__m_getTransformInfoInterface_0(var this : int64) :
 def TransformInfoObjectConfig__m_toXmlDoc_0(var this : int64) : int64 {
         return TransformInfoObjectConfig__uget_document(this)
 }
-def TransformInfoObjectConfig__m_setDocument_1__pO(var this : int64; var p_document : int64) : int64 {
+def TransformInfoObjectConfig__m_setDocument_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         TransformInfoObjectConfig__uset_document(this, l_document)
     return 0l
 }
-def TransformInfoObjectConfig__m_containsView_1__pO(var this : int64; var p_transformInfoInterface : int64) : int64 {
+def TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface(var this : int64; var p_transformInfoInterface : int64) : int64 {
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         var l_objectConfigNode : int64 = jm_item_1__hI(jm_getElementsByTagName_1__hS(TransformInfoObjectConfig__uget_document(this), jgetf_NAME(TransformInfoObjectConfigData__s_getInstance_0())), 0l)
         if ((jexc != 0l)) {
@@ -388,7 +388,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_viewVector, TransformInfoDomNode__new_1(l_viewNode))
+            jm_add_1__hO__xTransformInfoDomNode(l_viewVector, TransformInfoDomNode__new_1(l_viewNode))
             if ((jexc != 0l)) {
 break
 }
@@ -537,7 +537,7 @@ return 0l
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(l_viewVector, TransformInfoDomNode__new_1(l_viewNode))
+                jm_add_1__hO__xTransformInfoDomNode(l_viewVector, TransformInfoDomNode__new_1(l_viewNode))
                 if ((jexc != 0l)) {
 break
 }
@@ -591,21 +591,21 @@ def TransformInfoObjectConfig__m_getInputOutputTypeName_0(var this : int64) : in
         if ((jexc != 0l)) {
 return 0l
 }
-        return DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
+        return DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)
 }
 def TransformInfoObjectConfig__m_getInputOutputTypeFile_0(var this : int64) : int64 {
         var l_node : int64 = DomSearchHelper__s_getNode_2__hSU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        return DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
+        return DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)
 }
 def TransformInfoObjectConfig__m_getImportUriPath_0(var this : int64) : int64 {
         var l_node : int64 = DomSearchHelper__s_getNode_2__hSU(jgetf_ROOT_IMPORT_URI(XslData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        return DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
+        return DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)
 }
 def TransformInfoObjectConfig__m_toString_0(var this : int64) : int64 {
         while (true) {

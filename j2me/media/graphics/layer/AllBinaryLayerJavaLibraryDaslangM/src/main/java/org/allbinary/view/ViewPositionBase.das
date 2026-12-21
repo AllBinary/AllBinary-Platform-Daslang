@@ -52,7 +52,7 @@ def ViewPositionBase__m_getY2_0(var this : int64) : int64 {
 def ViewPositionBase__m_getZ2_0(var this : int64) : int64 {
         return jm_getZ_0(this)
 }
-def ViewPositionBase__m_setAllbinaryLayer_1__pO(var this : int64; var p_allbinaryLayer : int64) : int64 {
+def ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny(var this : int64; var p_allbinaryLayer : int64) : int64 {
     var l_allbinaryLayer : int64 = p_allbinaryLayer
     return 0l
 }

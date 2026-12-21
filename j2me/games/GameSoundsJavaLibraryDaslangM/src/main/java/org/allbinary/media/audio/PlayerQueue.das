@@ -51,11 +51,11 @@ def PlayerQueue__new_1(var p_max : int64) : int64 {
     }
     return this
 }
-def PlayerQueue__m_add_1__pO(var this : int64; var p_sound : int64) : int64 {
+def PlayerQueue__m_add_1__pO__xSound(var this : int64; var p_sound : int64) : int64 {
     var l_sound : int64 = p_sound
         while (true) {
-            if (jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound)))) {
-                jm_add_1__hO(PlayerQueue__uget_list(this), l_sound)
+            if (jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound)))) {
+                jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound)
                 if ((jexc != 0l)) {
 break
 }

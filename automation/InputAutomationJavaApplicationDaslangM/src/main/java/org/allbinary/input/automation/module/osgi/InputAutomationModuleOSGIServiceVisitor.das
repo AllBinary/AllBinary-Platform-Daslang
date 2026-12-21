@@ -38,11 +38,11 @@ def InputAutomationModuleOSGIServiceVisitor__new_0() : int64 {
     }
     return this
 }
-def InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
-        return jm_visit_1__hO(this, l_anyType)
+        return jm_visit_1__hO__xOSGIServiceInterface(this, l_anyType)
 }
-def InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO(var this : int64; var p_osgiServiceInterface : int64) : int64 {
+def InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface(var this : int64; var p_osgiServiceInterface : int64) : int64 {
     var l_osgiServiceInterface : int64 = p_osgiServiceInterface
         while (true) {
             var l_inputAutomationModuleService : int64 = l_osgiServiceInterface

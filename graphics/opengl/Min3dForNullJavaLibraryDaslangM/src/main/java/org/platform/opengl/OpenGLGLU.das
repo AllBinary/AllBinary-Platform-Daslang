@@ -43,7 +43,7 @@ def OpenGLGLU__s_getInstance_0() : int64 {
     OpenGLGLU__clinit()
         return OpenGLGLU__sget_instance()
 }
-def OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(var this : int64; var p_gl : int64; var p_eyeX : int64; var p_eyeY : int64; var p_eyeZ : int64; var p_centerX : int64; var p_centerY : int64; var p_centerZ : int64; var p_upX : int64; var p_upY : int64; var p_upZ : int64) : int64 {
+def OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float(var this : int64; var p_gl : int64; var p_eyeX : int64; var p_eyeY : int64; var p_eyeZ : int64; var p_centerX : int64; var p_centerY : int64; var p_centerZ : int64; var p_upX : int64; var p_upY : int64; var p_upZ : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_eyeX : int64 = p_eyeX
     var l_eyeY : int64 = p_eyeY
@@ -60,7 +60,7 @@ return 0l
 }
     return 0l
 }
-def OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(var this : int64; var p_gl : int64; var p_objX : int64; var p_objY : int64; var p_objZ : int64; var p_model : int64; var p_modelOffset : int64; var p_project : int64; var p_projectOffset : int64; var p_view : int64; var p_viewOffset : int64; var p_win : int64; var p_winOffset : int64) : int64 {
+def OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(var this : int64; var p_gl : int64; var p_objX : int64; var p_objY : int64; var p_objZ : int64; var p_model : int64; var p_modelOffset : int64; var p_project : int64; var p_projectOffset : int64; var p_view : int64; var p_viewOffset : int64; var p_win : int64; var p_winOffset : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_objX : int64 = p_objX
     var l_objY : int64 = p_objY
@@ -79,7 +79,7 @@ return 0l
 }
     return 0l
 }
-def OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(var this : int64; var p_gl : int64; var p_winX : int64; var p_winY : int64; var p_winZ : int64; var p_model : int64; var p_modelOffset : int64; var p_project : int64; var p_projectOffset : int64; var p_view : int64; var p_viewOffset : int64; var p_obj : int64; var p_objOffset : int64) : int64 {
+def OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(var this : int64; var p_gl : int64; var p_winX : int64; var p_winY : int64; var p_winZ : int64; var p_model : int64; var p_modelOffset : int64; var p_project : int64; var p_projectOffset : int64; var p_view : int64; var p_viewOffset : int64; var p_obj : int64; var p_objOffset : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_winX : int64 = p_winX
     var l_winY : int64 = p_winY
@@ -98,7 +98,7 @@ return 0l
 }
     return 0l
 }
-def OpenGLGLU__m_glFrustumf_7__pODDDDDD(var this : int64; var p_gl : int64; var p_lt : int64; var p_rt : int64; var p_btm : int64; var p_top : int64; var p_zNear : int64; var p_zFar : int64) : int64 {
+def OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float(var this : int64; var p_gl : int64; var p_lt : int64; var p_rt : int64; var p_btm : int64; var p_top : int64; var p_zNear : int64; var p_zFar : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_lt : int64 = p_lt
     var l_rt : int64 = p_rt

@@ -62,7 +62,7 @@ def GeographicMapCellPosition__m_getPoint_0(var this : int64) : int64 {
 def GeographicMapCellPosition__m_getMidPoint_0(var this : int64) : int64 {
         return GeographicMapCellPosition__uget_midPoint(this)
 }
-def GeographicMapCellPosition__m_setMidPoint_1__pO(var this : int64; var p_midPoint : int64) : int64 {
+def GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint(var this : int64; var p_midPoint : int64) : int64 {
     var l_midPoint : int64 = p_midPoint
         GeographicMapCellPosition__uset_midPoint(this, l_midPoint)
     return 0l

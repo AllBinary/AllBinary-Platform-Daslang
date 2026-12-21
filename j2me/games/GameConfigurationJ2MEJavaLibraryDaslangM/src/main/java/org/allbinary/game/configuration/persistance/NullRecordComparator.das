@@ -39,7 +39,7 @@ def NullRecordComparator__new_0() : int64 {
     }
     return this
 }
-def NullRecordComparator__m_compare_2__pAA(var this : int64; var p_rec1 : int64; var p_rec2 : int64) : int64 {
+def NullRecordComparator__m_compare_2__pAA__xbyteA_byteA(var this : int64; var p_rec1 : int64; var p_rec2 : int64) : int64 {
     var l_rec1 : int64 = p_rec1
     var l_rec2 : int64 = p_rec2
         return 0l

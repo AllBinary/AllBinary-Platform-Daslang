@@ -60,7 +60,7 @@ def AllBinaryFlickerAndroidImageRotationAnimation__new_5(var p_originalImage : i
     }
     return this
 }
-def AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         var l_changed : int64 = 0l
         if (jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0l))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor)))))))) {
@@ -70,7 +70,7 @@ return 0l
 }
             l_changed = 1l
         }
-        ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+        ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -86,9 +86,9 @@ return 0l
         }
     return 0l
 }
-def AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }

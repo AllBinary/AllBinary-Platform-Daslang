@@ -82,7 +82,7 @@ def Advertisement__m_setFramedLink_1__pS(var this : int64; var p_framedLink : in
 def Advertisement__m_getListPrice_0(var this : int64) : int64 {
         return Advertisement__uget_listPrice(this)
 }
-def Advertisement__m_setListPrice_1__pO(var this : int64; var p_listPrice : int64) : int64 {
+def Advertisement__m_setListPrice_1__pO__xMoney(var this : int64; var p_listPrice : int64) : int64 {
     var l_listPrice : int64 = p_listPrice
         Advertisement__uset_listPrice(this, l_listPrice)
     return 0l
@@ -90,7 +90,7 @@ def Advertisement__m_setListPrice_1__pO(var this : int64; var p_listPrice : int6
 def Advertisement__m_getOurPrice_0(var this : int64) : int64 {
         return Advertisement__uget_ourPrice(this)
 }
-def Advertisement__m_setOurPrice_1__pO(var this : int64; var p_ourPrice : int64) : int64 {
+def Advertisement__m_setOurPrice_1__pO__xMoney(var this : int64; var p_ourPrice : int64) : int64 {
     var l_ourPrice : int64 = p_ourPrice
         Advertisement__uset_ourPrice(this, l_ourPrice)
     return 0l
@@ -106,7 +106,7 @@ def Advertisement__m_setRank_1__pI(var this : int64; var p_rank : int64) : int64
 def Advertisement__m_getImage_0(var this : int64) : int64 {
         return Advertisement__uget_image(this)
 }
-def Advertisement__m_setImage_1__pO(var this : int64; var p_image : int64) : int64 {
+def Advertisement__m_setImage_1__pO__xAdvertisementImageInterface(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         Advertisement__uset_image(this, l_image)
     return 0l
@@ -114,7 +114,7 @@ def Advertisement__m_setImage_1__pO(var this : int64; var p_image : int64) : int
 def Advertisement__m_getProduct_0(var this : int64) : int64 {
         return Advertisement__uget_product(this)
 }
-def Advertisement__m_setProduct_1__pO(var this : int64; var p_product : int64) : int64 {
+def Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface(var this : int64; var p_product : int64) : int64 {
     var l_product : int64 = p_product
         Advertisement__uset_product(this, l_product)
     return 0l
@@ -122,7 +122,7 @@ def Advertisement__m_setProduct_1__pO(var this : int64; var p_product : int64) :
 def Advertisement__m_getThumbnail_0(var this : int64) : int64 {
         return Advertisement__uget_thumbnail(this)
 }
-def Advertisement__m_setThumbnail_1__pO(var this : int64; var p_thumbnail : int64) : int64 {
+def Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface(var this : int64; var p_thumbnail : int64) : int64 {
     var l_thumbnail : int64 = p_thumbnail
         Advertisement__uset_thumbnail(this, l_thumbnail)
     return 0l

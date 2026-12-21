@@ -82,7 +82,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            URLGLOBALS__s_init_1__hO(l_urlGlobals)
+            URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals)
             if ((jexc != 0l)) {
 break
 }

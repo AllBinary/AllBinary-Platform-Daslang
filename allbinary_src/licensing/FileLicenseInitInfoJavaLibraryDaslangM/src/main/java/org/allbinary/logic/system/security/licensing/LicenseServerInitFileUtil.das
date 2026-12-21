@@ -144,7 +144,7 @@ return 0l
         {
             var jsave_N72461 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+            jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
             if ((jexc != 0l)) {
 return 0l
 }

@@ -96,7 +96,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(RotationImageJPanel__uget_jPanel1(this), l_jPanel1Layout)
+        jm_setLayout_1__hO__xGroupLayout(RotationImageJPanel__uget_jPanel1(this), l_jPanel1Layout)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -112,15 +112,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(RotationImageJPanel__uget_generateJButton(this), RotationImageJPanel_3__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(RotationImageJPanel__uget_generateJButton(this), RotationImageJPanel_3__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setModel_1__hO(RotationImageJPanel__uget_totalAngleJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOf([jgetf_UP(RotationImageJPanel__uget_commonStrings(this)), jgetf_DOWN(RotationImageJPanel__uget_commonStrings(this)), jr_str("-90"), jr_str("90")])))
+        jm_setModel_1__hO__xDefaultComboBoxModel(RotationImageJPanel__uget_totalAngleJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOf([jgetf_UP(RotationImageJPanel__uget_commonStrings(this)), jgetf_DOWN(RotationImageJPanel__uget_commonStrings(this)), jr_str("-90"), jr_str("90")])))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(RotationImageJPanel__uget_totalAngleJComboBox(this), RotationImageJPanel_4__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(RotationImageJPanel__uget_totalAngleJComboBox(this), RotationImageJPanel_4__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -136,15 +136,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(RotationImageJPanel__uget_jPanel2(this), l_jPanel2Layout)
+        jm_setLayout_1__hO__xGroupLayout(RotationImageJPanel__uget_jPanel2(this), l_jPanel2Layout)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_4__hOUUU(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_add_3__hIII(jm_createSequentialGroup_0(l_jPanel2Layout), 8l, 8l, 8l), RotationImageJPanel__uget_jLabel1(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel3(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_totalAngleJComboBox(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_writeOverOriginalJCheckBox(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_generateJButton(this)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())))
+        jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_add_1__hO__xJCheckBox(jm_addPreferredGap_1__hU(jm_add_4__hOUUU(jm_addPreferredGap_1__hU(jm_add_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_add_1__hO__xJLabel(jm_add_3__hIII(jm_createSequentialGroup_0(l_jPanel2Layout), 8l, 8l, 8l), RotationImageJPanel__uget_jLabel1(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel3(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_totalAngleJComboBox(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_writeOverOriginalJCheckBox(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_generateJButton(this)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO(jm_add_1__hO(jm_add_4__hOUUU(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel1(this)), RotationImageJPanel__uget_generateJButton(this)), RotationImageJPanel__uget_totalAngleJComboBox(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel3(this)), RotationImageJPanel__uget_writeOverOriginalJCheckBox(this))))
+        jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO__xJCheckBox(jm_add_1__hO__xJLabel(jm_add_4__hOUUU(jm_add_1__hO__xJButton(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel1(this)), RotationImageJPanel__uget_generateJButton(this)), RotationImageJPanel__uget_totalAngleJComboBox(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel3(this)), RotationImageJPanel__uget_writeOverOriginalJCheckBox(this))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -156,15 +156,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(RotationImageJPanel__uget_jPanel3(this), l_jPanel3Layout)
+        jm_setLayout_1__hO__xGroupLayout(RotationImageJPanel__uget_jPanel3(this), l_jPanel3Layout)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setHorizontalGroup_1__hU(l_jPanel3Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hII(jm_add_1__hO(jm_createSequentialGroup_0(l_jPanel3Layout), RotationImageJPanel__uget_jLabel2(this)), 377l, Short__sget_MAX_VALUE())))
+        jm_setHorizontalGroup_1__hU(l_jPanel3Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hII(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_jPanel3Layout), RotationImageJPanel__uget_jLabel2(this)), 377l, Short__sget_MAX_VALUE())))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setVerticalGroup_1__hU(l_jPanel3Layout, jm_add_1__hO(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel2(this)))
+        jm_setVerticalGroup_1__hU(l_jPanel3Layout, jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel2(this)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -172,7 +172,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(this, l_layout)
+        jm_setLayout_1__hO__xGroupLayout(this, l_layout)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -186,7 +186,7 @@ return 0l
 }
     return 0l
 }
-def RotationImageJPanel__m_generateJButtonActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def RotationImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_process_0(this)
         if ((jexc != 0l)) {
@@ -194,19 +194,19 @@ return 0l
 }
     return 0l
 }
-def RotationImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def RotationImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
     return 0l
 }
 def RotationImageJPanel__m_getImageProcessorInput_0(var this : int64) : int64 {
         return RotationImageJPanel__uget_imageProcessorInput(this)
 }
-def RotationImageJPanel__m_setImageProcessorInput_1__pO(var this : int64; var p_imageProcessorInput : int64) : int64 {
+def RotationImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(var this : int64; var p_imageProcessorInput : int64) : int64 {
     var l_imageProcessorInput : int64 = p_imageProcessorInput
         RotationImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
     return 0l
 }
-def RotationImageJPanel__m_visit_3__pOSI(var this : int64; var p_generatedBufferedImage : int64; var p_name : int64; var p_index : int64) : int64 {
+def RotationImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int(var this : int64; var p_generatedBufferedImage : int64; var p_name : int64; var p_index : int64) : int64 {
     var l_generatedBufferedImage : int64 = p_generatedBufferedImage
     var l_name : int64 = p_name
     var l_index : int64 = p_index
@@ -237,7 +237,7 @@ return 0l
 return 0l
 }
         }
-        var l_isWritten : int64 = ImageIO__s_write_3__hOSO(RotationImageJPanel__uget_result(this), jgetf_PNG(RotationImageJPanel__uget_imageStrings(this)), l_file)
+        var l_isWritten : int64 = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(RotationImageJPanel__uget_result(this), jgetf_PNG(RotationImageJPanel__uget_imageStrings(this)), l_file)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -320,7 +320,7 @@ def RotationImageJPanel_2__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def RotationImageJPanel_2__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def RotationImageJPanel_2__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
                 if (jt(jb((RotationImageJPanel_2__uget_result(this) != 0l)))) {
                     jm_drawImage_6__hUIIUUN(l_graphics, RotationImageJPanel_2__uget_result(this), 0l, 0l, jm_getWidth_1__hN(RotationImageJPanel_2__uget_result(this), 0l), jm_getHeight_1__hN(RotationImageJPanel_2__uget_result(this), 0l), 0l)
@@ -352,9 +352,9 @@ def RotationImageJPanel_3__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def RotationImageJPanel_3__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def RotationImageJPanel_3__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hU(this, l_evt)
+                RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -382,9 +382,9 @@ def RotationImageJPanel_4__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def RotationImageJPanel_4__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def RotationImageJPanel_4__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU(this, l_evt)
+                RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }

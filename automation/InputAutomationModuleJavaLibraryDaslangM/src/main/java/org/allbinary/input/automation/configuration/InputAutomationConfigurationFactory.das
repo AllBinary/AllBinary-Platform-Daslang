@@ -53,7 +53,7 @@ def InputAutomationConfigurationFactory__new_0() : int64 {
     }
     return this
 }
-def InputAutomationConfigurationFactory__m_init_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         var l_logUtil : int64 = LogUtil__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -73,7 +73,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_jaxbContext : int64 = JAXBContext__s_newInstance_1__hU(jr_str("InputAutomationConfiguration"))
+            var l_jaxbContext : int64 = JAXBContext__s_newInstance_1__hU__xClass(jr_str("InputAutomationConfiguration"))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -81,7 +81,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_root : int64 = jm_unmarshal_2__hOU(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_str("InputAutomationConfiguration"))
+            var l_root : int64 = jm_unmarshal_2__hOU__xStreamSource_Class(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_str("InputAutomationConfiguration"))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -118,7 +118,7 @@ return 0l
                     if ((jexc != 0l)) {
 break
 }
-                    jm_init_1__hO(l_inputAutomationModuleConfiguration, l_abeClientInformation)
+                    jm_init_1__hO__xAbeClientInformationInterface(l_inputAutomationModuleConfiguration, l_abeClientInformation)
                     if ((jexc != 0l)) {
 break
 }

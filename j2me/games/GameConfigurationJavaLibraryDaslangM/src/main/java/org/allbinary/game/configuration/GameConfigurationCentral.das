@@ -123,7 +123,7 @@ def GameConfigurationCentral__new_0() : int64 {
     }
     return this
 }
-def GameConfigurationCentral__m_load_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -142,7 +142,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation)
+            jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
             if ((jexc != 0l)) {
 break
 }
@@ -159,7 +159,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_value : int64 = jm_get_1__hO(l_hashtable, l_anyType)
+                var l_value : int64 = jm_get_1__hO__xAny(l_hashtable, l_anyType)
                 if ((jexc != 0l)) {
 break
 }

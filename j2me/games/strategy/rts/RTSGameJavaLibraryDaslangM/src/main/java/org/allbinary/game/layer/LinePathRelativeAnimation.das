@@ -43,7 +43,7 @@ def LinePathRelativeAnimation__s_getInstance_0() : int64 {
     LinePathRelativeAnimation__clinit()
         return LinePathRelativeAnimation__sget_instanceC()
 }
-def LinePathRelativeAnimation__m_paint_4__pOOOO(var this : int64; var p_graphics : int64; var p_point : int64; var p_nextPoint : int64; var p_tiledLayer : int64) : int64 {
+def LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer(var this : int64; var p_graphics : int64; var p_point : int64; var p_nextPoint : int64; var p_tiledLayer : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_point : int64 = p_point
     var l_nextPoint : int64 = p_nextPoint

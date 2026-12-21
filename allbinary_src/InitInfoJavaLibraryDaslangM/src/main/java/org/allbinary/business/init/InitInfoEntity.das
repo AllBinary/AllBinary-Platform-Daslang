@@ -144,12 +144,12 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_hashMap : int64 = InitInfoEntity__u_getRow_1__hO(this, l_keyAndValue)
+            var l_hashMap : int64 = InitInfoEntity__u_getRow_1__hO__xHashMap(this, l_keyAndValue)
             if ((jexc != 0l)) {
 break
 }
             if (jt(jb((l_hashMap != 0l)))) {
-                jm_set_1__hO(InitInfo__s_getInstance_0(), l_hashMap)
+                jm_set_1__hO__xHashMap(InitInfo__s_getInstance_0(), l_hashMap)
                 if ((jexc != 0l)) {
 break
 }
@@ -191,7 +191,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_hashMap : int64 = InitInfoEntity__u_getRow_1__hO(this, l_keyAndValue)
+            var l_hashMap : int64 = InitInfoEntity__u_getRow_1__hO__xHashMap(this, l_keyAndValue)
             if ((jexc != 0l)) {
 break
 }
@@ -253,7 +253,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            InitInfoEntity__u_insert_1__hO(this, l_values)
+            InitInfoEntity__u_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }

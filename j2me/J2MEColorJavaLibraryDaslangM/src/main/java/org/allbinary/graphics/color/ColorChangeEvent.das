@@ -35,7 +35,7 @@ def ColorChangeEvent__new_1(var p_anyType : int64) : int64 {
     }
     return this
 }
-def ColorChangeEvent__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         ColorChangeEvent__uset_basicColor(this, l_basicColor)
     return 0l

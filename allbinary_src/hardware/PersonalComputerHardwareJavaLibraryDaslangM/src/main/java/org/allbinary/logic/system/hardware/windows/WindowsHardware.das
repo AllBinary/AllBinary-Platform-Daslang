@@ -218,11 +218,11 @@ return 0l
 }
         return jm_toString_0(l_hardwareBuffer)
 }
-def WindowsHardware__m_compareTo_1__pO(var this : int64; var p_hardwareInterface : int64) : int64 {
+def WindowsHardware__m_compareTo_1__pO__xHardwareInterface(var this : int64; var p_hardwareInterface : int64) : int64 {
     var l_hardwareInterface : int64 = p_hardwareInterface
         return 1l
 }
-def WindowsHardware__m_difference_1__pO(var this : int64; var p_hardwareInterface : int64) : int64 {
+def WindowsHardware__m_difference_1__pO__xHardwareInterface(var this : int64; var p_hardwareInterface : int64) : int64 {
     var l_hardwareInterface : int64 = p_hardwareInterface
         return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
 }

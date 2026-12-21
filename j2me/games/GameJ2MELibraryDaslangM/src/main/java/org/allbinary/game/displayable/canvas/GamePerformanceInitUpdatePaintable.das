@@ -49,13 +49,13 @@ def GamePerformanceInitUpdatePaintable__new_0() : int64 {
     }
     return this
 }
-def GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2l))
+        GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -75,9 +75,9 @@ return 0l
 }
     return 0l
 }
-def GamePerformanceInitUpdatePaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -111,11 +111,11 @@ break
 }
             l_size2 = jr_alen(l_charArray)
             l_size3 = jr_alen(l_charArray2)
-            jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0l, l_size2, 0l, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), l_index), 0l)
+            jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0l, l_size2, 0l, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), l_index), 0l)
             if ((jexc != 0l)) {
 break
 }
-            jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0l, l_size3, ji((l_size2 * GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this))), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), ji((l_index + 1l))), 0l)
+            jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0l, l_size3, ji((l_size2 * GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this))), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), ji((l_index + 1l))), 0l)
             if ((jexc != 0l)) {
 break
 }

@@ -48,12 +48,12 @@ def ToastUtil__s_getInstance_0() : int64 {
     ToastUtil__clinit()
         return ToastUtil__sget_instance()
 }
-def ToastUtil__m_makeToast_4__pOOSI(var this : int64; var p_view : int64; var p_context : int64; var p_message : int64; var p_time : int64) : int64 {
+def ToastUtil__m_makeToast_4__pOOSI__xView_Context_String_int(var this : int64; var p_view : int64; var p_context : int64; var p_message : int64; var p_time : int64) : int64 {
     var l_view : int64 = p_view
     var l_context : int64 = p_context
     var l_message : int64 = p_message
     var l_time : int64 = p_time
-        jm_post_1__hO(l_view, MakeToast__new_3(l_context, l_message, l_time))
+        jm_post_1__hO__xMakeToast(l_view, MakeToast__new_3(l_context, l_message, l_time))
         if ((jexc != 0l)) {
 return 0l
 }

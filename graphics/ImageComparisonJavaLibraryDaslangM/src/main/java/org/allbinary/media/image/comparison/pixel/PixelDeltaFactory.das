@@ -19,6 +19,7 @@ def PixelDeltaFactory__clinit() : int64 {
     PixelDeltaFactory__sinit = 1l
     Object__clinit()
     PixelDeltaFactory__sv_cacheInterface = 0l
+    {
         var l_logUtil : int64 = LogUtil__s_getInstance_0()
         if ((jexc != 0l)) {
 return 0l
@@ -55,6 +56,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
+    }
     return 0l
 }
 def PixelDeltaFactory__initFields(var this : int64) : int64 {
@@ -95,7 +97,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_pixelDelta : int64 = jm_get_1__hU(PixelDeltaFactory__sget_cacheInterface(), PixelDelta__s_getKey_2__hOO(l_point, l_colorDelta))
+        var l_pixelDelta : int64 = jm_get_1__hU(PixelDeltaFactory__sget_cacheInterface(), PixelDelta__s_getKey_2__hOO__xGPoint_ColorDelta(l_point, l_colorDelta))
         if ((jexc != 0l)) {
 return 0l
 }

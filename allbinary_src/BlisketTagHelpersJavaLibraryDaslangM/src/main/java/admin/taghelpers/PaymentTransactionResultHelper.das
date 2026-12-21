@@ -137,7 +137,7 @@ return 0l
 def PaymentTransactionResultHelper__m_backup_0(var this : int64) : int64 {
         while (true) {
             var l_success : int64 = jr_str("Restore Successful")
-            var l_result : int64 = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), TransactionResultEntity__new_0())
+            var l_result : int64 = jm_backupTable_1__hO__xTransactionResultEntity(AbSqlTableUtil__s_getInstance_0(), TransactionResultEntity__new_0())
             if ((jexc != 0l)) {
 break
 }

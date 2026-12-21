@@ -92,7 +92,7 @@ def Waypoint2SelectedLogHelper__s_getInstance_0() : int64 {
     Waypoint2SelectedLogHelper__clinit()
         return Waypoint2SelectedLogHelper__sget_instanceC()
 }
-def Waypoint2SelectedLogHelper__m_initRange_3__pOII(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_closeRange : int64; var p_sensorRange : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_closeRange : int64; var p_sensorRange : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_closeRange : int64 = p_closeRange
     var l_sensorRange : int64 = p_sensorRange
@@ -126,14 +126,14 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64; var p_layerInterface : int64; var p_anotherTargetDistance : int64; var p_isShorterThanCurrentTargetDistance : int64; var p_isCurrentTargetDestroyed : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64; var p_layerInterface : int64; var p_anotherTargetDistance : int64; var p_isShorterThanCurrentTargetDistance : int64; var p_isCurrentTargetDestroyed : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_waypointBehaviorBase : int64 = p_waypointBehaviorBase
     var l_layerInterface : int64 = p_layerInterface
     var l_anotherTargetDistance : int64 = p_anotherTargetDistance
     var l_isShorterThanCurrentTargetDistance : int64 = p_isShorterThanCurrentTargetDistance
     var l_isCurrentTargetDestroyed : int64 = p_isCurrentTargetDestroyed
-        if (jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase)) && jt(jm_isInSensorRange_2__hOI(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance)))))) {
+        if (jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase)) && jt(jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance)))))) {
             var l_stringBuffer : int64 = StringMaker__new_0()
             if ((jexc != 0l)) {
 return 0l
@@ -181,7 +181,7 @@ return 0l
         }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64; var p_layerInterface : int64; var p_anotherTargetDistance : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64; var p_layerInterface : int64; var p_anotherTargetDistance : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_waypointBehaviorBase : int64 = p_waypointBehaviorBase
     var l_layerInterface : int64 = p_layerInterface
@@ -224,7 +224,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64; var p_layerInterface : int64; var p_anotherTargetDistance : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64; var p_layerInterface : int64; var p_anotherTargetDistance : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_waypointBehaviorBase : int64 = p_waypointBehaviorBase
     var l_layerInterface : int64 = p_layerInterface
@@ -267,7 +267,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64; var p_layerInterface : int64; var p_anotherTargetDistance : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64; var p_layerInterface : int64; var p_anotherTargetDistance : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_waypointBehaviorBase : int64 = p_waypointBehaviorBase
     var l_layerInterface : int64 = p_layerInterface
@@ -318,7 +318,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_setTargetPath_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jr_str("Target Destroyed"), this, jr_str("selected: setTargetPath"))
         if ((jexc != 0l)) {
@@ -326,7 +326,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_waypointBehaviorBase : int64 = p_waypointBehaviorBase
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -359,7 +359,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64; var p_targetLayer : int64; var p_size : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64; var p_targetLayer : int64; var p_size : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_waypointBehaviorBase : int64 = p_waypointBehaviorBase
     var l_targetLayer : int64 = p_targetLayer
@@ -418,7 +418,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_waypointBehaviorBase : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_waypointBehaviorBase : int64 = p_waypointBehaviorBase
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -459,7 +459,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_geographicMapCellPosition : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -474,7 +474,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -484,7 +484,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_reason : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_reason : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_reason : int64 = p_reason
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), l_reason)), this, jr_str("turnTo"))
@@ -493,7 +493,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_wander_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_wander_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_getName_0(l_associatedAdvancedRTSGameLayer), this, jr_str("wander"))
         if ((jexc != 0l)) {
@@ -501,7 +501,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" Target Destroyed"))), this, jr_str("selected: processTargeting"))
         if ((jexc != 0l)) {
@@ -509,7 +509,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_processTargeting_3__pOII(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
@@ -551,7 +551,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_dx : int64; var p_dy : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_dx : int64; var p_dy : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_dx : int64 = p_dx
     var l_dy : int64 = p_dy
@@ -593,7 +593,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_unitWaypointBehavior2 : int64; var p_waypointLayer : int64; var p_reason : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_unitWaypointBehavior2 : int64; var p_waypointLayer : int64; var p_reason : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_unitWaypointBehavior2 : int64 = p_unitWaypointBehavior2
     var l_waypointLayer : int64 = p_waypointLayer
@@ -636,7 +636,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_unitWaypointBehavior2 : int64; var p_list : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_unitWaypointBehavior2 : int64; var p_list : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_unitWaypointBehavior2 : int64 = p_unitWaypointBehavior2
     var l_list : int64 = p_list
@@ -660,7 +660,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -670,7 +670,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" Clearing removed waypoint"))), this, jr_str("selected: removeWaypoint"))
         if ((jexc != 0l)) {
@@ -678,7 +678,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_clearTarget_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" Cleared Target"))), this, jr_str("selected: clearTarget"))
         if ((jexc != 0l)) {
@@ -686,7 +686,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_advancedRTSGameLayer : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64; var p_advancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
     var l_advancedRTSGameLayer : int64 = p_advancedRTSGameLayer
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -721,7 +721,7 @@ return 0l
 }
     return 0l
 }
-def Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
+def Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface(var this : int64; var p_associatedAdvancedRTSGameLayer : int64) : int64 {
     var l_associatedAdvancedRTSGameLayer : int64 = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" - target moved so retargeting"))), this, jr_str("turnTo"))
         if ((jexc != 0l)) {

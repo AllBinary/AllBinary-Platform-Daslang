@@ -74,7 +74,7 @@ break
 break
 }
                 }
-                jm_setMediaPlayer_1__hO(this, l_mediaPlayer)
+                jm_setMediaPlayer_1__hO__xMediaPlayer(this, l_mediaPlayer)
                 if ((jexc != 0l)) {
 break
 }
@@ -128,17 +128,17 @@ return 0l
         }
     return 0l
 }
-def AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO(var this : int64; var p_playerListener : int64) : int64 {
+def AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO__xPlayerListener(var this : int64; var p_playerListener : int64) : int64 {
     var l_playerListener : int64 = p_playerListener
-        BasicPlayer__m_addPlayerListener_1__hO(this, l_playerListener)
+        BasicPlayer__m_addPlayerListener_1__hO__xPlayerListener(this, l_playerListener)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO(var this : int64; var p_playerListener : int64) : int64 {
+def AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO__xPlayerListener(var this : int64; var p_playerListener : int64) : int64 {
     var l_playerListener : int64 = p_playerListener
-        BasicPlayer__m_removePlayerListener_1__hO(this, l_playerListener)
+        BasicPlayer__m_removePlayerListener_1__hO__xPlayerListener(this, l_playerListener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -250,12 +250,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N75557 : bool = true
+            var jfirst_N75568 : bool = true
             while (true) {
-                if ((!jfirst_N75557)) {
+                if ((!jfirst_N75568)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N75557 = false
+                jfirst_N75568 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -286,7 +286,7 @@ return 0l
 def AndroidMediaPlayerWrapper__m_getDuration_0(var this : int64) : int64 {
         return jm_getDuration_0(AndroidMediaPlayerWrapper__uget_mediaPlayer(this))
 }
-def AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO(var this : int64; var p_mediaPlayer : int64) : int64 {
+def AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO__xMediaPlayer(var this : int64; var p_mediaPlayer : int64) : int64 {
     var l_mediaPlayer : int64 = p_mediaPlayer
         AndroidMediaPlayerWrapper__uset_mediaPlayer(this, l_mediaPlayer)
     return 0l

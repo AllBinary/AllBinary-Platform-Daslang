@@ -29,7 +29,7 @@ def J2MEGameInputMapping__new_0() : int64 {
     }
     return this
 }
-def J2MEGameInputMapping__m_init_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def J2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         jm_putF_3__hSOS(J2MEGameInputMapping__uget_logUtil(this), jgetf_START(J2MEGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(J2MEGameInputMapping__uget_commonStrings(this)))
         if ((jexc != 0l)) {
@@ -39,7 +39,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation)
+        PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -48,14 +48,14 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_save_1__hO(this, l_abeClientInformation)
+            jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def J2MEGameInputMapping__m_isDelete_1__pO(var this : int64; var p_input : int64) : int64 {
+def J2MEGameInputMapping__m_isDelete_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == jgetf_GAME_D(GameKeyFactory__s_getInstance_0()))))) {
             return 1l
@@ -64,7 +64,7 @@ def J2MEGameInputMapping__m_isDelete_1__pO(var this : int64; var p_input : int64
         }
     return 0l
 }
-def J2MEGameInputMapping__m_isSystemInput_1__pO(var this : int64; var p_input : int64) : int64 {
+def J2MEGameInputMapping__m_isSystemInput_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         return 0l
 }

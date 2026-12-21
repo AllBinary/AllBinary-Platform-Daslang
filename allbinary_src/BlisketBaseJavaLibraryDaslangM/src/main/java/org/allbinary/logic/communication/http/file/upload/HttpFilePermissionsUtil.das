@@ -43,9 +43,9 @@ def HttpFilePermissionsUtil__s_getInstance_0() : int64 {
     HttpFilePermissionsUtil__clinit()
         return HttpFilePermissionsUtil__sget_instance()
 }
-def HttpFilePermissionsUtil__m_create_1__pO(var this : int64; var p_path : int64) : int64 {
+def HttpFilePermissionsUtil__m_create_1__pO__xAbPath(var this : int64; var p_path : int64) : int64 {
     var l_path : int64 = p_path
-        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_path)
+        var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path)
         if ((jexc != 0l)) {
 return 0l
 }

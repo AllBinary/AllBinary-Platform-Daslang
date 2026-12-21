@@ -63,11 +63,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_list, l_LEFT)
+            jm_add_1__hO__xTouchButton(l_list, l_LEFT)
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_list, l_RIGHT)
+            jm_add_1__hO__xTouchButton(l_list, l_RIGHT)
             if ((jexc != 0l)) {
 break
 }

@@ -43,22 +43,22 @@ def EnumerationUtil__s_getInstance_0() : int64 {
     EnumerationUtil__clinit()
         return EnumerationUtil__sget_instance()
 }
-def EnumerationUtil__m_hasMoreElements_1__pO(var this : int64; var p_enumeration : int64) : int64 {
+def EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration(var this : int64; var p_enumeration : int64) : int64 {
     var l_enumeration : int64 = p_enumeration
         return jm_hasMoreElements_0(l_enumeration)
 }
-def EnumerationUtil__m_nextElement_1__pO(var this : int64; var p_enumeration : int64) : int64 {
+def EnumerationUtil__m_nextElement_1__pO__xEnumeration(var this : int64; var p_enumeration : int64) : int64 {
     var l_enumeration : int64 = p_enumeration
         return jm_nextElement_0(l_enumeration)
 }
-def EnumerationUtil__m_getAsArray_1__pO(var this : int64; var p_enumeration : int64) : int64 {
+def EnumerationUtil__m_getAsArray_1__pO__xEnumeration(var this : int64; var p_enumeration : int64) : int64 {
     var l_enumeration : int64 = p_enumeration
         var l_basicArrayList : int64 = BasicArrayListD__new_0()
         if ((jexc != 0l)) {
 return 0l
 }
-        while (jt(jm_hasMoreElements_1__hO(this, l_enumeration))) {
-            jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration))
+        while (jt(jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration))) {
+            jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration))
             if ((jexc != 0l)) {
 break
 }

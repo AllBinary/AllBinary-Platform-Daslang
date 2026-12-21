@@ -24,7 +24,7 @@ def GenericProfile__init_1(var this : int64; var p_node : int64) : int64 {
         return 0l
     }
     GenericProfile__initFields(this)
-        jm_setName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_node))
+        jm_setName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -56,7 +56,7 @@ return 0l
 break
 }
             if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_profileNode), GenericProfileDataWorkerData__sget_NAME()) == 0l)))) {
-                var l_genericProfileDataWorkerType : int64 = GenericProfileDataWorkerType__s_getInstance_1__hO(l_profileNode)
+                var l_genericProfileDataWorkerType : int64 = GenericProfileDataWorkerType__s_getInstance_1__hO__xNode(l_profileNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -64,7 +64,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)
+                jm_add_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)
                 if ((jexc != 0l)) {
 break
 }
@@ -114,27 +114,27 @@ def GenericProfile__new_b_1(var p_name : int64) : int64 {
 def GenericProfile__m_getGenericProfileDataWorkerTypeVector_0(var this : int64) : int64 {
         return GenericProfile__uget_vector(this)
 }
-def GenericProfile__m_add_1__pO(var this : int64; var p_genericProfileDataWorkerType : int64) : int64 {
+def GenericProfile__m_add_1__pO__xGenericProfileDataWorkerType(var this : int64; var p_genericProfileDataWorkerType : int64) : int64 {
     var l_genericProfileDataWorkerType : int64 = p_genericProfileDataWorkerType
-        if (jt(jnot(jm_contains_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)))) {
-            jm_add_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)
+        if (jt(jnot(jm_contains_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)))) {
+            jm_add_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)
         if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def GenericProfile__m_remove_1__pO(var this : int64; var p_genericProfileDataWorkerType : int64) : int64 {
+def GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType(var this : int64; var p_genericProfileDataWorkerType : int64) : int64 {
     var l_genericProfileDataWorkerType : int64 = p_genericProfileDataWorkerType
-        jm_remove_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)
+        jm_remove_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GenericProfile__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def GenericProfile__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileData__sget_NAME(), GenericProfile__uget_name(this))
+        var l_node : int64 = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileData__sget_NAME(), GenericProfile__uget_name(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -157,7 +157,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_genericProfileDataWorkerType, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfileDataWorkerType, l_document))
             if ((jexc != 0l)) {
 break
 }
@@ -179,7 +179,7 @@ def GenericProfile__m_setName_1__pS(var this : int64; var p_name : int64) : int6
 def GenericProfile__m_getGenericProfileActions_0(var this : int64) : int64 {
         return GenericProfile__uget_genericProfileActions(this)
 }
-def GenericProfile__m_setGenericProfileActions_1__pO(var this : int64; var p_genericProfileActions : int64) : int64 {
+def GenericProfile__m_setGenericProfileActions_1__pO__xGenericProfileActions(var this : int64; var p_genericProfileActions : int64) : int64 {
     var l_genericProfileActions : int64 = p_genericProfileActions
         GenericProfile__uset_genericProfileActions(this, l_genericProfileActions)
     return 0l

@@ -46,41 +46,41 @@ def SpecialGameInput__m_strafeLeft_0(var this : int64) : int64 {
 def SpecialGameInput__m_strafeRight_0(var this : int64) : int64 {
     return 0l
 }
-def SpecialGameInput__m_fire_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def SpecialGameInput__m_special1_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def SpecialGameInput__m_special2_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def SpecialGameInput__m_special3_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def SpecialGameInput__m_special4_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def SpecialGameInput__m_special5_2__pOO(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_layerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def SpecialGameInput__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def SpecialGameInput__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
-def SpecialGameInput__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def SpecialGameInput__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

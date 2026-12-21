@@ -117,7 +117,7 @@ def BuildingInfoHudPaintable__new_0() : int64 {
     }
     return this
 }
-def BuildingInfoHudPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -127,7 +127,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_totalLength))))
+        jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -137,53 +137,53 @@ return 0l
 }
     return 0l
 }
-def BuildingInfoHudPaintable__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
-        SelectionHudPaintable__m_setBasicColorP_1__hO(this, l_basicColor)
+        SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BuildingInfoHudPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def BuildingInfoHudPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+        SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_process_1__hO(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -226,7 +226,7 @@ return 0l
 }
     return 0l
 }
-def BuildingInfoHudPaintable__m_setRtsLayer_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         BuildingInfoHudPaintable__uset_rtsLayer(this, l_rtsLayer)
     return 0l
@@ -277,10 +277,10 @@ def BuildingNumberHud__new_9(var p_label : int64; var p_maximum : int64; var p_b
     }
     return this
 }
-def BuildingNumberHud__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
             if (jt(jnot(BuildingNumberHud__uget_positionBeforeMeasurement(this)))) {
-                NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+                NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -298,7 +298,7 @@ return 0l
 return 0l
 }
             if (jt(BuildingNumberHud__uget_positionBeforeMeasurement(this))) {
-                NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+                NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
                 if ((jexc != 0l)) {
 return 0l
 }

@@ -44,7 +44,7 @@ def GenericProfileActions__init_2(var this : int64; var p_genericProfileActionsJ
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_1__hO(this, l_genericProfileActionsJPanel)
+        jm_init_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -76,7 +76,7 @@ def GenericProfileActions__init_3(var this : int64; var p_genericProfileActionsJ
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_1__hO(this, l_genericProfileActionsJPanel)
+        jm_init_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -108,11 +108,11 @@ def GenericProfileActions__init_b_3(var this : int64; var p_genericProfileAction
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_1__hO(this, l_genericProfileActionsJPanel)
+        jm_init_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fileInit_1__hO(this, l_fileInputStream)
+        jm_fileInit_1__hO__xFileInputStream(this, l_fileInputStream)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -127,9 +127,9 @@ def GenericProfileActions__new_b_3(var p_genericProfileActionsJPanel : int64; va
     }
     return this
 }
-def GenericProfileActions__m_init_1__pO(var this : int64; var p_genericProfileActionsJPanel : int64) : int64 {
+def GenericProfileActions__m_init_1__pO__xGenericProfileActionsJPanel(var this : int64; var p_genericProfileActionsJPanel : int64) : int64 {
     var l_genericProfileActionsJPanel : int64 = p_genericProfileActionsJPanel
-        jm_setGenericProfileActionsJPanel_1__hO(this, l_genericProfileActionsJPanel)
+        jm_setGenericProfileActionsJPanel_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -137,7 +137,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setHashMap_1__hO(this, HashMap__new_0())
+        jm_setHashMap_1__hO__xHashMap(this, HashMap__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -173,7 +173,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_fileInit_1__hO(this, l_idFile)
+            jm_fileInit_1__hO__xFileInputStream(this, l_idFile)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -185,13 +185,13 @@ return 0l
         }
     return 0l
 }
-def GenericProfileActions__m_fileInit_1__pO(var this : int64; var p_fileInputStream : int64) : int64 {
+def GenericProfileActions__m_fileInit_1__pO__xFileInputStream(var this : int64; var p_fileInputStream : int64) : int64 {
     var l_fileInputStream : int64 = p_fileInputStream
         var l_bytes : int64 = jr_newArray(100000l)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_length : int64 = jm_read_1__hA(l_fileInputStream, l_bytes)
+        var l_length : int64 = jm_read_1__hA__xbyteA(l_fileInputStream, l_bytes)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -235,7 +235,7 @@ break
 break
 }
             if (jt(jb((l_nodeList != 0l)))) {
-                jm_initActions_1__hO(this, l_nodeList)
+                jm_initActions_1__hO__xNodeList(this, l_nodeList)
                 if ((jexc != 0l)) {
 break
 }
@@ -260,7 +260,7 @@ return 0l
 }
     return 0l
 }
-def GenericProfileActions__m_initActions_1__pO(var this : int64; var p_nodeList : int64) : int64 {
+def GenericProfileActions__m_initActions_1__pO__xNodeList(var this : int64; var p_nodeList : int64) : int64 {
     var l_nodeList : int64 = p_nodeList
         {
             var l_index : int64 = 0l
@@ -282,7 +282,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_put_2__hSO(jm_getHashMap_0(this), jm_getName_0(l_genericConfigurationProfileAction), l_genericConfigurationProfileAction)
+                jm_put_2__hSO__xString_GenericProfileAction(jm_getHashMap_0(this), jm_getName_0(l_genericConfigurationProfileAction), l_genericConfigurationProfileAction)
                 if ((jexc != 0l)) {
 break
 }
@@ -316,7 +316,7 @@ def GenericProfileActions__m_add_1__pS(var this : int64; var p_name : int64) : i
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hSO(jm_getHashMap_0(this), jm_getName_0(l_genericProfileAction), l_genericProfileAction)
+        jm_put_2__hSO__xString_GenericProfileAction(jm_getHashMap_0(this), jm_getName_0(l_genericProfileAction), l_genericProfileAction)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -365,7 +365,7 @@ return 0l
 }
         return l_hashMap
 }
-def GenericProfileActions__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def GenericProfileActions__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, GenericProfileActionsData__sget_NAME())
         if ((jexc != 0l)) {
@@ -399,7 +399,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_nextGenericProfileAction, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_nextGenericProfileAction, l_document))
             if ((jexc != 0l)) {
 break
 }
@@ -415,11 +415,11 @@ def GenericProfileActions__m_toXmlDoc_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_node : int64 = jm_toXmlNode_1__hO(this, l_document)
+        var l_node : int64 = jm_toXmlNode_1__hO__xDocument(this, l_document)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_document, l_node)
+        jm_appendChild_1__hO__xNode(l_document, l_node)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -428,7 +428,7 @@ return 0l
 def GenericProfileActions__m_getGenericProfileActionsJPanel_0(var this : int64) : int64 {
         return GenericProfileActions__uget_genericProfileActionsJPanel(this)
 }
-def GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO(var this : int64; var p_genericProfileActionsJPanel : int64) : int64 {
+def GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO__xGenericProfileActionsJPanel(var this : int64; var p_genericProfileActionsJPanel : int64) : int64 {
     var l_genericProfileActionsJPanel : int64 = p_genericProfileActionsJPanel
         GenericProfileActions__uset_genericProfileActionsJPanel(this, l_genericProfileActionsJPanel)
     return 0l
@@ -436,7 +436,7 @@ def GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO(var this : int
 def GenericProfileActions__m_getHashMap_0(var this : int64) : int64 {
         return GenericProfileActions__uget_hashMap(this)
 }
-def GenericProfileActions__m_setHashMap_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def GenericProfileActions__m_setHashMap_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         GenericProfileActions__uset_hashMap(this, l_hashMap)
     return 0l

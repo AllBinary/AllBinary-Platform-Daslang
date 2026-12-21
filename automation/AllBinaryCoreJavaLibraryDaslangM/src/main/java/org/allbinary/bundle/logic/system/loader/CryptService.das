@@ -50,16 +50,16 @@ def CryptService__new_0() : int64 {
     }
     return this
 }
-def CryptService__m_getDecryptedInputStream_3__pOSO(var this : int64; var p_abeClientInformation : int64; var p_name : int64; var p_inputStream : int64) : int64 {
+def CryptService__m_getDecryptedInputStream_3__pOSO__xAbeClientInformationInterface_String_InputStream(var this : int64; var p_abeClientInformation : int64; var p_name : int64; var p_inputStream : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_name : int64 = p_name
     var l_inputStream : int64 = p_inputStream
         while (true) {
-            var l_key : int64 = jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_name)
+            var l_key : int64 = jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_name)
             if ((jexc != 0l)) {
 break
 }
-            var l_decrypted : int64 = jm_decrypt_2__hOS(CryptService__uget_abCryptUtil(this), l_inputStream, l_key)
+            var l_decrypted : int64 = jm_decrypt_2__hOS__xInputStream_String(CryptService__uget_abCryptUtil(this), l_inputStream, l_key)
             if ((jexc != 0l)) {
 break
 }
@@ -68,14 +68,14 @@ break
         if (((jexc != 0l) && (jr_catch(jcid_LicensingException)))) {
             var l_e : int64 = jexc
             jexc = 0l
-            jm_showLicenseDialog_2__hOU(this, l_abeClientInformation, l_e)
+            jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this, l_abeClientInformation, l_e)
             if ((jexc != 0l)) {
 return 0l
 }
         } elif (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e_d1 : int64 = jexc
             jexc = 0l
-            jm_showLicenseDialog_2__hOU(this, l_abeClientInformation, l_e_d1)
+            jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this, l_abeClientInformation, l_e_d1)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -85,7 +85,7 @@ return 0l
 }
         return 0l
 }
-def CryptService__m_showLicenseDialog_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_e : int64) : int64 {
+def CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Exception(var this : int64; var p_abeClientInformation : int64; var p_e : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_e : int64 = p_e
         while (true) {
@@ -98,7 +98,7 @@ break
 break
 }
             while (true) {
-                var l_abeLicenseInterface : int64 = jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation)
+                var l_abeLicenseInterface : int64 = jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation)
                 if ((jexc != 0l)) {
 break
 }
@@ -123,7 +123,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_addCloseListener_1__hO(l_basicTextJDialog, ExitCloseListener__new_0())
+            jm_addCloseListener_1__hO__xExitCloseListener(l_basicTextJDialog, ExitCloseListener__new_0())
             if ((jexc != 0l)) {
 break
 }

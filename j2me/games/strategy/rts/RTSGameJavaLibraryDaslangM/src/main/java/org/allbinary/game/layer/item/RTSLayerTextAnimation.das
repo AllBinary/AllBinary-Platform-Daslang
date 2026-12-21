@@ -42,7 +42,7 @@ def RTSLayerTextAnimation__new_2(var p_text : int64; var p_image : int64) : int6
     }
     return this
 }
-def RTSLayerTextAnimation__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def RTSLayerTextAnimation__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -58,15 +58,15 @@ return 0l
 }
     return 0l
 }
-def RTSLayerTextAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def RTSLayerTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        jm_process_1__hO(RTSLayerTextAnimation__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(RTSLayerTextAnimation__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        Animation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+        Animation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }

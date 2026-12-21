@@ -54,7 +54,7 @@ def TimeUtil__s_getInstance_0() : int64 {
     TimeUtil__clinit()
         return TimeUtil__sget_instance()
 }
-def TimeUtil__m_setCalendar_5__pOSSSS(var this : int64; var p_calendar : int64; var p_yearString : int64; var p_monthString : int64; var p_dayString : int64; var p_hourString : int64) : int64 {
+def TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String(var this : int64; var p_calendar : int64; var p_yearString : int64; var p_monthString : int64; var p_dayString : int64; var p_hourString : int64) : int64 {
     var l_calendar : int64 = p_calendar
     var l_yearString : int64 = p_yearString
     var l_monthString : int64 = p_monthString
@@ -82,7 +82,7 @@ return 0l
 }
     return 0l
 }
-def TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(var this : int64; var p_calendar : int64; var p_yearString : int64; var p_monthString : int64; var p_dayString : int64; var p_hourString : int64; var p_minuteString : int64; var p_secondString : int64) : int64 {
+def TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(var this : int64; var p_calendar : int64; var p_yearString : int64; var p_monthString : int64; var p_dayString : int64; var p_hourString : int64; var p_minuteString : int64; var p_secondString : int64) : int64 {
     var l_calendar : int64 = p_calendar
     var l_yearString : int64 = p_yearString
     var l_monthString : int64 = p_monthString
@@ -120,7 +120,7 @@ return 0l
 }
     return 0l
 }
-def TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(var this : int64; var p_calendar : int64; var p_yearsString : int64; var p_monthsString : int64; var p_daysString : int64; var p_hoursString : int64; var p_minutesString : int64; var p_secondsString : int64) : int64 {
+def TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(var this : int64; var p_calendar : int64; var p_yearsString : int64; var p_monthsString : int64; var p_daysString : int64; var p_hoursString : int64; var p_minutesString : int64; var p_secondsString : int64) : int64 {
     var l_calendar : int64 = p_calendar
     var l_yearsString : int64 = p_yearsString
     var l_monthsString : int64 = p_monthsString

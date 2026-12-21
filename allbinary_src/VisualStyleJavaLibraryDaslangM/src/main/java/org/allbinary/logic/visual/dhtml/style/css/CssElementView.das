@@ -69,7 +69,7 @@ def CssElementView__init_1(var this : int64; var p_node : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            CssElementView__uset_value(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode))
+            CssElementView__uset_value(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode))
             if ((jexc != 0l)) {
 break
 }
@@ -78,7 +78,7 @@ break
 break
 }
             if (jt(jb((l_titleValueNode != 0l)))) {
-                CssElementView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_titleValueNode))
+                CssElementView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_titleValueNode))
                 if ((jexc != 0l)) {
 break
 }
@@ -94,7 +94,7 @@ break
 break
 }
             if (jt(jb((l_descriptionValueNode != 0l)))) {
-                CssElementView__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode))
+                CssElementView__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode))
                 if ((jexc != 0l)) {
 break
 }
@@ -120,7 +120,7 @@ break
 break
 }
             }
-            CssElementView__uset_cssElementVector(this, CssElementsValidationFactory__s_getInstance_1__hO(l_cssElementStyleNodeVector))
+            CssElementView__uset_cssElementVector(this, CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeVector))
             if ((jexc != 0l)) {
 break
 }
@@ -128,7 +128,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            CssElementView__uset_cssPropertyVector(this, CssPropertiesValidationFactory__s_getInstance_1__hO(l_nodeList))
+            CssElementView__uset_cssPropertyVector(this, CssPropertiesValidationFactory__s_getInstance_1__hO__xNodeList(l_nodeList))
             if ((jexc != 0l)) {
 break
 }
@@ -184,7 +184,7 @@ return 0l
 }
         return l_hashMap
 }
-def CssElementView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def CssElementView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_hashMap : int64 = jm_toHashMap_0(this)
         if ((jexc != 0l)) {
@@ -196,7 +196,7 @@ return 0l
 return 0l
 }
         }
-        var l_node : int64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jgetf_NAME(CssElementData__s_getInstance_0()), l_hashMap)
+        var l_node : int64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(CssElementData__s_getInstance_0()), l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -219,7 +219,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_cssPropertyDomNodeInterface, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_cssPropertyDomNodeInterface, l_document))
             if ((jexc != 0l)) {
 break
 }
@@ -247,7 +247,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_cssElementDomNodeInterface, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_cssElementDomNodeInterface, l_document))
             if ((jexc != 0l)) {
 break
 }

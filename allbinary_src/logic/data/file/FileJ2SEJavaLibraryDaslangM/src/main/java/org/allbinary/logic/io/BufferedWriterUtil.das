@@ -109,13 +109,13 @@ return 0l
 }
             }
         }
-        jm_write_2__hOS(this, l_abFile, l_data)
+        jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BufferedWriterUtil__m_overwrite_2__pOS(var this : int64; var p_abFile : int64; var p_data : int64) : int64 {
+def BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String(var this : int64; var p_abFile : int64; var p_data : int64) : int64 {
     var l_abFile : int64 = p_abFile
     var l_data : int64 = p_data
         if (jt(jm_exists_0(l_abFile))) {
@@ -160,16 +160,16 @@ return 0l
 }
             }
         }
-        jm_write_2__hOS(this, l_abFile, l_data)
+        jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BufferedWriterUtil__m_write_2__pOS(var this : int64; var p_abFile : int64; var p_data : int64) : int64 {
+def BufferedWriterUtil__m_write_2__pOS__xAbFile_String(var this : int64; var p_abFile : int64; var p_data : int64) : int64 {
     var l_abFile : int64 = p_abFile
     var l_data : int64 = p_data
-        var l_fileOut : int64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)))
+        var l_fileOut : int64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile)))
         if ((jexc != 0l)) {
 return 0l
 }

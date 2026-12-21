@@ -70,7 +70,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_size : int64 = jm_read_1__hA(l_inputStreamReader, l_chars)
+            var l_size : int64 = jm_read_1__hA__xcharA(l_inputStreamReader, l_chars)
             if ((jexc != 0l)) {
 break
 }

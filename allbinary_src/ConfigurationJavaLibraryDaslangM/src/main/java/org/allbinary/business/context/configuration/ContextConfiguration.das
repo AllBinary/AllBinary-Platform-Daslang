@@ -31,7 +31,7 @@ def ContextConfiguration__init_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setEmailServerConfigurationInterface_1__hO(this, EmailServerConfiguration__new_0())
+        jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this, EmailServerConfiguration__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -57,7 +57,7 @@ def ContextConfiguration__init_1(var this : int64; var p_hashMap : int64) : int6
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setEmailServerConfigurationInterface_1__hO(this, EmailServerConfiguration__new_1(l_hashMap))
+        jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this, EmailServerConfiguration__new_1(l_hashMap))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -75,7 +75,7 @@ def ContextConfiguration__new_1(var p_hashMap : int64) : int64 {
 def ContextConfiguration__m_getEmailServerConfigurationInterface_0(var this : int64) : int64 {
         return ContextConfiguration__uget_emailServerConfigurationInterface(this)
 }
-def ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO(var this : int64; var p_emailServerConfigurationInterface : int64) : int64 {
+def ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface(var this : int64; var p_emailServerConfigurationInterface : int64) : int64 {
     var l_emailServerConfigurationInterface : int64 = p_emailServerConfigurationInterface
         ContextConfiguration__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface)
     return 0l

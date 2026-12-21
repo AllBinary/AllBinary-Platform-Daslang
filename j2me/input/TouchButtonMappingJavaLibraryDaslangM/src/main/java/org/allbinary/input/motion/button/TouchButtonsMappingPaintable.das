@@ -135,7 +135,7 @@ return 0l
 }
         return l_paintableTable
 }
-def TouchButtonsMappingPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_totalColumns : int64 = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
         if ((jexc != 0l)) {
@@ -167,7 +167,7 @@ return 0l
                     if ((!jt(jb((l_rowIndex >= 0l))))) {
                         break
                     }
-                jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
+                jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
                 if ((jexc != 0l)) {
 break
 }

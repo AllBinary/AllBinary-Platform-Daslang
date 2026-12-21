@@ -81,11 +81,11 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
                 if ((jexc != 0l)) {
 break
 }
-                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
                 if ((jexc != 0l)) {
 break
 }
@@ -99,11 +99,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_fireEventI_1__hO(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_keyCodeAsInteger)
+            jm_fireEventI_1__hO__xInteger(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_keyCodeAsInteger)
             if ((jexc != 0l)) {
 break
 }
-            jm_fireEventI_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_deviceId), l_keyCodeAsInteger)
+            jm_fireEventI_1__hO__xInteger(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_deviceId), l_keyCodeAsInteger)
             if ((jexc != 0l)) {
 break
 }
@@ -122,37 +122,37 @@ return 0l
 }
     return 0l
 }
-def GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(var this : int64; var p_canvas : int64; var p_keyCode : int64; var p_deviceId : int64) : int64 {
+def GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(var this : int64; var p_canvas : int64; var p_keyCode : int64; var p_deviceId : int64) : int64 {
     var l_canvas : int64 = p_canvas
     var l_keyCode : int64 = p_keyCode
     var l_deviceId : int64 = p_deviceId
-        jm_removeGameKeyEvent_4__hOIIZ(this, l_canvas, l_keyCode, l_deviceId, 0l)
+        jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean(this, l_canvas, l_keyCode, l_deviceId, 0l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(var this : int64; var p_canvas : int64; var p_keyCode : int64; var p_deviceId : int64; var p_repeated : int64) : int64 {
+def GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean(var this : int64; var p_canvas : int64; var p_keyCode : int64; var p_deviceId : int64; var p_repeated : int64) : int64 {
     var l_canvas : int64 = p_canvas
     var l_keyCode : int64 = p_keyCode
     var l_deviceId : int64 = p_deviceId
     var l_repeated : int64 = p_repeated
         while (true) {
-            var l_gameKey : int64 = jm_getInstanceForCanvas_2__hOI(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), l_canvas, l_keyCode)
+            var l_gameKey : int64 = jm_getInstanceForCanvas_2__hOI__xCanvas_int(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), l_canvas, l_keyCode)
             if ((jexc != 0l)) {
 break
 }
             if (jt(jb((l_gameKey != GameCanvasInputProcessor__uget_NONE(this))))) {
                 var l_gameKeyEventSourceInterface : int64 = l_canvas
-                var l_gameKeyEvent : int64 = jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey)
+                var l_gameKeyEvent : int64 = jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey)
                 if ((jexc != 0l)) {
 break
 }
-                jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
                 if ((jexc != 0l)) {
 break
 }
-                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
                 if ((jexc != 0l)) {
 break
 }

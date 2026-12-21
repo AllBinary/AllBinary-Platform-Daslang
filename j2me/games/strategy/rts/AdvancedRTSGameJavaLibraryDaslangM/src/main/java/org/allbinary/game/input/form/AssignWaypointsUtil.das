@@ -52,7 +52,7 @@ def AssignWaypointsUtil__s_getInstance_0() : int64 {
     AssignWaypointsUtil__clinit()
         return AssignWaypointsUtil__sget_instance()
 }
-def AssignWaypointsUtil__m_set_2__pOO(var this : int64; var p_unitLayer : int64; var p_ownerAdvancedRTSGameLayer : int64) : int64 {
+def AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer(var this : int64; var p_unitLayer : int64; var p_ownerAdvancedRTSGameLayer : int64) : int64 {
     var l_unitLayer : int64 = p_unitLayer
     var l_ownerAdvancedRTSGameLayer : int64 = p_ownerAdvancedRTSGameLayer
         while (true) {
@@ -66,12 +66,12 @@ break
 }
             {
                 var l_index : int64 = ji((jm_size_0(l_list) - 1l))
-                var jfirst_N79158 : bool = true
+                var jfirst_N79164 : bool = true
                 while (true) {
-                    if ((!jfirst_N79158)) {
+                    if ((!jfirst_N79164)) {
                         l_index = ji((l_index - 1l))
                     }
-                    jfirst_N79158 = false
+                    jfirst_N79164 = false
                     if ((!jt(jb((l_index >= 0l))))) {
                         break
                     }
@@ -79,7 +79,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer)
+                jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer)
                 if ((jexc != 0l)) {
 break
 }
@@ -97,7 +97,7 @@ break
 break
 }
             if (jt(jb((l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER())))) {
-                jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer)
+                jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer)
                 if ((jexc != 0l)) {
 break
 }

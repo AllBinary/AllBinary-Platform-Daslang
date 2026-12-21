@@ -88,7 +88,7 @@ def ImageArraySpecialAnimation__m_isComplete_0(var this : int64) : int64 {
         }
     return 0l
 }
-def ImageArraySpecialAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -97,7 +97,7 @@ def ImageArraySpecialAnimation__m_paintXY_3__pOII(var this : int64; var p_graphi
 return 0l
 }
         l_y = 5l
-        ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+        ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }

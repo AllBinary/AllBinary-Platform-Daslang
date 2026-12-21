@@ -66,7 +66,7 @@ def VelocityWidget__new_4(var p_powerOfTenVelocity : int64; var p_location : int
     }
     return this
 }
-def VelocityWidget__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def VelocityWidget__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -76,15 +76,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+        BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        VelocityWidget__uset_offset(this, ji((MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2l))))
+        VelocityWidget__uset_offset(this, ji((MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2l))))
         if ((jexc != 0l)) {
 return 0l
 }
-        VelocityWidget__uset_offset2(this, ji((ji((VelocityWidget__uget_offset(this) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, VelocityWidget__uget_totalDigits(this)))) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2l))))
+        VelocityWidget__uset_offset2(this, ji((ji((VelocityWidget__uget_offset(this) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, VelocityWidget__uget_totalDigits(this)))) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2l))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -136,7 +136,7 @@ return 0l
 }
     return 0l
 }
-def VelocityWidget__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def VelocityWidget__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         BasicHud__m_paintDXY_9__hOAIIAIIII(this, l_graphics, VelocityWidget__uget_string(this), 0l, VelocityWidget__uget_totalDigits(this), VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this), 0l, VelocityWidget__uget_totalChars(this), VelocityWidget__uget_offset2(this), VelocityWidget__uget_offset(this))
         if ((jexc != 0l)) {

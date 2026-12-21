@@ -147,7 +147,7 @@ def OpenGLCapabilities__m_isInitialized_0(var this : int64) : int64 {
 def OpenGLCapabilities__m_requireInitialization_0(var this : int64) : int64 {
     return 0l
 }
-def OpenGLCapabilities__m_initCapabilities_1__pO(var this : int64; var p_gl : int64) : int64 {
+def OpenGLCapabilities__m_initCapabilities_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
         var l_METHOD_NAME : int64 = jr_str("initGLCapabilities")
         while (true) {
@@ -292,7 +292,7 @@ break
 }
             if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))) {
                 if (jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this))) {
-                    jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
+                    jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
                     if ((jexc != 0l)) {
 break
 }
@@ -313,7 +313,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+                    jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
                     if ((jexc != 0l)) {
 break
 }
@@ -331,7 +331,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
                 if ((jexc != 0l)) {
 break
 }
@@ -340,7 +340,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0l)
+            jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0l)
             if ((jexc != 0l)) {
 break
 }
@@ -368,7 +368,7 @@ return 0l
 }
     return 0l
 }
-def OpenGLCapabilities__m_isExtension_1__pO(var this : int64; var p_gameFeature : int64) : int64 {
+def OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature(var this : int64; var p_gameFeature : int64) : int64 {
     var l_gameFeature : int64 = p_gameFeature
         var l_index : int64 = jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), jm_getName_0(l_gameFeature))
         if ((jexc != 0l)) {
@@ -541,7 +541,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_list : int64 = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
+            var l_list : int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
             if ((jexc != 0l)) {
 break
 }

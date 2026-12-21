@@ -61,7 +61,7 @@ def InputAutomationBundleActivator__s_getBundleContext_0() : int64 {
     InputAutomationBundleActivator__clinit()
         return InputAutomationBundleActivator__sget_bundleContext()
 }
-def InputAutomationBundleActivator__m_start_1__pO(var this : int64; var p_bundleContext : int64) : int64 {
+def InputAutomationBundleActivator__m_start_1__pO__xBundleContext(var this : int64; var p_bundleContext : int64) : int64 {
     var l_bundleContext : int64 = p_bundleContext
         while (true) {
             jm_putF_3__hSOS(InputAutomationBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this)), this, jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this)))
@@ -122,7 +122,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationBundleActivator__m_stop_1__pO(var this : int64; var p_context : int64) : int64 {
+def InputAutomationBundleActivator__m_stop_1__pO__xBundleContext(var this : int64; var p_context : int64) : int64 {
     var l_context : int64 = p_context
         jm_putF_3__hSOS(InputAutomationBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this)), this, jr_str("stop"))
         if ((jexc != 0l)) {

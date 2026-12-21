@@ -42,7 +42,7 @@ def CryptServiceFactory__new_0() : int64 {
     }
     return this
 }
-def CryptServiceFactory__m_getService_2__pOO(var this : int64; var p_bundle : int64; var p_registration : int64) : int64 {
+def CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration(var this : int64; var p_bundle : int64; var p_registration : int64) : int64 {
     var l_bundle : int64 = p_bundle
     var l_registration : int64 = p_registration
         jm_putF_3__hSOS(CryptServiceFactory__uget_logUtil(this), jgetf_START(CryptServiceFactory__uget_commonStrings(this)), this, jr_str("getService"))
@@ -51,7 +51,7 @@ return 0l
 }
         return CryptServiceFactory__uget_cryptService(this)
 }
-def CryptServiceFactory__m_ungetService_3__pOOO(var this : int64; var p_bundle : int64; var p_registration : int64; var p_service : int64) : int64 {
+def CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any(var this : int64; var p_bundle : int64; var p_registration : int64; var p_service : int64) : int64 {
     var l_bundle : int64 = p_bundle
     var l_registration : int64 = p_registration
     var l_service : int64 = p_service

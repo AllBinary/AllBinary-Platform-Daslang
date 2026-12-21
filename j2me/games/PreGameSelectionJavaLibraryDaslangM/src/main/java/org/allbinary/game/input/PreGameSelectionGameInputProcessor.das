@@ -61,7 +61,7 @@ return 0l
 }
     return 0l
 }
-def PreGameSelectionGameInputProcessor__m_onInput_1__pO(var this : int64; var p_list : int64) : int64 {
+def PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_size : int64 = jm_size_0(l_list)
         if ((jexc != 0l)) {
@@ -82,7 +82,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_key : int64 = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+            var l_key : int64 = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
             if ((jexc != 0l)) {
 break
 }
@@ -109,7 +109,7 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this))
+                        jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this))
                         if ((jexc != 0l)) {
 break
 }
@@ -136,7 +136,7 @@ return 0l
 def PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0(var this : int64) : int64 {
         return PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable(this)
 }
-def PreGameSelectionGameInputProcessor__m_processInput_1__pO(var this : int64; var p_layerManager : int64) : int64 {
+def PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager(var this : int64; var p_layerManager : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     return 0l
 }

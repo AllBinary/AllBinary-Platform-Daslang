@@ -257,7 +257,7 @@ break
 break
 }
                     }
-                    jm_setObjectConfigInterface_1__hO(jm_getTransformInfoInterface_0(l_componentInterface), l_templateViewObjectConfig)
+                    jm_setObjectConfigInterface_1__hO__xInsertTemplateCustomizerTransformInfoObjectConfig(jm_getTransformInfoInterface_0(l_componentInterface), l_templateViewObjectConfig)
                     if ((jexc != 0l)) {
 break
 }
@@ -265,7 +265,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_update_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), l_updatedTransformInfoHashMap)
+                    jm_update_1__hO__xHashMap(TransformInfoEntityBuilder__s_getInstance_0(), l_updatedTransformInfoHashMap)
                     if ((jexc != 0l)) {
 break
 }
@@ -324,7 +324,7 @@ return 0l
 def InsertCustomizerValidationView__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def InsertCustomizerValidationView__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def InsertCustomizerValidationView__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

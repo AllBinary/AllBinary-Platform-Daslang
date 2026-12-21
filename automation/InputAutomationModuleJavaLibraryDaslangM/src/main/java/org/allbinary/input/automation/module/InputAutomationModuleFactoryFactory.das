@@ -48,7 +48,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(this, l_inputAutomationModuleConfiguration)
+            jm_add_1__hO__xInputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration)
             if ((jexc != 0l)) {
 break
 }
@@ -75,13 +75,13 @@ def InputAutomationModuleFactoryFactory__new_2(var p_inputAutomationModuleConfig
     }
     return this
 }
-def InputAutomationModuleFactoryFactory__m_add_1__pO(var this : int64; var p_inputAutomationModuleConfiguration : int64) : int64 {
+def InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration(var this : int64; var p_inputAutomationModuleConfiguration : int64) : int64 {
     var l_inputAutomationModuleConfiguration : int64 = p_inputAutomationModuleConfiguration
         var l_inputAutomationModuleInterface : int64 = jm_getInputAutomationModuleInterface_0(l_inputAutomationModuleConfiguration)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hSO(InputAutomationModuleFactoryFactory__uget_hashMap(this), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface)
+        jm_put_2__hSO__xString_InputAutomationModuleFactoryInterface(InputAutomationModuleFactoryFactory__uget_hashMap(this), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -93,12 +93,12 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet)))) {
+        if (jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet)))) {
             var l_helpSetEvent : int64 = HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED())
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_helpSetAdded_1__hO(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this), l_helpSetEvent)
+            jm_helpSetAdded_1__hO__xHelpSetEvent(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this), l_helpSetEvent)
             if ((jexc != 0l)) {
 return 0l
 }

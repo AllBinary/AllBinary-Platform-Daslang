@@ -291,7 +291,7 @@ return 0l
 return 0l
 }
             if (jt(jb((l_graphicItemNodeList != 0l)))) {
-                CanvasDom__uset_graphicItemHashMap(this, jm_getInstance_1__hO(GraphicItemFactory__s_getInstance_0(), l_graphicItemNodeList))
+                CanvasDom__uset_graphicItemHashMap(this, jm_getInstance_1__hO__xBasicArrayList(GraphicItemFactory__s_getInstance_0(), l_graphicItemNodeList))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -365,7 +365,7 @@ def CanvasDom__m_setAngle_1__pD(var this : int64; var p_angle : int64) : int64 {
 def CanvasDom__m_setWorkArea_2__pII(var this : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        jm_setDimension_1__hO(this, IntegerDimension__new_2(l_x, l_y))
+        jm_setDimension_1__hO__xIntegerDimension(this, IntegerDimension__new_2(l_x, l_y))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -380,7 +380,7 @@ return 0l
 }
     return 0l
 }
-def CanvasDom__m_getPointNode_2__pOS(var this : int64; var p_point : int64; var p_pointName : int64) : int64 {
+def CanvasDom__m_getPointNode_2__pOS__xGPoint_String(var this : int64; var p_point : int64; var p_pointName : int64) : int64 {
     var l_point : int64 = p_point
     var l_pointName : int64 = p_pointName
         var l_document : int64 = WorkAreaJPanel__s_getDocument_0()
@@ -399,7 +399,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_xNode, l_xTextNode)
+        jm_appendChild_1__hO__xNode(l_xNode, l_xTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -411,15 +411,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_yNode, l_yTextNode)
+        jm_appendChild_1__hO__xNode(l_yNode, l_yTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_pointNode, l_xNode)
+        jm_appendChild_1__hO__xNode(l_pointNode, l_xNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_pointNode, l_yNode)
+        jm_appendChild_1__hO__xNode(l_pointNode, l_yNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -442,7 +442,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_angleNode, l_angleTextNode)
+        jm_appendChild_1__hO__xNode(l_angleNode, l_angleTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -458,7 +458,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_zoomNode, l_zoomTextNode)
+        jm_appendChild_1__hO__xNode(l_zoomNode, l_zoomTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -470,7 +470,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_gridNode, l_gridSizeNode)
+        jm_appendChild_1__hO__xNode(l_gridNode, l_gridSizeNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -482,11 +482,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_enableNode, l_enableTextNode)
+        jm_appendChild_1__hO__xNode(l_enableNode, l_enableTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_gridNode, l_enableNode)
+        jm_appendChild_1__hO__xNode(l_gridNode, l_enableNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -498,11 +498,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_possibleNode, l_possibleTextNode)
+        jm_appendChild_1__hO__xNode(l_possibleNode, l_possibleTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_gridNode, l_possibleNode)
+        jm_appendChild_1__hO__xNode(l_gridNode, l_possibleNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -526,11 +526,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_widthNode, l_widthTextNode)
+        jm_appendChild_1__hO__xNode(l_widthNode, l_widthTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_realSizeNode, l_widthNode)
+        jm_appendChild_1__hO__xNode(l_realSizeNode, l_widthNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -542,31 +542,31 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_heightNode, l_heightTextNode)
+        jm_appendChild_1__hO__xNode(l_heightNode, l_heightTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_realSizeNode, l_heightNode)
+        jm_appendChild_1__hO__xNode(l_realSizeNode, l_heightNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_frameNode, l_angleNode)
+        jm_appendChild_1__hO__xNode(l_frameNode, l_angleNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_frameNode, l_sizeNode)
+        jm_appendChild_1__hO__xNode(l_frameNode, l_sizeNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_frameNode, l_zoomNode)
+        jm_appendChild_1__hO__xNode(l_frameNode, l_zoomNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_frameNode, l_gridNode)
+        jm_appendChild_1__hO__xNode(l_frameNode, l_gridNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_frameNode, l_realSizeNode)
+        jm_appendChild_1__hO__xNode(l_frameNode, l_realSizeNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -607,7 +607,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_frameNode, l_graphicItemNode)
+        jm_appendChild_1__hO__xNode(l_frameNode, l_graphicItemNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -616,7 +616,7 @@ return 0l
 def CanvasDom__m_getDimension_0(var this : int64) : int64 {
         return CanvasDom__uget_dimension(this)
 }
-def CanvasDom__m_setDimension_1__pO(var this : int64; var p_dimension : int64) : int64 {
+def CanvasDom__m_setDimension_1__pO__xIntegerDimension(var this : int64; var p_dimension : int64) : int64 {
     var l_dimension : int64 = p_dimension
         CanvasDom__uset_dimension(this, l_dimension)
     return 0l

@@ -80,9 +80,9 @@ def OverrideStoreTransformInfoObjectConfig__new_4(var p_abeClientInformation : i
     }
     return this
 }
-def OverrideStoreTransformInfoObjectConfig__m_generate_1__pO(var this : int64; var p_objectConfigDocument : int64) : int64 {
+def OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument(var this : int64; var p_objectConfigDocument : int64) : int64 {
     var l_objectConfigDocument : int64 = p_objectConfigDocument
-        var l_newObjectConfigDocument : int64 = GenericStoreTransformInfoObjectConfig__m_generate_1__hO(this, l_objectConfigDocument)
+        var l_newObjectConfigDocument : int64 = GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument(this, l_objectConfigDocument)
         if ((jexc != 0l)) {
 return 0l
 }

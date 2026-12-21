@@ -46,7 +46,7 @@ def BasicTerrainInfo__new_1(var p_angle : int64) : int64 {
 def BasicTerrainInfo__m_getAngle_0(var this : int64) : int64 {
         return BasicTerrainInfo__uget_angle(this)
 }
-def BasicTerrainInfo__m_setAngle_1__pO(var this : int64; var p_angle : int64) : int64 {
+def BasicTerrainInfo__m_setAngle_1__pO__xAngle(var this : int64; var p_angle : int64) : int64 {
     var l_angle : int64 = p_angle
         BasicTerrainInfo__uset_angle(this, l_angle)
     return 0l

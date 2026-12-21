@@ -88,7 +88,7 @@ def NameSpaceRequestParams__new_b_1(var p_pageContext : int64) : int64 {
     }
     return this
 }
-def NameSpaceRequestParams__m_createPackageNode_3__pOSO(var this : int64; var p_document : int64; var p_packageName : int64; var p_packagePropertiesHashMap : int64) : int64 {
+def NameSpaceRequestParams__m_createPackageNode_3__pOSO__xDocument_String_HashMap(var this : int64; var p_document : int64; var p_packageName : int64; var p_packagePropertiesHashMap : int64) : int64 {
     var l_document : int64 = p_document
     var l_packageName : int64 = p_packageName
     var l_packagePropertiesHashMap : int64 = p_packagePropertiesHashMap
@@ -124,11 +124,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_propertyNode : int64 = ModDomHelper__s_createTextNode_3__hOSS(l_document, l_propertyName, l_propertyValue)
+            var l_propertyNode : int64 = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, l_propertyName, l_propertyValue)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_node, l_propertyNode)
+            jm_appendChild_1__hO__xNode(l_node, l_propertyNode)
             if ((jexc != 0l)) {
 break
 }
@@ -139,7 +139,7 @@ return 0l
 }
         return l_node
 }
-def NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO(var this : int64; var p_document : int64; var p_nameSpaceRequestParam : int64; var p_packageName : int64; var p_packagePropertiesHashMap : int64) : int64 {
+def NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO__xDocument_NameSpaceRequestParam_String_HashMap(var this : int64; var p_document : int64; var p_nameSpaceRequestParam : int64; var p_packageName : int64; var p_packagePropertiesHashMap : int64) : int64 {
     var l_document : int64 = p_document
     var l_nameSpaceRequestParam : int64 = p_nameSpaceRequestParam
     var l_packageName : int64 = p_packageName
@@ -173,21 +173,21 @@ return 0l
 return 0l
 }
         }
-        var l_nextNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_multiElementPackage, l_selectedValue)
+        var l_nextNode : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_multiElementPackage, l_selectedValue)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_indexNode : int64 = ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_INDEX(), l_indexValue)
+        var l_indexNode : int64 = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, DomData__sget_INDEX(), l_indexValue)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_nextNode, l_indexNode)
+        jm_appendChild_1__hO__xNode(l_nextNode, l_indexNode)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_nextNode
 }
-def NameSpaceRequestParams__m_getRootNode_3__pSOO(var this : int64; var p_rootElementPackage : int64; var p_packagePropertiesHashMap : int64; var p_document : int64) : int64 {
+def NameSpaceRequestParams__m_getRootNode_3__pSOO__xString_HashMap_Document(var this : int64; var p_rootElementPackage : int64; var p_packagePropertiesHashMap : int64; var p_document : int64) : int64 {
     var l_rootElementPackage : int64 = p_rootElementPackage
     var l_packagePropertiesHashMap : int64 = p_packagePropertiesHashMap
     var l_document : int64 = p_document
@@ -202,16 +202,16 @@ return 0l
 return 0l
 }
             }
-            var l_node : int64 = jm_createPackageNode_3__hOSO(this, l_document, l_rootElementPackage, l_packagePropertiesHashMap)
+            var l_node : int64 = jm_createPackageNode_3__hOSO__xDocument_String_HashMap(this, l_document, l_rootElementPackage, l_packagePropertiesHashMap)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_appendChild_1__hO(l_document, l_node)
+            jm_appendChild_1__hO__xNode(l_document, l_node)
             if ((jexc != 0l)) {
 return 0l
 }
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())))) {
-                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("\nAppended Document Created: "), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jr_str("getRootNode"))
+                jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("\nAppended Document Created: "), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)), this, jr_str("getRootNode"))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -228,7 +228,7 @@ return 0l
         }
     return 0l
 }
-def NameSpaceRequestParams__m_addNewProperties_3__pOOO(var this : int64; var p_document : int64; var p_node : int64; var p_nextPackagePropertiesHashMap : int64) : int64 {
+def NameSpaceRequestParams__m_addNewProperties_3__pOOO__xDocument_Node_HashMap(var this : int64; var p_document : int64; var p_node : int64; var p_nextPackagePropertiesHashMap : int64) : int64 {
     var l_document : int64 = p_document
     var l_node : int64 = p_node
     var l_nextPackagePropertiesHashMap : int64 = p_nextPackagePropertiesHashMap
@@ -262,7 +262,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_propertyValue : int64 = jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(l_nextPackagePropertiesHashMap, l_nextPropertyName))
+            var l_propertyValue : int64 = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_nextPackagePropertiesHashMap, l_nextPropertyName))
             if ((jexc != 0l)) {
 break
 }
@@ -271,7 +271,7 @@ break
 break
 }
             if (jt(jb((l_valueNode != 0l)))) {
-                var l_existingElementNodeTextNodeValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode)
+                var l_existingElementNodeTextNodeValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -300,11 +300,11 @@ break
 break
 }
                 }
-                var l_newPropertyNode : int64 = ModDomHelper__s_createTextNode_3__hOSS(l_document, l_nextPropertyName, l_propertyValue)
+                var l_newPropertyNode : int64 = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, l_nextPropertyName, l_propertyValue)
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hO(l_node, l_newPropertyNode)
+                jm_appendChild_1__hO__xNode(l_node, l_newPropertyNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -316,7 +316,7 @@ return 0l
 }
         return l_node
 }
-def NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO(var this : int64; var p_nextPackagePropertiesHashMap : int64; var p_node : int64) : int64 {
+def NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO__xHashMap_Node(var this : int64; var p_nextPackagePropertiesHashMap : int64; var p_node : int64) : int64 {
     var l_nextPackagePropertiesHashMap : int64 = p_nextPackagePropertiesHashMap
     var l_node : int64 = p_node
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -334,7 +334,7 @@ return 0l
 return 0l
 }
         if (jt(jb((l_valueNode != 0l)))) {
-            var l_existingElementNodeTextNodeValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode)
+            var l_existingElementNodeTextNodeValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -352,7 +352,7 @@ return 0l
         }
         return 0l
 }
-def NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO(var this : int64; var p_nextPackagePropertiesHashMap : int64; var p_elementNodeVector : int64) : int64 {
+def NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO__xHashMap_BasicArrayList(var this : int64; var p_nextPackagePropertiesHashMap : int64; var p_elementNodeVector : int64) : int64 {
     var l_nextPackagePropertiesHashMap : int64 = p_nextPackagePropertiesHashMap
     var l_elementNodeVector : int64 = p_elementNodeVector
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -380,7 +380,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jm_isElementValueTextNodeEqual_2__hOO(this, l_nextPackagePropertiesHashMap, l_existingElementNode))) {
+            if (jt(jm_isElementValueTextNodeEqual_2__hOO__xHashMap_Node(this, l_nextPackagePropertiesHashMap, l_existingElementNode))) {
                 return l_index
             }
             }
@@ -390,7 +390,7 @@ return 0l
 }
         return ((-1l))
 }
-def NameSpaceRequestParams__m_addChildren_3__pOOO(var this : int64; var p_document : int64; var p_rootNode : int64; var p_nameSpaceRequestParam : int64) : int64 {
+def NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestParam(var this : int64; var p_document : int64; var p_rootNode : int64; var p_nameSpaceRequestParam : int64) : int64 {
     var l_document : int64 = p_document
     var l_rootNode : int64 = p_rootNode
     var l_nameSpaceRequestParam : int64 = p_nameSpaceRequestParam
@@ -438,16 +438,16 @@ break
 break
 }
             }
-            var l_isElementValueTextNodeUniqueIndex : int64 = jm_isElementValueTextNodeUnique_2__hOO(this, l_nextPackagePropertiesHashMap, l_elementNodeVector)
+            var l_isElementValueTextNodeUniqueIndex : int64 = jm_isElementValueTextNodeUnique_2__hOO__xHashMap_BasicArrayList(this, l_nextPackagePropertiesHashMap, l_elementNodeVector)
             if ((jexc != 0l)) {
 break
 }
             if (jt(jb((jt((jb((jt(jb((jm_size_0(l_elementNodeVector) == 0l))) || jt(jb((l_isElementValueTextNodeUniqueIndex == ((-1l))))))))) && jt(jnot(jm_endsWith_1__hS(l_nextPackageName, jgetf_BRACKET_CLOSE(CommonSeps__s_getInstance_0())))))))) {
-                var l_nextNode : int64 = jm_createPackageNode_3__hOSO(this, l_document, l_nextPackageName, l_nextPackagePropertiesHashMap)
+                var l_nextNode : int64 = jm_createPackageNode_3__hOSO__xDocument_String_HashMap(this, l_document, l_nextPackageName, l_nextPackagePropertiesHashMap)
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hO(l_node, l_nextNode)
+                jm_appendChild_1__hO__xNode(l_node, l_nextNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -457,7 +457,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("\nAppended Document Created: "), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jr_str("addChildren"))
+                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("\nAppended Document Created: "), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)), this, jr_str("addChildren"))
                     if ((jexc != 0l)) {
 break
 }
@@ -469,17 +469,17 @@ break
 break
 }
                 }
-                var l_nextNode_d1 : int64 = jm_createPackageMultiNode_4__hOOSO(this, l_document, l_nameSpaceRequestParam, l_nextPackageName, l_nextPackagePropertiesHashMap)
+                var l_nextNode_d1 : int64 = jm_createPackageMultiNode_4__hOOSO__xDocument_NameSpaceRequestParam_String_HashMap(this, l_document, l_nameSpaceRequestParam, l_nextPackageName, l_nextPackagePropertiesHashMap)
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hO(l_node, l_nextNode_d1)
+                jm_appendChild_1__hO__xNode(l_node, l_nextNode_d1)
                 if ((jexc != 0l)) {
 break
 }
                 l_node = l_nextNode_d1
                 if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())))) {
-                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("\nAppended Multinode Element: "), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jr_str("addChildren"))
+                    jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("\nAppended Multinode Element: "), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)), this, jr_str("addChildren"))
                     if ((jexc != 0l)) {
 break
 }
@@ -495,7 +495,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                l_node = jm_addNewProperties_3__hOOO(this, l_document, l_nodeNameDuplicateNode, l_nextPackagePropertiesHashMap)
+                l_node = jm_addNewProperties_3__hOOO__xDocument_Node_HashMap(this, l_document, l_nodeNameDuplicateNode, l_nextPackagePropertiesHashMap)
                 if ((jexc != 0l)) {
 break
 }
@@ -513,7 +513,7 @@ return 0l
 }
         return l_document
 }
-def NameSpaceRequestParams__m_addNameSpace_3__pSSO(var this : int64; var p_key : int64; var p_value : int64; var p_document : int64) : int64 {
+def NameSpaceRequestParams__m_addNameSpace_3__pSSO__xString_String_Document(var this : int64; var p_key : int64; var p_value : int64; var p_document : int64) : int64 {
     var l_key : int64 = p_key
     var l_value : int64 = p_value
     var l_document : int64 = p_document
@@ -554,12 +554,12 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_rootNode : int64 = jm_getRootNode_3__hSOO(this, l_packageName, l_packagePropertiesHashMap, l_document)
+            var l_rootNode : int64 = jm_getRootNode_3__hSOO__xString_HashMap_Document(this, l_packageName, l_packagePropertiesHashMap, l_document)
             if ((jexc != 0l)) {
 break
 }
             if (jt(jb((l_index < ji((l_size - 1l)))))) {
-                return jm_addChildren_3__hOOO(this, l_document, l_rootNode, l_nameSpaceRequestParam)
+                return jm_addChildren_3__hOOO__xDocument_Node_NameSpaceRequestParam(this, l_document, l_rootNode, l_nameSpaceRequestParam)
             }
             }
         }
@@ -633,17 +633,17 @@ break
 break
 }
                     }
-                    jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(l_value))
+                    jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(l_value))
                     if ((jexc != 0l)) {
 break
 }
                 } else {
-                    l_document = jm_addNameSpace_3__hOOO(this, jr_newString1(l_key), jr_newString1(l_value), l_document)
+                    l_document = jm_addNameSpace_3__hOOO__xString_String_Document(this, jr_newString1(l_key), jr_newString1(l_value), l_document)
                     if ((jexc != 0l)) {
 break
 }
                 }
-            } elif (jt(jb(jisa(jclass(jm_get_1__hS(jm_getMap_0(this), l_key)), jcid_)))) {
+            } elif (jt(jb(jisa(jclass(jm_get_1__hS(jm_getMap_0(this), l_key)), jcid_JArray)))) {
                 var l_values : int64 = jm_get_1__hS(jm_getMap_0(this), l_key)
                 if ((jexc != 0l)) {
 break
@@ -655,12 +655,12 @@ break
 break
 }
                     }
-                    jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l)))
+                    jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l)))
                     if ((jexc != 0l)) {
 break
 }
                 } else {
-                    l_document = jm_addNameSpace_3__hOOO(this, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l)), l_document)
+                    l_document = jm_addNameSpace_3__hOOO__xString_String_Document(this, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l)), l_document)
                     if ((jexc != 0l)) {
 break
 }
@@ -672,12 +672,12 @@ break
 return 0l
 }
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())))) {
-            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("NameSpaceRequestParams: "), jm_toString_0(jm_getMap_0(this))), jr_str("\ntoHashMap(): ")), jm_toString_0(l_hashMap)), jr_str("\nDocument Created: ")), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jr_str("toHashMap()"))
+            jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str("NameSpaceRequestParams: "), jm_toString_0(jm_getMap_0(this))), jr_str("\ntoHashMap(): ")), jm_toString_0(l_hashMap)), jr_str("\nDocument Created: ")), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)), this, jr_str("toHashMap()"))
             if ((jexc != 0l)) {
 return 0l
 }
         }
-        jm_put_2__hSO(l_hashMap, NameSpaceRequestParamData__sget_DOCUMENT(), l_document)
+        jm_put_2__hSO__xString_Document(l_hashMap, NameSpaceRequestParamData__sget_DOCUMENT(), l_document)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -39,7 +39,7 @@ def HackRotationSpriteIndexedAnimation__new_4(var p_sprite : int64; var p_image 
 def HackRotationSpriteIndexedAnimation__m_getAnimationSize_0(var this : int64) : int64 {
         return jm_getSize_0(this)
 }
-def HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(var this : int64; var p_g : int64; var p_frame : int64; var p_x : int64; var p_y : int64) : int64 {
+def HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(var this : int64; var p_g : int64; var p_frame : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_g : int64 = p_g
     var l_frame : int64 = p_frame
     var l_x : int64 = p_x
@@ -48,13 +48,13 @@ def HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(var this : int64; 
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintXY_3__hOII(this, l_g, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(this, l_g, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(var this : int64; var p_g : int64; var p_x : int64; var p_y : int64) : int64 {
+def HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_g : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_g : int64 = p_g
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -62,15 +62,15 @@ def HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(var this : int64; var 
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(this, l_g)
+        jm_paint_1__hO__xGraphics(this, l_g)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def HackRotationSpriteIndexedAnimation__m_paint_1__pO(var this : int64; var p_g : int64) : int64 {
+def HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics(var this : int64; var p_g : int64) : int64 {
     var l_g : int64 = p_g
-        jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g)
+        jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -104,7 +104,7 @@ return 0l
 def HackRotationSpriteIndexedAnimation__m_getFrame_0(var this : int64) : int64 {
         return jm_getFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this))
 }
-def HackRotationSpriteIndexedAnimation__m_setSequence_1__pA(var this : int64; var p_sequence : int64) : int64 {
+def HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA(var this : int64; var p_sequence : int64) : int64 {
     var l_sequence : int64 = p_sequence
     return 0l
 }

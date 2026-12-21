@@ -49,7 +49,7 @@ def TimedFireAI__new_3(var p_delay : int64; var p_ownerLayerInterface : int64; v
     }
     return this
 }
-def TimedFireAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         var l_timeFiredInterface : int64 = jm_getOwnerLayerInterface_0(this)
         if ((jexc != 0l)) {

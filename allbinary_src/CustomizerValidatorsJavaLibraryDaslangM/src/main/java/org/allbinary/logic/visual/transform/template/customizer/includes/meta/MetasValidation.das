@@ -48,15 +48,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_keywordsMetaValidation)
+        jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this), l_keywordsMetaValidation)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_abstractMetaValidation)
+        jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this), l_abstractMetaValidation)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_descriptionMetaValidation)
+        jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this), l_descriptionMetaValidation)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -141,17 +141,17 @@ return 0l
 def MetasValidation__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def MetasValidation__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def MetasValidation__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }
-def MetasValidation__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def MetasValidation__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_metaArray : int64 = jm_toArrayType_1__hA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this))))
+        var l_metaArray : int64 = jm_toArrayType_1__hA__xMetaValidationA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this))))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -171,7 +171,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_metaValidation, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_metaValidation, l_document))
             if ((jexc != 0l)) {
 break
 }

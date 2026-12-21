@@ -38,7 +38,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setServiceFactory_1__hO(this, l_inputAutomationGenericModuleServiceFactory)
+        jm_setServiceFactory_1__hO__xInputAutomationGenericModuleServiceFactory(this, l_inputAutomationGenericModuleServiceFactory)
         if ((jexc != 0l)) {
 return 0l
 }

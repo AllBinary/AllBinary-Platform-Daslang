@@ -123,7 +123,7 @@ return 0l
         }
     return 0l
 }
-def ThreadPool__m_runTaskWithPriority_1__pO(var this : int64; var p_task : int64) : int64 {
+def ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(var this : int64; var p_task : int64) : int64 {
     var l_task : int64 = p_task
         if (jt(jnot(ThreadPool__uget_isAlive(this)))) {
             jm_init_0(this)
@@ -163,16 +163,16 @@ break
 return 0l
 }
             if (jt(jb((l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this)))))) {
-                jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
+                jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_task)
                 if ((jexc != 0l)) {
 return 0l
 }
             } else {
-                var l_index_d1 : int64 = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
+                var l_index_d1 : int64 = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index_d1, l_task)
+                jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this), l_index_d1, l_task)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -180,7 +180,7 @@ return 0l
         }
     return 0l
 }
-def ThreadPool__m_runTask_1__pO(var this : int64; var p_task : int64) : int64 {
+def ThreadPool__m_runTask_1__pO__xRunnable(var this : int64; var p_task : int64) : int64 {
     var l_task : int64 = p_task
         if (jt(jnot(ThreadPool__uget_isAlive(this)))) {
             jm_init_0(this)
@@ -189,7 +189,7 @@ return 0l
 }
         }
         if (jt(jb((l_task != 0l)))) {
-            jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
+            jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this), l_task)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -255,11 +255,11 @@ return 0l
         }
     return 0l
 }
-def ThreadPool__m_startTask_1__pO(var this : int64; var p_task : int64) : int64 {
+def ThreadPool__m_startTask_1__pO__xRunnable(var this : int64; var p_task : int64) : int64 {
     var l_task : int64 = p_task
     return 0l
 }
-def ThreadPool__m_completedTask_1__pO(var this : int64; var p_task : int64) : int64 {
+def ThreadPool__m_completedTask_1__pO__xRunnable(var this : int64; var p_task : int64) : int64 {
     var l_task : int64 = p_task
     return 0l
 }

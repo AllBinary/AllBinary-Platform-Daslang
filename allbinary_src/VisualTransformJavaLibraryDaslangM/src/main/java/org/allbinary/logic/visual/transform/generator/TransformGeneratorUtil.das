@@ -49,7 +49,7 @@ def TransformGeneratorUtil__new_0() : int64 {
     }
     return this
 }
-def TransformGeneratorUtil__m_generate_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_ownerTransformInfoInterface : int64) : int64 {
+def TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_ownerTransformInfoInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
     var l_ownerTransformInfoInterface : int64 = p_ownerTransformInfoInterface
@@ -60,7 +60,7 @@ def TransformGeneratorUtil__m_generate_3__pOOO(var this : int64; var p_abeClient
 break
 }
             }
-            var l_componentInterface : int64 = jm_getInstance_3__hOSO(TransformFactory__s_getInstance_0(), l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface)
+            var l_componentInterface : int64 = jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -112,7 +112,7 @@ return 0l
 }
     return 0l
 }
-def TransformGeneratorUtil__m_generate_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoDomNode : int64; var p_ownerTransformInfoInterface : int64) : int64 {
+def TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface(var this : int64; var p_abeClientInformation : int64; var p_transformInfoDomNode : int64; var p_ownerTransformInfoInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoDomNode : int64 = p_transformInfoDomNode
     var l_ownerTransformInfoInterface : int64 = p_ownerTransformInfoInterface

@@ -64,7 +64,7 @@ def TextAnimation__new_2(var p_text : int64; var p_animationBehavior : int64) : 
     }
     return this
 }
-def TextAnimation__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def TextAnimation__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -96,21 +96,21 @@ return 0l
 def TextAnimation__m_nextFrame_0(var this : int64) : int64 {
     return 0l
 }
-def TextAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def TextAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        jm_process_1__hO(TextAnimation__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(TextAnimation__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y)
+        jm_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def TextAnimation__m_paintXYNoUpdate_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -121,12 +121,12 @@ return 0l
         var l_size : int64 = jr_alen(TextAnimation__uget_textArrayP(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N77363 : bool = true
+            var jfirst_N77461 : bool = true
             while (true) {
-                if ((!jfirst_N77363)) {
+                if ((!jfirst_N77461)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N77363 = false
+                jfirst_N77461 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -141,7 +141,7 @@ return 0l
 }
     return 0l
 }
-def TextAnimation__m_setTextWithOnMeasure_2__pSO(var this : int64; var p_text : int64; var p_textChangeListener : int64) : int64 {
+def TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(var this : int64; var p_text : int64; var p_textChangeListener : int64) : int64 {
     var l_text : int64 = p_text
     var l_textChangeListener : int64 = p_textChangeListener
         jm_setText_1__hS(this, l_text)
@@ -198,12 +198,12 @@ return 0l
 }
             {
                 var l_index_d1 : int64 = 0l
-                var jfirst_N78436 : bool = true
+                var jfirst_N78534 : bool = true
                 while (true) {
-                    if ((!jfirst_N78436)) {
+                    if ((!jfirst_N78534)) {
                         l_index_d1 = ji((l_index_d1 + 1l))
                     }
-                    jfirst_N78436 = false
+                    jfirst_N78534 = false
                     if ((!jt(jb((l_index_d1 < l_size))))) {
                         break
                     }

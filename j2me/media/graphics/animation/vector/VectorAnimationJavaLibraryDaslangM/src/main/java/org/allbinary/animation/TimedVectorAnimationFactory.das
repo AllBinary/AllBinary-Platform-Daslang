@@ -28,7 +28,7 @@ def TimedVectorAnimationFactory__new_0() : int64 {
     }
     return this
 }
-def TimedVectorAnimationFactory__m_getInstance_2__pAO(var this : int64; var p_points : int64; var p_basicColor : int64) : int64 {
+def TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor(var this : int64; var p_points : int64; var p_basicColor : int64) : int64 {
     var l_points : int64 = p_points
     var l_basicColor : int64 = p_basicColor
         return TimedVectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0())

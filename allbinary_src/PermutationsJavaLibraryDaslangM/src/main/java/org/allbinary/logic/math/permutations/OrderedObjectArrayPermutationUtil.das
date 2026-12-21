@@ -53,7 +53,7 @@ def OrderedObjectArrayPermutationUtil__new_0() : int64 {
     }
     return this
 }
-def OrderedObjectArrayPermutationUtil__m_getNext_1__pA(var this : int64; var p_data : int64) : int64 {
+def OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA(var this : int64; var p_data : int64) : int64 {
     var l_data : int64 = p_data
         var l_length : int64 = jr_alen(l_data)
         var l_i : int64 = ji((l_length - 1l))
@@ -74,14 +74,14 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_swap_3__hAII(this, l_data, ji((l_i - 1l)), ji((l_j - 1l)))
+        jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji((l_i - 1l)), ji((l_j - 1l)))
         if ((jexc != 0l)) {
 return 0l
 }
         l_i = ji((l_i + 1l))
         l_j = l_length
         while (jt(jb((l_i < l_j)))) {
-            jm_swap_3__hAII(this, l_data, ji((l_i - 1l)), ji((l_j - 1l)))
+            jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji((l_i - 1l)), ji((l_j - 1l)))
             if ((jexc != 0l)) {
 break
 }
@@ -93,7 +93,7 @@ return 0l
 }
     return 0l
 }
-def OrderedObjectArrayPermutationUtil__m_swap_3__pAII(var this : int64; var p_data : int64; var p_a : int64; var p_b : int64) : int64 {
+def OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int(var this : int64; var p_data : int64; var p_a : int64; var p_b : int64) : int64 {
     var l_data : int64 = p_data
     var l_a : int64 = p_a
     var l_b : int64 = p_b
@@ -132,7 +132,7 @@ def OrderedObjectArrayPermutationUtil__m_factorial_1__pI(var this : int64; var p
         }
         return l_temp
 }
-def OrderedObjectArrayPermutationUtil__m_generate_2__pAO(var this : int64; var p_data : int64; var p_visitor : int64) : int64 {
+def OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor(var this : int64; var p_data : int64; var p_visitor : int64) : int64 {
     var l_data : int64 = p_data
     var l_visitor : int64 = p_visitor
         var l_iterations : int64 = jm_factorial_1__hI(this, jr_alen(l_data))
@@ -158,7 +158,7 @@ return 0l
                 if ((!jt(jb((l_count < jlsub(l_iterations, 1l)))))) {
                     break
                 }
-            jm_getNext_1__hA(this, l_data)
+            jm_getNext_1__hA__xAnyA(this, l_data)
             if ((jexc != 0l)) {
 break
 }
@@ -218,11 +218,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_visit_1__hA(l_permutationVisitor, l_data)
+        jm_visit_1__hA__xAnyA(l_permutationVisitor, l_data)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_generate_2__hAO(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
+        jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -55,7 +55,7 @@ def GameAdStateFactory__s_getInstance_0() : int64 {
 def GameAdStateFactory__m_getCurrentInstance_0(var this : int64) : int64 {
         return GameAdStateFactory__uget_gameAdState(this)
 }
-def GameAdStateFactory__m_getInstanceForApp_1__pO(var this : int64; var p_softwareInformation : int64) : int64 {
+def GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation(var this : int64; var p_softwareInformation : int64) : int64 {
     var l_softwareInformation : int64 = p_softwareInformation
         GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0l))
         if ((jexc != 0l)) {

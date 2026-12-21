@@ -52,7 +52,7 @@ def ShaderUpdater__s_getInstance_0() : int64 {
     ShaderUpdater__clinit()
         return ShaderUpdater__sget_instance()
 }
-def ShaderUpdater__m_onSurfaceCreated_2__pOO(var this : int64; var p_gl : int64; var p_eglConfig : int64) : int64 {
+def ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(var this : int64; var p_gl : int64; var p_eglConfig : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_eglConfig : int64 = p_eglConfig
     return 0l

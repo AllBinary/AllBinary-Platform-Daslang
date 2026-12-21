@@ -36,7 +36,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_emailEventConfigurationNodeVector : int64 = DomSearchHelper__s_getAllNodesNoThrow_2__hSO(UserEmailEventConfigurationData__sget_NAME(), l_childNodeList)
+        var l_emailEventConfigurationNodeVector : int64 = DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList(UserEmailEventConfigurationData__sget_NAME(), l_childNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -105,7 +105,7 @@ def UserEmailEventsConfigurationView__new_b_1(var p_userEmailEventsConfiguration
 def UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInterface_0(var this : int64) : int64 {
         return UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this)
 }
-def UserEmailEventsConfigurationView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_userEmailConfigurationMapping : int64 = UserEmailEventsConfigurationMapping__new_1(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this))
         if ((jexc != 0l)) {
@@ -157,7 +157,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailEventConfigurationView, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailEventConfigurationView, l_document))
             if ((jexc != 0l)) {
 break
 }

@@ -57,11 +57,11 @@ def SystemHardwareFactory__new_0() : int64 {
     }
     return this
 }
-def SystemHardwareFactory__m_getInstance_1__pO(var this : int64; var p_operatingSystemInterface : int64) : int64 {
+def SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(var this : int64; var p_operatingSystemInterface : int64) : int64 {
     var l_operatingSystemInterface : int64 = p_operatingSystemInterface
         while (true) {
             if (jt(jb((SystemHardwareFactory__uget_hardwareInterface(this) == NoHardware__s_getInstance_0())))) {
-                SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
+                SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
                 if ((jexc != 0l)) {
 break
 }

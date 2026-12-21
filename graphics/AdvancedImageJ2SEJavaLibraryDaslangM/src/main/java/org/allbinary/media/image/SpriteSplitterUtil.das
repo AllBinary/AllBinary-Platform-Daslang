@@ -80,7 +80,7 @@ def SpriteSplitterUtil__s_getInstance_0() : int64 {
     SpriteSplitterUtil__clinit()
         return SpriteSplitterUtil__sget_instance()
 }
-def SpriteSplitterUtil__m_process_9__pOIIIIIISO(var this : int64; var p_imageProcessorInput : int64; var p_totalFrames : int64; var p_totalAnimations : int64; var p_widthReduction : int64; var p_heightReduction : int64; var p_increaseWidth : int64; var p_increaseHeight : int64; var p_spriteType : int64; var p_visitor : int64) : int64 {
+def SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor(var this : int64; var p_imageProcessorInput : int64; var p_totalFrames : int64; var p_totalAnimations : int64; var p_widthReduction : int64; var p_heightReduction : int64; var p_increaseWidth : int64; var p_increaseHeight : int64; var p_spriteType : int64; var p_visitor : int64) : int64 {
     var l_imageProcessorInput : int64 = p_imageProcessorInput
     var l_totalFrames : int64 = p_totalFrames
     var l_totalAnimations : int64 = p_totalAnimations
@@ -217,7 +217,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setImageUnifierCell_1__hO(l_imageUnifierProperties, l_imageUnifierCell)
+                jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties, l_imageUnifierCell)
                 if ((jexc != 0l)) {
 break
 }
@@ -261,11 +261,11 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    var l_generatedBufferedImage : int64 = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
+                    var l_generatedBufferedImage : int64 = jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
+                    jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
                     if ((jexc != 0l)) {
 break
 }
@@ -366,7 +366,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_setImageUnifierCell_1__hO(l_imageUnifierProperties_d1, l_imageUnifierCell_d1)
+                jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties_d1, l_imageUnifierCell_d1)
                 if ((jexc != 0l)) {
 break
 }
@@ -414,11 +414,11 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    var l_generatedBufferedImage_d1 : int64 = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray_d1, l_imageUnifierProperties_d1)
+                    var l_generatedBufferedImage_d1 : int64 = jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray_d1, l_imageUnifierProperties_d1)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage_d1, l_nameEnding_d1, l_index)
+                    jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage_d1, l_nameEnding_d1, l_index)
                     if ((jexc != 0l)) {
 break
 }

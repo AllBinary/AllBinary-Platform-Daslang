@@ -46,7 +46,7 @@ def MineLayerCircularStaticPool__s_init_1__pO(var p_viewPositionFactoryInterface
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20l)
+        jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20l)
         if ((jexc != 0l)) {
 return 0l
 }

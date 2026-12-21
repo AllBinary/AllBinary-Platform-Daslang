@@ -29,7 +29,7 @@ def ClassUtil__new_0() : int64 {
     }
     return this
 }
-def ClassUtil__s_viewAll_2__pOS(var p_anyType : int64; var p_lineBreak : int64) : int64 {
+def ClassUtil__s_viewAll_2__pOS__xAny_String(var p_anyType : int64; var p_lineBreak : int64) : int64 {
     ClassUtil__clinit()
     var l_anyType : int64 = p_anyType
     var l_lineBreak : int64 = p_lineBreak
@@ -40,7 +40,7 @@ def ClassUtil__s_viewAll_2__pOS(var p_anyType : int64; var p_lineBreak : int64) 
         }
     return 0l
 }
-def ClassUtil__s_viewAll_2__pOS(var p_myClass : int64; var p_lineBreak : int64) : int64 {
+def ClassUtil__s_viewAll_2__pOS__xClass_String(var p_myClass : int64; var p_lineBreak : int64) : int64 {
     ClassUtil__clinit()
     var l_myClass : int64 = p_myClass
     var l_lineBreak : int64 = p_lineBreak
@@ -121,7 +121,7 @@ break
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_append_1__hU(l_stringBuffer, InterfaceUtil__s_viewAll_2__hOS(l_myClass, l_lineBreak))
+            jm_append_1__hU(l_stringBuffer, InterfaceUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -129,7 +129,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_viewAll_2__hOS(l_myClass, l_lineBreak))
+            jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -137,7 +137,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_append_1__hU(l_stringBuffer, MethodUtil__s_viewAll_2__hOS(l_myClass, l_lineBreak))
+            jm_append_1__hU(l_stringBuffer, MethodUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
             if ((jexc != 0l)) {
 return 0l
 }

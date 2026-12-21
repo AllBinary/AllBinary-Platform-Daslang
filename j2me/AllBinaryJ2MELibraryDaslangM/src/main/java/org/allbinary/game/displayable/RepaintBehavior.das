@@ -52,11 +52,11 @@ def RepaintBehavior__s_getInstance_0() : int64 {
     RepaintBehavior__clinit()
         return RepaintBehavior__sget_instance()
 }
-def RepaintBehavior__m_repaint_1__pO(var this : int64; var p_canvas : int64) : int64 {
+def RepaintBehavior__m_repaint_1__pO__xCanvas(var this : int64; var p_canvas : int64) : int64 {
     var l_canvas : int64 = p_canvas
     return 0l
 }
-def RepaintBehavior__m_onChangeRepaint_1__pO(var this : int64; var p_canvas : int64) : int64 {
+def RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(var this : int64; var p_canvas : int64) : int64 {
     var l_canvas : int64 = p_canvas
         var l_features : int64 = Features__s_getInstance_0()
         if ((jexc != 0l)) {

@@ -46,7 +46,7 @@ def PreLogUtil__s_put_3__pSOS(var p_specialMessage : int64; var p_anyType : int6
     var l_specialMessage : int64 = p_specialMessage
     var l_anyType : int64 = p_anyType
     var l_functionName : int64 = p_functionName
-        var l_className : int64 = PreLogUtil__s_getClassName_1__hO(l_anyType)
+        var l_className : int64 = PreLogUtil__s_getClassName_1__hO__xAny(l_anyType)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -56,7 +56,7 @@ return 0l
 return 0l
 }
         }
-        l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_anyType)))
+        l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_anyType)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -76,7 +76,7 @@ def PreLogUtil__s_putOE_4__pSOSO(var p_specialMessage : int64; var p_anyType : i
     var l_anyType : int64 = p_anyType
     var l_functionName : int64 = p_functionName
     var l_exception : int64 = p_exception
-        var l_className : int64 = PreLogUtil__s_getClassName_1__hO(l_anyType)
+        var l_className : int64 = PreLogUtil__s_getClassName_1__hO__xAny(l_anyType)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -86,15 +86,15 @@ return 0l
 return 0l
 }
         }
-        l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_anyType)))
+        l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_anyType)))
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_message : int64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+        var l_message : int64 = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_error_2__hSO(PlayN__s_log_0(), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception)
+        jm_error_2__hSO__xString_Throwable(PlayN__s_log_0(), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -121,11 +121,11 @@ def PreLogUtil__s_putSE_4__pSSSO(var p_specialMessage : int64; var p_className :
     var l_className : int64 = p_className
     var l_functionName : int64 = p_functionName
     var l_exception : int64 = p_exception
-        var l_message : int64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+        var l_message : int64 = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_error_2__hSO(PlayN__s_log_0(), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception)
+        jm_error_2__hSO__xString_Throwable(PlayN__s_log_0(), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception)
         if ((jexc != 0l)) {
 return 0l
 }

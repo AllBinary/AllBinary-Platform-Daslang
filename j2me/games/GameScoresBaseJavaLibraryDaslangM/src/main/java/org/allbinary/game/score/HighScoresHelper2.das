@@ -37,7 +37,7 @@ def HighScoresHelper2__new_0() : int64 {
     }
     return this
 }
-def HighScoresHelper2__m_setSelectedHighScores_1__pO(var this : int64; var p_selectedHighScores : int64) : int64 {
+def HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores(var this : int64; var p_selectedHighScores : int64) : int64 {
     var l_selectedHighScores : int64 = p_selectedHighScores
         HighScoresHelper2__uset_selectedHighScores(this, l_selectedHighScores)
     return 0l
@@ -45,9 +45,9 @@ def HighScoresHelper2__m_setSelectedHighScores_1__pO(var this : int64; var p_sel
 def HighScoresHelper2__m_getSelectedHighScores_0(var this : int64) : int64 {
         return HighScoresHelper2__uget_selectedHighScores(this)
 }
-def HighScoresHelper2__m_setHighScoresArray_1__pA(var this : int64; var p_highScoresArrayP : int64) : int64 {
+def HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA(var this : int64; var p_highScoresArrayP : int64) : int64 {
     var l_highScoresArrayP : int64 = p_highScoresArrayP
-        HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP)
+        HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -88,7 +88,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setSelectedHighScores_1__hO(this, l_highScores)
+        jm_setSelectedHighScores_1__hO__xHighScores(this, l_highScores)
         if ((jexc != 0l)) {
 return 0l
 }

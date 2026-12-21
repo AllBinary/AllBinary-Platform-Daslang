@@ -93,7 +93,7 @@ return 0l
         }
         return 0l
 }
-def BooleanUtil__m_toStringFromBooleanArray_1__pA(var this : int64; var p_booleanArray : int64) : int64 {
+def BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(var this : int64; var p_booleanArray : int64) : int64 {
     var l_booleanArray : int64 = p_booleanArray
         var l_stringMaker : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {

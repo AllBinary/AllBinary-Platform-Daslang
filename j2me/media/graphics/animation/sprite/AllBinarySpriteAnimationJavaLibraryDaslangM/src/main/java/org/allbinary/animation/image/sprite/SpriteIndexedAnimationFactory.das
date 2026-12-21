@@ -104,7 +104,7 @@ return 0l
         }
     return 0l
 }
-def SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         return jm_getInstance_1__hI(this, 0l)
 }

@@ -46,7 +46,7 @@ def AllBinaryEventObject__new_1(var p_anyType : int64) : int64 {
 def AllBinaryEventObject__m_getSource_0(var this : int64) : int64 {
         return AllBinaryEventObject__uget_source(this)
 }
-def AllBinaryEventObject__m_setSource_1__pO(var this : int64; var p_source : int64) : int64 {
+def AllBinaryEventObject__m_setSource_1__pO__xAny(var this : int64; var p_source : int64) : int64 {
     var l_source : int64 = p_source
         AllBinaryEventObject__uset_source(this, l_source)
     return 0l

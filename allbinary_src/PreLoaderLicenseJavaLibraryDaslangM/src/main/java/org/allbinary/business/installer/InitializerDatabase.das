@@ -105,7 +105,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l)))
+            jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0l)))
             if ((jexc != 0l)) {
 break
 }
@@ -138,7 +138,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_getFormData_2__hOO(this, l_abeClientInformation, l_hashMap)
+        jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap(this, l_abeClientInformation, l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -161,7 +161,7 @@ def InitializerDatabase__init_b_2(var this : int64; var p_abeClientInformation :
         return 0l
     }
     InitializerDatabase__initFields(this)
-        jm_getFormData_2__hOO(this, l_abeClientInformation, l_initHashMap)
+        jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap(this, l_abeClientInformation, l_initHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -176,7 +176,7 @@ def InitializerDatabase__new_b_2(var p_abeClientInformation : int64; var p_initH
     }
     return this
 }
-def InitializerDatabase__m_getFormData_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_hashMap : int64) : int64 {
+def InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap(var this : int64; var p_abeClientInformation : int64; var p_hashMap : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_hashMap : int64 = p_hashMap
         while (true) {
@@ -184,27 +184,27 @@ def InitializerDatabase__m_getFormData_2__pOO(var this : int64; var p_abeClientI
             if ((jexc != 0l)) {
 break
 }
-            jm_setAdminDbUserName_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DBUSER(l_initializerData)))
+            jm_setAdminDbUserName_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DBUSER(l_initializerData)))
             if ((jexc != 0l)) {
 break
 }
-            jm_setAdminDbPassword_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DBPASSWORD(l_initializerData)))
+            jm_setAdminDbPassword_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DBPASSWORD(l_initializerData)))
             if ((jexc != 0l)) {
 break
 }
-            jm_setAdminJdbcDriver_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_ADMINJDBCDRIVER(l_initializerData)))
+            jm_setAdminJdbcDriver_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINJDBCDRIVER(l_initializerData)))
             if ((jexc != 0l)) {
 break
 }
-            jm_setAdminSchema_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_ADMINSCHEMA(l_initializerData)))
+            jm_setAdminSchema_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINSCHEMA(l_initializerData)))
             if ((jexc != 0l)) {
 break
 }
-            jm_setAdminServer_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_ADMINSERVER(l_initializerData)))
+            jm_setAdminServer_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINSERVER(l_initializerData)))
             if ((jexc != 0l)) {
 break
 }
-            jm_setAdminPort_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_ADMINPORT(l_initializerData)))
+            jm_setAdminPort_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINPORT(l_initializerData)))
             if ((jexc != 0l)) {
 break
 }

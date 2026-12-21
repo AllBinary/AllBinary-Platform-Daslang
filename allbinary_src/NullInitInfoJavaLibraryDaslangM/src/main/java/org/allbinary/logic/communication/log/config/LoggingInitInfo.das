@@ -170,7 +170,7 @@ break
 break
 }
             if (jt(jm_isEnabled_0(l_logConfigInfo))) {
-                jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector)
+                jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector)
                 if ((jexc != 0l)) {
 break
 }

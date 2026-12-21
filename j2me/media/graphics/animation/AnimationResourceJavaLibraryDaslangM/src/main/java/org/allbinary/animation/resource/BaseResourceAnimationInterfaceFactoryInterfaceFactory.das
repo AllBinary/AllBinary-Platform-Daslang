@@ -65,21 +65,21 @@ return 0l
 }
     return 0l
 }
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(var this : int64; var p_imageCache : int64; var p_level : int64) : int64 {
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(var this : int64; var p_imageCache : int64; var p_level : int64) : int64 {
     var l_imageCache : int64 = p_imageCache
     var l_level : int64 = p_level
     return 0l
 }
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(var this : int64; var p_resource : int64; var p_animationInterfaceFactoryInterface : int64) : int64 {
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(var this : int64; var p_resource : int64; var p_animationInterfaceFactoryInterface : int64) : int64 {
     var l_resource : int64 = p_resource
     var l_animationInterfaceFactoryInterface : int64 = p_animationInterfaceFactoryInterface
-        if (jt(jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource))) {
+        if (jt(jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource))) {
             jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Already Created: ")), l_resource))))
             if ((jexc != 0l)) {
 return 0l
 }
         }
-        jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface)
+        jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -107,10 +107,10 @@ return 0l
         }
         return l_rectangleCanBeNull
 }
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(var this : int64; var p_resource : int64; var p_rectangle : int64) : int64 {
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(var this : int64; var p_resource : int64; var p_rectangle : int64) : int64 {
     var l_resource : int64 = p_resource
     var l_rectangle : int64 = p_rectangle
-        jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle)
+        jm_put_2__hSO__xString_Rectangle(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -130,10 +130,10 @@ return 0l
         }
     return 0l
 }
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(var this : int64; var p_resource : int64; var p_rectangleArrayOfArrays : int64) : int64 {
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(var this : int64; var p_resource : int64; var p_rectangleArrayOfArrays : int64) : int64 {
     var l_resource : int64 = p_resource
     var l_rectangleArrayOfArrays : int64 = p_rectangleArrayOfArrays
-        jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
+        jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
         if ((jexc != 0l)) {
 return 0l
 }

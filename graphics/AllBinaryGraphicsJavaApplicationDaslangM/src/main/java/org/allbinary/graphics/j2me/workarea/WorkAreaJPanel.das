@@ -47,7 +47,7 @@ def WorkAreaJPanel__init_4(var this : int64; var p_name : int64; var p_dimension
 break
 }
             WorkAreaJPanel__uset_name(this, l_name)
-            jm_initMyComponents_1__hO(this, l_dimension)
+            jm_initMyComponents_1__hO__xDimension(this, l_dimension)
             if ((jexc != 0l)) {
 break
 }
@@ -59,7 +59,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel)
+            jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel)
             if ((jexc != 0l)) {
 break
 }
@@ -68,7 +68,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel)
+            jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel)
             if ((jexc != 0l)) {
 break
 }
@@ -113,7 +113,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_initMyComponents_1__hO(this, l_dimension)
+            jm_initMyComponents_1__hO__xDimension(this, l_dimension)
             if ((jexc != 0l)) {
 break
 }
@@ -144,7 +144,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel)
+                jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel)
                 if ((jexc != 0l)) {
 break
 }
@@ -154,7 +154,7 @@ break
 break
 }
             WorkAreaJPanel__uset_selectedFrame(this, 0l)
-            jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this))
+            jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this))
             if ((jexc != 0l)) {
 break
 }
@@ -192,7 +192,7 @@ def WorkAreaJPanel__new_2(var p_workAreaDom : int64; var p_dimension : int64) : 
     }
     return this
 }
-def WorkAreaJPanel__m_initMyComponents_1__pO(var this : int64; var p_dimension : int64) : int64 {
+def WorkAreaJPanel__m_initMyComponents_1__pO__xDimension(var this : int64; var p_dimension : int64) : int64 {
     var l_dimension : int64 = p_dimension
         WorkAreaJPanel__uset_workAreaJTreeJPanel(this, WorkAreaJTreeJPanel__new_1(WorkAreaJPanel__uget_name(this)))
         if ((jexc != 0l)) {
@@ -202,15 +202,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setSize_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_dimension)
+        jm_setSize_1__hO__xDimension(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_dimension)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), GridLayout__new_2(1l, 1l))
+        jm_setLayout_1__hO__xGridLayout(WorkAreaJPanel__uget_canvasHolderJPanel(this), GridLayout__new_2(1l, 1l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setSize_1__hO(this, l_dimension)
+        jm_setSize_1__hO__xDimension(this, l_dimension)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -226,7 +226,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(WorkAreaJPanel__uget_innerJPanel(this), l_gridBagLayout)
+        jm_setLayout_1__hO__xGridBagLayout(WorkAreaJPanel__uget_innerJPanel(this), l_gridBagLayout)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -240,11 +240,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setConstraints_2__hOO(l_gridBagLayout, l_toolJPanel, l_gridBagConstraints)
+        jm_setConstraints_2__hOO__xToolJPanel_GridBagConstraints(l_gridBagLayout, l_toolJPanel, l_gridBagConstraints)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(WorkAreaJPanel__uget_innerJPanel(this), l_toolJPanel)
+        jm_add_1__hO__xToolJPanel(WorkAreaJPanel__uget_innerJPanel(this), l_toolJPanel)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -288,7 +288,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        MyCanvasEventService__s_addListener_1__hO(this)
+        MyCanvasEventService__s_addListener_1__hO__xMyCanvasEventListener(this)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -356,7 +356,7 @@ return 0l
     return 0l
 }
 def WorkAreaJPanel__m_enableCanvas_0(var this : int64) : int64 {
-        jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this))
+        jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -423,10 +423,10 @@ return 0l
 def WorkAreaJPanel__m_getCurrentFrame_0(var this : int64) : int64 {
         return jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), WorkAreaJPanel__uget_selectedFrame(this))
 }
-def WorkAreaJPanel__m_initDuplicate_1__pO(var this : int64; var p_newCanvasJPanel : int64) : int64 {
+def WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel(var this : int64; var p_newCanvasJPanel : int64) : int64 {
     var l_newCanvasJPanel : int64 = p_newCanvasJPanel
         if (jt(jb((l_newCanvasJPanel != 0l)))) {
-            jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_newCanvasJPanel)
+            jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_newCanvasJPanel)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -437,14 +437,14 @@ return 0l
         }
     return 0l
 }
-def WorkAreaJPanel__m_duplicate_1__pO(var this : int64; var p_treeNode : int64) : int64 {
+def WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode(var this : int64; var p_treeNode : int64) : int64 {
     var l_treeNode : int64 = p_treeNode
         var l_canvasJPanelHashMap : int64 = jm_getCanvasHashMap_0(this)
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(jm_containsKey_1__hO(l_canvasJPanelHashMap, l_treeNode))) {
-            var l_frameInteger : int64 = jm_get_1__hO(l_canvasJPanelHashMap, l_treeNode)
+        if (jt(jm_containsKey_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode))) {
+            var l_frameInteger : int64 = jm_get_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -486,7 +486,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_initDuplicate_1__hO(this, l_newCanvasJPanel)
+            jm_initDuplicate_1__hO__xCanvasJPanel(this, l_newCanvasJPanel)
             if ((jexc != 0l)) {
 break
 }
@@ -534,7 +534,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_initDuplicate_1__hO(this, l_newCanvasJPanel)
+            jm_initDuplicate_1__hO__xCanvasJPanel(this, l_newCanvasJPanel)
             if ((jexc != 0l)) {
 break
 }
@@ -558,7 +558,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_initDuplicate_1__hO(this, l_newCanvasJPanel)
+        jm_initDuplicate_1__hO__xCanvasJPanel(this, l_newCanvasJPanel)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -576,7 +576,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel)
+                jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -597,13 +597,13 @@ return 0l
         }
     return 0l
 }
-def WorkAreaJPanel__m_select_1__pO(var this : int64; var p_treeNode : int64) : int64 {
+def WorkAreaJPanel__m_select_1__pO__xMutableTreeNode(var this : int64; var p_treeNode : int64) : int64 {
     var l_treeNode : int64 = p_treeNode
         var l_canvasJPanelHashMap : int64 = jm_getCanvasHashMap_0(this)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_frameInteger : int64 = jm_get_1__hO(l_canvasJPanelHashMap, l_treeNode)
+        var l_frameInteger : int64 = jm_get_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -636,7 +636,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_nameNode, l_nameTextNode)
+        jm_appendChild_1__hO__xNode(l_nameNode, l_nameTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -672,15 +672,15 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_workAreaNode, l_nameNode)
+        jm_appendChild_1__hO__xNode(l_workAreaNode, l_nameNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_workAreaNode, l_framesNode)
+        jm_appendChild_1__hO__xNode(l_workAreaNode, l_framesNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(WorkAreaJPanel__sget_document(), l_workAreaNode)
+        jm_appendChild_1__hO__xNode(WorkAreaJPanel__sget_document(), l_workAreaNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -691,11 +691,11 @@ def WorkAreaJPanel__m_initComponents_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        WorkAreaJPanel__u_setLayout_1__hO(this, GridLayout__new_2(1l, 1l))
+        WorkAreaJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_2(1l, 1l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addKeyListener_1__hO(WorkAreaJPanel__uget_innerJPanel(this), WorkAreaJPanel_1__new_1(this))
+        jm_addKeyListener_1__hO__xKeyAdapter(WorkAreaJPanel__uget_innerJPanel(this), WorkAreaJPanel_1__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -705,7 +705,7 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Key Pressed1"))
         if ((jexc != 0l)) {
@@ -713,7 +713,7 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Key Pressed2"))
         if ((jexc != 0l)) {
@@ -721,7 +721,7 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Key Pressed3"))
         if ((jexc != 0l)) {
@@ -729,23 +729,23 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJPanel__m_keyPressed_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
-        jm_keyPressed_1__hO(jm_getCurrentFrame_0(this), l_keyEvent)
+        jm_keyPressed_1__hO__xAwtKeyEvent(jm_getCurrentFrame_0(this), l_keyEvent)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def WorkAreaJPanel__m_keyReleased_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
     return 0l
 }
-def WorkAreaJPanel__m_keyTyped_1__pO(var this : int64; var p_keyEvent : int64) : int64 {
+def WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent(var this : int64; var p_keyEvent : int64) : int64 {
     var l_keyEvent : int64 = p_keyEvent
     return 0l
 }
-def WorkAreaJPanel__m_delete_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         var l_canvasJPanelHashMap : int64 = jm_getCanvasHashMap_0(this)
         if ((jexc != 0l)) {
@@ -771,7 +771,7 @@ return 0l
         }
     return 0l
 }
-def WorkAreaJPanel__m_duplicate_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_duplicate_1__hU(this, jm_getTreeNode_0(l_evt))
         if ((jexc != 0l)) {
@@ -779,7 +779,7 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJPanel__m_select_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_select_1__hU(this, jm_getTreeNode_0(l_evt))
         if ((jexc != 0l)) {
@@ -791,7 +791,7 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJPanel__m_rotate_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         var l_canvasJPanelHashMap : int64 = jm_getCanvasHashMap_0(this)
         if ((jexc != 0l)) {
@@ -825,7 +825,7 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJPanel__m_explode_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_explodeAll_0(this)
         if ((jexc != 0l)) {
@@ -833,7 +833,7 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJPanel__m_autoExplode_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_autoExplode_2__hII(this, 10l, 0l)
         if ((jexc != 0l)) {
@@ -852,7 +852,7 @@ return 0l
 }
     return 0l
 }
-def WorkAreaJPanel__m_center_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_center_0(this)
         if ((jexc != 0l)) {
@@ -942,25 +942,25 @@ def WorkAreaJPanel_1__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def WorkAreaJPanel_1__m_keyTyped_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU(this, l_evt)
+                WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU__xAwtKeyEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def WorkAreaJPanel_1__m_keyPressed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU(this, l_evt)
+                WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU__xAwtKeyEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def WorkAreaJPanel_1__m_keyReleased_1__pO(var this : int64; var p_evt : int64) : int64 {
+def WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU(this, l_evt)
+                WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU__xAwtKeyEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }

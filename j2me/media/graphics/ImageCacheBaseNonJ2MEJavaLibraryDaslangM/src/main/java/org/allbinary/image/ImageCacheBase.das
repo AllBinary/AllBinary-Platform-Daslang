@@ -61,12 +61,12 @@ def ImageCacheBase__init_0(var this : int64) : int64 {
     ImageCacheBase__initFields(this)
         {
             var l_index : int64 = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1l))
-            var jfirst_N74894 : bool = true
+            var jfirst_N74935 : bool = true
             while (true) {
-                if ((!jfirst_N74894)) {
+                if ((!jfirst_N74935)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N74894 = false
+                jfirst_N74935 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -81,12 +81,12 @@ return 0l
 }
         {
             var l_index_d1 : int64 = ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1l))
-            var jfirst_N75036 : bool = true
+            var jfirst_N75077 : bool = true
             while (true) {
-                if ((!jfirst_N75036)) {
+                if ((!jfirst_N75077)) {
                     l_index_d1 = ji((l_index_d1 - 1l))
                 }
-                jfirst_N75036 = false
+                jfirst_N75077 = false
                 if ((!jt(jb((l_index_d1 >= 0l))))) {
                     break
                 }
@@ -110,9 +110,9 @@ def ImageCacheBase__new_0() : int64 {
     }
     return this
 }
-def ImageCacheBase__m_getImage_1__pO(var this : int64; var p_resourceId : int64) : int64 {
+def ImageCacheBase__m_getImage_1__pO__xAny(var this : int64; var p_resourceId : int64) : int64 {
     var l_resourceId : int64 = p_resourceId
-        var l_imageCanBeNull : int64 = jm_get_1__hO(ImageCacheBase__uget_hashtable(this), l_resourceId)
+        var l_imageCanBeNull : int64 = jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this), l_resourceId)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -124,12 +124,12 @@ return 0l
 def ImageCacheBase__m_releaseAll_0(var this : int64) : int64 {
         {
             var l_index : int64 = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1l))
-            var jfirst_N75392 : bool = true
+            var jfirst_N75433 : bool = true
             while (true) {
-                if ((!jfirst_N75392)) {
+                if ((!jfirst_N75433)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N75392 = false
+                jfirst_N75433 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -159,12 +159,12 @@ def ImageCacheBase__m_getIndexWH_2__pII(var this : int64; var p_width : int64; v
         var l_size : int64 = jr_alen(ImageCacheBase__uget_widths(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N75771 : bool = true
+            var jfirst_N75812 : bool = true
             while (true) {
-                if ((!jfirst_N75771)) {
+                if ((!jfirst_N75812)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N75771 = false
+                jfirst_N75812 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -204,7 +204,7 @@ return 0l
 }
     return 0l
 }
-def ImageCacheBase__m_getWithKey_1__pO(var this : int64; var p_key : int64) : int64 {
+def ImageCacheBase__m_getWithKey_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -218,10 +218,10 @@ def ImageCacheBase__m_createImage_3__pSII(var this : int64; var p_caller : int64
     var l_height : int64 = p_height
         return jm_createImage_3__hSII(ImageCacheBase__uget_imageFactory(this), l_caller, l_width, l_height)
 }
-def ImageCacheBase__m_createImageFromInputStream_2__pOO(var this : int64; var p_key : int64; var p_inputStream : int64) : int64 {
+def ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream(var this : int64; var p_key : int64; var p_inputStream : int64) : int64 {
     var l_key : int64 = p_key
     var l_inputStream : int64 = p_inputStream
-        return jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
+        return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
 }
 def ImageCacheBase__m_toString_0(var this : int64) : int64 {
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -230,12 +230,12 @@ return 0l
 }
         {
             var l_index : int64 = ji((ImageCacheBase__uget_nextIndex(this) - 1l))
-            var jfirst_N76912 : bool = true
+            var jfirst_N76953 : bool = true
             while (true) {
-                if ((!jfirst_N76912)) {
+                if ((!jfirst_N76953)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N76912 = false
+                jfirst_N76953 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -301,7 +301,7 @@ return 0l
 def ImageCacheBase__m_getHashtableP_0(var this : int64) : int64 {
         return ImageCacheBase__uget_hashtable(this)
 }
-def ImageCacheBase__m_init_1__pO(var this : int64; var p_image : int64) : int64 {
+def ImageCacheBase__m_init_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
     return 0l
 }

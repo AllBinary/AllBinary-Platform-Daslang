@@ -75,7 +75,7 @@ return 0l
 def CollidableCompositeLayer__m_getCollidableInferface_0(var this : int64) : int64 {
         return CollidableCompositeLayer__uget_collidableInferface(this)
 }
-def CollidableCompositeLayer__m_setCollidableInferface_1__pO(var this : int64; var p_collidableInferface : int64) : int64 {
+def CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(var this : int64; var p_collidableInferface : int64) : int64 {
     var l_collidableInferface : int64 = p_collidableInferface
         CollidableCompositeLayer__uset_collidableInferface(this, l_collidableInferface)
     return 0l
@@ -83,13 +83,13 @@ def CollidableCompositeLayer__m_setCollidableInferface_1__pO(var this : int64; v
 def CollidableCompositeLayer__m_implmentsCollidableInterface_0(var this : int64) : int64 {
         return 1l
 }
-def CollidableCompositeLayer__m_toStringAppend_1__pO(var this : int64; var p_stringBuffer : int64) : int64 {
+def CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker(var this : int64; var p_stringBuffer : int64) : int64 {
     var l_stringBuffer : int64 = p_stringBuffer
         var l_commonSeps : int64 = CommonSeps__s_getInstance_0()
         if ((jexc != 0l)) {
 return 0l
 }
-        AllBinaryGameLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+        AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -108,7 +108,7 @@ def CollidableCompositeLayer__m_toString_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_toStringAppend_1__hO(this, l_stringBuffer)
+        jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
         if ((jexc != 0l)) {
 return 0l
 }

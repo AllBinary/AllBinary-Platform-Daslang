@@ -40,7 +40,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_orderHistoryInterfaceVector : int64 = jm_getStoreOrders_1__hO(l_orderHistoryEntityInterface, l_storeFrontInterface)
+        var l_orderHistoryInterfaceVector : int64 = jm_getStoreOrders_1__hO__xStoreFrontInterface(l_orderHistoryEntityInterface, l_storeFrontInterface)
         if ((jexc != 0l)) {
 return 0l
 }

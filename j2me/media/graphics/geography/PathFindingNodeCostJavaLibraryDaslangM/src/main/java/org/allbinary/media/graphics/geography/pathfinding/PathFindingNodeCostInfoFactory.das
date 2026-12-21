@@ -35,24 +35,24 @@ def PathFindingNodeCostInfoFactory__new_1(var p_max : int64) : int64 {
     }
     return this
 }
-def PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(var this : int64; var p_geographicMapInterface : int64; var p_goingToGeographicMapCellPosition : int64; var p_geographicMapCellPosition : int64; var p_costFromStart : int64; var p_costToEnd : int64) : int64 {
+def PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long(var this : int64; var p_geographicMapInterface : int64; var p_goingToGeographicMapCellPosition : int64; var p_geographicMapCellPosition : int64; var p_costFromStart : int64; var p_costToEnd : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_goingToGeographicMapCellPosition : int64 = p_goingToGeographicMapCellPosition
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
     var l_costFromStart : int64 = p_costFromStart
     var l_costToEnd : int64 = p_costToEnd
-        jm_getInstance_4__hOOLL(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd)
+        jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(var this : int64; var p_goingToGeographicMapCellPosition : int64; var p_geographicMapCellPosition : int64; var p_costFromStart : int64; var p_costToEnd : int64) : int64 {
+def PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(var this : int64; var p_goingToGeographicMapCellPosition : int64; var p_geographicMapCellPosition : int64; var p_costFromStart : int64; var p_costToEnd : int64) : int64 {
     var l_goingToGeographicMapCellPosition : int64 = p_goingToGeographicMapCellPosition
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
     var l_costFromStart : int64 = p_costFromStart
     var l_costToEnd : int64 = p_costToEnd
-        var l_pathFindingNodeCostInfo : int64 = jm_getInstance_2__hOO(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition)
+        var l_pathFindingNodeCostInfo : int64 = jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -85,15 +85,15 @@ return 0l
         }
         return l_pathFindingNodeCostInfo
 }
-def PathFindingNodeCostInfoFactory__m_getInstance_2__pOO(var this : int64; var p_goingToFromGeographicMapCellPosition : int64; var p_geographicMapCellPosition : int64) : int64 {
+def PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(var this : int64; var p_goingToFromGeographicMapCellPosition : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_goingToFromGeographicMapCellPosition : int64 = p_goingToFromGeographicMapCellPosition
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         return jr_aget(jr_aget(PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList(this), jm_getId_0(l_geographicMapCellPosition)), jm_getId_0(l_goingToFromGeographicMapCellPosition))
 }
-def PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(var this : int64; var p_geographicMapInterface : int64; var p_comingFromGeographicMapCellPosition : int64; var p_geographicMapCellPosition : int64) : int64 {
+def PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition(var this : int64; var p_geographicMapInterface : int64; var p_comingFromGeographicMapCellPosition : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_comingFromGeographicMapCellPosition : int64 = p_comingFromGeographicMapCellPosition
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
-        return jgetf_totalCostP(jm_getInstance_2__hOO(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition))
+        return jgetf_totalCostP(jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition))
 }
 

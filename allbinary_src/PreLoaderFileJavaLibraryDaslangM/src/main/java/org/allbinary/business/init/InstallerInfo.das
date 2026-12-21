@@ -106,7 +106,7 @@ def InstallerInfo__m_write_0(var this : int64) : int64 {
 return 0l
 }
         while (true) {
-            var l_newFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+            var l_newFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
             if ((jexc != 0l)) {
 break
 }
@@ -114,7 +114,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_newFile)
+            var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_newFile)
             if ((jexc != 0l)) {
 break
 }
@@ -126,11 +126,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedUserName))
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedUserName))
             if ((jexc != 0l)) {
 break
 }
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPassword))
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPassword))
             if ((jexc != 0l)) {
 break
 }
@@ -162,7 +162,7 @@ def InstallerInfo__m_read_0(var this : int64) : int64 {
 return 0l
 }
         while (true) {
-            var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+            var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
             if ((jexc != 0l)) {
 break
 }

@@ -60,11 +60,11 @@ return 0l
 break
 }
                 if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), TimeIntervalActionScriptConditionData__sget_TIME()) == 0l)))) {
-                    var l_interval : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_interval : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_setTimeDelayHelper_1__hO(this, TimeDelayHelper__new_1(Integer__s_valueOfString_1(l_interval)))
+                    jm_setTimeDelayHelper_1__hO__xTimeDelayHelper(this, TimeDelayHelper__new_1(Integer__s_valueOfString_1(l_interval)))
                     if ((jexc != 0l)) {
 break
 }
@@ -106,7 +106,7 @@ def TimeIntervalActionScriptCondition__init_0(var this : int64) : int64 {
 return 0l
 }
         TimeIntervalActionScriptCondition__initFields(this)
-        jm_setTimeDelayHelper_1__hO(this, TimeDelayHelper__new_1(0l))
+        jm_setTimeDelayHelper_1__hO__xTimeDelayHelper(this, TimeDelayHelper__new_1(0l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -154,9 +154,9 @@ return 0l
 }
         return l_hashMap
 }
-def TimeIntervalActionScriptCondition__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def TimeIntervalActionScriptCondition__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this, l_document)
+        var l_node : int64 = BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this, l_document)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -176,12 +176,12 @@ return 0l
 def TimeIntervalActionScriptCondition__m_getTimeDelayHelper_0(var this : int64) : int64 {
         return TimeIntervalActionScriptCondition__uget_timeHelper(this)
 }
-def TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO(var this : int64; var p_timeHelper : int64) : int64 {
+def TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO__xTimeDelayHelper(var this : int64; var p_timeHelper : int64) : int64 {
     var l_timeHelper : int64 = p_timeHelper
         TimeIntervalActionScriptCondition__uset_timeHelper(this, l_timeHelper)
     return 0l
 }
-def TimeIntervalActionScriptCondition__m_shouldProcess_1__pO(var this : int64; var p_frame : int64) : int64 {
+def TimeIntervalActionScriptCondition__m_shouldProcess_1__pO__xLong(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         var l_timeHelper : int64 = jm_getTimeDelayHelper_0(this)
         if ((jexc != 0l)) {
@@ -192,7 +192,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            return BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this, l_frame)
+            return BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this, l_frame)
         }
         return 0l
 }

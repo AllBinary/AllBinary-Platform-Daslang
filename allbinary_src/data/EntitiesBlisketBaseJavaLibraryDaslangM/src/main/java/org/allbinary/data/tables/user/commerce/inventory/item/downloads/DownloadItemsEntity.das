@@ -46,10 +46,10 @@ def DownloadItemsEntity__new_0() : int64 {
     }
     return this
 }
-def DownloadItemsEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def DownloadItemsEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         while (true) {
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -106,9 +106,9 @@ return 0l
 }
     return 0l
 }
-def DownloadItemsEntity__m_update_1__pO(var this : int64; var p_updatedValues : int64) : int64 {
+def DownloadItemsEntity__m_update_1__pO__xHashMap(var this : int64; var p_updatedValues : int64) : int64 {
     var l_updatedValues : int64 = p_updatedValues
-        AbSqlBean__m_updateWhere_3__hSOO(this, DownloadItemData__sget_ID(), jm_get_1__hS(l_updatedValues, DownloadItemData__sget_ID()), l_updatedValues)
+        AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, DownloadItemData__sget_ID(), jm_get_1__hS(l_updatedValues, DownloadItemData__sget_ID()), l_updatedValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -128,7 +128,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_vector : int64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues)
+        var l_vector : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -151,7 +151,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_returnVector, DownloadableItem__new_1(l_hashMap))
+            jm_add_1__hO__xDownloadableItem(l_returnVector, DownloadableItem__new_1(l_hashMap))
             if ((jexc != 0l)) {
 break
 }
@@ -187,7 +187,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_vector : int64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues)
+        var l_vector : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -210,7 +210,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_returnVector, DownloadableItem__new_1(l_hashMap))
+            jm_add_1__hO__xDownloadableItem(l_returnVector, DownloadableItem__new_1(l_hashMap))
             if ((jexc != 0l)) {
 break
 }

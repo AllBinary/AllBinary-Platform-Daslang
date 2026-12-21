@@ -57,7 +57,7 @@ def PathFinder__new_0() : int64 {
     }
     return this
 }
-def PathFinder__m_init_1__pO(var this : int64; var p_geographicMapInterface : int64) : int64 {
+def PathFinder__m_init_1__pO__xBasicGeographicMap(var this : int64; var p_geographicMapInterface : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
         PathFinder__uset_geographicMapInterface(this, l_geographicMapInterface)
         var l_tiledLayer : int64 = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
@@ -125,12 +125,12 @@ return 0l
 }
     return 0l
 }
-def PathFinder__m_searchTotalPath_3__pOOI(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_totalPaths : int64) : int64 {
+def PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_totalPaths : int64) : int64 {
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
     var l_totalPaths : int64 = p_totalPaths
         while (true) {
-            return jm_search_2__hOO(this, jm_get_1__hI(l_startPathFindingNodeList, 0l), jm_get_1__hI(l_endPathFindingNodeList, 0l))
+            return jm_search_2__hOO__xPathFindingNode_PathFindingNode(this, jm_get_1__hI(l_startPathFindingNodeList, 0l), jm_get_1__hI(l_endPathFindingNodeList, 0l))
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc
@@ -150,7 +150,7 @@ return 0l
 }
     return 0l
 }
-def PathFinder__m_searchTotalPathN_4__pOOIO(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_totalPaths : int64; var p_multipassState : int64) : int64 {
+def PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_totalPaths : int64; var p_multipassState : int64) : int64 {
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
     var l_totalPaths : int64 = p_totalPaths
@@ -158,16 +158,16 @@ def PathFinder__m_searchTotalPathN_4__pOOIO(var this : int64; var p_startPathFin
         if (jt(jb((jgetf_step(l_multipassState) == 0l)))) {
             jsetf_step(l_multipassState, ji((jgetf_step(l_multipassState) + 1l)))
         } elif (jt(jb((jgetf_step(l_multipassState) == 1l)))) {
-            jm_searchStart_3__hOOO(this, jm_get_1__hI(l_startPathFindingNodeList, 0l), jm_get_1__hI(l_endPathFindingNodeList, 0l), l_multipassState)
+            jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this, jm_get_1__hI(l_startPathFindingNodeList, 0l), jm_get_1__hI(l_endPathFindingNodeList, 0l), l_multipassState)
             if ((jexc != 0l)) {
 return 0l
 }
         } elif (jt(jb((jgetf_step(l_multipassState) == 2l)))) {
-            return jm_searchN_3__hOOO(this, jm_get_1__hI(l_startPathFindingNodeList, 0l), jm_get_1__hI(l_endPathFindingNodeList, 0l), l_multipassState)
+            return jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this, jm_get_1__hI(l_startPathFindingNodeList, 0l), jm_get_1__hI(l_endPathFindingNodeList, 0l), l_multipassState)
         }
         return jm_getImmutableInstance_0(PathFinder__uget_basicArrayListUtil(this))
 }
-def PathFinder__m_search_2__pOO(var this : int64; var p_startPathFindingNode : int64; var p_endPathFindingNode : int64) : int64 {
+def PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode(var this : int64; var p_startPathFindingNode : int64; var p_endPathFindingNode : int64) : int64 {
     var l_startPathFindingNode : int64 = p_startPathFindingNode
     var l_endPathFindingNode : int64 = p_endPathFindingNode
         var l_list : int64 = jm_findPath_2__hUU(this, jgetf_geographicMapCellPosition(l_startPathFindingNode), jgetf_geographicMapCellPosition(l_endPathFindingNode))
@@ -178,13 +178,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(l_pathList, l_list)
+        jm_add_1__hO__xBasicArrayList(l_pathList, l_list)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_pathList
 }
-def PathFinder__m_searchStart_3__pOOO(var this : int64; var p_startPathFindingNode : int64; var p_endPathFindingNode : int64; var p_multipassState : int64) : int64 {
+def PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState(var this : int64; var p_startPathFindingNode : int64; var p_endPathFindingNode : int64; var p_multipassState : int64) : int64 {
     var l_startPathFindingNode : int64 = p_startPathFindingNode
     var l_endPathFindingNode : int64 = p_endPathFindingNode
     var l_multipassState : int64 = p_multipassState
@@ -194,7 +194,7 @@ return 0l
 }
     return 0l
 }
-def PathFinder__m_searchN_3__pOOO(var this : int64; var p_startPathFindingNode : int64; var p_endPathFindingNode : int64; var p_multipassState : int64) : int64 {
+def PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState(var this : int64; var p_startPathFindingNode : int64; var p_endPathFindingNode : int64; var p_multipassState : int64) : int64 {
     var l_startPathFindingNode : int64 = p_startPathFindingNode
     var l_endPathFindingNode : int64 = p_endPathFindingNode
     var l_multipassState : int64 = p_multipassState
@@ -209,7 +209,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(l_pathList, l_list)
+        jm_add_1__hO__xBasicArrayList(l_pathList, l_list)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -217,7 +217,7 @@ return 0l
         jsetf_step(l_multipassState, 0l)
         return l_pathList
 }
-def PathFinder__m_findPath_2__pOO(var this : int64; var p_start : int64; var p_target : int64) : int64 {
+def PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(var this : int64; var p_start : int64; var p_target : int64) : int64 {
     var l_start : int64 = p_start
     var l_target : int64 = p_target
         jm_clear_0(PathFinder__uget_openPriorityQueue(this))
@@ -289,7 +289,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_startNode)
+        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_startNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -317,12 +317,12 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(PathFinder__uget_closedSet(this), l_current)
+            jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_current)
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jm_equals_1__hO(l_current, l_targetNode))) {
-                return jm_extractPath_2__hOO(this, l_start, l_current)
+            if (jt(jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode))) {
+                return jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this, l_start, l_current)
             }
             var l_neighbor : int64 = 0l
             var l_neighborInfo : int64 = 0l
@@ -354,17 +354,17 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        if (jt(jm_contains_1__hO(PathFinder__uget_closedSet(this), l_neighbor))) {
+                        if (jt(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor))) {
                             continue
                         }
                         l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor)
                         l_calculatedCost = jladd(jladd(jgetf_costToEndP(l_neighborInfo), jgetf_costFromStartP(l_neighborInfo)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)))
-                        if (jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) || jt(jnot(jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor))))))) {
+                        if (jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) || jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor))))))) {
                             jsetf_totalCostP(l_neighborInfo, l_calculatedCost)
                             jsetf_parent(l_neighbor, l_current)
-                            if (jt(jnot(jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor)))) {
+                            if (jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)))) {
                                 if (jt(jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor)))) {
-                                    jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor)
+                                    jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)
                                     if ((jexc != 0l)) {
 break
 }
@@ -392,7 +392,7 @@ return 0l
 }
     return 0l
 }
-def PathFinder__m_findPathStart_3__pOOO(var this : int64; var p_start : int64; var p_target : int64; var p_multipassState : int64) : int64 {
+def PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(var this : int64; var p_start : int64; var p_target : int64; var p_multipassState : int64) : int64 {
     var l_start : int64 = p_start
     var l_target : int64 = p_target
     var l_multipassState : int64 = p_multipassState
@@ -465,14 +465,14 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_startNode)
+        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_startNode)
         if ((jexc != 0l)) {
 return 0l
 }
         jsetf_step(l_multipassState, ji((jgetf_step(l_multipassState) + 1l)))
     return 0l
 }
-def PathFinder__m_findPathEnd_3__pOOO(var this : int64; var p_start : int64; var p_target : int64; var p_multipassState : int64) : int64 {
+def PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(var this : int64; var p_start : int64; var p_target : int64; var p_multipassState : int64) : int64 {
     var l_start : int64 = p_start
     var l_target : int64 = p_target
     var l_multipassState : int64 = p_multipassState
@@ -501,12 +501,12 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(PathFinder__uget_closedSet(this), l_current)
+            jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_current)
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jm_equals_1__hO(l_current, l_targetNode))) {
-                return jm_extractPath_2__hOO(this, l_start, l_current)
+            if (jt(jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode))) {
+                return jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this, l_start, l_current)
             }
             var l_neighbor : int64 = 0l
             var l_neighborInfo : int64 = 0l
@@ -538,17 +538,17 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        if (jt(jm_contains_1__hO(PathFinder__uget_closedSet(this), l_neighbor))) {
+                        if (jt(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor))) {
                             continue
                         }
                         l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor)
                         l_calculatedCost = jladd(jladd(jgetf_costToEndP(l_neighborInfo), jgetf_costFromStartP(l_neighborInfo)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)))
-                        if (jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) || jt(jnot(jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor))))))) {
+                        if (jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) || jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor))))))) {
                             jsetf_totalCostP(l_neighborInfo, l_calculatedCost)
                             jsetf_parent(l_neighbor, l_current)
-                            if (jt(jnot(jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor)))) {
+                            if (jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)))) {
                                 if (jt(jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor)))) {
-                                    jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor)
+                                    jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)
                                     if ((jexc != 0l)) {
 break
 }
@@ -580,7 +580,7 @@ return 0l
 }
     return 0l
 }
-def PathFinder__m_extractPath_2__pOO(var this : int64; var p_start : int64; var p_current : int64) : int64 {
+def PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost(var this : int64; var p_start : int64; var p_current : int64) : int64 {
     var l_start : int64 = p_start
     var l_current : int64 = p_current
         var l_path : int64 = BasicArrayListD__new_0()
@@ -597,11 +597,11 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(l_path, l_start)
+        jm_add_1__hO__xGeographicMapCellPosition(l_path, l_start)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_reverse_1__hO(PathFinder__uget_basicArrayListUtil(this), l_path)
+        jm_reverse_1__hO__xBasicArrayList(PathFinder__uget_basicArrayListUtil(this), l_path)
         if ((jexc != 0l)) {
 return 0l
 }

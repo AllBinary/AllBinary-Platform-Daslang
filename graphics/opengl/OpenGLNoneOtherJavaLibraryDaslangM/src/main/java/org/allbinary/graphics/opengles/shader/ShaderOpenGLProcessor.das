@@ -29,23 +29,23 @@ def ShaderOpenGLProcessor__new_0() : int64 {
     }
     return this
 }
-def ShaderOpenGLProcessor__m_process0_1__pO(var this : int64; var p_gl : int64) : int64 {
+def ShaderOpenGLProcessor__m_process0_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
     return 0l
 }
-def ShaderOpenGLProcessor__m_process1_1__pO(var this : int64; var p_gl : int64) : int64 {
+def ShaderOpenGLProcessor__m_process1_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
     return 0l
 }
-def ShaderOpenGLProcessor__m_process_1__pO(var this : int64; var p_gl : int64) : int64 {
+def ShaderOpenGLProcessor__m_process_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
     return 0l
 }
-def ShaderOpenGLProcessor__m_process2_1__pO(var this : int64; var p_gl : int64) : int64 {
+def ShaderOpenGLProcessor__m_process2_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
     return 0l
 }
-def ShaderOpenGLProcessor__m_process3_1__pO(var this : int64; var p_gl : int64) : int64 {
+def ShaderOpenGLProcessor__m_process3_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
     return 0l
 }

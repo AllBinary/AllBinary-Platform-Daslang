@@ -52,9 +52,9 @@ def GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0() : int64 {
     GameKeyCompleteMotionGestureInputEventFactory__clinit()
         return GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON()
 }
-def GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(var this : int64; var p_gameKeyCompleteMotionGestureInputEvent : int64) : int64 {
+def GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent(var this : int64; var p_gameKeyCompleteMotionGestureInputEvent : int64) : int64 {
     var l_gameKeyCompleteMotionGestureInputEvent : int64 = p_gameKeyCompleteMotionGestureInputEvent
-        jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
+        jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
         if ((jexc != 0l)) {
 return 0l
 }

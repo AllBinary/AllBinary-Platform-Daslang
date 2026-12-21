@@ -46,7 +46,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_2__hOO(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
+        jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -61,7 +61,7 @@ def PickupLayer__new_7(var p_name : int64; var p_remoteInfo : int64; var p_total
     }
     return this
 }
-def PickupLayer__m_init_2__pOO(var this : int64; var p_pickedUpLayerInterfaceFactoryInterface : int64; var p_animationInterface : int64) : int64 {
+def PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation(var this : int64; var p_pickedUpLayerInterfaceFactoryInterface : int64; var p_animationInterface : int64) : int64 {
     var l_pickedUpLayerInterfaceFactoryInterface : int64 = p_pickedUpLayerInterfaceFactoryInterface
     var l_animationInterface : int64 = p_animationInterface
         PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface)
@@ -82,7 +82,7 @@ return 0l
 }
     return 0l
 }
-def PickupLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def PickupLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_viewPosition : int64 = jm_getViewPosition_0(this)
         if ((jexc != 0l)) {
@@ -96,13 +96,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PickupLayer__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def PickupLayer__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_viewPosition : int64 = jm_getViewPosition_0(this)
         if ((jexc != 0l)) {
@@ -116,7 +116,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3l)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3l)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -155,10 +155,10 @@ def PickupLayer__m_getDamage_1__pI(var this : int64; var p_damageType : int64) :
     var l_damageType : int64 = p_damageType
         return 0l
 }
-def PickupLayer__m_set_1__pO(var this : int64; var p_gl : int64) : int64 {
+def PickupLayer__m_set_1__pO__xGL(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
         var l_openGLSurfaceChangedInterface : int64 = PickupLayer__uget_animationInterface(this)
-        jm_set_1__hO(l_openGLSurfaceChangedInterface, l_gl)
+        jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl)
         if ((jexc != 0l)) {
 return 0l
 }

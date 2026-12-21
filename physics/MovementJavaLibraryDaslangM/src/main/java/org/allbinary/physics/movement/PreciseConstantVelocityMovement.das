@@ -36,13 +36,13 @@ def PreciseConstantVelocityMovement__new_2(var p_basicDecimal : int64; var p_vel
     }
     return this
 }
-def PreciseConstantVelocityMovement__m_init_3__pOII(var this : int64; var p_speedBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
+def PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(var this : int64; var p_speedBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
     var l_speedBasicDecimal : int64 = p_speedBasicDecimal
     var l_angle : int64 = p_angle
     var l_otherAngle : int64 = p_otherAngle
     return 0l
 }
-def PreciseConstantVelocityMovement__m_process_1__pO(var this : int64; var p_layer : int64) : int64 {
+def PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(var this : int64; var p_layer : int64) : int64 {
     var l_layer : int64 = p_layer
         var l_mathUtil : int64 = MathUtil__s_getInstance_0()
         if ((jexc != 0l)) {

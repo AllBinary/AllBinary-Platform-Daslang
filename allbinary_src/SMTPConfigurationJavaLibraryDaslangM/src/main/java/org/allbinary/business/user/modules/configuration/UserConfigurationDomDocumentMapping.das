@@ -37,11 +37,11 @@ def UserConfigurationDomDocumentMapping__m_toXmlDoc_0(var this : int64) : int64 
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_node : int64 = jm_toXmlNode_1__hO(UserConfigurationView__new_1(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this)), l_document)
+        var l_node : int64 = jm_toXmlNode_1__hO__xDocument(UserConfigurationView__new_1(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this)), l_document)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_document, l_node)
+        jm_appendChild_1__hO__xNode(l_document, l_node)
         if ((jexc != 0l)) {
 return 0l
 }

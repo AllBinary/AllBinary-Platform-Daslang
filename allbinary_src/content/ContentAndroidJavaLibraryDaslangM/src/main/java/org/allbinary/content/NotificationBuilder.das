@@ -39,7 +39,7 @@ def NotificationBuilder__new_0() : int64 {
     }
     return this
 }
-def NotificationBuilder__m_build_5__pOOSOO(var this : int64; var p_context : int64; var p_command : int64; var p_message : int64; var p_integer : int64; var p_pendingIntent : int64) : int64 {
+def NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent(var this : int64; var p_context : int64; var p_command : int64; var p_message : int64; var p_integer : int64; var p_pendingIntent : int64) : int64 {
     var l_context : int64 = p_context
     var l_command : int64 = p_command
     var l_message : int64 = p_message

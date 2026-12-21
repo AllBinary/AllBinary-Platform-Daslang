@@ -75,7 +75,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -94,7 +94,7 @@ def BasicHud__new_4(var p_location : int64; var p_direction : int64; var p_buffe
     }
     return this
 }
-def BasicHud__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def BasicHud__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         while (true) {
             BasicHud__uset_hudGraphicsPosition(this, jm_getHudGraphicsPositionWH_4__hIIII(this, jm_getLastWidth_0(BasicHud__uget_displayInfo(this)), jm_getLastHeight_0(BasicHud__uget_displayInfo(this)), BasicHud__uget_updateMaxWidth(this), BasicHud__uget_updateMaxHeight(this)))
@@ -181,7 +181,7 @@ return 0l
         }
         return HudGraphicsPosition__new_2(jm_getPoint_2__hII(this, l_x, l_y), l_anchor)
 }
-def BasicHud__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def BasicHud__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -189,7 +189,7 @@ return 0l
 }
     return 0l
 }
-def BasicHud__m_onDisplayChangeEvent_1__pO(var this : int64; var p_displayChangeEvent : int64) : int64 {
+def BasicHud__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(var this : int64; var p_displayChangeEvent : int64) : int64 {
     var l_displayChangeEvent : int64 = p_displayChangeEvent
         BasicHud__uset_myFontProcessor(this, BasicHud__uget_updateMyFontProcessor(this))
     return 0l
@@ -236,7 +236,7 @@ def BasicHud__m_setX_1__pI(var this : int64; var p_x : int64) : int64 {
         BasicHud__uset_x(this, l_x)
     return 0l
 }
-def BasicHud__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def BasicHud__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         BasicHud__uset_basicColor(this, l_basicColor)
     return 0l
@@ -252,12 +252,12 @@ def BasicHud__m_setY_1__pI(var this : int64; var p_y : int64) : int64 {
 def BasicHud__m_getY_0(var this : int64) : int64 {
         return BasicHud__uget_y(this)
 }
-def BasicHud__m_paintSSO_4__pOSSI(var this : int64; var p_graphics : int64; var p_string : int64; var p_string2 : int64; var p_offset : int64) : int64 {
+def BasicHud__m_paintSSO_4__pOSSI__xGraphics_String_String_int(var this : int64; var p_graphics : int64; var p_string : int64; var p_string2 : int64; var p_offset : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_string : int64 = p_string
     var l_string2 : int64 = p_string2
     var l_offset : int64 = p_offset
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -275,13 +275,13 @@ return 0l
 }
     return 0l
 }
-def BasicHud__m_paintSSOO_5__pOSSII(var this : int64; var p_graphics : int64; var p_string : int64; var p_string2 : int64; var p_offset : int64; var p_offset2 : int64) : int64 {
+def BasicHud__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int(var this : int64; var p_graphics : int64; var p_string : int64; var p_string2 : int64; var p_offset : int64; var p_offset2 : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_string : int64 = p_string
     var l_string2 : int64 = p_string2
     var l_offset : int64 = p_offset
     var l_offset2 : int64 = p_offset2
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -299,7 +299,7 @@ return 0l
 }
     return 0l
 }
-def BasicHud__m_paintDXY_9__pOAIIAIIII(var this : int64; var p_graphics : int64; var p_charArray : int64; var p_offset : int64; var p_len : int64; var p_charArray2 : int64; var p_offset2 : int64; var p_len2 : int64; var p_xOffset : int64; var p_xOffset2 : int64) : int64 {
+def BasicHud__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int(var this : int64; var p_graphics : int64; var p_charArray : int64; var p_offset : int64; var p_len : int64; var p_charArray2 : int64; var p_offset2 : int64; var p_len2 : int64; var p_xOffset : int64; var p_xOffset2 : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_charArray : int64 = p_charArray
     var l_offset : int64 = p_offset
@@ -309,7 +309,7 @@ def BasicHud__m_paintDXY_9__pOAIIAIIII(var this : int64; var p_graphics : int64;
     var l_len2 : int64 = p_len2
     var l_xOffset : int64 = p_xOffset
     var l_xOffset2 : int64 = p_xOffset2
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -321,17 +321,17 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, ji((BasicHud__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, ji((BasicHud__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this) + l_xOffset2)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this) + l_xOffset2)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicHud__m_paintDX_8__pOAIIAIII(var this : int64; var p_graphics : int64; var p_charArray : int64; var p_offset : int64; var p_len : int64; var p_charArray2 : int64; var p_offset2 : int64; var p_len2 : int64; var p_xOffset : int64) : int64 {
+def BasicHud__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int(var this : int64; var p_graphics : int64; var p_charArray : int64; var p_offset : int64; var p_len : int64; var p_charArray2 : int64; var p_offset2 : int64; var p_len2 : int64; var p_xOffset : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_charArray : int64 = p_charArray
     var l_offset : int64 = p_offset
@@ -340,7 +340,7 @@ def BasicHud__m_paintDX_8__pOAIIAIII(var this : int64; var p_graphics : int64; v
     var l_offset2 : int64 = p_offset2
     var l_len2 : int64 = p_len2
     var l_xOffset : int64 = p_xOffset
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -352,22 +352,22 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicHud__m_paintOffsetAndLength_4__pOAII(var this : int64; var p_graphics : int64; var p_charArray : int64; var p_offset : int64; var p_len : int64) : int64 {
+def BasicHud__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int(var this : int64; var p_graphics : int64; var p_charArray : int64; var p_offset : int64; var p_len : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_charArray : int64 = p_charArray
     var l_offset : int64 = p_offset
     var l_len : int64 = p_len
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -379,16 +379,16 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicHud__m_paintString_2__pOS(var this : int64; var p_graphics : int64; var p_string : int64) : int64 {
+def BasicHud__m_paintString_2__pOS__xGraphics_String(var this : int64; var p_graphics : int64; var p_string : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_string : int64 = p_string
-        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

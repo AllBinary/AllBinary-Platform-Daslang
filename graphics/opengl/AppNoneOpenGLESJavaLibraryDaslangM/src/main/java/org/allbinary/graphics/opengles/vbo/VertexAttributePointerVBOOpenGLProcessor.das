@@ -44,7 +44,7 @@ def VertexAttributePointerVBOOpenGLProcessor__new_0() : int64 {
     }
     return this
 }
-def VertexAttributePointerVBOOpenGLProcessor__m_process_2__pOO(var this : int64; var p_gl : int64; var p_anyType : int64) : int64 {
+def VertexAttributePointerVBOOpenGLProcessor__m_process_2__pOO__xGL10_Any(var this : int64; var p_gl : int64; var p_anyType : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_anyType : int64 = p_anyType
         jthrow(RuntimeException__new_0())

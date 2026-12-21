@@ -55,13 +55,13 @@ return 0l
 }
     return 0l
 }
-def ImageMiniMapLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ImageMiniMapLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this), ImageMiniMapLayer__uget_x(this), ImageMiniMapLayer__uget_y(this), ImageMiniMapLayer__uget_anchor(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintDots_1__hO(this, l_graphics)
+        jm_paintDots_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

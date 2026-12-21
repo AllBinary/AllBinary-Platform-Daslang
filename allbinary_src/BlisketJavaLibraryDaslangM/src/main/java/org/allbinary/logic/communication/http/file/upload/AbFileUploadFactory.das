@@ -49,14 +49,14 @@ def AbFileUploadFactory__new_0() : int64 {
     }
     return this
 }
-def AbFileUploadFactory__m_getFileItemStreamList_1__pO(var this : int64; var p_httpServletRequest : int64) : int64 {
+def AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest(var this : int64; var p_httpServletRequest : int64) : int64 {
     var l_httpServletRequest : int64 = p_httpServletRequest
         while (true) {
             var l_fileUpload : int64 = AbFileUpload__new_1(AbFileItemFactory__new_0())
             if ((jexc != 0l)) {
 break
 }
-            var l_iterator : int64 = jm_getItemIterator_1__hO(l_fileUpload, l_httpServletRequest)
+            var l_iterator : int64 = jm_getItemIterator_1__hO__xHttpServletRequest(l_fileUpload, l_httpServletRequest)
             if ((jexc != 0l)) {
 break
 }
@@ -69,15 +69,15 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                HttpFileUploadUtil__s_log_1__hO(l_fileItemStream)
+                HttpFileUploadUtil__s_log_1__hO__xFileItemStream(l_fileItemStream)
                 if ((jexc != 0l)) {
 break
 }
-                var l_fileItem : int64 = AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO(FileItemUtil__s_getInstance_0(), l_fileItemStream))
+                var l_fileItem : int64 = AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO__xFileItemStream(FileItemUtil__s_getInstance_0(), l_fileItemStream))
                 if ((jexc != 0l)) {
 break
 }
-                jm_add_1__hO(l_items, l_fileItem)
+                jm_add_1__hO__xAbFileItem(l_items, l_fileItem)
                 if ((jexc != 0l)) {
 break
 }
@@ -110,14 +110,14 @@ return 0l
 }
     return 0l
 }
-def AbFileUploadFactory__m_getFileItemList_1__pO(var this : int64; var p_httpServletRequest : int64) : int64 {
+def AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest(var this : int64; var p_httpServletRequest : int64) : int64 {
     var l_httpServletRequest : int64 = p_httpServletRequest
         while (true) {
             var l_abFileUpload : int64 = AbFileUpload__new_1(AbFileItemFactory__new_0())
             if ((jexc != 0l)) {
 break
 }
-            return jm_parseRequest_1__hO(l_abFileUpload, l_httpServletRequest)
+            return jm_parseRequest_1__hO__xHttpServletRequest(l_abFileUpload, l_httpServletRequest)
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc

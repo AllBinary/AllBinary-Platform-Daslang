@@ -43,12 +43,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N71261 : bool = true
+            var jfirst_N71302 : bool = true
             while (true) {
-                if ((!jfirst_N71261)) {
+                if ((!jfirst_N71302)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N71261 = false
+                jfirst_N71302 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -56,7 +56,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
+            jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
             if ((jexc != 0l)) {
 break
 }

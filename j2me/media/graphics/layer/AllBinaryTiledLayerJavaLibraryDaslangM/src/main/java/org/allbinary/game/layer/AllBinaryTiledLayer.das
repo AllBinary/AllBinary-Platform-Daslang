@@ -60,7 +60,7 @@ def AllBinaryTiledLayer__new_5(var p_dataId : int64; var p_width : int64; var p_
     }
     return this
 }
-def AllBinaryTiledLayer__m_setCells_1__pA(var this : int64; var p_mapTwoDArray : int64) : int64 {
+def AllBinaryTiledLayer__m_setCells_1__pA__xintAA(var this : int64; var p_mapTwoDArray : int64) : int64 {
     var l_mapTwoDArray : int64 = p_mapTwoDArray
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -148,7 +148,7 @@ return 0l
 }
     return 0l
 }
-def AllBinaryTiledLayer__m_updateCells_3__pAII(var this : int64; var p_mapTwoDArray : int64; var p_fromTileId : int64; var p_toTileId : int64) : int64 {
+def AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int(var this : int64; var p_mapTwoDArray : int64; var p_fromTileId : int64; var p_toTileId : int64) : int64 {
     var l_mapTwoDArray : int64 = p_mapTwoDArray
     var l_fromTileId : int64 = p_fromTileId
     var l_toTileId : int64 = p_toTileId
@@ -207,11 +207,11 @@ return 0l
 def AllBinaryTiledLayer__m_getName_0(var this : int64) : int64 {
         return jr_classNameOf(this)
 }
-def AllBinaryTiledLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AllBinaryTiledLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
-def AllBinaryTiledLayer__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

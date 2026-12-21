@@ -44,11 +44,11 @@ def GameInitializedEventHandler__s_getInstance_0() : int64 {
     GameInitializedEventHandler__clinit()
         return GameInitializedEventHandler__sget_gameKeyEventHandler()
 }
-def GameInitializedEventHandler__m_process_2__pOO(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
+def GameInitializedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     var l_eventListenerInterface : int64 = p_eventListenerInterface
         var l_gameInitializedListenerInterface : int64 = (l_eventListenerInterface)
-        jm_onGameInitialized_1__hO(l_gameInitializedListenerInterface, l_eventObject)
+        jm_onGameInitialized_1__hO__xGameInitializedEvent(l_gameInitializedListenerInterface, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }

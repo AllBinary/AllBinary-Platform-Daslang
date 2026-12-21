@@ -57,7 +57,7 @@ def KeySpecFactory__new_0() : int64 {
     }
     return this
 }
-def KeySpecFactory__m_getInstance_2__pSA(var this : int64; var p_algorithm : int64; var p_keyData : int64) : int64 {
+def KeySpecFactory__m_getInstance_2__pSA__xString_byteA(var this : int64; var p_algorithm : int64; var p_keyData : int64) : int64 {
     var l_algorithm : int64 = p_algorithm
     var l_keyData : int64 = p_keyData
         while (true) {

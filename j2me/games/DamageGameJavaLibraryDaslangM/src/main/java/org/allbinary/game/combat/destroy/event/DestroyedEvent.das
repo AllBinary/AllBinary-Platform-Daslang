@@ -28,7 +28,7 @@ def DestroyedEvent__init_1(var this : int64; var p_combatGameCanvas : int64) : i
 return 0l
 }
         DestroyedEvent__initFields(this)
-        jm_setAllBinaryGameCanvas_1__hO(this, l_combatGameCanvas)
+        jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(this, l_combatGameCanvas)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -49,12 +49,12 @@ def DestroyedEvent__m_getAllBinaryGameCanvas_0(var this : int64) : int64 {
 def DestroyedEvent__m_getLayerInterface_0(var this : int64) : int64 {
         return DestroyedEvent__uget_allBinaryLayerInterface(this)
 }
-def DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
         DestroyedEvent__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas)
     return 0l
 }
-def DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(var this : int64; var p_allBinaryLayerInterface : int64) : int64 {
+def DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(var this : int64; var p_allBinaryLayerInterface : int64) : int64 {
     var l_allBinaryLayerInterface : int64 = p_allBinaryLayerInterface
         DestroyedEvent__uset_allBinaryLayerInterface(this, l_allBinaryLayerInterface)
     return 0l

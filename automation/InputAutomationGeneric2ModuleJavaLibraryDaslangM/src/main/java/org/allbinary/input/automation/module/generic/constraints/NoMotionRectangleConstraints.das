@@ -18,7 +18,7 @@ def NoMotionRectangleConstraints__init_0(var this : int64) : int64 {
         return 0l
     }
     NoMotionRectangleConstraints__initFields(this)
-        jm_setMinDimension_1__hO(this, Dimension__new_2(0l, 0l))
+        jm_setMinDimension_1__hO__xDimension(this, Dimension__new_2(0l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -26,7 +26,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setMaxDimension_1__hO(this, Dimension__new_2(Integer__sget_MAX_VALUE(), Integer__sget_MAX_VALUE()))
+        jm_setMaxDimension_1__hO__xDimension(this, Dimension__new_2(Integer__sget_MAX_VALUE(), Integer__sget_MAX_VALUE()))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -45,7 +45,7 @@ def NoMotionRectangleConstraints__new_0() : int64 {
     }
     return this
 }
-def NoMotionRectangleConstraints__m_isValid_3__pOOO(var this : int64; var p_frame : int64; var p_bufferedImage : int64; var p_rectangle : int64) : int64 {
+def NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle(var this : int64; var p_frame : int64; var p_bufferedImage : int64; var p_rectangle : int64) : int64 {
     var l_frame : int64 = p_frame
     var l_bufferedImage : int64 = p_bufferedImage
     var l_rectangle : int64 = p_rectangle

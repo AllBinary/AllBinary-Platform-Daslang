@@ -57,20 +57,20 @@ def BasicHighScoresFactory__new_2(var p_abeClientInformation : int64; var p_soft
     }
     return this
 }
-def BasicHighScoresFactory__m_fetchHighScores_2__pOO(var this : int64; var p_gameInfo : int64; var p_highScoresResultsListener : int64) : int64 {
+def BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(var this : int64; var p_gameInfo : int64; var p_highScoresResultsListener : int64) : int64 {
     var l_gameInfo : int64 = p_gameInfo
     var l_highScoresResultsListener : int64 = p_highScoresResultsListener
         jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this), jr_str("Getting Local HighScores"), this, BasicHighScoresFactory__uget_FETCH(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fetchHighScoresPreload_3__hOOZ(this, l_gameInfo, l_highScoresResultsListener, 1l)
+        jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this, l_gameInfo, l_highScoresResultsListener, 1l)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(var this : int64; var p_gameInfo : int64; var p_highScoresResultsListener : int64; var p_preload : int64) : int64 {
+def BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(var this : int64; var p_gameInfo : int64; var p_highScoresResultsListener : int64; var p_preload : int64) : int64 {
     var l_gameInfo : int64 = p_gameInfo
     var l_highScoresResultsListener : int64 = p_highScoresResultsListener
     var l_preload : int64 = p_preload

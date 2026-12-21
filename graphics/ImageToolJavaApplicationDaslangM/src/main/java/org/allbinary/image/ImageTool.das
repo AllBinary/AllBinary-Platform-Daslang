@@ -37,7 +37,7 @@ def ImageTool__new_0() : int64 {
 def ImageTool__s_main_1__pA(var p_args : int64) : int64 {
     ImageTool__clinit()
     var l_args : int64 = p_args
-        EventQueue__s_invokeLater_1__hO(ImageTool_1__new_1(0l))
+        EventQueue__s_invokeLater_1__hO__xARunnable(ImageTool_1__new_1(0l))
         if ((jexc != 0l)) {
 return 0l
 }

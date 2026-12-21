@@ -52,7 +52,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_nameSpaceWithPropertiesVector : int64 = jm_getTokensFromString_2__hSO(l_sepTokenizer, l_packages, BasicArrayListD__new_0())
+        var l_nameSpaceWithPropertiesVector : int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_sepTokenizer, l_packages, BasicArrayListD__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -85,7 +85,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_nameSpaceAndPropertiesVector : int64 = jm_getTokensFromString_2__hSO(l_nameSpaceAndPropertiesTokenizer, l_nameSpaceWithProperties, l_list)
+            var l_nameSpaceAndPropertiesVector : int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_nameSpaceAndPropertiesTokenizer, l_nameSpaceWithProperties, l_list)
             if ((jexc != 0l)) {
 break
 }
@@ -119,7 +119,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_put_2__hSO(NameSpaceRequestParam__uget_nameSpacePropertiesHashMap(this), jr_strOfLong(l_packageIndex), l_packagePropertiesHashMap)
+                    jm_put_2__hSO__xString_HashMap(NameSpaceRequestParam__uget_nameSpacePropertiesHashMap(this), jr_strOfLong(l_packageIndex), l_packagePropertiesHashMap)
                     if ((jexc != 0l)) {
 break
 }
@@ -195,7 +195,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_propertyVector : int64 = jm_getTokensFromString_2__hSO(l_propertiesTokenizer, l_properties, BasicArrayListD__new_0())
+        var l_propertyVector : int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_propertiesTokenizer, l_properties, BasicArrayListD__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -221,7 +221,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_propertyNameValueVector : int64 = jm_getTokensFromString_2__hSO(l_propertyTokenizer, l_property, l_list)
+            var l_propertyNameValueVector : int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_propertyTokenizer, l_property, l_list)
             if ((jexc != 0l)) {
 break
 }

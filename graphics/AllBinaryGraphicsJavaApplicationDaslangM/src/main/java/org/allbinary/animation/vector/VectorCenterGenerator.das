@@ -62,7 +62,7 @@ def VectorCenterGenerator__new_0() : int64 {
     }
     return this
 }
-def VectorCenterGenerator__m_calculate_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def VectorCenterGenerator__m_calculate_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         var l_graphicItemArray : int64 = jm_toArray_0(jm_keySet_0(l_hashMap))
         if ((jexc != 0l)) {
@@ -142,9 +142,9 @@ return 0l
         VectorCenterGenerator__uset_dy(this, ji((l_middle - l_currentMiddleY)))
     return 0l
 }
-def VectorCenterGenerator__m_transform_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def VectorCenterGenerator__m_transform_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
-        jm_calculate_1__hO(this, l_hashMap)
+        jm_calculate_1__hO__xHashMap(this, l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -180,11 +180,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_addPoints_1__hO(l_newPoints, l_list)
+            jm_addPoints_1__hO__xBasicArrayList(l_newPoints, l_list)
             if ((jexc != 0l)) {
 break
 }
-            jm_setPointsInterface_1__hO(l_item, l_newPoints)
+            jm_setPointsInterface_1__hO__xPoints(l_item, l_newPoints)
             if ((jexc != 0l)) {
 break
 }
@@ -195,7 +195,7 @@ return 0l
 }
     return 0l
 }
-def VectorCenterGenerator__m_getInstance_1__pO(var this : int64; var p_pointVector : int64) : int64 {
+def VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList(var this : int64; var p_pointVector : int64) : int64 {
     var l_pointVector : int64 = p_pointVector
         while (true) {
             var l_size : int64 = jm_size_0(l_pointVector)

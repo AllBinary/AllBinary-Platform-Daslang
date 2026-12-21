@@ -19,11 +19,11 @@ def BasicOptionItemsTag__init_0(var this : int64) : int64 {
         return 0l
     }
     BasicOptionItemsTag__initFields(this)
-        jm_setTagHelperFactory_1__hO(this, BasicOptionItemsHelperFactory__new_0())
+        jm_setTagHelperFactory_1__hO__xBasicOptionItemsHelperFactory(this, BasicOptionItemsHelperFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTagRequestHelperFactory_1__hO(this, BasicOptionItemsRequestHelperFactory__new_0())
+        jm_setTagRequestHelperFactory_1__hO__xBasicOptionItemsRequestHelperFactory(this, BasicOptionItemsRequestHelperFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }

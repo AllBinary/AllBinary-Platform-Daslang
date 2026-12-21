@@ -32,7 +32,7 @@ def TransactionType__new_1(var p_name : int64) : int64 {
     }
     return this
 }
-def TransactionType__m_isEqual_1__pO(var this : int64; var p_transactionType : int64) : int64 {
+def TransactionType__m_isEqual_1__pO__xTransactionType(var this : int64; var p_transactionType : int64) : int64 {
     var l_transactionType : int64 = p_transactionType
         if (jt(jb((jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_transactionType)) == 0l)))) {
             return 1l

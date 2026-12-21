@@ -38,9 +38,9 @@ def LogBuffer__new_0() : int64 {
     }
     return this
 }
-def LogBuffer__m_add_1__pO(var this : int64; var p_log : int64) : int64 {
+def LogBuffer__m_add_1__pO__xLog(var this : int64; var p_log : int64) : int64 {
     var l_log : int64 = p_log
-        jm_add_1__hO(LogBuffer__uget_logEntryVector(this), l_log)
+        jm_add_1__hO__xLog(LogBuffer__uget_logEntryVector(this), l_log)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -66,7 +66,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_putL_1__hO(LogBuffer__uget_logUtil(this), l_log)
+            jm_putL_1__hO__xLog(LogBuffer__uget_logUtil(this), l_log)
             if ((jexc != 0l)) {
 break
 }

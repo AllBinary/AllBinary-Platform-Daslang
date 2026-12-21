@@ -49,10 +49,10 @@ def GeographicMapEventHandler__new_0() : int64 {
     }
     return this
 }
-def GeographicMapEventHandler__m_addListener_1__pO(var this : int64; var p_gameLayer : int64) : int64 {
+def GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer(var this : int64; var p_gameLayer : int64) : int64 {
     var l_gameLayer : int64 = p_gameLayer
-        if (jt(jnot(jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer)))) {
-            jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer)
+        if (jt(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer)))) {
+            jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -70,13 +70,13 @@ return 0l
 }
     return 0l
 }
-def GeographicMapEventHandler__m_removeListener_1__pO(var this : int64; var p_eventListenerInterface : int64) : int64 {
+def GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface(var this : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventListenerInterface : int64 = p_eventListenerInterface
-        jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
+        jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -85,9 +85,9 @@ return 0l
 def GeographicMapEventHandler__m_fireEvent_0(var this : int64) : int64 {
         {
             var l_index : int64 = jm_size_0(GeographicMapEventHandler__uget_list(this))
-            var jfirst_N69976 : bool = true
+            var jfirst_N69982 : bool = true
             while (true) {
-                jfirst_N69976 = false
+                jfirst_N69982 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }

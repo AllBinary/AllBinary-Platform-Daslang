@@ -31,7 +31,7 @@ def UniformTextureOpenGLProcessor__new_2(var p_shaderComposite : int64; var p_ha
     }
     return this
 }
-def UniformTextureOpenGLProcessor__m_process_3__pOOI(var this : int64; var p_gl : int64; var p_unused : int64; var p_index : int64) : int64 {
+def UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int(var this : int64; var p_gl : int64; var p_unused : int64; var p_index : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_unused : int64 = p_unused
     var l_index : int64 = p_index

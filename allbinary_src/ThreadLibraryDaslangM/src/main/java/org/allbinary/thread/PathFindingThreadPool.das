@@ -47,27 +47,27 @@ def PathFindingThreadPool__new_3(var p_poolName : int64; var p_numThreads : int6
     }
     return this
 }
-def PathFindingThreadPool__m_runTaskWithPriority_1__pO(var this : int64; var p_task : int64) : int64 {
+def PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(var this : int64; var p_task : int64) : int64 {
     var l_task : int64 = p_task
-        ThreadPool__m_runTaskWithPriority_1__hO(this, l_task)
+        ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PathFindingThreadPool__m_runTask_1__pO(var this : int64; var p_task : int64) : int64 {
+def PathFindingThreadPool__m_runTask_1__pO__xRunnable(var this : int64; var p_task : int64) : int64 {
     var l_task : int64 = p_task
-        ThreadPool__m_runTask_1__hO(this, l_task)
+        ThreadPool__m_runTask_1__hO__xRunnable(this, l_task)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PathFindingThreadPool__m_startTask_1__pO(var this : int64; var p_task : int64) : int64 {
+def PathFindingThreadPool__m_startTask_1__pO__xRunnable(var this : int64; var p_task : int64) : int64 {
     var l_task : int64 = p_task
     return 0l
 }
-def PathFindingThreadPool__m_completedTask_1__pO(var this : int64; var p_task : int64) : int64 {
+def PathFindingThreadPool__m_completedTask_1__pO__xRunnable(var this : int64; var p_task : int64) : int64 {
     var l_task : int64 = p_task
     return 0l
 }

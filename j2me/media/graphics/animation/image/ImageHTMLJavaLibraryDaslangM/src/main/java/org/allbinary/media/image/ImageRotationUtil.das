@@ -44,7 +44,7 @@ def ImageRotationUtil__new_0() : int64 {
     }
     return this
 }
-def ImageRotationUtil__m_createRotatedImage_2__pOI(var this : int64; var p_originalImage : int64; var p_rotationInDegrees : int64) : int64 {
+def ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(var this : int64; var p_originalImage : int64; var p_rotationInDegrees : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_rotationInDegrees : int64 = p_rotationInDegrees
         var l_image : int64 = jm_getInstance_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
@@ -71,7 +71,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_canvasSurface : int64 = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage)
+            var l_canvasSurface : int64 = jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage)
             if ((jexc != 0l)) {
 return 0l
 }

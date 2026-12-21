@@ -42,7 +42,7 @@ return 0l
 }
     return 0l
 }
-def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(var this : int64; var p_imageCache : int64; var p_level : int64) : int64 {
+def TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(var this : int64; var p_imageCache : int64; var p_level : int64) : int64 {
     var l_imageCache : int64 = p_imageCache
     var l_level : int64 = p_level
         if (jt(jm_isInitialized_0(this))) {

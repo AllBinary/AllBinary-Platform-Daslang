@@ -508,7 +508,7 @@ return 0l
 }
     return 0l
 }
-def AndroidKeyFactory__m_isSubmission_1__pO(var this : int64; var p_input : int64) : int64 {
+def AndroidKeyFactory__m_isSubmission_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == AndroidKeyFactory__uget_ENTER(this))))) {
             return 1l
@@ -517,46 +517,46 @@ def AndroidKeyFactory__m_isSubmission_1__pO(var this : int64; var p_input : int6
         }
         return 0l
 }
-def AndroidKeyFactory__m_isDelete_1__pO(var this : int64; var p_input : int64) : int64 {
+def AndroidKeyFactory__m_isDelete_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         return 0l
 }
-def AndroidKeyFactory__m_isBackSpace_1__pO(var this : int64; var p_input : int64) : int64 {
+def AndroidKeyFactory__m_isBackSpace_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == AndroidKeyFactory__uget_DEL(this))))) {
             return 1l
         }
         return 0l
 }
-def AndroidKeyFactory__m_isLeft_1__pO(var this : int64; var p_input : int64) : int64 {
+def AndroidKeyFactory__m_isLeft_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == AndroidKeyFactory__uget_DPAD_LEFT(this))))) {
             return 1l
         }
         return 0l
 }
-def AndroidKeyFactory__m_isRight_1__pO(var this : int64; var p_input : int64) : int64 {
+def AndroidKeyFactory__m_isRight_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == AndroidKeyFactory__uget_DPAD_RIGHT(this))))) {
             return 1l
         }
         return 0l
 }
-def AndroidKeyFactory__m_isUp_1__pO(var this : int64; var p_input : int64) : int64 {
+def AndroidKeyFactory__m_isUp_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == AndroidKeyFactory__uget_DPAD_UP(this))))) {
             return 1l
         }
         return 0l
 }
-def AndroidKeyFactory__m_isDown_1__pO(var this : int64; var p_input : int64) : int64 {
+def AndroidKeyFactory__m_isDown_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == AndroidKeyFactory__uget_DPAD_DOWN(this))))) {
             return 1l
         }
         return 0l
 }
-def AndroidKeyFactory__m_isEnter_1__pO(var this : int64; var p_input : int64) : int64 {
+def AndroidKeyFactory__m_isEnter_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
         if (jt(jb((l_input == AndroidKeyFactory__uget_DPAD_CENTER(this))))) {
             return 1l

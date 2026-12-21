@@ -52,7 +52,7 @@ def TransformHttpRequestDocument__init_2(var this : int64; var p_pageContext : i
     }
     TransformHttpRequestDocument__initFields(this)
         while (true) {
-            var l_contentType : int64 = jm_get_1__hO(AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext))
+            var l_contentType : int64 = jm_get_1__hO__xHttpServletRequest(AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext))
             if ((jexc != 0l)) {
 break
 }
@@ -73,15 +73,15 @@ break
 break
 }
             TransformHttpRequestDocument__uset_baseNode(this, l_localTypeNode)
-            jm_appendChild_1__hO(l_languageTypeNode, l_localTypeNode)
+            jm_appendChild_1__hO__xNode(l_languageTypeNode, l_localTypeNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_contentTypeNode, l_languageTypeNode)
+            jm_appendChild_1__hO__xNode(l_contentTypeNode, l_languageTypeNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode)
+            jm_appendChild_1__hO__xNode(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode)
             if ((jexc != 0l)) {
 break
 }
@@ -150,15 +150,15 @@ break
 break
 }
             TransformHttpRequestDocument__uset_baseNode(this, l_localTypeNode)
-            jm_appendChild_1__hO(l_languageTypeNode, l_localTypeNode)
+            jm_appendChild_1__hO__xNode(l_languageTypeNode, l_localTypeNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_contentTypeNode, l_languageTypeNode)
+            jm_appendChild_1__hO__xNode(l_contentTypeNode, l_languageTypeNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode)
+            jm_appendChild_1__hO__xNode(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode)
             if ((jexc != 0l)) {
 break
 }

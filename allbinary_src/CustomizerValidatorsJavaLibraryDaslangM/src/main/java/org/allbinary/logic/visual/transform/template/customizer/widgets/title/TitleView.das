@@ -65,7 +65,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        TitleView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode))
+        TitleView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -102,7 +102,7 @@ def TitleView__init_b_1(var this : int64; var p_hashMap : int64) : int64 {
 return 0l
 }
         }
-        jm_getFormData_1__hO(this, l_hashMap)
+        jm_getFormData_1__hO__xHashMap(this, l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -120,7 +120,7 @@ def TitleView__new_b_1(var p_hashMap : int64) : int64 {
 def TitleView__m_getTitle_0(var this : int64) : int64 {
         return TitleView__uget_title(this)
 }
-def TitleView__m_getFormData_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def TitleView__m_getFormData_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         TitleView__uset_title(this, jm_get_1__hS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0())))
         if ((jexc != 0l)) {
@@ -142,7 +142,7 @@ return 0l
 }
         return l_hashMap
 }
-def TitleView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def TitleView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_hashMap : int64 = jm_toHashMap_0(this)
         if ((jexc != 0l)) {
@@ -154,6 +154,6 @@ return 0l
 return 0l
 }
         }
-        return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap)
+        return ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap)
 }
 

@@ -48,7 +48,7 @@ def AnimationFactoryImageScaleUtil__s_getInstance_0() : int64 {
     AnimationFactoryImageScaleUtil__clinit()
         return AnimationFactoryImageScaleUtil__sget_instance()
 }
-def AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(var this : int64; var p_image : int64; var p_width : int64; var p_height : int64; var p_scaleWidth : int64; var p_scaleHeight : int64) : int64 {
+def AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(var this : int64; var p_image : int64; var p_width : int64; var p_height : int64; var p_scaleWidth : int64; var p_scaleHeight : int64) : int64 {
     var l_image : int64 = p_image
     var l_width : int64 = p_width
     var l_height : int64 = p_height
@@ -63,7 +63,7 @@ def AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(var this : int64; va
             } else {
                 var l_scaledWidth : int64 = jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))))
                 var l_scaledHeight : int64 = jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))))
-                l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight)
+                l_scaledImage = jm_scale_3__hOII__xImage_int_int(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -73,7 +73,7 @@ return 0l
         }
         return l_scaledImage
 }
-def AnimationFactoryImageScaleUtil__m_processAdjust_1__pO(var this : int64; var p_baseImageAnimationFactory : int64) : int64 {
+def AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory(var this : int64; var p_baseImageAnimationFactory : int64) : int64 {
     var l_baseImageAnimationFactory : int64 = p_baseImageAnimationFactory
         var l_scaleProperties : int64 = jm_getScalePropertiesP_0(l_baseImageAnimationFactory)
         if ((jexc != 0l)) {

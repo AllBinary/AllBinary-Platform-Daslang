@@ -146,13 +146,13 @@ return 0l
 }
     return 0l
 }
-def NullGameCanvas__m_initCommands_1__pO(var this : int64; var p_cmdListener : int64) : int64 {
+def NullGameCanvas__m_initCommands_1__pO__xCommandListener(var this : int64; var p_cmdListener : int64) : int64 {
     var l_cmdListener : int64 = p_cmdListener
         jm_removeAllCommands_0(this)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -162,7 +162,7 @@ def NullGameCanvas__m_buildGameInit_1__pZ(var this : int64; var p_isProgress : i
     var l_isProgress : int64 = p_isProgress
     return 0l
 }
-def NullGameCanvas__m_draw_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def NullGameCanvas__m_draw_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

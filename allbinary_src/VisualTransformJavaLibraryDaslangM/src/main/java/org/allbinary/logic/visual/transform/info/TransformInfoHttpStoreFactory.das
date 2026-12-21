@@ -44,7 +44,7 @@ def TransformInfoHttpStoreFactory__new_0() : int64 {
     }
     return this
 }
-def TransformInfoHttpStoreFactory__m_getInstance_3__pOOO(var this : int64; var p_databaseHashMap : int64; var p_propertiesHashMap : int64; var p_pageContext : int64) : int64 {
+def TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext(var this : int64; var p_databaseHashMap : int64; var p_propertiesHashMap : int64; var p_pageContext : int64) : int64 {
     var l_databaseHashMap : int64 = p_databaseHashMap
     var l_propertiesHashMap : int64 = p_propertiesHashMap
     var l_pageContext : int64 = p_pageContext

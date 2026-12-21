@@ -32,8 +32,8 @@ def SecuredNativeLibraryHelperWrapper__new_1(var p_securedNativeLibraryInterface
     }
     return this
 }
-def SecuredNativeLibraryHelperWrapper__m_unlock_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def SecuredNativeLibraryHelperWrapper__m_unlock_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
-        return jm_unlock_1__hS(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this), jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, jm_getName_0(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this))))
+        return jm_unlock_1__hS(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this), jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, jm_getName_0(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this))))
 }
 

@@ -47,7 +47,7 @@ return 0l
 }
     return 0l
 }
-def CompositeGroup__m_add_1__pO(var this : int64; var p_groupInterface : int64) : int64 {
+def CompositeGroup__m_add_1__pO__xGroup(var this : int64; var p_groupInterface : int64) : int64 {
     var l_groupInterface : int64 = p_groupInterface
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -81,15 +81,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface)
+        jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def CompositeGroup__m_isInGroup_1__pO(var this : int64; var p_groupInterface : int64) : int64 {
+def CompositeGroup__m_isInGroup_1__pO__xGroup(var this : int64; var p_groupInterface : int64) : int64 {
     var l_groupInterface : int64 = p_groupInterface
-        if (jt(jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface))) {
+        if (jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface))) {
             return 1l
         } else {
             return 0l

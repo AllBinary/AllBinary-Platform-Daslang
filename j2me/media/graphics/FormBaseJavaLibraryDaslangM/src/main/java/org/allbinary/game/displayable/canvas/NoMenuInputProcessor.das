@@ -44,15 +44,15 @@ def NoMenuInputProcessor__new_0() : int64 {
     }
     return this
 }
-def NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO(var this : int64; var p_gameKeyEvent : int64) : int64 {
+def NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(var this : int64; var p_gameKeyEvent : int64) : int64 {
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     return 0l
 }
-def NoMenuInputProcessor__m_onMotionGestureEvent_1__pO(var this : int64; var p_motionGestureEvent : int64) : int64 {
+def NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_motionGestureEvent : int64) : int64 {
     var l_motionGestureEvent : int64 = p_motionGestureEvent
     return 0l
 }

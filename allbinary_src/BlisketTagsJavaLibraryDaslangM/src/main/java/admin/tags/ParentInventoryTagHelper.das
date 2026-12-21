@@ -43,7 +43,7 @@ def ParentInventoryTagHelper__s_getInstance_0() : int64 {
     ParentInventoryTagHelper__clinit()
         return ParentInventoryTagHelper__sget_instance()
 }
-def ParentInventoryTagHelper__m_isValid_2__pOO(var this : int64; var p_tagClass : int64; var p_parentTag : int64) : int64 {
+def ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag(var this : int64; var p_tagClass : int64; var p_parentTag : int64) : int64 {
     var l_tagClass : int64 = p_tagClass
     var l_parentTag : int64 = p_parentTag
         if (jt(jb((l_parentTag == 0l)))) {

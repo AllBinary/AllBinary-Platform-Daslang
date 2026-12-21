@@ -90,7 +90,7 @@ return 0l
 }
     return 0l
 }
-def AbFileItem__m_write_1__pO(var this : int64; var p_file : int64) : int64 {
+def AbFileItem__m_write_1__pO__xFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this))))
         if ((jexc != 0l)) {
@@ -98,7 +98,7 @@ return 0l
 }
     return 0l
 }
-def AbFileItem__m_write_1__pO(var this : int64; var p_file : int64) : int64 {
+def AbFileItem__m_write_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this))))
         if ((jexc != 0l)) {
@@ -147,7 +147,7 @@ return 0l
 }
     return 0l
 }
-def AbFileItem__m_setHeaders_1__pO(var this : int64; var p_fih : int64) : int64 {
+def AbFileItem__m_setHeaders_1__pO__xFileItemHeaders(var this : int64; var p_fih : int64) : int64 {
     var l_fih : int64 = p_fih
         jthrow(RuntimeException__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this))))
         if ((jexc != 0l)) {

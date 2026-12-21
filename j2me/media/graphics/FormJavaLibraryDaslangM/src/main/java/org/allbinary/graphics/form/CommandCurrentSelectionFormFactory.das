@@ -43,7 +43,7 @@ def CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO(var p_title :
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+            jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
             if ((jexc != 0l)) {
 return 0l
 }

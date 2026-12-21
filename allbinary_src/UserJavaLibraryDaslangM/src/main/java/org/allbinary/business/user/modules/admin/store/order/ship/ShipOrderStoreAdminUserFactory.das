@@ -32,7 +32,7 @@ def ShipOrderStoreAdminUserFactory__new_0() : int64 {
 def ShipOrderStoreAdminUserFactory__m_getInstance_0(var this : int64) : int64 {
         return ShipOrderStoreAdminUser__new_0()
 }
-def ShipOrderStoreAdminUserFactory__m_getInstance_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def ShipOrderStoreAdminUserFactory__m_getInstance_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         return ShipOrderStoreAdminUser__new_1(l_hashMap)
 }

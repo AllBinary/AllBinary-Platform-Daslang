@@ -95,7 +95,7 @@ def LayerManagerLogging__s_getInstance_0() : int64 {
     LayerManagerLogging__clinit()
         return LayerManagerLogging__sget_instance()
 }
-def LayerManagerLogging__m_append_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def LayerManagerLogging__m_append_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0l, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
         if ((jexc != 0l)) {
@@ -107,7 +107,7 @@ return 0l
 }
     return 0l
 }
-def LayerManagerLogging__m_appendAt_2__pOI(var this : int64; var p_layerInterface : int64; var p_index : int64) : int64 {
+def LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int(var this : int64; var p_layerInterface : int64; var p_index : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
     var l_index : int64 = p_index
         jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0l, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
@@ -120,14 +120,14 @@ return 0l
 }
     return 0l
 }
-def LayerManagerLogging__m_remove_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         if (jt(jb((l_layerInterface == 0l)))) {
             jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0l, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this))
+            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this)), jm_toString_1__hO__xAllBinaryLayer(StringUtil__s_getInstance_0(), l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -143,7 +143,7 @@ return 0l
         }
     return 0l
 }
-def LayerManagerLogging__m_removeResult_3__pOOZ(var this : int64; var p_layerManager : int64; var p_layerInterface : int64; var p_result : int64) : int64 {
+def LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(var this : int64; var p_layerManager : int64; var p_layerInterface : int64; var p_result : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_layerInterface : int64 = p_layerInterface
     var l_result : int64 = p_result
@@ -152,7 +152,7 @@ def LayerManagerLogging__m_removeResult_3__pOOZ(var this : int64; var p_layerMan
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_REMOVE_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this))
+            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_REMOVE_(this)), jm_toString_1__hO__xAllBinaryLayer(StringUtil__s_getInstance_0(), l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -180,7 +180,7 @@ return 0l
         }
     return 0l
 }
-def LayerManagerLogging__m_log_1__pO(var this : int64; var p_layerManager : int64) : int64 {
+def LayerManagerLogging__m_log_1__pO__xLayerManager(var this : int64; var p_layerManager : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
         jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0l, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
         if ((jexc != 0l)) {
@@ -194,7 +194,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_layerManager))), jgetf_COLON_SEP(l_commonSeps))
+        jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xLayerManager(TsUtil__s_getInstance_0(), l_layerManager))), jgetf_COLON_SEP(l_commonSeps))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -205,12 +205,12 @@ return 0l
         var l_allBinaryLayer : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N72946 : bool = true
+            var jfirst_N72952 : bool = true
             while (true) {
-                if ((!jfirst_N72946)) {
+                if ((!jfirst_N72952)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N72946 = false
+                jfirst_N72952 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }

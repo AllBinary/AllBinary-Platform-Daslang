@@ -46,11 +46,11 @@ def AdjustedLeftToRightImageAnimation__m_init_2__pII(var this : int64; var p_dx 
         AdjustedLeftToRightImageAnimation__uset_dy(this, l_dy)
     return 0l
 }
-def AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        LeftToRightImageAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedLeftToRightImageAnimation__uget_dx(this))), ji((l_y + AdjustedLeftToRightImageAnimation__uget_dy(this))))
+        LeftToRightImageAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustedLeftToRightImageAnimation__uget_dx(this))), ji((l_y + AdjustedLeftToRightImageAnimation__uget_dy(this))))
         if ((jexc != 0l)) {
 return 0l
 }

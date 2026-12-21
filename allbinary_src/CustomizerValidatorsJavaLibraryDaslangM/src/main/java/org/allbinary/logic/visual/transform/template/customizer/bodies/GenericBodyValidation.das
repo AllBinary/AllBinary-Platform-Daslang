@@ -68,7 +68,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            GenericBodyValidation__uset_body(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_aBodyValueNode))
+            GenericBodyValidation__uset_body(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_aBodyValueNode))
             if ((jexc != 0l)) {
 break
 }
@@ -95,7 +95,7 @@ def GenericBodyValidation__init_b_1(var this : int64; var p_hashMap : int64) : i
         return 0l
     }
     GenericBodyValidation__initFields(this)
-        jm_getFormData_1__hO(this, l_hashMap)
+        jm_getFormData_1__hO__xHashMap(this, l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -110,7 +110,7 @@ def GenericBodyValidation__new_b_1(var p_hashMap : int64) : int64 {
     }
     return this
 }
-def GenericBodyValidation__m_getFormData_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def GenericBodyValidation__m_getFormData_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         GenericBodyValidation__uset_body(this, jm_get_1__hS(l_hashMap, jgetf_NAME(BodyData__s_getInstance_0())))
         if ((jexc != 0l)) {
@@ -199,13 +199,13 @@ return 0l
 def GenericBodyValidation__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def GenericBodyValidation__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def GenericBodyValidation__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }
-def GenericBodyValidation__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def GenericBodyValidation__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(BodyData__s_getInstance_0()), GenericBodyValidation__uget_body(this))
+        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(BodyData__s_getInstance_0()), GenericBodyValidation__uget_body(this))
         if ((jexc != 0l)) {
 return 0l
 }

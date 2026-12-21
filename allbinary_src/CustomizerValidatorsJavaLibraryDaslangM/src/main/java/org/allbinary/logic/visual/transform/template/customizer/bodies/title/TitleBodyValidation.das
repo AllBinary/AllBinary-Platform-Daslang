@@ -85,7 +85,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            TitleBodyValidation__uset_body(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_aBodyValueNode))
+            TitleBodyValidation__uset_body(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_aBodyValueNode))
             if ((jexc != 0l)) {
 break
 }
@@ -134,7 +134,7 @@ def TitleBodyValidation__init_b_1(var this : int64; var p_hashMap : int64) : int
 return 0l
 }
         }
-        jm_getFormData_1__hO(this, l_hashMap)
+        jm_getFormData_1__hO__xHashMap(this, l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -149,7 +149,7 @@ def TitleBodyValidation__new_b_1(var p_hashMap : int64) : int64 {
     }
     return this
 }
-def TitleBodyValidation__m_getFormData_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def TitleBodyValidation__m_getFormData_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         TitleBodyValidation__uset_body(this, jm_get_1__hS(l_hashMap, jgetf_NAME(BodyData__s_getInstance_0())))
         if ((jexc != 0l)) {
@@ -245,11 +245,11 @@ return 0l
 def TitleBodyValidation__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def TitleBodyValidation__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def TitleBodyValidation__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }
-def TitleBodyValidation__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def TitleBodyValidation__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
             jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jr_concat(jr_str("Title Body: "), TitleBodyValidation__uget_body(this)), this, jr_str("toXmlNode(document)"))
@@ -257,11 +257,11 @@ def TitleBodyValidation__m_toXmlNode_1__pO(var this : int64; var p_document : in
 return 0l
 }
         }
-        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(BodyData__s_getInstance_0()), TitleBodyValidation__uget_body(this))
+        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(BodyData__s_getInstance_0()), TitleBodyValidation__uget_body(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(TitleBodyValidation__uget_titleValidation(this), l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(TitleBodyValidation__uget_titleValidation(this), l_document))
         if ((jexc != 0l)) {
 return 0l
 }

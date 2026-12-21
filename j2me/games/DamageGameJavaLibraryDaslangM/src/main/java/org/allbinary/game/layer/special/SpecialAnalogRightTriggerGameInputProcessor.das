@@ -30,11 +30,11 @@ def SpecialAnalogRightTriggerGameInputProcessor__new_1(var p_collidableDestroyab
     }
     return this
 }
-def SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64; var p_yAnalogValue : int64) : int64 {
+def SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64; var p_yAnalogValue : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
     var l_yAnalogValue : int64 = p_yAnalogValue
-        jm_rightTrigger_3__hOOI(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
+        jm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue)
         if ((jexc != 0l)) {
 return 0l
 }

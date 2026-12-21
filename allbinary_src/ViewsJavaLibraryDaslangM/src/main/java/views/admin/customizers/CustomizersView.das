@@ -43,7 +43,7 @@ def CustomizersView__new_1(var p_transformInfoInterface : int64) : int64 {
     }
     return this
 }
-def CustomizersView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def CustomizersView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_node : int64 = jm_createElement_1__hS(l_document, TransformTemplateCustomizersData__sget_NAME())
@@ -88,7 +88,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            Arrays__s_sort_2__hAO(l_objectArray, StringComparator__new_0())
+            Arrays__s_sort_2__hAO__xAnyA_StringComparator(l_objectArray, StringComparator__new_0())
             if ((jexc != 0l)) {
 break
 }
@@ -107,11 +107,11 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_viewNameNode : int64 = ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName_d1, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName_d1, jm_getStoreName_0(jm_getWeblisketSession_0(this))))
+                var l_viewNameNode : int64 = ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName_d1, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName_d1, jm_getStoreName_0(jm_getWeblisketSession_0(this))))
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hO(l_node, l_viewNameNode)
+                jm_appendChild_1__hO__xNode(l_node, l_viewNameNode)
                 if ((jexc != 0l)) {
 break
 }
@@ -139,7 +139,7 @@ return 0l
     return 0l
 }
 def CustomizersView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

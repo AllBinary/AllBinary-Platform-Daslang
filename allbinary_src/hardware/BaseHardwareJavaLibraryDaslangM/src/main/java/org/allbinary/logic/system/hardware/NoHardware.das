@@ -50,11 +50,11 @@ def NoHardware__m_getComponent_1__pI(var this : int64; var p_index : int64) : in
 def NoHardware__m_toString_0(var this : int64) : int64 {
         return jr_str("No Hardware")
 }
-def NoHardware__m_compareTo_1__pO(var this : int64; var p_hardwareInterface : int64) : int64 {
+def NoHardware__m_compareTo_1__pO__xHardwareInterface(var this : int64; var p_hardwareInterface : int64) : int64 {
     var l_hardwareInterface : int64 = p_hardwareInterface
         return 1l
 }
-def NoHardware__m_difference_1__pO(var this : int64; var p_hardwareInterface : int64) : int64 {
+def NoHardware__m_difference_1__pO__xHardwareInterface(var this : int64; var p_hardwareInterface : int64) : int64 {
     var l_hardwareInterface : int64 = p_hardwareInterface
         return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
 }

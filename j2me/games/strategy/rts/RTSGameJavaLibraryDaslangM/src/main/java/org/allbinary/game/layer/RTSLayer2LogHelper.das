@@ -43,38 +43,38 @@ def RTSLayer2LogHelper__s_getInstance_0() : int64 {
     RTSLayer2LogHelper__clinit()
         return RTSLayer2LogHelper__sget_instance()
 }
-def RTSLayer2LogHelper__m_steeringUp_1__pO(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
+def RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
     var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
     return 0l
 }
-def RTSLayer2LogHelper__m_steeringFireOrStop_1__pO(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
+def RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
     var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
     return 0l
 }
-def RTSLayer2LogHelper__m_buildingAbove_1__pO(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
+def RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
     var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
     return 0l
 }
-def RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI(var this : int64; var p_pathFindingLayerInterface : int64; var p_angle : int64) : int64 {
-    var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
-    var l_angle : int64 = p_angle
-    return 0l
-}
-def RTSLayer2LogHelper__m_buildingChaseRight_2__pOI(var this : int64; var p_pathFindingLayerInterface : int64; var p_angle : int64) : int64 {
+def RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int(var this : int64; var p_pathFindingLayerInterface : int64; var p_angle : int64) : int64 {
     var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
     var l_angle : int64 = p_angle
     return 0l
 }
-def RTSLayer2LogHelper__m_buildingDown_1__pO(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
-    var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
-    return 0l
-}
-def RTSLayer2LogHelper__m_buildingChaseDown_2__pOI(var this : int64; var p_pathFindingLayerInterface : int64; var p_angle : int64) : int64 {
+def RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int(var this : int64; var p_pathFindingLayerInterface : int64; var p_angle : int64) : int64 {
     var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
     var l_angle : int64 = p_angle
     return 0l
 }
-def RTSLayer2LogHelper__m_buildingChaseUp_2__pOI(var this : int64; var p_pathFindingLayerInterface : int64; var p_angle : int64) : int64 {
+def RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface(var this : int64; var p_pathFindingLayerInterface : int64) : int64 {
+    var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
+    return 0l
+}
+def RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int(var this : int64; var p_pathFindingLayerInterface : int64; var p_angle : int64) : int64 {
+    var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
+    var l_angle : int64 = p_angle
+    return 0l
+}
+def RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int(var this : int64; var p_pathFindingLayerInterface : int64; var p_angle : int64) : int64 {
     var l_pathFindingLayerInterface : int64 = p_pathFindingLayerInterface
     var l_angle : int64 = p_angle
     return 0l

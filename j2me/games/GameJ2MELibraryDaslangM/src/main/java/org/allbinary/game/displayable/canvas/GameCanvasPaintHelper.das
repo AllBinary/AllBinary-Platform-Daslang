@@ -35,9 +35,9 @@ def GameCanvasPaintHelper__new_1(var p_gameCanvas : int64) : int64 {
 def GameCanvasPaintHelper__m_process_0(var this : int64) : int64 {
     return 0l
 }
-def GameCanvasPaintHelper__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def GameCanvasPaintHelper__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_draw_1__hO(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics)
+        jm_draw_1__hO__xGraphics(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

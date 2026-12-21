@@ -102,9 +102,9 @@ def GenericProfileDataWorkerType__m_setName_1__pS(var this : int64; var p_name :
         GenericProfileDataWorkerType__uset_name(this, l_name)
     return 0l
 }
-def GenericProfileDataWorkerType__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this))
+        var l_node : int64 = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -116,7 +116,7 @@ def GenericProfileDataWorkerType__m_toString_0(var this : int64) : int64 {
 def GenericProfileDataWorkerType__s_getInstance_1__pO(var p_node : int64) : int64 {
     GenericProfileDataWorkerType__clinit()
     var l_node : int64 = p_node
-        var l_name : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
+        var l_name : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)
         if ((jexc != 0l)) {
 return 0l
 }

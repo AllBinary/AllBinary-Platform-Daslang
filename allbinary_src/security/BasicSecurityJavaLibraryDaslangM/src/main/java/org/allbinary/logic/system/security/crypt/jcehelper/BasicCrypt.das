@@ -62,10 +62,10 @@ def BasicCrypt__new_1(var p_keyAsString : int64) : int64 {
     }
     return this
 }
-def BasicCrypt__m_encrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def BasicCrypt__m_encrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         while (true) {
-            return jm_mutilate_1__hA(this, l_array)
+            return jm_mutilate_1__hA__xbyteA(this, l_array)
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc
@@ -81,10 +81,10 @@ return 0l
 }
     return 0l
 }
-def BasicCrypt__m_decrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def BasicCrypt__m_decrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         while (true) {
-            return jm_mutilate_1__hA(this, l_array)
+            return jm_mutilate_1__hA__xbyteA(this, l_array)
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc
@@ -100,7 +100,7 @@ return 0l
 }
     return 0l
 }
-def BasicCrypt__m_mutilate_1__pA(var this : int64; var p_array : int64) : int64 {
+def BasicCrypt__m_mutilate_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         var l_value : int64 = 0l
         {
@@ -118,7 +118,7 @@ def BasicCrypt__m_mutilate_1__pA(var this : int64; var p_array : int64) : int64 
             if ((jexc != 0l)) {
 break
 }
-            l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value)
+            l_array = jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(this), l_array, l_value)
             if ((jexc != 0l)) {
 break
 }

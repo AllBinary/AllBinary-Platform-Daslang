@@ -29,7 +29,7 @@ def NoZBasicConstantVelocityMovement__init_2(var this : int64; var p_basicDecima
         return 0l
     }
     NoZBasicConstantVelocityMovement__initFields(this)
-        jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal)
+        jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -45,7 +45,7 @@ def NoZBasicConstantVelocityMovement__new_2(var p_basicDecimal : int64; var p_ve
     }
     return this
 }
-def NoZBasicConstantVelocityMovement__m_init_3__pOII(var this : int64; var p_speedBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
+def NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(var this : int64; var p_speedBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
     var l_speedBasicDecimal : int64 = p_speedBasicDecimal
     var l_angle : int64 = p_angle
     var l_otherAngle : int64 = p_otherAngle
@@ -60,7 +60,7 @@ return 0l
 }
     return 0l
 }
-def NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(var this : int64; var p_layer : int64; var p_radius : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
+def NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(var this : int64; var p_layer : int64; var p_radius : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
     var l_layer : int64 = p_layer
     var l_radius : int64 = p_radius
     var l_angle : int64 = p_angle
@@ -83,7 +83,7 @@ return 0l
 }
     return 0l
 }
-def NoZBasicConstantVelocityMovement__m_process_1__pO(var this : int64; var p_layer : int64) : int64 {
+def NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(var this : int64; var p_layer : int64) : int64 {
     var l_layer : int64 = p_layer
         jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), 0l)
         if ((jexc != 0l)) {
@@ -104,12 +104,12 @@ return 0l
 def NoZBasicConstantVelocityMovement__m_getVelocityProperties_0(var this : int64) : int64 {
         return NoZBasicConstantVelocityMovement__uget_velocityProperties(this)
 }
-def NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO(var this : int64; var p_velocityProperties : int64) : int64 {
+def NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties(var this : int64; var p_velocityProperties : int64) : int64 {
     var l_velocityProperties : int64 = p_velocityProperties
         NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties)
     return 0l
 }
-def NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(var this : int64; var p_speedBasicDecimal : int64) : int64 {
+def NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal(var this : int64; var p_speedBasicDecimal : int64) : int64 {
     var l_speedBasicDecimal : int64 = p_speedBasicDecimal
         NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal)
     return 0l

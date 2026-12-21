@@ -44,7 +44,7 @@ def VectorAnimationUtil__new_0() : int64 {
     }
     return this
 }
-def VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI(var this : int64; var p_vector : int64; var p_pointsPerFrame : int64) : int64 {
+def VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int(var this : int64; var p_vector : int64; var p_pointsPerFrame : int64) : int64 {
     var l_vector : int64 = p_vector
     var l_pointsPerFrame : int64 = p_pointsPerFrame
         var l_size : int64 = jm_size_0(l_vector)
@@ -72,7 +72,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
             if ((jexc != 0l)) {
 break
 }
@@ -107,7 +107,7 @@ return 0l
 }
         return l_points
 }
-def VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(var this : int64; var p_vector : int64) : int64 {
+def VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList(var this : int64; var p_vector : int64) : int64 {
     var l_vector : int64 = p_vector
         var l_size : int64 = jm_size_0(l_vector)
         if ((jexc != 0l)) {
@@ -134,7 +134,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
             if ((jexc != 0l)) {
 break
 }
@@ -173,7 +173,7 @@ return 0l
 }
         return l_points
 }
-def VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(var this : int64; var p_list : int64) : int64 {
+def VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_points : int64 = jr_newArray2(jm_size_0(l_list), 2l)
         if ((jexc != 0l)) {

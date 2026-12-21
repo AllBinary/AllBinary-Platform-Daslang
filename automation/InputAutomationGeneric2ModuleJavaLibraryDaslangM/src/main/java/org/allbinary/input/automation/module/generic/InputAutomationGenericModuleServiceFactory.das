@@ -43,7 +43,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_setInputAutomationModuleInterfaceArray_1__hA(this, l_inputAutomationModuleInterfaceArray)
+            jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA(this, l_inputAutomationModuleInterfaceArray)
             if ((jexc != 0l)) {
 break
 }

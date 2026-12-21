@@ -78,7 +78,7 @@ def RaceTrackGeographicMapCellTypeFactory__m_getEndType_0(var this : int64) : in
 def RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0(var this : int64) : int64 {
         return jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this))
 }
-def RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO(var this : int64; var p_cellType : int64) : int64 {
+def RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(var this : int64; var p_cellType : int64) : int64 {
     var l_cellType : int64 = p_cellType
         if (jt(jb((jt(jb((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this)))) && jt(jb((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(this)))))))) {
             return 1l

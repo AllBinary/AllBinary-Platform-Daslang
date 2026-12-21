@@ -60,23 +60,23 @@ def PathFindingInfo__m_getEndPathFindingNodeList_0(var this : int64) : int64 {
 def PathFindingInfo__m_getPathFinder_0(var this : int64) : int64 {
         return PathFindingInfo__uget_pathFinder(this)
 }
-def PathFindingInfo__m_addStartPathFindingNode_1__pO(var this : int64; var p_startPathFindingNode : int64) : int64 {
+def PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode(var this : int64; var p_startPathFindingNode : int64) : int64 {
     var l_startPathFindingNode : int64 = p_startPathFindingNode
-        jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
+        jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PathFindingInfo__m_addEndPathFindingNode_1__pO(var this : int64; var p_endPathFindingNode : int64) : int64 {
+def PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode(var this : int64; var p_endPathFindingNode : int64) : int64 {
     var l_endPathFindingNode : int64 = p_endPathFindingNode
-        jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
+        jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PathFindingInfo__m_setPathFinder_1__pO(var this : int64; var p_pathFinder : int64) : int64 {
+def PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase(var this : int64; var p_pathFinder : int64) : int64 {
     var l_pathFinder : int64 = p_pathFinder
         PathFindingInfo__uset_pathFinder(this, l_pathFinder)
     return 0l

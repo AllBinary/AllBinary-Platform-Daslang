@@ -68,7 +68,7 @@ def PointsDomUtil__s_getInstance_0() : int64 {
     PointsDomUtil__clinit()
         return PointsDomUtil__sget_instance()
 }
-def PointsDomUtil__m_toDom_2__pOO(var this : int64; var p_canvasDom : int64; var p_pointVector : int64) : int64 {
+def PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList(var this : int64; var p_canvasDom : int64; var p_pointVector : int64) : int64 {
     var l_canvasDom : int64 = p_canvasDom
     var l_pointVector : int64 = p_pointVector
         var l_tempPointVector : int64 = jm_doTransforms_3__hOOU(PointsUtil__s_getInstance_0(), l_pointVector, Double__new_1(jm_getAngle_0(l_canvasDom)), jm_createXY_2__hUU(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom))))
@@ -118,41 +118,41 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_pointOneNode : int64 = jm_getPointNode_2__hOS(this, l_firstPoint, PointsDomUtil__uget_POINTONE(this))
+            var l_pointOneNode : int64 = jm_getPointNode_2__hOS__xGPoint_String(this, l_firstPoint, PointsDomUtil__uget_POINTONE(this))
             if ((jexc != 0l)) {
 break
 }
-            var l_pointTwoNode : int64 = jm_getPointNode_2__hOS(this, l_secondPoint, PointsDomUtil__uget_POINTTWO(this))
+            var l_pointTwoNode : int64 = jm_getPointNode_2__hOS__xGPoint_String(this, l_secondPoint, PointsDomUtil__uget_POINTTWO(this))
             if ((jexc != 0l)) {
 break
 }
-            var l_rotatedPointOneNode : int64 = jm_getPointNode_2__hOS(this, l_rotatedFirstPoint, PointsDomUtil__uget_ROTATEDPOINTONE(this))
+            var l_rotatedPointOneNode : int64 = jm_getPointNode_2__hOS__xGPoint_String(this, l_rotatedFirstPoint, PointsDomUtil__uget_ROTATEDPOINTONE(this))
             if ((jexc != 0l)) {
 break
 }
-            var l_rotatedPointTwoNode : int64 = jm_getPointNode_2__hOS(this, l_rotatedSecondPoint, PointsDomUtil__uget_ROTATEDPOINTTWO(this))
+            var l_rotatedPointTwoNode : int64 = jm_getPointNode_2__hOS__xGPoint_String(this, l_rotatedSecondPoint, PointsDomUtil__uget_ROTATEDPOINTTWO(this))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_lineNode, l_pointOneNode)
+            jm_appendChild_1__hO__xNode(l_lineNode, l_pointOneNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_lineNode, l_pointTwoNode)
+            jm_appendChild_1__hO__xNode(l_lineNode, l_pointTwoNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_lineNode, l_rotatedPointOneNode)
+            jm_appendChild_1__hO__xNode(l_lineNode, l_rotatedPointOneNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_lineNode, l_rotatedPointTwoNode)
+            jm_appendChild_1__hO__xNode(l_lineNode, l_rotatedPointTwoNode)
             if ((jexc != 0l)) {
 break
 }
             l_firstPoint = l_secondPoint
             l_rotatedFirstPoint = l_rotatedSecondPoint
-            jm_appendChild_1__hO(l_linesNode, l_lineNode)
+            jm_appendChild_1__hO__xNode(l_linesNode, l_lineNode)
             if ((jexc != 0l)) {
 break
 }
@@ -163,7 +163,7 @@ return 0l
 }
         return l_linesNode
 }
-def PointsDomUtil__m_getPointNode_2__pOS(var this : int64; var p_point : int64; var p_pointName : int64) : int64 {
+def PointsDomUtil__m_getPointNode_2__pOS__xGPoint_String(var this : int64; var p_point : int64; var p_pointName : int64) : int64 {
     var l_point : int64 = p_point
     var l_pointName : int64 = p_pointName
         var l_document : int64 = WorkAreaJPanel__s_getDocument_0()
@@ -182,7 +182,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_xNode, l_xTextNode)
+        jm_appendChild_1__hO__xNode(l_xNode, l_xTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -194,15 +194,15 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_yNode, l_yTextNode)
+        jm_appendChild_1__hO__xNode(l_yNode, l_yTextNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_pointNode, l_xNode)
+        jm_appendChild_1__hO__xNode(l_pointNode, l_xNode)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_pointNode, l_yNode)
+        jm_appendChild_1__hO__xNode(l_pointNode, l_yNode)
         if ((jexc != 0l)) {
 return 0l
 }

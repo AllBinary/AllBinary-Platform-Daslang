@@ -46,7 +46,7 @@ def InputAutomationModuleConfiguration__init_2(var this : int64; var p_abeClient
         return 0l
     }
     InputAutomationModuleConfiguration__initFields(this)
-        jm_init_2__hOO(this, l_abeClientInformation, l_node)
+        jm_init_2__hOO__xAbeClientInformationInterface_Node(this, l_abeClientInformation, l_node)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -78,7 +78,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_1__hO(this, l_abeClientInformation)
+        jm_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -100,7 +100,7 @@ def InputAutomationModuleConfiguration__init_1(var this : int64; var p_inputAuto
         return 0l
     }
     InputAutomationModuleConfiguration__initFields(this)
-        jm_setInputAutomationModuleInterface_1__hO(this, l_inputAutomationModuleInterface)
+        jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this, l_inputAutomationModuleInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -119,7 +119,7 @@ def InputAutomationModuleConfiguration__new_1(var p_inputAutomationModuleInterfa
     }
     return this
 }
-def InputAutomationModuleConfiguration__m_init_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_node : int64) : int64 {
+def InputAutomationModuleConfiguration__m_init_2__pOO__xAbeClientInformationInterface_Node(var this : int64; var p_abeClientInformation : int64; var p_node : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_node : int64 = p_node
         var l_nodeList : int64 = jm_getChildNodes_0(l_node)
@@ -127,16 +127,16 @@ def InputAutomationModuleConfiguration__m_init_2__pOO(var this : int64; var p_ab
 return 0l
 }
         if (jt(jb((l_nodeList != 0l)))) {
-            var l_classNameNode : int64 = DomSearchHelper__s_getNode_2__hSO(DynamicObjectData__sget_NAME(), l_nodeList)
+            var l_classNameNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(DynamicObjectData__sget_NAME(), l_nodeList)
             if ((jexc != 0l)) {
 return 0l
 }
             if (jt(jb((l_classNameNode != 0l)))) {
-                jm_setClassName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode))
+                jm_setClassName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode))
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_init_1__hO(this, l_abeClientInformation)
+                jm_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -154,7 +154,7 @@ return 0l
         }
     return 0l
 }
-def InputAutomationModuleConfiguration__m_init_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         while (true) {
             jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str("Name: "), InputAutomationModuleConfiguration__u_getName_0(this)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this)))
@@ -165,7 +165,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_setInputAutomationModuleInterface_1__hO(this, jm_getInstance_2__hOO(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this)))
+            jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this, jm_getInstance_2__hOO(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this)))
             if ((jexc != 0l)) {
 break
 }
@@ -188,7 +188,7 @@ return 0l
 }
     return 0l
 }
-def InputAutomationModuleConfiguration__m_toDomNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def InputAutomationModuleConfiguration__m_toDomNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, InputAutomationModuleData__sget_NAME())
         if ((jexc != 0l)) {
@@ -198,7 +198,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_node, l_classNameNode)
+        jm_appendChild_1__hO__xNode(l_node, l_classNameNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -231,7 +231,7 @@ return 0l
 def InputAutomationModuleConfiguration__m_getInputAutomationModuleInterface_0(var this : int64) : int64 {
         return InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this)
 }
-def InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO(var this : int64; var p_inputAutomationModuleInterface : int64) : int64 {
+def InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO__xInputAutomationModuleFactoryInterface(var this : int64; var p_inputAutomationModuleInterface : int64) : int64 {
     var l_inputAutomationModuleInterface : int64 = p_inputAutomationModuleInterface
         jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str("InputAutomationModuleFactoryInterface : "), jr_strOf(l_inputAutomationModuleInterface)), this, jr_str("setInputAutomationModuleInterface"))
         if ((jexc != 0l)) {

@@ -32,7 +32,7 @@ def MultipartRequestParamForwardHelper__init_5(var this : int64; var p_parentHel
         MultipartRequestParamForwardHelper__uset_page(this, l_page)
         MultipartRequestParamForwardHelper__uset_command(this, l_command)
         MultipartRequestParamForwardHelper__uset_paramVector(this, l_paramVector)
-        MultipartRequestParamForwardHelper__uset_requestMapInterface(this, jm_getRequestMapInterface_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag))
+        MultipartRequestParamForwardHelper__uset_requestMapInterface(this, jm_getRequestMapInterface_1__hO__xHelperTag(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag))
         if ((jexc != 0l)) {
 return 0l
 }

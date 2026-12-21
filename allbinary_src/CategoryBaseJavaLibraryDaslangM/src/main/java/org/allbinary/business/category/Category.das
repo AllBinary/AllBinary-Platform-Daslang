@@ -184,17 +184,17 @@ return 0l
 def Category__m_getPath_0(var this : int64) : int64 {
         return jm_getPath_1__hO(Category__uget_categoryPropertiesInterface(this), Category__uget_categoryHierarchyInterface(this))
 }
-def Category__m_addChildProperty_1__pO(var this : int64; var p_categoryPropertiesInterface : int64) : int64 {
+def Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface(var this : int64; var p_categoryPropertiesInterface : int64) : int64 {
     var l_categoryPropertiesInterface : int64 = p_categoryPropertiesInterface
         jm_add_1__hO(Category__uget_typeVector(this), Category__uget_PROPERTIES(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_add_1__hO(Category__uget_childCategoryVector(this), l_categoryPropertiesInterface)
+        return jm_add_1__hO__xCategoryPropertiesInterface(Category__uget_childCategoryVector(this), l_categoryPropertiesInterface)
 }
-def Category__m_addChild_1__pO(var this : int64; var p_categoryInterface : int64) : int64 {
+def Category__m_addChild_1__pO__xCategoryInterface(var this : int64; var p_categoryInterface : int64) : int64 {
     var l_categoryInterface : int64 = p_categoryInterface
-        jm_removeDuplicateChild_1__hO(this, l_categoryInterface)
+        jm_removeDuplicateChild_1__hO__xCategoryInterface(this, l_categoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -216,7 +216,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setHierarchy_1__hO(l_categoryInterface, l_childCategoryHierarchyInterface)
+        jm_setHierarchy_1__hO__xCategoryHierarchyInterface(l_categoryInterface, l_childCategoryHierarchyInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -224,12 +224,12 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_add_1__hO(Category__uget_childCategoryVector(this), l_categoryInterface)
+        return jm_add_1__hO__xCategoryInterface(Category__uget_childCategoryVector(this), l_categoryInterface)
 }
 def Category__m_getChildNodes_0(var this : int64) : int64 {
         return Category__uget_childCategoryVector(this)
 }
-def Category__m_removeChild_1__pO(var this : int64; var p_categoryInterface : int64) : int64 {
+def Category__m_removeChild_1__pO__xCategoryInterface(var this : int64; var p_categoryInterface : int64) : int64 {
     var l_categoryInterface : int64 = p_categoryInterface
         var l_removalVector : int64 = BasicArrayListD__new_0()
         if ((jexc != 0l)) {
@@ -258,7 +258,7 @@ break
 }
                 var l_currentCategoryInterface : int64 = l_anyType
                 if (jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_currentCategoryInterface)), jm_getValue_0(jm_getProperties_0(l_categoryInterface))) == 0l)))) {
-                    jm_add_1__hO(l_removalVector, l_currentCategoryInterface)
+                    jm_add_1__hO__xCategoryInterface(l_removalVector, l_currentCategoryInterface)
                     if ((jexc != 0l)) {
 break
 }
@@ -270,13 +270,13 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_removal_1__hO(this, l_removalVector)
+        jm_removal_1__hO__xBasicArrayList(this, l_removalVector)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_bool_return
 }
-def Category__m_removal_1__pO(var this : int64; var p_removalVector : int64) : int64 {
+def Category__m_removal_1__pO__xBasicArrayList(var this : int64; var p_removalVector : int64) : int64 {
     var l_removalVector : int64 = p_removalVector
         var l_removalSize : int64 = jm_size_0(l_removalVector)
         if ((jexc != 0l)) {
@@ -297,7 +297,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_objectIndex : int64 = jm_indexOf_1__hO(Category__uget_childCategoryVector(this), l_anyType)
+            var l_objectIndex : int64 = jm_indexOf_1__hO__xAny(Category__uget_childCategoryVector(this), l_anyType)
             if ((jexc != 0l)) {
 break
 }
@@ -316,7 +316,7 @@ return 0l
 }
     return 0l
 }
-def Category__m_removeDuplicateChild_1__pO(var this : int64; var p_categoryInterface : int64) : int64 {
+def Category__m_removeDuplicateChild_1__pO__xCategoryInterface(var this : int64; var p_categoryInterface : int64) : int64 {
     var l_categoryInterface : int64 = p_categoryInterface
         var l_removalVector : int64 = BasicArrayListD__new_0()
         if ((jexc != 0l)) {
@@ -345,7 +345,7 @@ break
             if (jt(jb((Category__uget_PROPERTIES(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index))))) {
                 var l_categoryPropertiesInterface : int64 = l_anyType
                 if (jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) == 0l)))) {
-                    jm_add_1__hO(l_removalVector, l_categoryPropertiesInterface)
+                    jm_add_1__hO__xCategoryPropertiesInterface(l_removalVector, l_categoryPropertiesInterface)
                     if ((jexc != 0l)) {
 break
 }
@@ -359,7 +359,7 @@ break
 break
 }
                 if (jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface_d1)) == 0l)))) {
-                    jm_add_1__hO(l_removalVector, l_existingCategoryInterface)
+                    jm_add_1__hO__xCategoryInterface(l_removalVector, l_existingCategoryInterface)
                     if ((jexc != 0l)) {
 break
 }
@@ -372,7 +372,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_removal_1__hO(this, l_removalVector)
+        jm_removal_1__hO__xBasicArrayList(this, l_removalVector)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -395,7 +395,7 @@ return 0l
 def Category__m_getProperties_0(var this : int64) : int64 {
         return Category__uget_categoryPropertiesInterface(this)
 }
-def Category__m_setProperties_1__pO(var this : int64; var p_categoryPropertiesInterface : int64) : int64 {
+def Category__m_setProperties_1__pO__xCategoryPropertiesInterface(var this : int64; var p_categoryPropertiesInterface : int64) : int64 {
     var l_categoryPropertiesInterface : int64 = p_categoryPropertiesInterface
         Category__uset_categoryPropertiesInterface(this, l_categoryPropertiesInterface)
     return 0l
@@ -403,7 +403,7 @@ def Category__m_setProperties_1__pO(var this : int64; var p_categoryPropertiesIn
 def Category__m_getHierarchy_0(var this : int64) : int64 {
         return Category__uget_categoryHierarchyInterface(this)
 }
-def Category__m_setHierarchy_1__pO(var this : int64; var p_categoryHierarchyInterface : int64) : int64 {
+def Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface(var this : int64; var p_categoryHierarchyInterface : int64) : int64 {
     var l_categoryHierarchyInterface : int64 = p_categoryHierarchyInterface
         Category__uset_categoryHierarchyInterface(this, l_categoryHierarchyInterface)
     return 0l
@@ -452,7 +452,7 @@ return 0l
 def Category__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def Category__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def Category__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

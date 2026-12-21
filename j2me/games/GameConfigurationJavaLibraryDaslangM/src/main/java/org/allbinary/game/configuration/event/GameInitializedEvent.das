@@ -47,7 +47,7 @@ return 0l
 def GameInitializedEvent__m_getLevel_0(var this : int64) : int64 {
         return GameInitializedEvent__uget_level(this)
 }
-def GameInitializedEvent__m_setResourceLoadingLevel_1__pO(var this : int64; var p_resourceLoadingLevel : int64) : int64 {
+def GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel(var this : int64; var p_resourceLoadingLevel : int64) : int64 {
     var l_resourceLoadingLevel : int64 = p_resourceLoadingLevel
         GameInitializedEvent__uset_resourceLoadingLevel(this, l_resourceLoadingLevel)
         GameInitializedEvent__uset_level(this, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this)))

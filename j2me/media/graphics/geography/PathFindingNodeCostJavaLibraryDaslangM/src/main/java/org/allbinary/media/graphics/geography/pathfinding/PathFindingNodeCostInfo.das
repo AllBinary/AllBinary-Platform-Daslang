@@ -72,7 +72,7 @@ def PathFindingNodeCostInfo__m_addCostFromStart_1__pL(var this : int64; var p_co
         PathFindingNodeCostInfo__uset_costFromStartP(this, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this), l_cost))
     return 0l
 }
-def PathFindingNodeCostInfo__m_compareTo_1__pO(var this : int64; var p_pathFindingNodeCostInfo : int64) : int64 {
+def PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo(var this : int64; var p_pathFindingNodeCostInfo : int64) : int64 {
     var l_pathFindingNodeCostInfo : int64 = p_pathFindingNodeCostInfo
         if (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) < jgetf_totalCostP(l_pathFindingNodeCostInfo))))) {
             return ((-1l))

@@ -37,7 +37,7 @@ def TileLayerItem__new_6(var p_label : int64; var p_tiledLayer : int64; var p_la
     }
     return this
 }
-def TileLayerItem__m_setOwner_1__pO(var this : int64; var p_owner : int64) : int64 {
+def TileLayerItem__m_setOwner_1__pO__xScreen(var this : int64; var p_owner : int64) : int64 {
     var l_owner : int64 = p_owner
     return 0l
 }
@@ -61,7 +61,7 @@ def TileLayerItem__m_getPrefContentWidth_1__pI(var this : int64; var p_height : 
     var l_height : int64 = p_height
         return jm_getWidth_0(TileLayerItem__uget_tiledLayer(this))
 }
-def TileLayerItem__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -69,13 +69,13 @@ def TileLayerItem__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; v
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this), l_graphics)
+        jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def TileLayerItem__m_paintUnselected_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y

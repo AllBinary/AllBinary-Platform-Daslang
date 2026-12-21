@@ -43,12 +43,12 @@ def AbTransformer__new_1(var p_transformInfoInterface : int64) : int64 {
 def AbTransformer__m_getTransformInfoInterface_0(var this : int64) : int64 {
         return AbTransformer__uget_transformInfoInterface(this)
 }
-def AbTransformer__m_setInputStream_1__pO(var this : int64; var p_inputStream : int64) : int64 {
+def AbTransformer__m_setInputStream_1__pO__xInputStream(var this : int64; var p_inputStream : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
         AbTransformer__uset_inputStream(this, l_inputStream)
     return 0l
 }
-def AbTransformer__m_setURIResolver_1__pO(var this : int64; var p_uriResolver : int64) : int64 {
+def AbTransformer__m_setURIResolver_1__pO__xURIResolver(var this : int64; var p_uriResolver : int64) : int64 {
     var l_uriResolver : int64 = p_uriResolver
         AbTransformer__uset_uriResolver(this, l_uriResolver)
     return 0l

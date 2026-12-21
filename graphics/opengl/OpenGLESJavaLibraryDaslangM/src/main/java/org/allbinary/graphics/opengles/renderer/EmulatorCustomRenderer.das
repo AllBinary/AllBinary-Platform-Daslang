@@ -41,7 +41,7 @@ def EmulatorCustomRenderer__new_0() : int64 {
     }
     return this
 }
-def EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(var this : int64; var p_gl : int64; var p_eglConfig : int64) : int64 {
+def EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(var this : int64; var p_gl : int64; var p_eglConfig : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_eglConfig : int64 = p_eglConfig
         jm_putF_3__hSOS(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)))

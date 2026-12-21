@@ -65,7 +65,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_colorCacheable : int64 = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger)
+            var l_colorCacheable : int64 = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger)
             if ((jexc != 0l)) {
 break
 }

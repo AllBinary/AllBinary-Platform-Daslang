@@ -33,7 +33,7 @@ def TransformInfoObjectConfigAndManipulatorFactoryBase__new_0() : int64 {
     }
     return this
 }
-def TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_objectConfigFileAbPath : int64) : int64 {
+def TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_objectConfigFileAbPath : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
     var l_objectConfigFileAbPath : int64 = p_objectConfigFileAbPath
@@ -43,7 +43,7 @@ return 0l
 }
     return 0l
 }
-def TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64) : int64 {
+def TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         jthrow(RuntimeException__new_0())
@@ -52,7 +52,7 @@ return 0l
 }
     return 0l
 }
-def TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_document : int64) : int64 {
+def TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_document : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
     var l_document : int64 = p_document

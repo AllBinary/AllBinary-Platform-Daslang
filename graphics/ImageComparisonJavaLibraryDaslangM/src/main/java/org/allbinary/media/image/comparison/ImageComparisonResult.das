@@ -101,11 +101,11 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str("1: "), jm_toString_1__hO(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)))
+            jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str("1: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)))
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str("2: "), jm_toString_1__hO(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)))
+            jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str("2: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this)))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -127,9 +127,9 @@ def ImageComparisonResult__m_getMatchingPercent_0(var this : int64) : int64 {
         }
         return ImageComparisonResult__uget_matchingPercent(this)
 }
-def ImageComparisonResult__m_add_1__pO(var this : int64; var p_pixel : int64) : int64 {
+def ImageComparisonResult__m_add_1__pO__xPixelDelta(var this : int64; var p_pixel : int64) : int64 {
     var l_pixel : int64 = p_pixel
-        jm_add_1__hO(ImageComparisonResult__uget_nonMatchingPixelVector(this), l_pixel)
+        jm_add_1__hO__xPixelDelta(ImageComparisonResult__uget_nonMatchingPixelVector(this), l_pixel)
         if ((jexc != 0l)) {
 return 0l
 }

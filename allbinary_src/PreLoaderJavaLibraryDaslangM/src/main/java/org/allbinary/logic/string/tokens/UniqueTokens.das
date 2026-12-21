@@ -130,7 +130,7 @@ def UniqueTokens__new_0() : int64 {
     }
     return this
 }
-def UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(var this : int64; var p_stringVector : int64) : int64 {
+def UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(var this : int64; var p_stringVector : int64) : int64 {
     var l_stringVector : int64 = p_stringVector
         while (true) {
             var l_hashSet : int64 = HashSet__new_0()
@@ -151,7 +151,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_keywordVector : int64 = jm_getTokensFromString_2__hSO(l_tokenizer, l_keywords, BasicArrayListD__new_0())
+                var l_keywordVector : int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_keywords, BasicArrayListD__new_0())
                 if ((jexc != 0l)) {
 break
 }
@@ -189,7 +189,7 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        var l_subKeywordVector : int64 = jm_getTokensFromString_2__hSO(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0())
+                        var l_subKeywordVector : int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0())
                         if ((jexc != 0l)) {
 break
 }
@@ -277,7 +277,7 @@ def UniqueTokens__m_isSpecialCharacter_1__pS(var this : int64; var p_subCleaning
                 if ((!jt(jb((l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this))))))) {
                     break
                 }
-            if (jt(jb((jm_compareTo_1__hO(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) == 0l)))) {
+            if (jt(jb((jm_compareTo_1__hO__xString(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) == 0l)))) {
                 return 1l
             }
             }

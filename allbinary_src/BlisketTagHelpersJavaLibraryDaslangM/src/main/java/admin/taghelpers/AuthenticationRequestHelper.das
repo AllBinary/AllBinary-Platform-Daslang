@@ -141,7 +141,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_update_2__hSO(UserEntityFactory__s_getInstance_0(), l_userName, l_newPasswordHashMap)
+            jm_update_2__hSO__xString_HashMap(UserEntityFactory__s_getInstance_0(), l_userName, l_newPasswordHashMap)
             if ((jexc != 0l)) {
 break
 }
@@ -246,7 +246,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_update_2__hSO(UserEntityFactory__s_getInstance_0(), l_userName, l_newPasswordHashMap)
+                jm_update_2__hSO__xString_HashMap(UserEntityFactory__s_getInstance_0(), l_userName, l_newPasswordHashMap)
                 if ((jexc != 0l)) {
 break
 }
@@ -280,7 +280,7 @@ return 0l
 }
     return 0l
 }
-def AuthenticationRequestHelper__m_isRoleValid_3__pSSO(var this : int64; var p_userName : int64; var p_password : int64; var p_roles : int64) : int64 {
+def AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayList(var this : int64; var p_userName : int64; var p_password : int64; var p_roles : int64) : int64 {
     var l_userName : int64 = p_userName
     var l_password : int64 = p_password
     var l_roles : int64 = p_roles
@@ -322,8 +322,8 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                if (jt(jm_equals_1__hO(jm_getBasicUserRole_0(jm_getRole_0(l_userInterface)), l_nextRole))) {
-                    jm_validateSession_1__hO(l_userInterface, AuthenticationRequestHelper__uget_weblisketSession(this))
+                if (jt(jm_equals_1__hO__xBasicUserRole(jm_getBasicUserRole_0(jm_getRole_0(l_userInterface)), l_nextRole))) {
+                    jm_validateSession_1__hO__xWeblisketSessionInterface(l_userInterface, AuthenticationRequestHelper__uget_weblisketSession(this))
                     if ((jexc != 0l)) {
 break
 }

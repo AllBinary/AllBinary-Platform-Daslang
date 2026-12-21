@@ -28,21 +28,21 @@ def OpenGLVUtilBase__new_0() : int64 {
     }
     return this
 }
-def OpenGLVUtilBase__m_glTexEnvix_4__pOIII(var this : int64; var p_gl : int64; var p_target : int64; var p_pname : int64; var p_param : int64) : int64 {
+def OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int(var this : int64; var p_gl : int64; var p_target : int64; var p_pname : int64; var p_param : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_target : int64 = p_target
     var l_pname : int64 = p_pname
     var l_param : int64 = p_param
     return 0l
 }
-def OpenGLVUtilBase__m_glTexParameterix_4__pOIII(var this : int64; var p_gl : int64; var p_target : int64; var p_pname : int64; var p_param : int64) : int64 {
+def OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int(var this : int64; var p_gl : int64; var p_target : int64; var p_pname : int64; var p_param : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_target : int64 = p_target
     var l_pname : int64 = p_pname
     var l_param : int64 = p_param
     return 0l
 }
-def OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(var this : int64; var p_gl : int64; var p_textureId : int64; var p_target : int64; var p_generateMipMap : int64) : int64 {
+def OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean(var this : int64; var p_gl : int64; var p_textureId : int64; var p_target : int64; var p_generateMipMap : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_textureId : int64 = p_textureId
     var l_target : int64 = p_target

@@ -64,7 +64,7 @@ def CategoryEntity__new_0() : int64 {
     }
     return this
 }
-def CategoryEntity__m_insert_1__pO(var this : int64; var p_category : int64) : int64 {
+def CategoryEntity__m_insert_1__pO__xCategory(var this : int64; var p_category : int64) : int64 {
     var l_category : int64 = p_category
         while (true) {
             var l_categoryVector : int64 = jm_toVector_0(l_category)
@@ -83,7 +83,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -190,9 +190,9 @@ return 0l
 def CategoryEntity__m_createTable_0(var this : int64) : int64 {
         return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this))
 }
-def CategoryEntity__m_update_1__pO(var this : int64; var p_updatedValues : int64) : int64 {
+def CategoryEntity__m_update_1__pO__xHashMap(var this : int64; var p_updatedValues : int64) : int64 {
     var l_updatedValues : int64 = p_updatedValues
-        AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_NAME(CategoryData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(CategoryData__s_getInstance_0())), l_updatedValues)
+        AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_NAME(CategoryData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(CategoryData__s_getInstance_0())), l_updatedValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -201,9 +201,9 @@ return 0l
 def CategoryEntity__m_dropTable_0(var this : int64) : int64 {
         return AbSqlBean__m_dropTable_0(this)
 }
-def CategoryEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def CategoryEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
-        AbSqlBean__m_insert_1__hO(this, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
         if ((jexc != 0l)) {
 return 0l
 }

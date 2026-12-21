@@ -304,7 +304,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_insert_1__hO(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values)
+            jm_insert_1__hO__xBasicArrayList(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -373,7 +373,7 @@ def BasicOptionItemsRequestHelper__m_update_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            jm_update_1__hO(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values)
+            jm_update_1__hO__xHashMap(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values)
             if ((jexc != 0l)) {
 break
 }

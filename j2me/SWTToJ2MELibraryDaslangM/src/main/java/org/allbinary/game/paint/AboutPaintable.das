@@ -68,7 +68,7 @@ def AboutPaintable__new_2(var p_info : int64; var p_developers : int64) : int64 
     }
     return this
 }
-def AboutPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AboutPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -133,9 +133,9 @@ return 0l
 def AboutPaintable__m_getPaintableArrayInstance_0(var this : int64) : int64 {
         return AboutPaintable__uget_paintableArray(this)
 }
-def AboutPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def AboutPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(AboutPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

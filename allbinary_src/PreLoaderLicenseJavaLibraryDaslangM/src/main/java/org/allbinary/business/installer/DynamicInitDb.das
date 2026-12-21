@@ -19,7 +19,7 @@ def DynamicInitDb__init_1(var this : int64; var p_abeClientInformation : int64) 
         return 0l
     }
     DynamicInitDb__initFields(this)
-        jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_1__hO(l_abeClientInformation))
+        jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_1__hO__xAbeClientInformationInterface(l_abeClientInformation))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -42,7 +42,7 @@ def DynamicInitDb__init_2(var this : int64; var p_abeClientInformation : int64; 
         return 0l
     }
     DynamicInitDb__initFields(this)
-        jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_2__hOO(l_abeClientInformation, l_databaseConnectionInfoInterface))
+        jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_2__hOO__xAbeClientInformationInterface_DatabaseConnectionInfoInterface(l_abeClientInformation, l_databaseConnectionInfoInterface))
         if ((jexc != 0l)) {
 return 0l
 }

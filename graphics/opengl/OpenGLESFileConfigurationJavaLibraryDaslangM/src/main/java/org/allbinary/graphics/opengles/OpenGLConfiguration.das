@@ -309,7 +309,7 @@ return 0l
         {
             var jsave_N75197 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
+            jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -402,7 +402,7 @@ return 0l
 }
     return 0l
 }
-def OpenGLConfiguration__m_update_2__pOZ(var this : int64; var p_gameFeature : int64; var p_colorLocked : int64) : int64 {
+def OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(var this : int64; var p_gameFeature : int64; var p_colorLocked : int64) : int64 {
     var l_gameFeature : int64 = p_gameFeature
     var l_colorLocked : int64 = p_colorLocked
         var l_features : int64 = Features__s_getInstance_0()
@@ -415,7 +415,7 @@ return 0l
 }
         var l_modified : int64 = 0l
         if (jt(jb((l_gameFeature == jgetf_OPENGL(l_openGLFeatureFactory))))) {
-            if (jt(jm_isFeature_1__hO(l_features, l_gameFeature))) {
+            if (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))) {
                 if (jt(jnot(jm_isOpenGL_0(this)))) {
                     jm_setOpenGL_1__hZ(this, 1l)
                     if ((jexc != 0l)) {
@@ -434,9 +434,9 @@ return 0l
             }
         }
         if (jt(jb((jt(jb((l_gameFeature == jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)))))))) {
-            if (jt(jm_isFeature_1__hO(l_features, l_gameFeature))) {
+            if (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))) {
                 if (jt(jb((l_gameFeature != jm_getType_0(this))))) {
-                    jm_setType_1__hO(this, l_gameFeature)
+                    jm_setType_1__hO__xOpenGLFeature(this, l_gameFeature)
                     if ((jexc != 0l)) {
 return 0l
 }
@@ -445,9 +445,9 @@ return 0l
             }
         }
         if (jt(jb((jt(jb((jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory))))))) || jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory)))))))) {
-            if (jt(jm_isFeature_1__hO(l_features, l_gameFeature))) {
+            if (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))) {
                 if (jt(jb((jm_getImageColor_0(this) != l_gameFeature)))) {
-                    jm_setImageColor_1__hO(this, l_gameFeature)
+                    jm_setImageColor_1__hO__xOpenGLFeature(this, l_gameFeature)
                     if ((jexc != 0l)) {
 return 0l
 }
@@ -474,9 +474,9 @@ return 0l
             }
         }
         if (jt(jb((jt(jb((jt(jb((l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))))))) || jt(jb((l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory)))))))) {
-            if (jt(jm_isFeature_1__hO(l_features, l_gameFeature))) {
+            if (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))) {
                 if (jt(jb((jm_getColor_0(this) != l_gameFeature)))) {
-                    jm_setColor_1__hO(this, l_gameFeature)
+                    jm_setColor_1__hO__xOpenGLFeature(this, l_gameFeature)
                     if ((jexc != 0l)) {
 return 0l
 }
@@ -485,8 +485,8 @@ return 0l
             }
         }
         if (jt(jb((jt(jb((l_gameFeature == jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory)))))))) {
-            if (jt(jm_isFeature_1__hO(l_features, l_gameFeature))) {
-                jm_setVersionSelector_1__hO(this, l_gameFeature)
+            if (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))) {
+                jm_setVersionSelector_1__hO__xOpenGLFeature(this, l_gameFeature)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -509,7 +509,7 @@ def OpenGLConfiguration__m_setOpenGL_1__pZ(var this : int64; var p_opengl : int6
 def OpenGLConfiguration__m_isOpenGL_0(var this : int64) : int64 {
         return OpenGLConfiguration__uget_opengl(this)
 }
-def OpenGLConfiguration__m_setImageColor_1__pO(var this : int64; var p_imageColor : int64) : int64 {
+def OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(var this : int64; var p_imageColor : int64) : int64 {
     var l_imageColor : int64 = p_imageColor
         OpenGLConfiguration__uset_imageColor(this, l_imageColor)
     return 0l
@@ -517,7 +517,7 @@ def OpenGLConfiguration__m_setImageColor_1__pO(var this : int64; var p_imageColo
 def OpenGLConfiguration__m_getImageColor_0(var this : int64) : int64 {
         return OpenGLConfiguration__uget_imageColor(this)
 }
-def OpenGLConfiguration__m_setColor_1__pO(var this : int64; var p_color : int64) : int64 {
+def OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(var this : int64; var p_color : int64) : int64 {
     var l_color : int64 = p_color
         OpenGLConfiguration__uset_color(this, l_color)
     return 0l
@@ -525,7 +525,7 @@ def OpenGLConfiguration__m_setColor_1__pO(var this : int64; var p_color : int64)
 def OpenGLConfiguration__m_getColor_0(var this : int64) : int64 {
         return OpenGLConfiguration__uget_color(this)
 }
-def OpenGLConfiguration__m_setVersionSelector_1__pO(var this : int64; var p_versionSelector : int64) : int64 {
+def OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(var this : int64; var p_versionSelector : int64) : int64 {
     var l_versionSelector : int64 = p_versionSelector
         OpenGLConfiguration__uset_versionSelector(this, l_versionSelector)
     return 0l
@@ -533,7 +533,7 @@ def OpenGLConfiguration__m_setVersionSelector_1__pO(var this : int64; var p_vers
 def OpenGLConfiguration__m_getVersionSelector_0(var this : int64) : int64 {
         return OpenGLConfiguration__uget_versionSelector(this)
 }
-def OpenGLConfiguration__m_setType_1__pO(var this : int64; var p_type : int64) : int64 {
+def OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(var this : int64; var p_type : int64) : int64 {
     var l_type : int64 = p_type
         OpenGLConfiguration__uset_type(this, l_type)
     return 0l

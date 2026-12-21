@@ -56,7 +56,7 @@ def BasicCryptUtil__s_getInstance_0() : int64 {
     BasicCryptUtil__clinit()
         return BasicCryptUtil__sget_instance()
 }
-def BasicCryptUtil__m_getDecryptedInputStream_2__pOO(var this : int64; var p_inputStream : int64; var p_cryptInterface : int64) : int64 {
+def BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface(var this : int64; var p_inputStream : int64; var p_cryptInterface : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
     var l_cryptInterface : int64 = p_cryptInterface
         var l_buffer : int64 = ByteArrayOutputStream__new_0()

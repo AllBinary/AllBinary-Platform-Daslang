@@ -47,7 +47,7 @@ return 0l
 }
     return 0l
 }
-def PostGameCommandFactory__m_addCommands_1__pO(var this : int64; var p_canvas : int64) : int64 {
+def PostGameCommandFactory__m_addCommands_1__pO__xCanvas(var this : int64; var p_canvas : int64) : int64 {
     var l_canvas : int64 = p_canvas
     return 0l
 }

@@ -51,7 +51,7 @@ def BasicArrayList__new_1(var p_objectArray : int64) : int64 {
     }
     return this
 }
-def BasicArrayList__m_addAt_2__pIO(var this : int64; var p_index : int64; var p_element : int64) : int64 {
+def BasicArrayList__m_addAt_2__pIO__xint_Any(var this : int64; var p_index : int64; var p_element : int64) : int64 {
     var l_index : int64 = p_index
     var l_element : int64 = p_element
         if (jt(jb((jt(jb((l_index > BasicArrayList__uget_currentIndex(this)))) || jt(jb((l_index < 0l))))))) {
@@ -95,7 +95,7 @@ return 0l
         BasicArrayList__uset_currentIndex(this, ji((BasicArrayList__uget_currentIndex(this) + 1l)))
     return 0l
 }
-def BasicArrayList__m_add_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def BasicArrayList__m_add_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         jm_ensureCapacity_1__hI(this, ji((BasicArrayList__uget_currentIndex(this) + 1l)))
         if ((jexc != 0l)) {
@@ -152,7 +152,7 @@ return 0l
 }
         return l_oldValue
 }
-def BasicArrayList__m_remove_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def BasicArrayList__m_remove_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         if (jt(jb((l_anyType == 0l)))) {
             {
@@ -219,7 +219,7 @@ return 0l
         }
         return 0l
 }
-def BasicArrayList__m_removeAll2_1__pO(var this : int64; var p_list : int64) : int64 {
+def BasicArrayList__m_removeAll2_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_result : int64 = 1l
         var l_size : int64 = jm_size_0(l_list)
@@ -248,7 +248,7 @@ return 0l
 }
         return l_result
 }
-def BasicArrayList__m_addAll2_1__pO(var this : int64; var p_list : int64) : int64 {
+def BasicArrayList__m_addAll2_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         jm_ensureCapacity_1__hU(this, ji((BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list))))
         if ((jexc != 0l)) {
@@ -277,15 +277,15 @@ return 0l
 }
         return 1l
 }
-def BasicArrayList__m_addAllList_1__pO(var this : int64; var p_list : int64) : int64 {
+def BasicArrayList__m_addAllList_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_newObjectArray : int64 = jm_toArray_0(l_list)
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_addAll_1__hA(this, l_newObjectArray)
+        return jm_addAll_1__hA__xAnyA(this, l_newObjectArray)
 }
-def BasicArrayList__m_addAll_1__pA(var this : int64; var p_newObjectArray : int64) : int64 {
+def BasicArrayList__m_addAll_1__pA__xAnyA(var this : int64; var p_newObjectArray : int64) : int64 {
     var l_newObjectArray : int64 = p_newObjectArray
         var l_numSize : int64 = jr_alen(l_newObjectArray)
         jm_ensureCapacity_1__hI(this, ji((BasicArrayList__uget_currentIndex(this) + l_numSize)))
@@ -324,7 +324,7 @@ return 0l
         }
     return 0l
 }
-def BasicArrayList__m_indexOf_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def BasicArrayList__m_indexOf_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         if (jt(jb((l_anyType == 0l)))) {
             {
@@ -369,7 +369,7 @@ return 0l
         }
         return ((-1l))
 }
-def BasicArrayList__m_lastIndexOf_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def BasicArrayList__m_lastIndexOf_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         if (jt(jb((l_anyType == 0l)))) {
             {
@@ -444,7 +444,7 @@ return 0l
         }
         return jr_aget(BasicArrayList__uget_objectArray(this), l_index)
 }
-def BasicArrayList__m_set_2__pIO(var this : int64; var p_index : int64; var p_element : int64) : int64 {
+def BasicArrayList__m_set_2__pIO__xint_Any(var this : int64; var p_index : int64; var p_element : int64) : int64 {
     var l_index : int64 = p_index
     var l_element : int64 = p_element
         if (jt(jb((l_index >= BasicArrayList__uget_currentIndex(this))))) {
@@ -513,14 +513,14 @@ def BasicArrayList__m_size_0(var this : int64) : int64 {
 def BasicArrayList__m_isEmpty_0(var this : int64) : int64 {
         return jb((BasicArrayList__uget_currentIndex(this) == 0l))
 }
-def BasicArrayList__m_contains_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def BasicArrayList__m_contains_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
-        return jb((jm_indexOf_1__hO(this, l_anyType) >= 0l))
+        return jb((jm_indexOf_1__hO__xAny(this, l_anyType) >= 0l))
 }
 def BasicArrayList__m_toArray_0(var this : int64) : int64 {
         return jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this))
 }
-def BasicArrayList__m_toArrayType_1__pA(var this : int64; var p_objectArray : int64) : int64 {
+def BasicArrayList__m_toArrayType_1__pA__xAnyA(var this : int64; var p_objectArray : int64) : int64 {
     var l_objectArray : int64 = p_objectArray
         if (jt(jb((jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this))))) {
             return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray))
@@ -562,7 +562,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_list, l_anyType)
+            jm_add_1__hO__xAny(l_list, l_anyType)
             if ((jexc != 0l)) {
 break
 }

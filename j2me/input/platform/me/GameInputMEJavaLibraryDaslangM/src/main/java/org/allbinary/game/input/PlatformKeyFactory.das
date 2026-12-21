@@ -53,36 +53,36 @@ def PlatformKeyFactory__m_getString_1__pI(var this : int64; var p_keyCode : int6
     var l_keyCode : int64 = p_keyCode
         return J2MEGameKey__s_getString_1__hI(l_keyCode)
 }
-def PlatformKeyFactory__m_isSubmission_1__pO(var this : int64; var p_input : int64) : int64 {
+def PlatformKeyFactory__m_isSubmission_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
-        return jm_isSubmission_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+        return jm_isSubmission_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
 }
-def PlatformKeyFactory__m_isDelete_1__pO(var this : int64; var p_input : int64) : int64 {
+def PlatformKeyFactory__m_isDelete_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
-        return jm_isDelete_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+        return jm_isDelete_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
 }
-def PlatformKeyFactory__m_isBackSpace_1__pO(var this : int64; var p_input : int64) : int64 {
+def PlatformKeyFactory__m_isBackSpace_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
-        return jm_isBackSpace_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+        return jm_isBackSpace_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
 }
-def PlatformKeyFactory__m_isLeft_1__pO(var this : int64; var p_input : int64) : int64 {
+def PlatformKeyFactory__m_isLeft_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
-        return jm_isLeft_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+        return jm_isLeft_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
 }
-def PlatformKeyFactory__m_isRight_1__pO(var this : int64; var p_input : int64) : int64 {
+def PlatformKeyFactory__m_isRight_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
-        return jm_isRight_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+        return jm_isRight_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
 }
-def PlatformKeyFactory__m_isUp_1__pO(var this : int64; var p_input : int64) : int64 {
+def PlatformKeyFactory__m_isUp_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
-        return jm_isUp_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+        return jm_isUp_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
 }
-def PlatformKeyFactory__m_isDown_1__pO(var this : int64; var p_input : int64) : int64 {
+def PlatformKeyFactory__m_isDown_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
-        return jm_isDown_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+        return jm_isDown_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
 }
-def PlatformKeyFactory__m_isEnter_1__pO(var this : int64; var p_input : int64) : int64 {
+def PlatformKeyFactory__m_isEnter_1__pO__xInput(var this : int64; var p_input : int64) : int64 {
     var l_input : int64 = p_input
-        return jm_isEnter_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input)
+        return jm_isEnter_1__hO__xInput(J2MEKeyFactory__s_getInstance_0(), l_input)
 }
 

@@ -53,7 +53,7 @@ def ImagesRatioUtil__new_0() : int64 {
     }
     return this
 }
-def ImagesRatioUtil__m_isEqual_2__pAI(var this : int64; var p_bufferedImageArray : int64; var p_totalImages : int64) : int64 {
+def ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int(var this : int64; var p_bufferedImageArray : int64; var p_totalImages : int64) : int64 {
     var l_bufferedImageArray : int64 = p_bufferedImageArray
     var l_totalImages : int64 = p_totalImages
         var l_end : int64 = l_totalImages
@@ -85,7 +85,7 @@ return 0l
 }
         return 1l
 }
-def ImagesRatioUtil__m_getAverage_2__pAI(var this : int64; var p_bufferedImageArray : int64; var p_totalImages : int64) : int64 {
+def ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int(var this : int64; var p_bufferedImageArray : int64; var p_totalImages : int64) : int64 {
     var l_bufferedImageArray : int64 = p_bufferedImageArray
     var l_totalImages : int64 = p_totalImages
         var l_ratio : int64 = jd(0.0lf)
@@ -115,7 +115,7 @@ return 0l
 }
         return (jd(jr_ddiv(jf(l_ratio), jf(jl2d(l_end)))))
 }
-def ImagesRatioUtil__m_fudge_2__pOD(var this : int64; var p_bufferedImage : int64; var p_ratio : int64) : int64 {
+def ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double(var this : int64; var p_bufferedImage : int64; var p_ratio : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_ratio : int64 = p_ratio
         var l_imageRatio : int64 = (jd(jr_ddiv(jf(jl2d(jm_getWidth_0(l_bufferedImage))), jf(jl2d(jm_getHeight_0(l_bufferedImage))))))
@@ -251,7 +251,7 @@ return 0l
 }
         return l_newBufferedImage
 }
-def ImagesRatioUtil__m_fudge_3__pAID(var this : int64; var p_bufferedImageArray : int64; var p_totalImages : int64; var p_ratio : int64) : int64 {
+def ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double(var this : int64; var p_bufferedImageArray : int64; var p_totalImages : int64; var p_ratio : int64) : int64 {
     var l_bufferedImageArray : int64 = p_bufferedImageArray
     var l_totalImages : int64 = p_totalImages
     var l_ratio : int64 = p_ratio

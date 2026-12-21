@@ -97,7 +97,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_document : int64 = jm_parse_1__hO(l_builder, l_inputStream)
+            var l_document : int64 = jm_parse_1__hO__xInputStream(l_builder, l_inputStream)
             if ((jexc != 0l)) {
 break
 }
@@ -128,7 +128,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_document : int64 = jm_parse_1__hO(l_builder, StringBufferInputStream__new_1(l_xmlString))
+            var l_document : int64 = jm_parse_1__hO__xStringBufferInputStream(l_builder, StringBufferInputStream__new_1(l_xmlString))
             if ((jexc != 0l)) {
 break
 }

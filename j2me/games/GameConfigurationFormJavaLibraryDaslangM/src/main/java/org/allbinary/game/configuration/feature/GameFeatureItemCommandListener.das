@@ -36,7 +36,7 @@ def GameFeatureItemCommandListener__new_1(var p_gameOptionsForm : int64) : int64
     }
     return this
 }
-def GameFeatureItemCommandListener__m_commandAction_2__pOO(var this : int64; var p_command : int64; var p_item : int64) : int64 {
+def GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem(var this : int64; var p_command : int64; var p_item : int64) : int64 {
     var l_command : int64 = p_command
     var l_item : int64 = p_item
         while (true) {

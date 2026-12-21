@@ -33,7 +33,7 @@ def AbFileInputStream__new_1(var p_name : int64) : int64 {
 def AbFileInputStream__s_createFromAbFile_1__pO(var p_file : int64) : int64 {
     AbFileInputStream__clinit()
     var l_file : int64 = p_file
-        return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
+        return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
 }
 def AbFileInputStream__s_createFromFile_1__pO(var p_file : int64) : int64 {
     AbFileInputStream__clinit()

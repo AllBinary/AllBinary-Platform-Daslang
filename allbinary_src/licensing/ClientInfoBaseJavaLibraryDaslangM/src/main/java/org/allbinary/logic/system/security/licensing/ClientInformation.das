@@ -138,7 +138,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_hardwareInterface : int64 = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
+        var l_hardwareInterface : int64 = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -161,7 +161,7 @@ def ClientInformation__m_isSameId_1__pS(var this : int64; var p_alicenseId : int
         }
     return 0l
 }
-def ClientInformation__m_isLargerOrDifferentServerList_1__pO(var this : int64; var p_list : int64) : int64 {
+def ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_size : int64 = ji((jm_size_0(l_list) - 1l))
         if ((jexc != 0l)) {
@@ -227,7 +227,7 @@ def ClientInformation__m_setHardSale_1__pZ(var this : int64; var p_hardSale : in
 def ClientInformation__m_isHardSale_0(var this : int64) : int64 {
         return ClientInformation__uget_hardSale(this)
 }
-def ClientInformation__m_setOperatingSystemInterface_1__pO(var this : int64; var p_operatingSystemInterface : int64) : int64 {
+def ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem(var this : int64; var p_operatingSystemInterface : int64) : int64 {
     var l_operatingSystemInterface : int64 = p_operatingSystemInterface
         ClientInformation__uset_operatingSystemInterface(this, l_operatingSystemInterface)
     return 0l
@@ -237,7 +237,7 @@ def ClientInformation__m_setLicenseId_1__pS(var this : int64; var p_licenseId : 
         ClientInformation__uset_licenseId(this, l_licenseId)
     return 0l
 }
-def ClientInformation__m_setLicenseServers_1__pO(var this : int64; var p_licenseServers : int64) : int64 {
+def ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList(var this : int64; var p_licenseServers : int64) : int64 {
     var l_licenseServers : int64 = p_licenseServers
         ClientInformation__uset_licenseServers(this, l_licenseServers)
     return 0l

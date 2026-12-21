@@ -56,7 +56,7 @@ def ImageArrayRotationUtil__s_getInstance_0() : int64 {
     ImageArrayRotationUtil__clinit()
         return ImageArrayRotationUtil__sget_instance()
 }
-def ImageArrayRotationUtil__m_process_3__pOSO(var this : int64; var p_imageProcessorInput : int64; var p_input : int64; var p_visitor : int64) : int64 {
+def ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor(var this : int64; var p_imageProcessorInput : int64; var p_input : int64; var p_visitor : int64) : int64 {
     var l_imageProcessorInput : int64 = p_imageProcessorInput
     var l_input : int64 = p_input
     var l_visitor : int64 = p_visitor
@@ -101,7 +101,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_input, l_index)
+            jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_input, l_index)
             if ((jexc != 0l)) {
 break
 }

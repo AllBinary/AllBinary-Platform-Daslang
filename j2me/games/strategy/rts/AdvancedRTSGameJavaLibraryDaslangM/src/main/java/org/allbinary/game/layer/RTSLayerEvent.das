@@ -57,7 +57,7 @@ return 0l
 def RTSLayerEvent__m_getRtsLayer_0(var this : int64) : int64 {
         return RTSLayerEvent__uget_rtsLayer(this)
 }
-def RTSLayerEvent__m_setRtsLayer_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         RTSLayerEvent__uset_rtsLayer(this, l_rtsLayer)
     return 0l

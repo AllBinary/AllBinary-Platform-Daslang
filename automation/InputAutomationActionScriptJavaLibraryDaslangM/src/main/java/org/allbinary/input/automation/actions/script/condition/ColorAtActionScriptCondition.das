@@ -68,7 +68,7 @@ return 0l
 break
 }
                 if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_LOCATION_X()) == 0l)))) {
-                    var l_locationX : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_locationX : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -77,7 +77,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_LOCATION_Y()) == 0l)))) {
-                    var l_locationY : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_locationY : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -86,7 +86,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_RED()) == 0l)))) {
-                    var l_string : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_string : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -95,7 +95,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_RED()) == 0l)))) {
-                    var l_string_d1 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_string_d1 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -104,7 +104,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_GREEN()) == 0l)))) {
-                    var l_string_d2 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_string_d2 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -113,7 +113,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_GREEN()) == 0l)))) {
-                    var l_string_d3 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_string_d3 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -122,7 +122,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_BLUE()) == 0l)))) {
-                    var l_string_d4 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_string_d4 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -131,7 +131,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_BLUE()) == 0l)))) {
-                    var l_string_d5 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_string_d5 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -201,7 +201,7 @@ return 0l
 def ColorAtActionScriptCondition__m_getPoint_0(var this : int64) : int64 {
         return ColorAtActionScriptCondition__uget_point(this)
 }
-def ColorAtActionScriptCondition__m_setPoint_1__pO(var this : int64; var p_point : int64) : int64 {
+def ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         ColorAtActionScriptCondition__uset_point(this, l_point)
     return 0l
@@ -256,9 +256,9 @@ return 0l
 }
         return l_hashMap
 }
-def ColorAtActionScriptCondition__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this, l_document)
+        var l_node : int64 = BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this, l_document)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -286,7 +286,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_colorCacheable : int64 = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger)
+        var l_colorCacheable : int64 = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -294,7 +294,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(jm_isInRange_1__hO(ColorAtActionScriptCondition__uget_colorRangeInterface(this), l_color))) {
+        if (jt(jm_isInRange_1__hO__xColor(ColorAtActionScriptCondition__uget_colorRangeInterface(this), l_color))) {
             return BasicProfileActionScriptCondition__m_shouldProcess_1__hL(this, l_frame)
         }
         return 0l
@@ -313,7 +313,7 @@ return 0l
 def ColorAtActionScriptCondition__m_getColorRangeInterface_0(var this : int64) : int64 {
         return ColorAtActionScriptCondition__uget_colorRangeInterface(this)
 }
-def ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO(var this : int64; var p_colorRangeInterface : int64) : int64 {
+def ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface(var this : int64; var p_colorRangeInterface : int64) : int64 {
     var l_colorRangeInterface : int64 = p_colorRangeInterface
         ColorAtActionScriptCondition__uset_colorRangeInterface(this, l_colorRangeInterface)
     return 0l

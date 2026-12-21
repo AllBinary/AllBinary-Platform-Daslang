@@ -70,7 +70,7 @@ def AndroidGameStatistics__new_0() : int64 {
     }
     return this
 }
-def AndroidGameStatistics__m_initView_1__pO(var this : int64; var p_view : int64) : int64 {
+def AndroidGameStatistics__m_initView_1__pO__xView(var this : int64; var p_view : int64) : int64 {
     var l_view : int64 = p_view
         BaseGameStatistics__m_init_0(this)
         if ((jexc != 0l)) {

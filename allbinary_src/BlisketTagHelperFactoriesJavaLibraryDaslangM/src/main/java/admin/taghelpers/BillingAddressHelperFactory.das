@@ -34,7 +34,7 @@ def BillingAddressHelperFactory__new_0() : int64 {
     }
     return this
 }
-def BillingAddressHelperFactory__m_getInstance_2__pOO(var this : int64; var p_hashMap : int64; var p_pageContext : int64) : int64 {
+def BillingAddressHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(var this : int64; var p_hashMap : int64; var p_pageContext : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
     var l_pageContext : int64 = p_pageContext
         while (true) {

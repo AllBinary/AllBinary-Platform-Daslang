@@ -36,11 +36,11 @@ def GameAdStateBase__new_1(var p_adConfiguration : int64) : int64 {
     }
     return this
 }
-def GameAdStateBase__m_initViewArray_1__pA(var this : int64; var p_viewArray : int64) : int64 {
+def GameAdStateBase__m_initViewArray_1__pA__xAnyA(var this : int64; var p_viewArray : int64) : int64 {
     var l_viewArray : int64 = p_viewArray
     return 0l
 }
-def GameAdStateBase__m_onStart_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def GameAdStateBase__m_onStart_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         jm_init_0(this)
         if ((jexc != 0l)) {
@@ -64,7 +64,7 @@ def GameAdStateBase__m_show_0(var this : int64) : int64 {
 def GameAdStateBase__m_hide_0(var this : int64) : int64 {
     return 0l
 }
-def GameAdStateBase__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -72,7 +72,7 @@ return 0l
 }
     return 0l
 }
-def GameAdStateBase__m_processAdState_2__pOO(var this : int64; var p_gameState : int64; var p_gameType : int64) : int64 {
+def GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType(var this : int64; var p_gameState : int64; var p_gameType : int64) : int64 {
     var l_gameState : int64 = p_gameState
     var l_gameType : int64 = p_gameType
     return 0l

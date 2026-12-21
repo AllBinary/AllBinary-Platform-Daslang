@@ -43,14 +43,14 @@ def ColorUtil__s_getInstance_0() : int64 {
     ColorUtil__clinit()
         return ColorUtil__sget_instance()
 }
-def ColorUtil__m_isGreyishOrWhiteLike_1__pO(var this : int64; var p_color : int64) : int64 {
+def ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor(var this : int64; var p_color : int64) : int64 {
     var l_color : int64 = p_color
         if (jt(jb((jt(jb((jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getGreen_0(l_color)))) > 20l))) || jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getBlue_0(l_color)))) > 20l)))))) || jt(jb((jr_iabs(ji((jm_getGreen_0(l_color) - jm_getBlue_0(l_color)))) > 20l))))))) {
             return 0l
         }
         return 1l
 }
-def ColorUtil__m_isDark_1__pO(var this : int64; var p_color : int64) : int64 {
+def ColorUtil__m_isDark_1__pO__xColor(var this : int64; var p_color : int64) : int64 {
     var l_color : int64 = p_color
         if (jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) < 119l))) && jt(jb((jm_getRed_0(l_color) < 119l)))))) && jt(jb((jm_getRed_0(l_color) < 119l))))))) {
             return 1l

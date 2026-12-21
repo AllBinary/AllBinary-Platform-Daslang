@@ -53,7 +53,7 @@ def DamageUtil__new_0() : int64 {
     }
     return this
 }
-def DamageUtil__m_process_2__pOO(var this : int64; var p_damageableInterface : int64; var p_damageableInterface2 : int64) : int64 {
+def DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface(var this : int64; var p_damageableInterface : int64; var p_damageableInterface2 : int64) : int64 {
     var l_damageableInterface : int64 = p_damageableInterface
     var l_damageableInterface2 : int64 = p_damageableInterface2
         jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0l), 0l)
@@ -62,7 +62,7 @@ return 0l
 }
     return 0l
 }
-def DamageUtil__m_debugDamage_2__pOO(var this : int64; var p_collidableInterfaceCompositeInterface1 : int64; var p_collidableInterfaceCompositeInterface : int64) : int64 {
+def DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(var this : int64; var p_collidableInterfaceCompositeInterface1 : int64; var p_collidableInterfaceCompositeInterface : int64) : int64 {
     var l_collidableInterfaceCompositeInterface1 : int64 = p_collidableInterfaceCompositeInterface1
     var l_collidableInterfaceCompositeInterface : int64 = p_collidableInterfaceCompositeInterface
         var l_collidableDestroyableDamageableLayer : int64 = l_collidableInterfaceCompositeInterface
@@ -99,7 +99,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_putF_3__hSOS(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this))
+            jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this))
             if ((jexc != 0l)) {
 return 0l
 }

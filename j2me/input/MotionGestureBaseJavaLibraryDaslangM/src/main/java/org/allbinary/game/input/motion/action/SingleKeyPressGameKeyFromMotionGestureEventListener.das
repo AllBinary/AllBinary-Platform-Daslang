@@ -33,7 +33,7 @@ def SingleKeyPressGameKeyFromMotionGestureEventListener__new_0() : int64 {
     }
     return this
 }
-def SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -41,7 +41,7 @@ return 0l
 }
     return 0l
 }
-def SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO(var this : int64; var p_completeMotionGestureInputEvent : int64) : int64 {
+def SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(var this : int64; var p_completeMotionGestureInputEvent : int64) : int64 {
     var l_completeMotionGestureInputEvent : int64 = p_completeMotionGestureInputEvent
         while (true) {
             var l_gameKeyCompleteMotionGestureInputEvent : int64 = l_completeMotionGestureInputEvent
@@ -49,7 +49,7 @@ def SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestu
             if ((jexc != 0l)) {
 break
 }
-            jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
             if ((jexc != 0l)) {
 break
 }

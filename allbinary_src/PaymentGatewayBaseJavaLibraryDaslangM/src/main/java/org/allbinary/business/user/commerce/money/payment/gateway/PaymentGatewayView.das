@@ -50,7 +50,7 @@ return 0l
 }
         return l_hashMap
 }
-def PaymentGatewayView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def PaymentGatewayView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -67,7 +67,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_paymentGatewayNode : int64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap)
+            var l_paymentGatewayNode : int64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap)
             if ((jexc != 0l)) {
 break
 }

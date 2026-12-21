@@ -37,15 +37,15 @@ def GeographicMapCellPositionEvent__new_2(var p_anyType : int64; var p_geographi
     }
     return this
 }
-def GeographicMapCellPositionEvent__m_init_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def GeographicMapCellPositionEvent__m_init_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
-        jm_setSource_1__hO(this, l_anyType)
+        jm_setSource_1__hO__xAny(this, l_anyType)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)
     return 0l

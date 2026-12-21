@@ -53,11 +53,11 @@ def VirtualKeyboardEventHandler__s_getInstance_0() : int64 {
     VirtualKeyboardEventHandler__clinit()
         return VirtualKeyboardEventHandler__sget_gameKeyEventHandler()
 }
-def VirtualKeyboardEventHandler__m_process_2__pOO(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
+def VirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     var l_eventListenerInterface : int64 = p_eventListenerInterface
         var l_virtualKeyboardEventListenerInterface : int64 = l_eventListenerInterface
-        jm_onVirtualKeyboardEvent_1__hO(l_virtualKeyboardEventListenerInterface, l_eventObject)
+        jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(l_virtualKeyboardEventListenerInterface, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }

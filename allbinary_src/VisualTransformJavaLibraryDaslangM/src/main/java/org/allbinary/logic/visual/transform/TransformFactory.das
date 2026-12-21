@@ -53,7 +53,7 @@ def TransformFactory__new_0() : int64 {
     }
     return this
 }
-def TransformFactory__m_getInstance_3__pOSO(var this : int64; var p_abeClientInformation : int64; var p_viewName : int64; var p_ownerTransformInfoInterface : int64) : int64 {
+def TransformFactory__m_getInstance_3__pOSO__xAbeClientInformationInterface_String_TransformInfoInterface(var this : int64; var p_abeClientInformation : int64; var p_viewName : int64; var p_ownerTransformInfoInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_viewName : int64 = p_viewName
     var l_ownerTransformInfoInterface : int64 = p_ownerTransformInfoInterface
@@ -83,7 +83,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_anyType : int64 = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+            var l_anyType : int64 = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -114,7 +114,7 @@ return 0l
 }
     return 0l
 }
-def TransformFactory__m_getInstance_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_propertiesHashMap : int64; var p_pageContext : int64) : int64 {
+def TransformFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext(var this : int64; var p_abeClientInformation : int64; var p_propertiesHashMap : int64; var p_pageContext : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_propertiesHashMap : int64 = p_propertiesHashMap
     var l_pageContext : int64 = p_pageContext
@@ -133,22 +133,22 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_transformInfoInterface : int64 = jm_get_3__hOOO(l_transformInfoEntity, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)), l_propertiesHashMap, l_pageContext)
+            var l_transformInfoInterface : int64 = jm_get_3__hOOO__xString_HashMap_PageContext(l_transformInfoEntity, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)), l_propertiesHashMap, l_pageContext)
             if ((jexc != 0l)) {
 break
 }
             if (jt(jb((l_transformInfoInterface != 0l)))) {
-                jm_override_1__hO(l_transformInfoInterface, l_propertiesHashMap)
+                jm_override_1__hO__xHashMap(l_transformInfoInterface, l_propertiesHashMap)
                 if ((jexc != 0l)) {
 break
 }
             } else {
-                l_transformInfoInterface = TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext)
+                l_transformInfoInterface = TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext(l_propertiesHashMap, l_pageContext)
                 if ((jexc != 0l)) {
 break
 }
             }
-            var l_anyType : int64 = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+            var l_anyType : int64 = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -195,7 +195,7 @@ return 0l
 }
     return 0l
 }
-def TransformFactory__m_getInstance_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64) : int64 {
+def TransformFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         while (true) {
@@ -205,7 +205,7 @@ def TransformFactory__m_getInstance_2__pOO(var this : int64; var p_abeClientInfo
 break
 }
             }
-            var l_anyType : int64 = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+            var l_anyType : int64 = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
             if ((jexc != 0l)) {
 break
 }

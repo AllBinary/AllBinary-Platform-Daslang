@@ -72,7 +72,7 @@ return 0l
 break
 }
                 if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_SAVE()) == 0l)))) {
-                    var l_booleanString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_booleanString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -81,7 +81,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_DISPLAY()) == 0l)))) {
-                    var l_booleanString_d1 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_booleanString_d1 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -90,7 +90,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPES()) == 0l)))) {
-                    jm_setImageTypes_1__hO(this, ImageTypes__new_1(l_childNode))
+                    jm_setImageTypes_1__hO__xImageTypes(this, ImageTypes__new_1(l_childNode))
                     if ((jexc != 0l)) {
 break
 }
@@ -136,7 +136,7 @@ def ImageActionScriptOutput__init_0(var this : int64) : int64 {
 return 0l
 }
         ImageActionScriptOutput__initFields(this)
-        jm_setImageTypes_1__hO(this, ImageTypes__new_0())
+        jm_setImageTypes_1__hO__xImageTypes(this, ImageTypes__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -181,9 +181,9 @@ return 0l
 }
         return l_hashMap
 }
-def ImageActionScriptOutput__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ImageActionScriptOutput__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = BasicProfileActionScriptOutput__m_toXmlNode_1__hO(this, l_document)
+        var l_node : int64 = BasicProfileActionScriptOutput__m_toXmlNode_1__hO__xDocument(this, l_document)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -191,17 +191,17 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_newNode, jm_toXmlNode_1__hO(jm_getImageTypes_0(this), l_document))
+        jm_appendChild_1__hU(l_newNode, jm_toXmlNode_1__hO__xDocument(jm_getImageTypes_0(this), l_document))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_node, l_newNode)
+        jm_appendChild_1__hO__xNode(l_node, l_newNode)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_node
 }
-def ImageActionScriptOutput__m_process_1__pO(var this : int64; var p_frame : int64) : int64 {
+def ImageActionScriptOutput__m_process_1__pO__xLong(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         ImageActionScriptOutputProcessor__s_process_2__hOO(this, l_frame)
         if ((jexc != 0l)) {
@@ -273,7 +273,7 @@ return 0l
 def ImageActionScriptOutput__m_getImageTypes_0(var this : int64) : int64 {
         return ImageActionScriptOutput__uget_imageTypes(this)
 }
-def ImageActionScriptOutput__m_setImageTypes_1__pO(var this : int64; var p_imageTypes : int64) : int64 {
+def ImageActionScriptOutput__m_setImageTypes_1__pO__xImageTypes(var this : int64; var p_imageTypes : int64) : int64 {
     var l_imageTypes : int64 = p_imageTypes
         ImageActionScriptOutput__uset_imageTypes(this, l_imageTypes)
     return 0l

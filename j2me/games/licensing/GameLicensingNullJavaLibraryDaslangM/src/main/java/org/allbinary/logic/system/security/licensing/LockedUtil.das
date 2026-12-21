@@ -46,7 +46,7 @@ def LockedUtil__s_getInstance_0() : int64 {
 def LockedUtil__m_isLocked_0(var this : int64) : int64 {
         return 1l
 }
-def LockedUtil__m_isLockedFeature_1__pO(var this : int64; var p_lockableFeatrue : int64) : int64 {
+def LockedUtil__m_isLockedFeature_1__pO__xLockableFeature(var this : int64; var p_lockableFeatrue : int64) : int64 {
     var l_lockableFeatrue : int64 = p_lockableFeatrue
         return 1l
 }

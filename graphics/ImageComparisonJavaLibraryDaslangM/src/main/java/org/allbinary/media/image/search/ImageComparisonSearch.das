@@ -38,7 +38,7 @@ def ImageComparisonSearch__init_3(var this : int64; var p_bufferedImage : int64;
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setBufferedImages_1__hA(this, jr_newArray(2l))
+        jm_setBufferedImages_1__hA__xBufferedImageA(this, jr_newArray(2l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -89,11 +89,11 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_concat(jr_str("1: "), jm_toString_1__hO(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)))
+            jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_concat(jr_str("1: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)))
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_concat(jr_str("2: "), jm_toString_1__hO(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)))
+            jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_concat(jr_str("2: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -115,9 +115,9 @@ def ImageComparisonSearch__m_getMatchingPercent_0(var this : int64) : int64 {
         }
         return ImageComparisonSearch__uget_matchingPercent(this)
 }
-def ImageComparisonSearch__m_add_1__pO(var this : int64; var p_pixel : int64) : int64 {
+def ImageComparisonSearch__m_add_1__pO__xPixelDelta(var this : int64; var p_pixel : int64) : int64 {
     var l_pixel : int64 = p_pixel
-        jm_add_1__hO(ImageComparisonSearch__uget_nonMatchingPixelVector(this), l_pixel)
+        jm_add_1__hO__xPixelDelta(ImageComparisonSearch__uget_nonMatchingPixelVector(this), l_pixel)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -132,7 +132,7 @@ def ImageComparisonSearch__m_toString_0(var this : int64) : int64 {
 def ImageComparisonSearch__m_getBufferedImages_0(var this : int64) : int64 {
         return ImageComparisonSearch__uget_bufferedImages(this)
 }
-def ImageComparisonSearch__m_setBufferedImages_1__pA(var this : int64; var p_bufferedImages : int64) : int64 {
+def ImageComparisonSearch__m_setBufferedImages_1__pA__xBufferedImageA(var this : int64; var p_bufferedImages : int64) : int64 {
     var l_bufferedImages : int64 = p_bufferedImages
         ImageComparisonSearch__uset_bufferedImages(this, l_bufferedImages)
     return 0l

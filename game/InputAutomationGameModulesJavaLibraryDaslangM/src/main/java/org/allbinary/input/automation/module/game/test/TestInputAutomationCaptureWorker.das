@@ -47,7 +47,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setGenericProfileActions_1__hO(this, l_genericProfileActions)
+        jm_setGenericProfileActions_1__hO__xGenericProfileActions(this, l_genericProfileActions)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -121,7 +121,7 @@ break
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_get_1__hO(l_cacheInterface, l_anyType)
+            jm_get_1__hO__xAny(l_cacheInterface, l_anyType)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -151,7 +151,7 @@ return 0l
 def TestInputAutomationCaptureWorker__m_getGenericProfileActions_0(var this : int64) : int64 {
         return TestInputAutomationCaptureWorker__uget_genericProfileActions(this)
 }
-def TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO(var this : int64; var p_genericProfileActions : int64) : int64 {
+def TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions(var this : int64; var p_genericProfileActions : int64) : int64 {
     var l_genericProfileActions : int64 = p_genericProfileActions
         TestInputAutomationCaptureWorker__uset_genericProfileActions(this, l_genericProfileActions)
     return 0l

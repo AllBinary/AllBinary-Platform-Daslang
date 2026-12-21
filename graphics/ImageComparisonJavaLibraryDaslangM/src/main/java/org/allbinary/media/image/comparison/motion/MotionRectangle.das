@@ -20,11 +20,11 @@ def MotionRectangle__init_1(var this : int64; var p_rectangle : int64) : int64 {
         return 0l
     }
     MotionRectangle__initFields(this)
-        jm_setRectangle_1__hO(this, l_rectangle)
+        jm_setRectangle_1__hO__xRectangle(this, l_rectangle)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setPixelDeltaVector_1__hO(this, BasicArrayListD__new_0())
+        jm_setPixelDeltaVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -42,7 +42,7 @@ def MotionRectangle__new_1(var p_rectangle : int64) : int64 {
 def MotionRectangle__m_getRectangle_0(var this : int64) : int64 {
         return MotionRectangle__uget_rectangle(this)
 }
-def MotionRectangle__m_setRectangle_1__pO(var this : int64; var p_rectangle : int64) : int64 {
+def MotionRectangle__m_setRectangle_1__pO__xRectangle(var this : int64; var p_rectangle : int64) : int64 {
     var l_rectangle : int64 = p_rectangle
         MotionRectangle__uset_rectangle(this, l_rectangle)
     return 0l
@@ -50,7 +50,7 @@ def MotionRectangle__m_setRectangle_1__pO(var this : int64; var p_rectangle : in
 def MotionRectangle__m_getPixelDeltaVector_0(var this : int64) : int64 {
         return MotionRectangle__uget_pixelDeltaVector(this)
 }
-def MotionRectangle__m_setPixelDeltaVector_1__pO(var this : int64; var p_pixelDeltaVector : int64) : int64 {
+def MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList(var this : int64; var p_pixelDeltaVector : int64) : int64 {
     var l_pixelDeltaVector : int64 = p_pixelDeltaVector
         MotionRectangle__uset_pixelDeltaVector(this, l_pixelDeltaVector)
     return 0l
@@ -60,7 +60,7 @@ def MotionRectangle__m_clone_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setPixelDeltaVector_1__hO(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(this)))
+        jm_setPixelDeltaVector_1__hO__xBasicArrayList(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(this)))
         if ((jexc != 0l)) {
 return 0l
 }

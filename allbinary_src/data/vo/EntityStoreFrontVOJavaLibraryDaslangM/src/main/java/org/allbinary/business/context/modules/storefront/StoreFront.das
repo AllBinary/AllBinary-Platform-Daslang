@@ -232,7 +232,7 @@ def StoreFront__init_b_1(var this : int64; var p_hashMap : int64) : int64 {
         return 0l
     }
     StoreFront__initFields(this)
-        jm_getFormData_1__hO(this, l_hashMap)
+        jm_getFormData_1__hO__xHashMap(this, l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -245,7 +245,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setContextConfigurationInterface_1__hU(this, jm_getInstance_1__hO(ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document))
+            jm_setContextConfigurationInterface_1__hU(this, jm_getInstance_1__hO__xDocument(ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -270,23 +270,23 @@ def StoreFront__m_isColumn_1__pS(var this : int64; var p_columnName : int64) : i
         }
     return 0l
 }
-def StoreFront__m_createPath_2__pSO(var this : int64; var p_key : int64; var p_hashMap : int64) : int64 {
+def StoreFront__m_createPath_2__pSO__xString_HashMap(var this : int64; var p_key : int64; var p_hashMap : int64) : int64 {
     var l_key : int64 = p_key
     var l_hashMap : int64 = p_hashMap
-        return AbPath__new_2(jm_create_3__hSSO(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        return AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
 }
-def StoreFront__m_createPath_3__pSSO(var this : int64; var p_append : int64; var p_key : int64; var p_hashMap : int64) : int64 {
+def StoreFront__m_createPath_3__pSSO__xString_String_HashMap(var this : int64; var p_append : int64; var p_key : int64; var p_hashMap : int64) : int64 {
     var l_append : int64 = p_append
     var l_key : int64 = p_key
     var l_hashMap : int64 = p_hashMap
-        return AbPath__new_2(jm_create_3__hSSO(this, l_append, l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        return AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this, l_append, l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
 }
-def StoreFront__m_get_2__pSO(var this : int64; var p_key : int64; var p_hashMap : int64) : int64 {
+def StoreFront__m_get_2__pSO__xString_HashMap(var this : int64; var p_key : int64; var p_hashMap : int64) : int64 {
     var l_key : int64 = p_key
     var l_hashMap : int64 = p_hashMap
-        return jm_create_3__hSSO(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap)
+        return jm_create_3__hSSO__xString_String_HashMap(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap)
 }
-def StoreFront__m_create_3__pSSO(var this : int64; var p_append : int64; var p_key : int64; var p_hashMap : int64) : int64 {
+def StoreFront__m_create_3__pSSO__xString_String_HashMap(var this : int64; var p_append : int64; var p_key : int64; var p_hashMap : int64) : int64 {
     var l_append : int64 = p_append
     var l_key : int64 = p_key
     var l_hashMap : int64 = p_hashMap
@@ -305,7 +305,7 @@ return 0l
         }
     return 0l
 }
-def StoreFront__m_getFormData_1__pO(var this : int64; var p_storeHashMap : int64) : int64 {
+def StoreFront__m_getFormData_1__pO__xHashMap(var this : int64; var p_storeHashMap : int64) : int64 {
     var l_storeHashMap : int64 = p_storeHashMap
         var l_storeFrontData : int64 = StoreFrontData__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -323,7 +323,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        StoreFront__uset_homeHostNamePath(this, jm_createPath_2__hSO(this, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
+        StoreFront__uset_homeHostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -331,7 +331,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        StoreFront__uset_hostNamePath(this, jm_createPath_2__hSO(this, jgetf_HOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
+        StoreFront__uset_hostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_HOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -339,7 +339,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        StoreFront__uset_testHomeHostNamePath(this, jm_createPath_2__hSO(this, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
+        StoreFront__uset_testHomeHostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -347,19 +347,19 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        StoreFront__uset_testHostNamePath(this, jm_createPath_2__hSO(this, jgetf_TESTHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
+        StoreFront__uset_testHostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_TESTHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
         if ((jexc != 0l)) {
 return 0l
 }
-        StoreFront__uset_imagePath(this, jm_createPath_3__hSSO(this, StoreFront__sget_RESOURCES(), jgetf_IMAGEPATH(l_storeFrontData), l_storeHashMap))
+        StoreFront__uset_imagePath(this, jm_createPath_3__hSSO__xString_String_HashMap(this, StoreFront__sget_RESOURCES(), jgetf_IMAGEPATH(l_storeFrontData), l_storeHashMap))
         if ((jexc != 0l)) {
 return 0l
 }
-        StoreFront__uset_staticPath(this, jm_createPath_3__hSSO(this, jr_concat(jr_str(" Products"), jgetf_SEPARATOR(AbPathData__s_getInstance_0())), jgetf_STATICPATH(l_storeFrontData), l_storeHashMap))
+        StoreFront__uset_staticPath(this, jm_createPath_3__hSSO__xString_String_HashMap(this, jr_concat(jr_str(" Products"), jgetf_SEPARATOR(AbPathData__s_getInstance_0())), jgetf_STATICPATH(l_storeFrontData), l_storeHashMap))
         if ((jexc != 0l)) {
 return 0l
 }
-        StoreFront__uset_categoryPath(this, jm_createPath_3__hSSO(this, StoreFront__sget_RESOURCES(), jgetf_CATEGORYPATH(l_storeFrontData), l_storeHashMap))
+        StoreFront__uset_categoryPath(this, jm_createPath_3__hSSO__xString_String_HashMap(this, StoreFront__sget_RESOURCES(), jgetf_CATEGORYPATH(l_storeFrontData), l_storeHashMap))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -383,7 +383,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        StoreFront__uset_ftpPath(this, jm_createPath_2__hSO(this, jgetf_FTPPATH(l_storeFrontData), l_storeHashMap))
+        StoreFront__uset_ftpPath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_FTPPATH(l_storeFrontData), l_storeHashMap))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -399,7 +399,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        StoreFront__uset_testFtpPath(this, jm_createPath_2__hSO(this, jgetf_TESTFTPPATH(l_storeFrontData), l_storeHashMap))
+        StoreFront__uset_testFtpPath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_TESTFTPPATH(l_storeFrontData), l_storeHashMap))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -897,7 +897,7 @@ def StoreFront__m_getSubStores_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            var l_subStoreVector : int64 = jm_getTokensFromString_2__hSO(l_tokenizer, StoreFront__uget_subStores(this), BasicArrayListD__new_0())
+            var l_subStoreVector : int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, StoreFront__uget_subStores(this), BasicArrayListD__new_0())
             if ((jexc != 0l)) {
 break
 }
@@ -1124,13 +1124,13 @@ def StoreFront__m_createDirectories_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this), l_storeAbPath)))) {
+        if (jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), l_storeAbPath)))) {
             return 0l
         }
-        if (jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this), AbPath__new_2(jladd(l_storeAbPath, jm_getCategoryPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))))) {
+        if (jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2(jladd(l_storeAbPath, jm_getCategoryPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))))) {
             return 0l
         }
-        if (jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this), AbPath__new_2(jladd(l_storeAbPath, jm_getStaticPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))))) {
+        if (jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2(jladd(l_storeAbPath, jm_getStaticPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))))) {
             return 0l
         }
         return 1l
@@ -1222,7 +1222,7 @@ break
 break
 }
             if (jt(jb((l_current == 0l)))) {
-                if (jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this), l_toDirectoryAbPath)))) {
+                if (jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), l_toDirectoryAbPath)))) {
                     jthrow(Exception__new_1(jr_concat(jr_str("Unable to create store view directory: "), jm_toString_0(l_toDirectoryAbPath))))
                     if ((jexc != 0l)) {
 break
@@ -1232,36 +1232,36 @@ break
             var l_viewTotal : int64 = jidiv((ji((l_total * 85l))), 100l)
             var l_installTotal : int64 = jidiv((ji((l_total * 93l))), 100l)
             if (jt(jb((l_current < l_viewTotal)))) {
-                var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_fromSpecialDirectoryAbPath)
+                var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromSpecialDirectoryAbPath)
                 if ((jexc != 0l)) {
 break
 }
                 if (jt(jm_isDirectory_0(l_file))) {
                     var l_halfViewTotal : int64 = jidiv(l_viewTotal, 2l)
                     if (jt(jb((l_current < l_halfViewTotal)))) {
-                        jm_installViews_4__hOOII(this, l_fromSpecialDirectoryAbPath, l_toDirectoryAbPath, l_current, l_halfViewTotal)
+                        jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromSpecialDirectoryAbPath, l_toDirectoryAbPath, l_current, l_halfViewTotal)
                         if ((jexc != 0l)) {
 break
 }
                     } elif (jt(jb((l_current < l_viewTotal)))) {
-                        jm_installViews_4__hOOII(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, ji((l_current - l_halfViewTotal)), ji((l_viewTotal - l_halfViewTotal)))
+                        jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, ji((l_current - l_halfViewTotal)), ji((l_viewTotal - l_halfViewTotal)))
                         if ((jexc != 0l)) {
 break
 }
                     }
                 } else {
-                    jm_installViews_4__hOOII(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, l_current, l_viewTotal)
+                    jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, l_current, l_viewTotal)
                     if ((jexc != 0l)) {
 break
 }
                 }
             } elif (jt(jb((l_current < l_installTotal)))) {
-                jm_installResources_3__hOII(this, l_fromDirectoryAbPath, ji((l_current - l_viewTotal)), ji((l_installTotal - l_viewTotal)))
+                jm_installResources_3__hOII__xAbPath_int_int(this, l_fromDirectoryAbPath, ji((l_current - l_viewTotal)), ji((l_installTotal - l_viewTotal)))
                 if ((jexc != 0l)) {
 break
 }
             } else {
-                jm_installMedia_3__hOII(this, l_fromDirectoryAbPath, ji((l_current - l_installTotal)), ji((l_total - l_installTotal)))
+                jm_installMedia_3__hOII__xAbPath_int_int(this, l_fromDirectoryAbPath, ji((l_current - l_installTotal)), ji((l_total - l_installTotal)))
                 if ((jexc != 0l)) {
 break
 }
@@ -1287,18 +1287,18 @@ return 0l
 }
     return 0l
 }
-def StoreFront__m_installViews_4__pOOII(var this : int64; var p_fromDirectoryAbPath : int64; var p_toDirectoryAbPath : int64; var p_current : int64; var p_total : int64) : int64 {
+def StoreFront__m_installViews_4__pOOII__xAbPath_AbPath_int_int(var this : int64; var p_fromDirectoryAbPath : int64; var p_toDirectoryAbPath : int64; var p_current : int64; var p_total : int64) : int64 {
     var l_fromDirectoryAbPath : int64 = p_fromDirectoryAbPath
     var l_toDirectoryAbPath : int64 = p_toDirectoryAbPath
     var l_current : int64 = p_current
     var l_total : int64 = p_total
-        jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_fromDirectoryAbPath, l_toDirectoryAbPath, 1l, 0l, l_current, l_total)
+        jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_fromDirectoryAbPath, l_toDirectoryAbPath, 1l, 0l, l_current, l_total)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def StoreFront__m_installResources_3__pOII(var this : int64; var p_fromDirectoryAbPath : int64; var p_current : int64; var p_total : int64) : int64 {
+def StoreFront__m_installResources_3__pOII__xAbPath_int_int(var this : int64; var p_fromDirectoryAbPath : int64; var p_current : int64; var p_total : int64) : int64 {
     var l_fromDirectoryAbPath : int64 = p_fromDirectoryAbPath
     var l_current : int64 = p_current
     var l_total : int64 = p_total
@@ -1350,13 +1350,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_installCategoryAbPath, l_categoryAbPath, 1l, 0l, l_current, l_total)
+        jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_installCategoryAbPath, l_categoryAbPath, 1l, 0l, l_current, l_total)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def StoreFront__m_installMedia_3__pOII(var this : int64; var p_fromDirectoryAbPath : int64; var p_current : int64; var p_total : int64) : int64 {
+def StoreFront__m_installMedia_3__pOII__xAbPath_int_int(var this : int64; var p_fromDirectoryAbPath : int64; var p_current : int64; var p_total : int64) : int64 {
     var l_fromDirectoryAbPath : int64 = p_fromDirectoryAbPath
     var l_current : int64 = p_current
     var l_total : int64 = p_total
@@ -1392,7 +1392,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_viewStoreImagesDirectoryAbPath, l_storeAbPath, 1l, 0l, l_current, l_total)
+        jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_viewStoreImagesDirectoryAbPath, l_storeAbPath, 1l, 0l, l_current, l_total)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -1658,7 +1658,7 @@ def StoreFront__m_getKey_0(var this : int64) : int64 {
 def StoreFront__m_getContextConfigurationInterface_0(var this : int64) : int64 {
         return StoreFront__uget_contextConfigurationInterface(this)
 }
-def StoreFront__m_setContextConfigurationInterface_1__pO(var this : int64; var p_contextConfigurationInterface : int64) : int64 {
+def StoreFront__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface(var this : int64; var p_contextConfigurationInterface : int64) : int64 {
     var l_contextConfigurationInterface : int64 = p_contextConfigurationInterface
         StoreFront__uset_contextConfigurationInterface(this, l_contextConfigurationInterface)
     return 0l

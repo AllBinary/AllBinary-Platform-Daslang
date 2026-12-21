@@ -37,7 +37,7 @@ def AllBinaryAdjustedSpriteRotationAnimation__new_5(var p_sprite : int64; var p_
     }
     return this
 }
-def AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(var this : int64; var p_g : int64; var p_x : int64; var p_y : int64) : int64 {
+def AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_g : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_g : int64 = p_g
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -45,7 +45,7 @@ def AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(var this : int64
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paint_1__hO(this, l_g)
+        jm_paint_1__hO__xGraphics(this, l_g)
         if ((jexc != 0l)) {
 return 0l
 }

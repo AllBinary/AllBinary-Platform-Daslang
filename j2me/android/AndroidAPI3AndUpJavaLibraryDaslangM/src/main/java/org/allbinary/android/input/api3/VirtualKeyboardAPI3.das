@@ -74,7 +74,7 @@ def VirtualKeyboardAPI3__new_1(var p_activity : int64) : int64 {
     }
     return this
 }
-def VirtualKeyboardAPI3__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -82,7 +82,7 @@ return 0l
 }
     return 0l
 }
-def VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO(var this : int64; var p_virtualKeyboardEvent : int64) : int64 {
+def VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(var this : int64; var p_virtualKeyboardEvent : int64) : int64 {
     var l_virtualKeyboardEvent : int64 = p_virtualKeyboardEvent
         var l_isShow : int64 = jm_getSource_0(l_virtualKeyboardEvent)
         if ((jexc != 0l)) {

@@ -80,13 +80,13 @@ def SimpleFileUtil__s_nullReader_0() : int64 {
     SimpleFileUtil__clinit()
         return NullReader__sget_NULL_READER()
 }
-def SimpleFileUtil__m_loadFileAsList_3__pOIA(var this : int64; var p_inputStream : int64; var p_max : int64; var p_byteArray1 : int64) : int64 {
+def SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA(var this : int64; var p_inputStream : int64; var p_max : int64; var p_byteArray1 : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
     var l_max : int64 = p_max
     var l_byteArray1 : int64 = p_byteArray1
-        return jm_loadFileAsListReturnLine_4__hOIAI(this, l_inputStream, l_max, l_byteArray1, 0l)
+        return jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int(this, l_inputStream, l_max, l_byteArray1, 0l)
 }
-def SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(var this : int64; var p_inputStream : int64; var p_max : int64; var p_byteArray1 : int64; var p_includeReturnLine : int64) : int64 {
+def SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(var this : int64; var p_inputStream : int64; var p_max : int64; var p_byteArray1 : int64; var p_includeReturnLine : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
     var l_max : int64 = p_max
     var l_byteArray1 : int64 = p_byteArray1
@@ -104,11 +104,11 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            l_byteArray = jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1)
+            l_byteArray = jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1)
             if ((jexc != 0l)) {
 break
 }
-            jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+            jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
             if ((jexc != 0l)) {
 break
 }
@@ -117,7 +117,7 @@ break
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+            jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -166,7 +166,7 @@ return 0l
 }
         return l_stringList
 }
-def SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(var this : int64; var p_stringArray : int64) : int64 {
+def SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(var this : int64; var p_stringArray : int64) : int64 {
     var l_stringArray : int64 = p_stringArray
         var l_stringMaker : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {

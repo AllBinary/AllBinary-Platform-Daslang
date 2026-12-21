@@ -28,15 +28,15 @@ def MidletActivityBase__new_0() : int64 {
     }
     return this
 }
-def MidletActivityBase__m_onGameFeatureChange_1__pO(var this : int64; var p_gameFeatureEvent : int64) : int64 {
+def MidletActivityBase__m_onGameFeatureChange_1__pO__xGameFeatureEvent(var this : int64; var p_gameFeatureEvent : int64) : int64 {
     var l_gameFeatureEvent : int64 = p_gameFeatureEvent
     return 0l
 }
-def MidletActivityBase__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def MidletActivityBase__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     return 0l
 }
-def MidletActivityBase__m_onGameInitialized_1__pO(var this : int64; var p_gameInitializedEvent : int64) : int64 {
+def MidletActivityBase__m_onGameInitialized_1__pO__xGameInitializedEvent(var this : int64; var p_gameInitializedEvent : int64) : int64 {
     var l_gameInitializedEvent : int64 = p_gameInitializedEvent
     return 0l
 }
@@ -45,11 +45,11 @@ def MidletActivityBase__m_onSetProgress_2__pIS(var this : int64; var p_value : i
     var l_text : int64 = p_text
     return 0l
 }
-def MidletActivityBase__m_onDismissProgress_1__pA(var this : int64; var p_animationSequence : int64) : int64 {
+def MidletActivityBase__m_onDismissProgress_1__pA__xintA(var this : int64; var p_animationSequence : int64) : int64 {
     var l_animationSequence : int64 = p_animationSequence
     return 0l
 }
-def MidletActivityBase__m_onShowProgress_2__pZA(var this : int64; var p_indeterminate : int64; var p_animationSequence : int64) : int64 {
+def MidletActivityBase__m_onShowProgress_2__pZA__xboolean_intA(var this : int64; var p_indeterminate : int64; var p_animationSequence : int64) : int64 {
     var l_indeterminate : int64 = p_indeterminate
     var l_animationSequence : int64 = p_animationSequence
     return 0l
@@ -68,11 +68,11 @@ return 0l
 }
     return 0l
 }
-def MidletActivityBase__m_setKeyInputView_1__pO(var this : int64; var p_keyInputView : int64) : int64 {
+def MidletActivityBase__m_setKeyInputView_1__pO__xView(var this : int64; var p_keyInputView : int64) : int64 {
     var l_keyInputView : int64 = p_keyInputView
     return 0l
 }
-def MidletActivityBase__m_onGenericMotionEvent_1__pO(var this : int64; var p_event : int64) : int64 {
+def MidletActivityBase__m_onGenericMotionEvent_1__pO__xMotionEvent(var this : int64; var p_event : int64) : int64 {
     var l_event : int64 = p_event
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

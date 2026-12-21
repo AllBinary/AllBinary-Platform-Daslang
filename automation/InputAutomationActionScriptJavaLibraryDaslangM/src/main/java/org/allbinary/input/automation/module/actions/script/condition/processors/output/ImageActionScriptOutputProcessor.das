@@ -77,11 +77,11 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_imageIOInterface : int64 = InputImageIOInterfaceFactory__s_getInstance_1__hO(l_imageType)
+            var l_imageIOInterface : int64 = InputImageIOInterfaceFactory__s_getInstance_1__hO__xInputImageType(l_imageType)
             if ((jexc != 0l)) {
 break
 }
-            jm_save_1__hO(l_imageIOInterface, l_frame)
+            jm_save_1__hO__xLong(l_imageIOInterface, l_frame)
             if ((jexc != 0l)) {
 break
 }

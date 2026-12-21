@@ -49,7 +49,7 @@ def ImageRotationUtil__new_0() : int64 {
     }
     return this
 }
-def ImageRotationUtil__m_createRotatedImage_2__pOI(var this : int64; var p_originalImage : int64; var p_rotationInDegrees : int64) : int64 {
+def ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(var this : int64; var p_originalImage : int64; var p_rotationInDegrees : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_rotationInDegrees : int64 = p_rotationInDegrees
         return l_originalImage

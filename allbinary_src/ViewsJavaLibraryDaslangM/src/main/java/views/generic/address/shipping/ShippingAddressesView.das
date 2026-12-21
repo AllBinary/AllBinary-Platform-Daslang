@@ -46,7 +46,7 @@ def ShippingAddressesView__new_1(var p_transformInfoInterface : int64) : int64 {
 def ShippingAddressesView__m_getRequest_0(var this : int64) : int64 {
         return ShippingAddressesView__uget_request(this)
 }
-def ShippingAddressesView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ShippingAddressesView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_billingAddressesNode : int64 = jm_createElement_1__hU(l_document, ShippingAddressData__sget_MULTIPLE())
@@ -72,7 +72,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_billingAddressesNode, jm_toXmlNode_1__hO(l_streetAddress, l_document))
+                jm_appendChild_1__hU(l_billingAddressesNode, jm_toXmlNode_1__hO__xDocument(l_streetAddress, l_document))
                 if ((jexc != 0l)) {
 break
 }
@@ -81,7 +81,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(ShippingAddressesView__uget_streetAddressList(this))))))
+            jm_appendChild_1__hU(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(ShippingAddressesView__uget_streetAddressList(this))))))
             if ((jexc != 0l)) {
 break
 }
@@ -107,7 +107,7 @@ return 0l
     return 0l
 }
 def ShippingAddressesView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

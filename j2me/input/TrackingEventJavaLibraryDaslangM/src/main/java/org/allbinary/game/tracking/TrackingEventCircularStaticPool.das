@@ -49,19 +49,19 @@ def TrackingEventCircularStaticPool__s_getInstance_0() : int64 {
         return TrackingEventCircularStaticPool__sget_instance()
 }
 def TrackingEventCircularStaticPool__m_init_0(var this : int64) : int64 {
-        jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0())
+        jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def TrackingEventCircularStaticPool__m_getNextInstance_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         var l_trackingEvent : int64 = jm_getNextInstance_0(TrackingEventCircularStaticPool__uget_EVENT_POOL(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface)
+        jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent, l_layerInterface)
         if ((jexc != 0l)) {
 return 0l
 }

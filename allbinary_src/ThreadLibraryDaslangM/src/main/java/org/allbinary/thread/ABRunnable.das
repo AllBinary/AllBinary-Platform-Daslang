@@ -33,7 +33,7 @@ def ABRunnable__new_0() : int64 {
     }
     return this
 }
-def ABRunnable__m_setThread_1__pO(var this : int64; var p_thread : int64) : int64 {
+def ABRunnable__m_setThread_1__pO__xThread(var this : int64; var p_thread : int64) : int64 {
     var l_thread : int64 = p_thread
     return 0l
 }

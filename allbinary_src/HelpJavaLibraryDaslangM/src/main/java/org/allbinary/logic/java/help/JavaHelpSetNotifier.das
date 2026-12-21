@@ -83,7 +83,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(JavaHelpSetNotifier__sget_vector(), l_url)
+        jm_add_1__hO__xURL(JavaHelpSetNotifier__sget_vector(), l_url)
         if ((jexc != 0l)) {
 return 0l
 }

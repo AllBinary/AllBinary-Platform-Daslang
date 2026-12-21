@@ -79,7 +79,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addThemes_1__hO(this, l_node)
+        jm_addThemes_1__hO__xNode(this, l_node)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -110,7 +110,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addThemes_1__hO(this, l_node)
+        jm_addThemes_1__hO__xNode(this, l_node)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -128,7 +128,7 @@ def StoreThemeCategory__new_5(var p_transformInfoInterface : int64; var p_node :
 def StoreThemeCategory__m_getTransformInfoInterface_0(var this : int64) : int64 {
         return StoreThemeCategory__uget_transformInfoInterface(this)
 }
-def StoreThemeCategory__m_addThemes_1__pO(var this : int64; var p_node : int64) : int64 {
+def StoreThemeCategory__m_addThemes_1__pO__xNode(var this : int64; var p_node : int64) : int64 {
     var l_node : int64 = p_node
         var l_themesNode : int64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(ThemesData__s_getInstance_0()), jm_getChildNodes_0(l_node))
         if ((jexc != 0l)) {
@@ -154,7 +154,7 @@ return 0l
 break
 }
             if (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_themeNode), jgetf_NAME(ThemeData__s_getInstance_0())) == 0l)))) {
-                jm_add_1__hO(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_2(this, l_themeNode))
+                jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_2(this, l_themeNode))
                 if ((jexc != 0l)) {
 break
 }
@@ -166,9 +166,9 @@ return 0l
 }
     return 0l
 }
-def StoreThemeCategory__m_addTheme_1__pO(var this : int64; var p_themeValidation : int64) : int64 {
+def StoreThemeCategory__m_addTheme_1__pO__xThemeValidation(var this : int64; var p_themeValidation : int64) : int64 {
     var l_themeValidation : int64 = p_themeValidation
-        jm_add_1__hO(StoreThemeCategory__uget_themeVector(this), l_themeValidation)
+        jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this), l_themeValidation)
         if ((jexc != 0l)) {
 return 0l
 }

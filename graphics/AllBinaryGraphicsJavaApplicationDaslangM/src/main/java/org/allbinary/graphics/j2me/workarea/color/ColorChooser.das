@@ -39,7 +39,7 @@ def ColorChooser__m_initComponents_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        ColorChooser__u_setLayout_1__hO(this, BorderLayout__new_0())
+        ColorChooser__u_setLayout_1__hO__xBorderLayout(this, BorderLayout__new_0())
         if ((jexc != 0l)) {
 return 0l
 }

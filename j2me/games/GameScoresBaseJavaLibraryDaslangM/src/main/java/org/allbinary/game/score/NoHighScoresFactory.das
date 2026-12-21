@@ -53,7 +53,7 @@ def NoHighScoresFactory__new_0() : int64 {
     }
     return this
 }
-def NoHighScoresFactory__m_fetchHighScores_2__pOO(var this : int64; var p_gameInfo : int64; var p_highScoresResultsListener : int64) : int64 {
+def NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(var this : int64; var p_gameInfo : int64; var p_highScoresResultsListener : int64) : int64 {
     var l_gameInfo : int64 = p_gameInfo
     var l_highScoresResultsListener : int64 = p_highScoresResultsListener
         jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(this), jr_str("Getting No HighScores"), this, jr_str("fetchHighScores"))

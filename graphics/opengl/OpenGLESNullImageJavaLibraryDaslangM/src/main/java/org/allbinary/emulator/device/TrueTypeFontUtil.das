@@ -65,7 +65,7 @@ return 0l
 }
     return 0l
 }
-def TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(var this : int64; var p_filename : int64; var p_fontSize : int64; var p_cellSize : int64; var p_basicColor : int64) : int64 {
+def TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor(var this : int64; var p_filename : int64; var p_fontSize : int64; var p_cellSize : int64; var p_basicColor : int64) : int64 {
     var l_filename : int64 = p_filename
     var l_fontSize : int64 = p_fontSize
     var l_cellSize : int64 = p_cellSize
@@ -79,7 +79,7 @@ return 0l
 def TrueTypeFontUtil__m_saveFontAtlasAsFile_0(var this : int64) : int64 {
     return 0l
 }
-def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(var this : int64; var p_gl : int64; var p_filename : int64; var p_cellSize : int64; var p_basicColor : int64) : int64 {
+def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(var this : int64; var p_gl : int64; var p_filename : int64; var p_cellSize : int64; var p_basicColor : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_filename : int64 = p_filename
     var l_cellSize : int64 = p_cellSize

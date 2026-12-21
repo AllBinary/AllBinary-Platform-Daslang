@@ -62,7 +62,7 @@ return 0l
 break
 }
             if (jt(jb((jm_isValid_0(l_streetAddress) == 0l)))) {
-                jm_remove_1__hO(ValidationView__uget_streetAddressList(this), l_streetAddress)
+                jm_remove_1__hO__xStreetAddress(ValidationView__uget_streetAddressList(this), l_streetAddress)
                 if ((jexc != 0l)) {
 break
 }
@@ -83,7 +83,7 @@ def ValidationView__m_validationInfo_0(var this : int64) : int64 {
 def ValidationView__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def ValidationView__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def ValidationView__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

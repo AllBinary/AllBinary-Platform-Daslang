@@ -86,7 +86,7 @@ def DbInitInfo__m_write_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_create_1__hO(DbInitInfo__uget_directory(this), l_PATH)
+        jm_create_1__hO__xAbPath(DbInitInfo__uget_directory(this), l_PATH)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -95,7 +95,7 @@ return 0l
 return 0l
 }
         while (true) {
-            var l_newFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+            var l_newFile : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
             if ((jexc != 0l)) {
 break
 }
@@ -103,7 +103,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_newFile)
+            var l_dataOutputStream : int64 = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_newFile)
             if ((jexc != 0l)) {
 break
 }
@@ -136,31 +136,31 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedJdbcDriver))
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedJdbcDriver))
                 if ((jexc != 0l)) {
 break
 }
-                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedName))
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedName))
                 if ((jexc != 0l)) {
 break
 }
-                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedUserName))
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedUserName))
                 if ((jexc != 0l)) {
 break
 }
-                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPassword))
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPassword))
                 if ((jexc != 0l)) {
 break
 }
-                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedSchema))
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedSchema))
                 if ((jexc != 0l)) {
 break
 }
-                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedServer))
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedServer))
                 if ((jexc != 0l)) {
 break
 }
-                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPort))
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPort))
                 if ((jexc != 0l)) {
 break
 }
@@ -170,7 +170,7 @@ break
             {
                 var jsave_N73701 : int64 = jexc
                 jexc = 0l
-                jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+                jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
                 if ((jexc != 0l)) {
 break
 }
@@ -204,12 +204,12 @@ def DbInitInfo__m_load_0(var this : int64) : int64 {
 return 0l
 }
         while (true) {
-            var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+            var l_file : int64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
             if ((jexc != 0l)) {
 break
 }
             if (jt(jm_isFile_0(l_file))) {
-                var l_iFile : int64 = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+                var l_iFile : int64 = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
                 if ((jexc != 0l)) {
 break
 }
@@ -283,7 +283,7 @@ break
                 {
                     var jsave_N75381 : int64 = jexc
                     jexc = 0l
-                    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_iData)
+                    jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_iData)
                     if ((jexc != 0l)) {
 break
 }

@@ -28,7 +28,7 @@ def CustomMapGeneratorFactory__new_0() : int64 {
     }
     return this
 }
-def CustomMapGeneratorFactory__m_create_1__pO(var this : int64; var p_raceTrackGeographicMap : int64) : int64 {
+def CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap(var this : int64; var p_raceTrackGeographicMap : int64) : int64 {
     var l_raceTrackGeographicMap : int64 = p_raceTrackGeographicMap
         return CustomMapGenerator__new_1(l_raceTrackGeographicMap)
 }

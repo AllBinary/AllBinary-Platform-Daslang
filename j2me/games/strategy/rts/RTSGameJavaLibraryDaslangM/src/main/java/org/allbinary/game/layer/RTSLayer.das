@@ -221,9 +221,9 @@ def RTSLayer__new_16(var p_remoteInfo : int64; var p_groupInterface : int64; var
     }
     return this
 }
-def RTSLayer__m_setAllBinaryGameLayerManager_1__pO(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
+def RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
     var l_allBinaryGameLayerManager : int64 = p_allBinaryGameLayerManager
-        MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+        MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -240,27 +240,27 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTiledLayer_1__hO(l_viewPosition2, l_tiledLayer)
+        jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition2, l_tiledLayer)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_updateWaypointBehavior_1__hO(this, l_geographicMapInterface)
+        jm_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def RTSLayer__m_updateWaypointBehavior_1__pO(var this : int64; var p_geographicMapInterface : int64) : int64 {
+def RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(var this : int64; var p_geographicMapInterface : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
-        jm_update_1__hO(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
+        jm_update_1__hO__xBasicGeographicMap(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def RTSLayer__m_construct_1__pO(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
+def RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface(var this : int64; var p_rtsPlayerLayerInterface : int64) : int64 {
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
-        jm_addListener_1__hO(ViewPositionEventHandler__s_getInstance_0(), this)
+        jm_addListener_1__hO__xAllBinaryLayer(ViewPositionEventHandler__s_getInstance_0(), this)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -311,16 +311,16 @@ return 0l
 }
     return 0l
 }
-def RTSLayer__m_processBuiltTick_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         RTSLayer__uset_animationInterface(this, RTSLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
     return 0l
 }
-def RTSLayer__m_processTick_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         while (true) {
             if (jt(jm_isCompleted_0(this))) {
-                jm_processBuiltTick_1__hO(this, l_allBinaryLayerManager)
+                jm_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
                 if ((jexc != 0l)) {
 break
 }
@@ -345,24 +345,24 @@ return 0l
 }
     return 0l
 }
-def RTSLayer__m_processInput_1__pO(var this : int64; var p_layerManager : int64) : int64 {
+def RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager(var this : int64; var p_layerManager : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     return 0l
 }
 def RTSLayer__m_reload_0(var this : int64) : int64 {
     return 0l
 }
-def RTSLayer__m_onMovement_1__pO(var this : int64; var p_trackingEvent : int64) : int64 {
+def RTSLayer__m_onMovement_1__pO__xTrackingEvent(var this : int64; var p_trackingEvent : int64) : int64 {
     var l_trackingEvent : int64 = p_trackingEvent
     return 0l
 }
-def RTSLayer__m_onMovementFound_1__pO(var this : int64; var p_trackingEvent : int64) : int64 {
+def RTSLayer__m_onMovementFound_1__pO__xTrackingEvent(var this : int64; var p_trackingEvent : int64) : int64 {
     var l_trackingEvent : int64 = p_trackingEvent
     return 0l
 }
-def RTSLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def RTSLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        MultiPlayerGameLayer__m_paintFirst_1__hO(this, l_graphics)
+        MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -378,7 +378,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_paintXY_3__hOII(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -472,14 +472,14 @@ def RTSLayer__m_getVerticleBuildAnimationInterface_0(var this : int64) : int64 {
 def RTSLayer__m_getAnimationInterface_0(var this : int64) : int64 {
         return RTSLayer__uget_animationInterface(this)
 }
-def RTSLayer__m_setAnimationInterface_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def RTSLayer__m_setAnimationInterface_1__pO__xAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         RTSLayer__uset_animationInterface(this, l_animationInterface)
     return 0l
 }
-def RTSLayer__m_setTarget_1__pO(var this : int64; var p_targetGameLayer : int64) : int64 {
+def RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface(var this : int64; var p_targetGameLayer : int64) : int64 {
     var l_targetGameLayer : int64 = p_targetGameLayer
-        var l_anotherTargetDistance : int64 = jm_getDistance_2__hOO(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer)
+        var l_anotherTargetDistance : int64 = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -487,7 +487,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTargetWithDistance_2__hOI(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance)
+        jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -518,7 +518,7 @@ def RTSLayer__m_setMaxLevel_1__pI(var this : int64; var p_maxLevel : int64) : in
 def RTSLayer__m_getHealthInterface_0(var this : int64) : int64 {
         return RTSLayer__uget_healthInterface(this)
 }
-def RTSLayer__m_setHealthInterface_1__pO(var this : int64; var p_healthInterface : int64) : int64 {
+def RTSLayer__m_setHealthInterface_1__pO__xHealth(var this : int64; var p_healthInterface : int64) : int64 {
     var l_healthInterface : int64 = p_healthInterface
         RTSLayer__uset_healthInterface(this, l_healthInterface)
     return 0l
@@ -553,7 +553,7 @@ def RTSLayer__m_getGeographicMapCellPositionArea_0(var this : int64) : int64 {
 def RTSLayer__m_shouldHandleStartSameAsEnd_0(var this : int64) : int64 {
         return 1l
 }
-def RTSLayer__m_handleCost_1__pO(var this : int64; var p_ownerLayer : int64) : int64 {
+def RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface(var this : int64; var p_ownerLayer : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     return 0l
 }
@@ -596,7 +596,7 @@ return 0l
 def RTSLayer__m_isShowMoreCaptionStates_0(var this : int64) : int64 {
         return RTSLayer__uget_showMoreCaptionStates(this)
 }
-def RTSLayer__m_init_2__pOO(var this : int64; var p_geographicMapCellHistory : int64; var p_geographicMapCellPositionBasicArrayList : int64) : int64 {
+def RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(var this : int64; var p_geographicMapCellHistory : int64; var p_geographicMapCellPositionBasicArrayList : int64) : int64 {
     var l_geographicMapCellHistory : int64 = p_geographicMapCellHistory
     var l_geographicMapCellPositionBasicArrayList : int64 = p_geographicMapCellPositionBasicArrayList
     return 0l
@@ -615,7 +615,7 @@ return 0l
 }
     return 0l
 }
-def RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -623,11 +623,11 @@ return 0l
 }
     return 0l
 }
-def RTSLayer__m_setClosestGeographicMapCellHistory_1__pO(var this : int64; var p_pathsList : int64) : int64 {
+def RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(var this : int64; var p_pathsList : int64) : int64 {
     var l_pathsList : int64 = p_pathsList
     return 0l
 }
-def RTSLayer__m_teleportTo_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
     return 0l
 }
@@ -661,7 +661,7 @@ return 0l
 }
     return 0l
 }
-def RTSLayer__m_buildingChase_2__pOO(var this : int64; var p_allbinaryLayer : int64; var p_cellPosition : int64) : int64 {
+def RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(var this : int64; var p_allbinaryLayer : int64; var p_cellPosition : int64) : int64 {
     var l_allbinaryLayer : int64 = p_allbinaryLayer
     var l_cellPosition : int64 = p_cellPosition
         return 0l
@@ -705,7 +705,7 @@ return 0l
 }
     return 0l
 }
-def RTSLayer__m_setRotationAnimationInterface_1__pO(var this : int64; var p_rotationAnimationInterface : int64) : int64 {
+def RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation(var this : int64; var p_rotationAnimationInterface : int64) : int64 {
     var l_rotationAnimationInterface : int64 = p_rotationAnimationInterface
         RTSLayer__uset_indexedButShouldBeRotationAnimationInterface(this, l_rotationAnimationInterface)
     return 0l

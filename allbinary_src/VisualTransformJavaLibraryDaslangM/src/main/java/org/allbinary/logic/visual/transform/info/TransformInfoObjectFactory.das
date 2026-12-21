@@ -49,7 +49,7 @@ def TransformInfoObjectFactory__new_0() : int64 {
     }
     return this
 }
-def TransformInfoObjectFactory__m_getInstance_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64) : int64 {
+def TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         while (true) {
@@ -79,7 +79,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_anyType : int64 = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params)
+            var l_anyType : int64 = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params)
             if ((jexc != 0l)) {
 break
 }

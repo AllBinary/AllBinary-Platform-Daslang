@@ -81,7 +81,7 @@ return 0l
 }
         return jm_createCompatibleImage_3__hIIU(l_graphicsConfiguration, l_width, l_height, Transparency__sget_TRANSLUCENT())
 }
-def ImageUtil__m_createBufferedImageForResize_3__pAIZ(var this : int64; var p_bufferedImageArray : int64; var p_percent : int64; var p_scale : int64) : int64 {
+def ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean(var this : int64; var p_bufferedImageArray : int64; var p_percent : int64; var p_scale : int64) : int64 {
     var l_bufferedImageArray : int64 = p_bufferedImageArray
     var l_percent : int64 = p_percent
     var l_scale : int64 = p_scale
@@ -93,12 +93,12 @@ return 0l
         var l_bufferedImage : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N72266 : bool = true
+            var jfirst_N72307 : bool = true
             while (true) {
-                if ((!jfirst_N72266)) {
+                if ((!jfirst_N72307)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N72266 = false
+                jfirst_N72307 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -114,7 +114,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
             if ((jexc != 0l)) {
 break
 }
@@ -125,7 +125,7 @@ return 0l
 }
         return l_scaledBufferedImageArray
 }
-def ImageUtil__m_createBufferedImage2_3__pADZ(var this : int64; var p_bufferedImageArray : int64; var p_percent : int64; var p_scale : int64) : int64 {
+def ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean(var this : int64; var p_bufferedImageArray : int64; var p_percent : int64; var p_scale : int64) : int64 {
     var l_bufferedImageArray : int64 = p_bufferedImageArray
     var l_percent : int64 = p_percent
     var l_scale : int64 = p_scale
@@ -137,12 +137,12 @@ return 0l
         var l_bufferedImage : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N72881 : bool = true
+            var jfirst_N72922 : bool = true
             while (true) {
-                if ((!jfirst_N72881)) {
+                if ((!jfirst_N72922)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N72881 = false
+                jfirst_N72922 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -158,7 +158,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
             if ((jexc != 0l)) {
 break
 }
@@ -169,7 +169,7 @@ return 0l
 }
         return l_scaledBufferedImageArray
 }
-def ImageUtil__m_createBufferedImage3_4__pAIIZ(var this : int64; var p_bufferedImageArray : int64; var p_width : int64; var p_height : int64; var p_scale : int64) : int64 {
+def ImageUtil__m_createBufferedImage3_4__pAIIZ__xBufferedImageA_int_int_boolean(var this : int64; var p_bufferedImageArray : int64; var p_width : int64; var p_height : int64; var p_scale : int64) : int64 {
     var l_bufferedImageArray : int64 = p_bufferedImageArray
     var l_width : int64 = p_width
     var l_height : int64 = p_height
@@ -181,12 +181,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N73451 : bool = true
+            var jfirst_N73492 : bool = true
             while (true) {
-                if ((!jfirst_N73451)) {
+                if ((!jfirst_N73492)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N73451 = false
+                jfirst_N73492 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -201,20 +201,20 @@ return 0l
 }
         return l_scaledBufferedImageArray
 }
-def ImageUtil__m_createBufferedImageForSave_3__pOII(var this : int64; var p_bufferedImage : int64; var p_newWidth : int64; var p_newHeight : int64) : int64 {
+def ImageUtil__m_createBufferedImageForSave_3__pOII__xBufferedImage_int_int(var this : int64; var p_bufferedImage : int64; var p_newWidth : int64; var p_newHeight : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_newWidth : int64 = p_newWidth
     var l_newHeight : int64 = p_newHeight
-        return jm_createBufferedImage_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, 1l)
+        return jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, 1l)
 }
-def ImageUtil__m_createBufferedImage_4__pOIIZ(var this : int64; var p_bufferedImage : int64; var p_newWidth : int64; var p_newHeight : int64; var p_scale : int64) : int64 {
+def ImageUtil__m_createBufferedImage_4__pOIIZ__xBufferedImage_int_int_boolean(var this : int64; var p_bufferedImage : int64; var p_newWidth : int64; var p_newHeight : int64; var p_scale : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_newWidth : int64 = p_newWidth
     var l_newHeight : int64 = p_newHeight
     var l_scale : int64 = p_scale
-        return jm_createBufferedImageAllowTranslate_5__hOIIZZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0l)
+        return jm_createBufferedImageAllowTranslate_5__hOIIZZ__xBufferedImage_int_int_boolean_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0l)
 }
-def ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ(var this : int64; var p_bufferedImage : int64; var p_newWidth : int64; var p_newHeight : int64; var p_scale : int64; var p_allowTranslate : int64) : int64 {
+def ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ__xBufferedImage_int_int_boolean_boolean(var this : int64; var p_bufferedImage : int64; var p_newWidth : int64; var p_newHeight : int64; var p_scale : int64; var p_allowTranslate : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_newWidth : int64 = p_newWidth
     var l_newHeight : int64 = p_newHeight
@@ -258,13 +258,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_drawRenderedImage_2__hOO(l_graphics, l_bufferedImage, l_affineTransform)
+        jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform(l_graphics, l_bufferedImage, l_affineTransform)
         if ((jexc != 0l)) {
 return 0l
 }
         return l_newBufferedImage
 }
-def ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII(var this : int64; var p_bufferedImage : int64; var p_newWidth : int64; var p_newHeight : int64) : int64 {
+def ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII__xBufferedImage_int_int(var this : int64; var p_bufferedImage : int64; var p_newWidth : int64; var p_newHeight : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
     var l_newWidth : int64 = p_newWidth
     var l_newHeight : int64 = p_newHeight
@@ -300,7 +300,7 @@ return 0l
 }
         return l_newBufferedImage
 }
-def ImageUtil__m_convertToBufferedImage_1__pO(var this : int64; var p_toolkitImage : int64) : int64 {
+def ImageUtil__m_convertToBufferedImage_1__pO__xjava_awt_Image(var this : int64; var p_toolkitImage : int64) : int64 {
     var l_toolkitImage : int64 = p_toolkitImage
         if (jt(jb((l_toolkitImage == 0l)))) {
             return 0l
@@ -323,7 +323,7 @@ return 0l
 }
         return l_bufferedImage
 }
-def ImageUtil__m_getBufferedImage_1__pO(var this : int64; var p_image : int64) : int64 {
+def ImageUtil__m_getBufferedImage_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         var l_bufferedImage : int64 = 0l
         if (jt(jm_isMutable_0(l_image))) {
@@ -341,7 +341,7 @@ return 0l
         }
         return l_bufferedImage
 }
-def ImageUtil__m_toString_1__pO(var this : int64; var p_bufferedImage : int64) : int64 {
+def ImageUtil__m_toString_1__pO__xBufferedImage(var this : int64; var p_bufferedImage : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
         var l_commonLabels : int64 = CommonLabels__s_getInstance_0()
         if ((jexc != 0l)) {

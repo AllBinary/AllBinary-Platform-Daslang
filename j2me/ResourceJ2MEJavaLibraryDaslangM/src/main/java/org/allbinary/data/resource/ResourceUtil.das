@@ -226,7 +226,7 @@ return 0l
         }
         return l_inputStream
 }
-def ResourceUtil__m_addResource_2__pSO(var this : int64; var p_resource : int64; var p_value : int64) : int64 {
+def ResourceUtil__m_addResource_2__pSO__xString_Integer(var this : int64; var p_resource : int64; var p_value : int64) : int64 {
     var l_resource : int64 = p_resource
     var l_value : int64 = p_value
     return 0l

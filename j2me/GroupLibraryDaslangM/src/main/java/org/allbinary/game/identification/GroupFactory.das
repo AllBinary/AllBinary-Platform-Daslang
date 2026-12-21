@@ -80,7 +80,7 @@ return 0l
 }
         return l_group
 }
-def GroupFactory__m_init_2__pIA(var this : int64; var p_groups : int64; var p_nameArray : int64) : int64 {
+def GroupFactory__m_init_2__pIA__xshort_StringA(var this : int64; var p_groups : int64; var p_nameArray : int64) : int64 {
     var l_groups : int64 = p_groups
     var l_nameArray : int64 = p_nameArray
         var l_stringMaker : int64 = StringMaker__new_0()
@@ -119,7 +119,7 @@ break
 break
 }
             }
-            jm_add_1__hO(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3l))))))
+            jm_add_1__hO__xGroup(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3l))))))
             if ((jexc != 0l)) {
 break
 }

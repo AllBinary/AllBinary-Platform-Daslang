@@ -40,7 +40,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        Payment__uset_number(this, jm_decrypt_1__hO(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(this)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER())))
+        Payment__uset_number(this, jm_decrypt_1__hO__xString(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(this)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER())))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -416,13 +416,13 @@ return 0l
         }
         return l_hashMap
 }
-def Payment__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def Payment__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_hashMap : int64 = jm_toHashMap_0(this)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, PaymentData__sget_PAYMENT(), l_hashMap)
+        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, PaymentData__sget_PAYMENT(), l_hashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -437,7 +437,7 @@ def Payment__m_view_0(var this : int64) : int64 {
 def Payment__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def Payment__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def Payment__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

@@ -130,7 +130,7 @@ def MediaPlayerOnBufferingUpdateListener__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI(var this : int64; var p_mediaPlayer : int64; var p_i : int64) : int64 {
+def MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int(var this : int64; var p_mediaPlayer : int64; var p_i : int64) : int64 {
     var l_mediaPlayer : int64 = p_mediaPlayer
     var l_i : int64 = p_i
     return 0l
@@ -167,7 +167,7 @@ def MediaPlayerOnPreparedListener__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MediaPlayerOnPreparedListener__m_onPrepared_1__pO(var this : int64; var p_mp : int64) : int64 {
+def MediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer(var this : int64; var p_mp : int64) : int64 {
     var l_mp : int64 = p_mp
     return 0l
 }
@@ -203,7 +203,7 @@ def MediaPlayerOnErrorListener__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MediaPlayerOnErrorListener__m_onError_3__pOII(var this : int64; var p_mp : int64; var p_what : int64; var p_extra : int64) : int64 {
+def MediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int(var this : int64; var p_mp : int64; var p_what : int64; var p_extra : int64) : int64 {
     var l_mp : int64 = p_mp
     var l_what : int64 = p_what
     var l_extra : int64 = p_extra
@@ -241,7 +241,7 @@ def MediaPlayerOnCompletionListener__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def MediaPlayerOnCompletionListener__m_onCompletion_1__pO(var this : int64; var p_mp : int64) : int64 {
+def MediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer(var this : int64; var p_mp : int64) : int64 {
     var l_mp : int64 = p_mp
     return 0l
 }
@@ -284,7 +284,7 @@ def AndroidMediaPlayerOnBufferingUpdateListener__new_2(var p_jouter : int64; var
     }
     return this
 }
-def AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI(var this : int64; var p_mediaPlayer : int64; var p_i : int64) : int64 {
+def AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int(var this : int64; var p_mediaPlayer : int64; var p_i : int64) : int64 {
     var l_mediaPlayer : int64 = p_mediaPlayer
     var l_i : int64 = p_i
             var l_logUtil : int64 = LogUtil__s_getInstance_0()
@@ -340,7 +340,7 @@ def AndroidMediaPlayerOnPreparedListener__new_2(var p_jouter : int64; var p_andr
     }
     return this
 }
-def AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO(var this : int64; var p_mp : int64) : int64 {
+def AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer(var this : int64; var p_mp : int64) : int64 {
     var l_mp : int64 = p_mp
             var l_logUtil : int64 = LogUtil__s_getInstance_0()
             if ((jexc != 0l)) {
@@ -399,7 +399,7 @@ def AndroidMediaPlayerOnErrorListener__new_2(var p_jouter : int64; var p_android
     }
     return this
 }
-def AndroidMediaPlayerOnErrorListener__m_onError_3__pOII(var this : int64; var p_mp : int64; var p_what : int64; var p_extra : int64) : int64 {
+def AndroidMediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int(var this : int64; var p_mp : int64; var p_what : int64; var p_extra : int64) : int64 {
     var l_mp : int64 = p_mp
     var l_what : int64 = p_what
     var l_extra : int64 = p_extra
@@ -456,7 +456,7 @@ def AndroidMediaPlayerOnCompletionListener__new_2(var p_jouter : int64; var p_an
     }
     return this
 }
-def AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO(var this : int64; var p_mp : int64) : int64 {
+def AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer(var this : int64; var p_mp : int64) : int64 {
     var l_mp : int64 = p_mp
             var l_logUtil : int64 = LogUtil__s_getInstance_0()
             if ((jexc != 0l)) {

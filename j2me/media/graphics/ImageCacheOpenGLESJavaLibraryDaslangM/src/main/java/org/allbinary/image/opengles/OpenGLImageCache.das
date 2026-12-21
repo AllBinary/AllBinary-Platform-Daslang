@@ -54,23 +54,23 @@ def OpenGLImageCache__new_0() : int64 {
     }
     return this
 }
-def OpenGLImageCache__m_addListener_1__pO(var this : int64; var p_renderer : int64) : int64 {
+def OpenGLImageCache__m_addListener_1__pO__xAny(var this : int64; var p_renderer : int64) : int64 {
     var l_renderer : int64 = p_renderer
         OpenGLImageCache__uset_renderer(this, l_renderer)
     return 0l
 }
-def OpenGLImageCache__m_update_1__pO(var this : int64; var p_gl : int64) : int64 {
+def OpenGLImageCache__m_update_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
         OpenGLImageCache__uset_gl(this, l_gl)
         {
             {
                 var l_index : int64 = ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1l))
-                var jfirst_N77576 : bool = true
+                var jfirst_N77617 : bool = true
                 while (true) {
-                    if ((!jfirst_N77576)) {
+                    if ((!jfirst_N77617)) {
                         l_index = ji((l_index - 1l))
                     }
-                    jfirst_N77576 = false
+                    jfirst_N77617 = false
                     if ((!jt(jb((l_index >= 0l))))) {
                         break
                     }
@@ -79,7 +79,7 @@ def OpenGLImageCache__m_update_1__pO(var this : int64; var p_gl : int64) : int64
 break
 }
                 if (jt(jb((l_openGLESImage != OpenGLESImage__sget_NULL_OPENGL_IMAGE())))) {
-                    jm_set_1__hO(l_openGLESImage, l_gl)
+                    jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
                     if ((jexc != 0l)) {
 break
 }
@@ -109,13 +109,13 @@ def OpenGLImageCache__m_createImage_3__pSII(var this : int64; var p_caller : int
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_image : int64 = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2)
+        var l_image : int64 = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2)
         if ((jexc != 0l)) {
 return 0l
 }
         {
             if (jt(jb((l_image != NullImage__sget_NULL_IMAGE())))) {
-                jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+                jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -123,20 +123,20 @@ return 0l
         }
         return l_image
 }
-def OpenGLImageCache__m_createImageFromInputStream_2__pOO(var this : int64; var p_key : int64; var p_inputStream : int64) : int64 {
+def OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(var this : int64; var p_key : int64; var p_inputStream : int64) : int64 {
     var l_key : int64 = p_key
     var l_inputStream : int64 = p_inputStream
-        var l_cachedImage : int64 = jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(this), l_key)
+        var l_cachedImage : int64 = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_image : int64 = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage)
+        var l_image : int64 = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage)
         if ((jexc != 0l)) {
 return 0l
 }
         {
             if (jt(jb((l_image != NullImage__sget_NULL_IMAGE())))) {
-                jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+                jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -147,22 +147,22 @@ return 0l
 def OpenGLImageCache__m_getGlP_0(var this : int64) : int64 {
         return OpenGLImageCache__uget_gl(this)
 }
-def OpenGLImageCache__m_init_1__pO(var this : int64; var p_image : int64) : int64 {
+def OpenGLImageCache__m_init_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         while (true) {
             {
-                if (jt(jm_contains_1__hO(OpenGLImageCache__uget_list(this), l_image))) {
+                if (jt(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image))) {
                     jthrow(RuntimeException__new_0())
                     if ((jexc != 0l)) {
 break
 }
                 }
-                jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+                jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
                 if ((jexc != 0l)) {
 break
 }
             }
-            jm_add_1__hO(OpenGLImageCache__uget_renderer(this), l_image)
+            jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(this), l_image)
             if ((jexc != 0l)) {
 break
 }

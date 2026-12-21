@@ -56,7 +56,7 @@ def RTSLayerUtil__s_getInstance_0() : int64 {
     RTSLayerUtil__clinit()
         return RTSLayerUtil__sget_instance()
 }
-def RTSLayerUtil__m_createWeaponProperties_3__pOII(var this : int64; var p_weaponProperties : int64; var p_currentLevel : int64; var p_lastLevel : int64) : int64 {
+def RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int(var this : int64; var p_weaponProperties : int64; var p_currentLevel : int64; var p_lastLevel : int64) : int64 {
     var l_weaponProperties : int64 = p_weaponProperties
     var l_currentLevel : int64 = p_currentLevel
     var l_lastLevel : int64 = p_lastLevel
@@ -75,7 +75,7 @@ return 0l
 }
         return l_newWeaponProperties
 }
-def RTSLayerUtil__m_downgrade_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def RTSLayerUtil__m_downgrade_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         jm_setLevel_1__hI(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) - 1l)))
         if ((jexc != 0l)) {
@@ -89,9 +89,9 @@ return 0l
         var l_partInterface : int64 = 0l
         {
             var l_index : int64 = l_size
-            var jfirst_N80816 : bool = true
+            var jfirst_N80822 : bool = true
             while (true) {
-                jfirst_N80816 = false
+                jfirst_N80822 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
@@ -114,7 +114,7 @@ return 0l
 }
     return 0l
 }
-def RTSLayerUtil__m_upgrade_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def RTSLayerUtil__m_upgrade_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         jm_setLevel_1__hI(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) + 1l)))
         if ((jexc != 0l)) {
@@ -128,9 +128,9 @@ return 0l
         var l_partInterface : int64 = 0l
         {
             var l_index : int64 = l_size
-            var jfirst_N81270 : bool = true
+            var jfirst_N81276 : bool = true
             while (true) {
-                jfirst_N81270 = false
+                jfirst_N81276 = false
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
@@ -157,7 +157,7 @@ def RTSLayerUtil__m_getCostExponential_1__pL(var this : int64; var p_cost : int6
     var l_cost : int64 = p_cost
         return (jldiv((jlmul(jlmul(l_cost, l_cost), l_cost)), (jlmul(l_cost, 1000l))))
 }
-def RTSLayerUtil__m_getWeaponPropertiesCost_1__pO(var this : int64; var p_weaponProperties : int64) : int64 {
+def RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties(var this : int64; var p_weaponProperties : int64) : int64 {
     var l_weaponProperties : int64 = p_weaponProperties
         var l_cost : int64 = (jladd(ji((jm_getDamage_0(l_weaponProperties) + jm_getRange_0(l_weaponProperties))), (jlshr((jldiv(RTSLayerUtil__uget_MAX_RELOAD_TIME(this), jm_getReloadTime_0(l_weaponProperties))), 1l))))
         if ((jexc != 0l)) {
@@ -169,7 +169,7 @@ return 0l
 }
         return ji(l_cost)
 }
-def RTSLayerUtil__m_getCost_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def RTSLayerUtil__m_getCost_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         var l_total : int64 = 0l
         var l_partInterfaceArray : int64 = jm_getPartInterfaceArray_0(l_rtsLayer)
@@ -181,12 +181,12 @@ return 0l
         var l_weaponProperties : int64 = 0l
         {
             var l_index : int64 = ji((l_size - 1l))
-            var jfirst_N82160 : bool = true
+            var jfirst_N82166 : bool = true
             while (true) {
-                if ((!jfirst_N82160)) {
+                if ((!jfirst_N82166)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N82160 = false
+                jfirst_N82166 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -198,7 +198,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_total = ji((l_total + jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)))
+            l_total = ji((l_total + jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)))
             if ((jexc != 0l)) {
 break
 }
@@ -209,7 +209,7 @@ return 0l
 }
         return l_total
 }
-def RTSLayerUtil__m_getDowngradeCost_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         var l_partInterfaceArray : int64 = jm_getPartInterfaceArray_0(l_rtsLayer)
         if ((jexc != 0l)) {
@@ -223,12 +223,12 @@ return 0l
         var l_currentWeaponCost : int64 = 0l
         {
             var l_index : int64 = ji((l_size - 1l))
-            var jfirst_N82650 : bool = true
+            var jfirst_N82656 : bool = true
             while (true) {
-                if ((!jfirst_N82650)) {
+                if ((!jfirst_N82656)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N82650 = false
+                jfirst_N82656 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -240,11 +240,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1l)), jm_getLevel_0(l_rtsLayer)))
+            l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1l)), jm_getLevel_0(l_rtsLayer)))
             if ((jexc != 0l)) {
 break
 }
-            l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)
+            l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)
             if ((jexc != 0l)) {
 break
 }
@@ -261,7 +261,7 @@ return 0l
 }
         return l_downgradeCost
 }
-def RTSLayerUtil__m_getUpgradeCost_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         var l_upgradeCost : int64 = 0l
         var l_partInterfaceArray : int64 = jm_getPartInterfaceArray_0(l_rtsLayer)
@@ -275,12 +275,12 @@ return 0l
         var l_currentWeaponCost : int64 = 0l
         {
             var l_index : int64 = ji((l_size - 1l))
-            var jfirst_N83413 : bool = true
+            var jfirst_N83419 : bool = true
             while (true) {
-                if ((!jfirst_N83413)) {
+                if ((!jfirst_N83419)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N83413 = false
+                jfirst_N83419 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -292,11 +292,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1l)), jm_getLevel_0(l_rtsLayer)))
+            l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1l)), jm_getLevel_0(l_rtsLayer)))
             if ((jexc != 0l)) {
 break
 }
-            l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)
+            l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)
             if ((jexc != 0l)) {
 break
 }
@@ -312,17 +312,17 @@ return 0l
 }
         return l_upgradeCost
 }
-def RTSLayerUtil__m_destroyAndClear_1__pO(var this : int64; var p_list : int64) : int64 {
+def RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         var l_rtsLayer : int64 = 0l
         {
             var l_index : int64 = ji((jm_size_0(l_list) - 1l))
-            var jfirst_N83932 : bool = true
+            var jfirst_N83938 : bool = true
             while (true) {
-                if ((!jfirst_N83932)) {
+                if ((!jfirst_N83938)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N83932 = false
+                jfirst_N83938 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -345,7 +345,7 @@ return 0l
 }
     return 0l
 }
-def RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(var this : int64; var p_baseRaceTrackGeographicMap : int64) : int64 {
+def RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap(var this : int64; var p_baseRaceTrackGeographicMap : int64) : int64 {
     var l_baseRaceTrackGeographicMap : int64 = p_baseRaceTrackGeographicMap
         var l_hashtable : int64 = jm_createHashtable_0(StdUtil__s_getInstance_0())
         if ((jexc != 0l)) {
@@ -355,7 +355,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setGeographicMapInterface_1__hA(l_layerManager, jr_arrayOf([l_baseRaceTrackGeographicMap]))
+        jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA(l_layerManager, jr_arrayOf([l_baseRaceTrackGeographicMap]))
         if ((jexc != 0l)) {
 return 0l
 }

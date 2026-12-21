@@ -21,7 +21,7 @@ def ImageComparisonResultsEvent__init_2(var this : int64; var p_anyType : int64;
 return 0l
 }
         ImageComparisonResultsEvent__initFields(this)
-        jm_setImageComparisonResult_1__hO(this, l_imageComparisonInfo)
+        jm_setImageComparisonResult_1__hO__xImageComparisonResult(this, l_imageComparisonInfo)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -39,7 +39,7 @@ def ImageComparisonResultsEvent__new_2(var p_anyType : int64; var p_imageCompari
 def ImageComparisonResultsEvent__m_getImageComparisonResult_0(var this : int64) : int64 {
         return ImageComparisonResultsEvent__uget_imageComparisonResult(this)
 }
-def ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO(var this : int64; var p_imageComparisonResult : int64) : int64 {
+def ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO__xImageComparisonResult(var this : int64; var p_imageComparisonResult : int64) : int64 {
     var l_imageComparisonResult : int64 = p_imageComparisonResult
         ImageComparisonResultsEvent__uset_imageComparisonResult(this, l_imageComparisonResult)
     return 0l

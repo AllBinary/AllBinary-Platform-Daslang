@@ -50,7 +50,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage)
+        l_scaledImage = jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage)
         if ((jexc != 0l)) {
 return 0l
 }

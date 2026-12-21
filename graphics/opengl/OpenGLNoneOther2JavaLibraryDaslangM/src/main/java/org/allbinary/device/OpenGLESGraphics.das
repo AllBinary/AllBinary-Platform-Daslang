@@ -38,11 +38,11 @@ def OpenGLESGraphics__new_0() : int64 {
     }
     return this
 }
-def OpenGLESGraphics__m_updateGL_1__pO(var this : int64; var p_gl : int64) : int64 {
+def OpenGLESGraphics__m_updateGL_1__pO__xGL(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
     return 0l
 }
-def OpenGLESGraphics__m_set_1__pO(var this : int64; var p_gl : int64) : int64 {
+def OpenGLESGraphics__m_set_1__pO__xGL(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
     return 0l
 }
@@ -61,7 +61,7 @@ def OpenGLESGraphics__m_setCameraMode_0(var this : int64) : int64 {
 def OpenGLESGraphics__m_getGl10_0(var this : int64) : int64 {
         return OpenGLESGraphics__uget_gl(this)
 }
-def OpenGLESGraphics__m_setFontDebug_2__pOO(var this : int64; var p_font : int64; var p_fontDebug : int64) : int64 {
+def OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase(var this : int64; var p_font : int64; var p_fontDebug : int64) : int64 {
     var l_font : int64 = p_font
     var l_fontDebug : int64 = p_fontDebug
         jthrow(RuntimeException__new_0())

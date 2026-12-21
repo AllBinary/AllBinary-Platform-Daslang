@@ -49,7 +49,7 @@ def StraightMultiProjectileWeaponPart__new_7(var p_animationInterface : int64; v
     }
     return this
 }
-def StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(var this : int64; var p_allbinaryLayerManager : int64; var p_angle : int64; var p_otherAngle : int64; var p_weaponProperties : int64; var p_scoreableInterface : int64) : int64 {
+def StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(var this : int64; var p_allbinaryLayerManager : int64; var p_angle : int64; var p_otherAngle : int64; var p_weaponProperties : int64; var p_scoreableInterface : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_angle : int64 = p_angle
     var l_otherAngle : int64 = p_otherAngle
@@ -81,12 +81,12 @@ return 0l
         var l_next : int64 = ji((0l - l_halfWidth))
         {
             var l_index : int64 = 0l
-            var jfirst_N74369 : bool = true
+            var jfirst_N74375 : bool = true
             while (true) {
-                if ((!jfirst_N74369)) {
+                if ((!jfirst_N74375)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N74369 = false
+                jfirst_N74375 = false
                 if ((!jt(jb((l_index < StraightMultiProjectileWeaponPart__uget_total(this)))))) {
                     break
                 }
@@ -100,7 +100,7 @@ break
 break
 }
             l_beamY = ji((0l - ji((jldiv(l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this)))))))
-            l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0l, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface)
+            l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0l, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface)
             if ((jexc != 0l)) {
 break
 }

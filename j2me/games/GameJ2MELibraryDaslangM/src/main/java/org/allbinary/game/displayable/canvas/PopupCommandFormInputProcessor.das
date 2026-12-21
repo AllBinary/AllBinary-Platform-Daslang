@@ -38,9 +38,9 @@ def PopupCommandFormInputProcessor__m_processInput_1__pI(var this : int64; var p
     var l_key : int64 = p_key
         return CommandFormInputProcessor__m_processInput_1__hI(this, l_key)
 }
-def PopupCommandFormInputProcessor__m_processMotionInput_1__pO(var this : int64; var p_motionGestureEvent : int64) : int64 {
+def PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(var this : int64; var p_motionGestureEvent : int64) : int64 {
     var l_motionGestureEvent : int64 = p_motionGestureEvent
-        CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent)
+        CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
         if ((jexc != 0l)) {
 return 0l
 }

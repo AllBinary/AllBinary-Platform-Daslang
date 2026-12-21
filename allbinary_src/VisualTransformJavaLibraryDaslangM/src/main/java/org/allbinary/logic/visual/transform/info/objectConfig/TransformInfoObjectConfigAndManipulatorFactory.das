@@ -49,12 +49,12 @@ def TransformInfoObjectConfigAndManipulatorFactory__new_0() : int64 {
     }
     return this
 }
-def TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_objectConfigFileAbPath : int64) : int64 {
+def TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_objectConfigFileAbPath : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
     var l_objectConfigFileAbPath : int64 = p_objectConfigFileAbPath
         while (true) {
-            var l_data : int64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath)
+            var l_data : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath)
             if ((jexc != 0l)) {
 break
 }
@@ -79,7 +79,7 @@ return 0l
 }
     return 0l
 }
-def TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64) : int64 {
+def TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         while (true) {
@@ -120,7 +120,7 @@ return 0l
 }
     return 0l
 }
-def TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_document : int64) : int64 {
+def TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document(var this : int64; var p_abeClientInformation : int64; var p_transformInfoInterface : int64; var p_document : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_transformInfoInterface : int64 = p_transformInfoInterface
     var l_document : int64 = p_document

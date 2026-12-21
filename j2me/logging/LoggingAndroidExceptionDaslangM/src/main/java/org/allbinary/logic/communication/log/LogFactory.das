@@ -49,6 +49,6 @@ def LogFactory__s_getInstanceSE_4__pSSSO(var p_specialMessage : int64; var p_cla
     var l_className : int64 = p_className
     var l_functionName : int64 = p_functionName
     var l_exception : int64 = p_exception
-        return LogFactory__s_getInstance_4__hSSSO(l_specialMessage, l_className, l_functionName, l_exception)
+        return LogFactory__s_getInstance_4__hSSSO__xString_String_String_Any(l_specialMessage, l_className, l_functionName, l_exception)
 }
 

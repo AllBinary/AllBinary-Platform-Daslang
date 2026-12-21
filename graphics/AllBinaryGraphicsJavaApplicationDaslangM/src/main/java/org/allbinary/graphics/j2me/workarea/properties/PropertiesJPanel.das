@@ -34,9 +34,9 @@ def PropertiesJPanel__new_0() : int64 {
     }
     return this
 }
-def PropertiesJPanel__m_set_1__pO(var this : int64; var p_panel : int64) : int64 {
+def PropertiesJPanel__m_set_1__pO__xJPanel(var this : int64; var p_panel : int64) : int64 {
     var l_panel : int64 = p_panel
-        jm_add_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), l_panel)
+        jm_add_1__hO__xJPanel(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), l_panel)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -99,11 +99,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        PropertiesJPanel__u_setLayout_1__hO(this, GridLayout__new_2(2l, 1l))
+        PropertiesJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_2(2l, 1l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), GridLayout__new_0())
+        jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), GridLayout__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -111,11 +111,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(PropertiesJPanel__uget_modifierJPanel(this), GridLayout__new_2(6l, 0l))
+        jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_modifierJPanel(this), GridLayout__new_2(6l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setFont_1__hO(PropertiesJPanel__uget_copyVerticalJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
+        jm_setFont_1__hO__xFont(PropertiesJPanel__uget_copyVerticalJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -127,7 +127,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setFont_1__hO(PropertiesJPanel__uget_copyHorizontalJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
+        jm_setFont_1__hO__xFont(PropertiesJPanel__uget_copyHorizontalJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -139,11 +139,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(PropertiesJPanel__uget_rotateJPanel(this), GridLayout__new_2(1l, 2l))
+        jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_rotateJPanel(this), GridLayout__new_2(1l, 2l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setFont_1__hO(PropertiesJPanel__uget_rotateJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
+        jm_setFont_1__hO__xFont(PropertiesJPanel__uget_rotateJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -167,11 +167,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel7(this), GridLayout__new_2(1l, 2l))
+        jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_jPanel7(this), GridLayout__new_2(1l, 2l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setFont_1__hO(PropertiesJPanel__uget_upJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
+        jm_setFont_1__hO__xFont(PropertiesJPanel__uget_upJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -183,7 +183,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setFont_1__hO(PropertiesJPanel__uget_downJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
+        jm_setFont_1__hO__xFont(PropertiesJPanel__uget_downJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -199,11 +199,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel8(this), GridLayout__new_2(1l, 2l))
+        jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_jPanel8(this), GridLayout__new_2(1l, 2l))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setFont_1__hO(PropertiesJPanel__uget_leftJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
+        jm_setFont_1__hO__xFont(PropertiesJPanel__uget_leftJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -215,7 +215,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setFont_1__hO(PropertiesJPanel__uget_rightJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
+        jm_setFont_1__hO__xFont(PropertiesJPanel__uget_rightJButton(this), Font__new_3(jr_str("Dialog"), 0l, 10l))
         if ((jexc != 0l)) {
 return 0l
 }

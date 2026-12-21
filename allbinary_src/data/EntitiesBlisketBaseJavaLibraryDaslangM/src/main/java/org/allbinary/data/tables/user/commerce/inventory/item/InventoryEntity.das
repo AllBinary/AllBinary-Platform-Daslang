@@ -46,10 +46,10 @@ def InventoryEntity__new_0() : int64 {
     }
     return this
 }
-def InventoryEntity__m_insert_1__pO(var this : int64; var p_values : int64) : int64 {
+def InventoryEntity__m_insert_1__pO__xBasicArrayList(var this : int64; var p_values : int64) : int64 {
     var l_values : int64 = p_values
         while (true) {
-            AbSqlBean__m_insert_1__hO(this, l_values)
+            AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
             if ((jexc != 0l)) {
 break
 }
@@ -106,7 +106,7 @@ return 0l
 }
     return 0l
 }
-def InventoryEntity__m_getItems_1__pO(var this : int64; var p_storeFrontInterface : int64) : int64 {
+def InventoryEntity__m_getItems_1__pO__xStoreFrontInterface(var this : int64; var p_storeFrontInterface : int64) : int64 {
     var l_storeFrontInterface : int64 = p_storeFrontInterface
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
             jm_putF_3__hSOS(InventoryEntity__uget_logUtil(this), jr_concat(jr_str("Getting Items For: "), jm_getName_0(l_storeFrontInterface)), this, jr_str("getItems"))
@@ -122,7 +122,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_itemHashMapVector : int64 = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues)
+        var l_itemHashMapVector : int64 = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -151,7 +151,7 @@ break
 break
 }
                 if (jt(jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_category))) && jt(jm_startsWith_1__hS(l_category, jm_getCategoryPath_0(l_storeFrontInterface))))))) {
-                    jm_add_1__hO(l_itemVector, BasicItem__new_1(l_itemHashMap))
+                    jm_add_1__hO__xBasicItem(l_itemVector, BasicItem__new_1(l_itemHashMap))
                     if ((jexc != 0l)) {
 break
 }
@@ -174,7 +174,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_itemHashMap : int64 = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues)
+        var l_itemHashMap : int64 = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -455,9 +455,9 @@ return 0l
 def InventoryEntity__m_createTable_0(var this : int64) : int64 {
         return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this))
 }
-def InventoryEntity__m_update_1__pO(var this : int64; var p_updatedValues : int64) : int64 {
+def InventoryEntity__m_update_1__pO__xHashMap(var this : int64; var p_updatedValues : int64) : int64 {
     var l_updatedValues : int64 = p_updatedValues
-        AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_ID(InventoryEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(InventoryEntity__uget_basicItemData(this))), l_updatedValues)
+        AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_ID(InventoryEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(InventoryEntity__uget_basicItemData(this))), l_updatedValues)
         if ((jexc != 0l)) {
 return 0l
 }

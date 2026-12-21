@@ -28,11 +28,11 @@ def SingleSensorGameUpdateProcessor__new_0() : int64 {
     }
     return this
 }
-def SingleSensorGameUpdateProcessor__m_process_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def SingleSensorGameUpdateProcessor__m_process_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
     return 0l
 }
-def SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
     return 0l
 }

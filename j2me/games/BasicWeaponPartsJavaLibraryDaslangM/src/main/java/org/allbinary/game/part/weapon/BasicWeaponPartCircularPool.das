@@ -44,7 +44,7 @@ def BasicWeaponPartCircularPool__new_0() : int64 {
     }
     return this
 }
-def BasicWeaponPartCircularPool__m_init_1__pO(var this : int64; var p_basicWeaponPartFactoryInterface : int64) : int64 {
+def BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface(var this : int64; var p_basicWeaponPartFactoryInterface : int64) : int64 {
     var l_basicWeaponPartFactoryInterface : int64 = p_basicWeaponPartFactoryInterface
         BasicWeaponPartCircularPool__uset_basicWeaponPart(this, jm_getInstance_0(l_basicWeaponPartFactoryInterface))
         if ((jexc != 0l)) {
@@ -52,12 +52,12 @@ return 0l
 }
     return 0l
 }
-def BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(var this : int64; var p_sourceLayerInterface : int64; var p_weaponProperties : int64; var p_scoreableInterface : int64; var p_relativeRelationship : int64) : int64 {
+def BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(var this : int64; var p_sourceLayerInterface : int64; var p_weaponProperties : int64; var p_scoreableInterface : int64; var p_relativeRelationship : int64) : int64 {
     var l_sourceLayerInterface : int64 = p_sourceLayerInterface
     var l_weaponProperties : int64 = p_weaponProperties
     var l_scoreableInterface : int64 = p_scoreableInterface
     var l_relativeRelationship : int64 = p_relativeRelationship
-        jm_init_4__hOOOO(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+        jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
         if ((jexc != 0l)) {
 return 0l
 }

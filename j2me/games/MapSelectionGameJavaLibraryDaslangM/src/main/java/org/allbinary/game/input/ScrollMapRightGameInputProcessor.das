@@ -30,7 +30,7 @@ def ScrollMapRightGameInputProcessor__new_1(var p_scrollMapPlayerGameInput : int
     }
     return this
 }
-def ScrollMapRightGameInputProcessor__m_processEvent_2__pOO(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64) : int64 {
+def ScrollMapRightGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(var this : int64; var p_allbinaryLayerManager : int64; var p_gameKeyEvent : int64) : int64 {
     var l_allbinaryLayerManager : int64 = p_allbinaryLayerManager
     var l_gameKeyEvent : int64 = p_gameKeyEvent
         jm_right_0(ScrollMapRightGameInputProcessor__uget_scrollMapPlayerGameInput(this))

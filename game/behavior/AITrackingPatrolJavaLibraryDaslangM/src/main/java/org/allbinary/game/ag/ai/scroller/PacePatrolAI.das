@@ -45,7 +45,7 @@ def PacePatrolAI__new_3(var p_hashtable : int64; var p_ownerLayerInterface : int
     }
     return this
 }
-def PacePatrolAI__m_processAI_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         jm_update_0(this)
         if ((jexc != 0l)) {
@@ -114,12 +114,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N79412 : bool = true
+            var jfirst_N79418 : bool = true
             while (true) {
-                if ((!jfirst_N79412)) {
+                if ((!jfirst_N79418)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N79412 = false
+                jfirst_N79418 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -178,7 +178,7 @@ return 0l
 def PacePatrolAI__m_disable_0(var this : int64) : int64 {
     return 0l
 }
-def PacePatrolAI__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -186,13 +186,13 @@ return 0l
 }
     return 0l
 }
-def PacePatrolAI__m_onMovement_1__pO(var this : int64; var p_trackingEvent : int64) : int64 {
+def PacePatrolAI__m_onMovement_1__pO__xTrackingEvent(var this : int64; var p_trackingEvent : int64) : int64 {
     var l_trackingEvent : int64 = p_trackingEvent
         jm_clear_0(PacePatrolAI__uget_trackingList(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent)
+        jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this), l_trackingEvent)
         if ((jexc != 0l)) {
 return 0l
 }

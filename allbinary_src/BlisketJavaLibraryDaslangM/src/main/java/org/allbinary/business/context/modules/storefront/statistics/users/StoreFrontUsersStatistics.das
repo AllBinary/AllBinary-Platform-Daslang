@@ -59,11 +59,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_currentNumberOfUsersForRole : int64 = jm_getNewTotal_1__hO(this, l_nextUserRole)
+            var l_currentNumberOfUsersForRole : int64 = jm_getNewTotal_1__hO__xUserRole(this, l_nextUserRole)
             if ((jexc != 0l)) {
 break
 }
-            jm_put_2__hOO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole, l_currentNumberOfUsersForRole)
+            jm_put_2__hOO__xUserRole_Long(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole, l_currentNumberOfUsersForRole)
             if ((jexc != 0l)) {
 break
 }
@@ -83,9 +83,9 @@ def StoreFrontUsersStatistics__new_1(var p_storeFrontInterface : int64) : int64 
     }
     return this
 }
-def StoreFrontUsersStatistics__m_getNewTotal_1__pO(var this : int64; var p_userRole : int64) : int64 {
+def StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole(var this : int64; var p_userRole : int64) : int64 {
     var l_userRole : int64 = p_userRole
-        var l_numberOfUsersForRoleLong : int64 = jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_userRole)
+        var l_numberOfUsersForRoleLong : int64 = jm_get_1__hO__xUserRole(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_userRole)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -142,7 +142,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_totalForRole : int64 = jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole)
+            var l_totalForRole : int64 = jm_get_1__hO__xUserRole(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole)
             if ((jexc != 0l)) {
 break
 }

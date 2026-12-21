@@ -86,7 +86,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_propertyValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode)
+            var l_propertyValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode)
             if ((jexc != 0l)) {
 break
 }
@@ -100,7 +100,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_indexValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_indexNode)
+            var l_indexValue : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_indexNode)
             if ((jexc != 0l)) {
 break
 }
@@ -224,7 +224,7 @@ return 0l
 }
         return l_hashMap
 }
-def CssPropertyValues__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def CssPropertyValues__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
             var l_hashMap : int64 = jm_toHashMap_0(this)

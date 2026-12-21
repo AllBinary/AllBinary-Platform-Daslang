@@ -53,7 +53,7 @@ def InputAutomationServiceFactory__s_getInstance_0() : int64 {
     InputAutomationServiceFactory__clinit()
         return InputAutomationServiceFactory__sget_inputAutomationServiceFactory()
 }
-def InputAutomationServiceFactory__m_getService_2__pOO(var this : int64; var p_bundle : int64; var p_registration : int64) : int64 {
+def InputAutomationServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration(var this : int64; var p_bundle : int64; var p_registration : int64) : int64 {
     var l_bundle : int64 = p_bundle
     var l_registration : int64 = p_registration
         jm_putF_3__hSOS(InputAutomationServiceFactory__uget_logUtil(this), jgetf_START(InputAutomationServiceFactory__uget_commonStrings(this)), this, jr_str("getService"))
@@ -62,7 +62,7 @@ return 0l
 }
         return InputAutomationJFrame__s_getInstance_0()
 }
-def InputAutomationServiceFactory__m_ungetService_3__pOOO(var this : int64; var p_bundle : int64; var p_registration : int64; var p_service : int64) : int64 {
+def InputAutomationServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any(var this : int64; var p_bundle : int64; var p_registration : int64; var p_service : int64) : int64 {
     var l_bundle : int64 = p_bundle
     var l_registration : int64 = p_registration
     var l_service : int64 = p_service

@@ -28,7 +28,7 @@ def TouchButtonVisitor__new_0() : int64 {
     }
     return this
 }
-def TouchButtonVisitor__m_process_2__pOS(var this : int64; var p_touchButtonInput : int64; var p_string : int64) : int64 {
+def TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String(var this : int64; var p_touchButtonInput : int64; var p_string : int64) : int64 {
     var l_touchButtonInput : int64 = p_touchButtonInput
     var l_string : int64 = p_string
     return 0l

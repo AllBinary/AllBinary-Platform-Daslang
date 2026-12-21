@@ -29,13 +29,13 @@ def SingleLayerLayerProcessor__new_0() : int64 {
     }
     return this
 }
-def SingleLayerLayerProcessor__m_process_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         var l_layerManager : int64 = jm_getLayerManager_0(this)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0l), 0l)
+        jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0l), 0l)
         if ((jexc != 0l)) {
 return 0l
 }

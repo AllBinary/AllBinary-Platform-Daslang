@@ -44,11 +44,11 @@ def TrackingEventHandler__new_0() : int64 {
     }
     return this
 }
-def TrackingEventHandler__m_process_2__pOO(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
+def TrackingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     var l_eventListenerInterface : int64 = p_eventListenerInterface
         var l_trackingEventListenerInterface : int64 = l_eventListenerInterface
-        jm_onMovement_1__hO(l_trackingEventListenerInterface, l_eventObject)
+        jm_onMovement_1__hO__xTrackingEvent(l_trackingEventListenerInterface, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }

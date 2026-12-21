@@ -35,37 +35,37 @@ def CollidableVehicleBehavior__new_1(var p_collidable : int64) : int64 {
     }
     return this
 }
-def CollidableVehicleBehavior__m_collide_2__pOO(var this : int64; var p_ownerLayer : int64; var p_collidableInterfaceCompositeInterface : int64) : int64 {
+def CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(var this : int64; var p_ownerLayer : int64; var p_collidableInterfaceCompositeInterface : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     var l_collidableInterfaceCompositeInterface : int64 = p_collidableInterfaceCompositeInterface
         var l_collisionTypeFactory : int64 = CollisionTypeFactory__s_getInstance_0()
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_collisionType : int64 = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+        var l_collisionType : int64 = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))))) {
             var l_collidableDestroyableDamageableLayer : int64 = (l_ownerLayer)
-            jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
+            jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
             if ((jexc != 0l)) {
 return 0l
 }
         } elif (jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory))))) {
-            CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+            CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
             if ((jexc != 0l)) {
 return 0l
 }
         } else {
-            jm_collideVehicle_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+            jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def CollidableVehicleBehavior__m_collideInterface_2__pOO(var this : int64; var p_ownerLayer : int64; var p_collidableInterfaceCompositeInterface : int64) : int64 {
+def CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(var this : int64; var p_ownerLayer : int64; var p_collidableInterfaceCompositeInterface : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     var l_collidableInterfaceCompositeInterface : int64 = p_collidableInterfaceCompositeInterface
         ForcedLogUtil__s_log_2__hSO(jr_str("Don't Use Interface Version It Is Slower"), this)
@@ -74,7 +74,7 @@ return 0l
 }
     return 0l
 }
-def CollidableVehicleBehavior__m_collideVehicle_2__pOO(var this : int64; var p_ownerLayer : int64; var p_vehiclePropertiesCompositeInterface : int64) : int64 {
+def CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(var this : int64; var p_ownerLayer : int64; var p_vehiclePropertiesCompositeInterface : int64) : int64 {
     var l_ownerLayer : int64 = p_ownerLayer
     var l_vehiclePropertiesCompositeInterface : int64 = p_vehiclePropertiesCompositeInterface
         var l_ownerVehicleLayerInterface : int64 = (l_ownerLayer)
@@ -118,18 +118,18 @@ return 0l
 }
         } else {
         }
-        jm_collideFriction_1__hO(this, l_ownerVehicleLayerInterface)
+        jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this, l_ownerVehicleLayerInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_collideFriction_1__hO(this, l_vehiclePropertiesCompositeInterface)
+        jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this, l_vehiclePropertiesCompositeInterface)
         if ((jexc != 0l)) {
 return 0l
 }
         CollidableVehicleBehavior__uset_totalImpactVelocity(this, jladd(l_impactVelocityX, l_impactVelocityY))
     return 0l
 }
-def CollidableVehicleBehavior__m_collideFriction_1__pO(var this : int64; var p_vehiclePropertiesCompositeInterface : int64) : int64 {
+def CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface(var this : int64; var p_vehiclePropertiesCompositeInterface : int64) : int64 {
     var l_vehiclePropertiesCompositeInterface : int64 = p_vehiclePropertiesCompositeInterface
         var l_vehicleFrictionProperties : int64 = jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(l_vehiclePropertiesCompositeInterface))
         if ((jexc != 0l)) {

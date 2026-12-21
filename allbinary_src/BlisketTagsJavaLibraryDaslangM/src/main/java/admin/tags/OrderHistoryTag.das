@@ -23,11 +23,11 @@ def OrderHistoryTag__init_0(var this : int64) : int64 {
         return 0l
     }
     OrderHistoryTag__initFields(this)
-        jm_setTagHelperFactory_1__hO(this, OrderHistoryHelperFactory__new_0())
+        jm_setTagHelperFactory_1__hO__xOrderHistoryHelperFactory(this, OrderHistoryHelperFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTagRequestHelperFactory_1__hO(this, OrderHistoryRequestHelperFactory__new_0())
+        jm_setTagRequestHelperFactory_1__hO__xOrderHistoryRequestHelperFactory(this, OrderHistoryRequestHelperFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -80,12 +80,12 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_method_d1 : int64 = jm_getMethod_2__hSA(l_helperClass_d1, jr_str("setOrderStatus"), l_methodParams)
+                var l_method_d1 : int64 = jm_getMethod_2__hSA__xString_ClassA(l_helperClass_d1, jr_str("setOrderStatus"), l_methodParams)
                 if ((jexc != 0l)) {
 break
 }
                 var l_methodArgs : int64 = jr_arrayOf([OrderHistoryTag__uget_status(this)])
-                var l_result_d1 : int64 = jm_invoke_2__hOA(l_method_d1, l_anyType, l_methodArgs)
+                var l_result_d1 : int64 = jm_invoke_2__hOA__xAny_AnyA(l_method_d1, l_anyType, l_methodArgs)
                 if ((jexc != 0l)) {
 break
 }

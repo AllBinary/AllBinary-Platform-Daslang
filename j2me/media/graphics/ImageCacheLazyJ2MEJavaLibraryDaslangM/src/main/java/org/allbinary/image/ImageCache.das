@@ -165,7 +165,7 @@ return 0l
         }
     return 0l
 }
-def ImageCache__m_addListener_1__pO(var this : int64; var p_renderer : int64) : int64 {
+def ImageCache__m_addListener_1__pO__xAny(var this : int64; var p_renderer : int64) : int64 {
     var l_renderer : int64 = p_renderer
     return 0l
 }
@@ -213,8 +213,8 @@ return 0l
                         if ((jexc != 0l)) {
 return 0l
 }
-                        if (jt(jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation))) {
-                            jm_remove_1__hO(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation)
+                        if (jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation))) {
+                            jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation)
                             if ((jexc != 0l)) {
 return 0l
 }
@@ -225,8 +225,8 @@ return 0l
                     if ((jexc != 0l)) {
 return 0l
 }
-                    if (jt(jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation))) {
-                        jm_remove_1__hO(ImageCache__uget_loadSoonList(this), l_lazyImageRotationAnimation)
+                    if (jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation))) {
+                        jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadSoonList(this), l_lazyImageRotationAnimation)
                         if ((jexc != 0l)) {
 return 0l
 }
@@ -239,15 +239,15 @@ return 0l
 return 0l
 }
         }
-        if (jt(jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation))) {
+        if (jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation))) {
             {
-                jm_remove_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation)
+                jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation)
                 if ((jexc != 0l)) {
 return 0l
 }
             }
             if (jt(jb((jgetf_layoutIndex(l_lazyImageRotationAnimation) != 0l)))) {
-                var l_list : int64 = jm_getAssociated_1__hO(this, l_lazyImageRotationAnimation)
+                var l_list : int64 = jm_getAssociated_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -257,7 +257,7 @@ return 0l
 return 0l
 }
                     if (jt(jb((l_size > 0l)))) {
-                        jm_addAllList_1__hO(ImageCache__uget_loadSoonList(this), l_list)
+                        jm_addAllList_1__hO__xBasicArrayList(ImageCache__uget_loadSoonList(this), l_list)
                         if ((jexc != 0l)) {
 return 0l
 }
@@ -337,7 +337,7 @@ break
                 }
             }
             if (jt(jb((l_lazyImageRotationAnimation != 0l)))) {
-                jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation)
+                jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation)
                 if ((jexc != 0l)) {
 break
 }
@@ -348,13 +348,13 @@ return 0l
 }
     return 0l
 }
-def ImageCache__m_loadImageForLazyAnimation_1__pO(var this : int64; var p_lazyImageRotationAnimation : int64) : int64 {
+def ImageCache__m_loadImageForLazyAnimation_1__pO__xLazyImageRotationAnimation(var this : int64; var p_lazyImageRotationAnimation : int64) : int64 {
     var l_lazyImageRotationAnimation : int64 = p_lazyImageRotationAnimation
         var l_image : int64 = jm_getImage_0(jgetf_animationInterfaceFactoryInterface(l_lazyImageRotationAnimation))
         if ((jexc != 0l)) {
 return 0l
 }
-        if (jt(jm_loadImage_1__hO(this, l_image))) {
+        if (jt(jm_loadImage_1__hO__xImage(this, l_image))) {
             jm_setRealAnimation_0(l_lazyImageRotationAnimation)
             if ((jexc != 0l)) {
 return 0l
@@ -374,13 +374,13 @@ def ImageCache__m_loadNextImage_0(var this : int64) : int64 {
 return 0l
 }
         }
-        jm_loadImage_1__hO(this, l_image)
+        jm_loadImage_1__hO__xImage(this, l_image)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def ImageCache__m_loadImage_1__pO(var this : int64; var p_image : int64) : int64 {
+def ImageCache__m_loadImage_1__pO__xImage(var this : int64; var p_image : int64) : int64 {
     var l_image : int64 = p_image
         if (jt(jm_isReady_0(l_image))) {
             return 1l
@@ -402,7 +402,7 @@ return 0l
 return 0l
 }
                 if (jt(jm_isReady_0(l_image2))) {
-                    jm_init_2__hOO(this, l_image, l_image2)
+                    jm_init_2__hOO__xImage_Image(this, l_image, l_image2)
                     if ((jexc != 0l)) {
 return 0l
 }
@@ -417,7 +417,7 @@ return 0l
         }
         return 0l
 }
-def ImageCache__m_init_2__pOO(var this : int64; var p_image : int64; var p_image2 : int64) : int64 {
+def ImageCache__m_init_2__pOO__xImage_Image(var this : int64; var p_image : int64; var p_image2 : int64) : int64 {
     var l_image : int64 = p_image
     var l_image2 : int64 = p_image2
         jm_init_1__hU(l_image, jm_getImage_0(l_image2))
@@ -432,7 +432,7 @@ def ImageCache__m_creatImage_1__pS(var this : int64; var p_key : int64) : int64 
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_image : int64 = jm_createImageFromInputStream_1__hO(ImageFactory__s_getInstance_0(), l_inputStream)
+        var l_image : int64 = jm_createImageFromInputStream_1__hO__xInputStream(ImageFactory__s_getInstance_0(), l_inputStream)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -480,7 +480,7 @@ return 0l
 }
                     ImageCache__uset_nextIndex(this, ji((ImageCache__uget_nextIndex(this) + 1l)))
                 }
-                jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
+                jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -488,16 +488,16 @@ return 0l
         }
         return l_image
 }
-def ImageCache__m_getWithKey_1__pO(var this : int64; var p_key : int64) : int64 {
+def ImageCache__m_getWithKey_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
-        var l_image : int64 = jm_getImage_1__hO(this, l_key)
+        var l_image : int64 = jm_getImage_1__hO__xAny(this, l_key)
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_image == NullImage__sget_NULL_IMAGE())))) {
             var l_inputStream : int64 = 0l
             while (true) {
-                l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream)
+                l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_inputStream)
                 if ((jexc != 0l)) {
 break
 }
@@ -510,7 +510,7 @@ break
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("InputStream: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_inputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
+                jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("InputStream: ")), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), l_inputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -530,7 +530,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream)
+                l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_inputStream)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -538,14 +538,14 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_put_2__hOO(ImageCache__uget_hashtable(this), l_key, l_image)
+            jm_put_2__hOO__xAny_Image(ImageCache__uget_hashtable(this), l_key, l_image)
             if ((jexc != 0l)) {
 return 0l
 }
         }
         return l_image
 }
-def ImageCache__m_getIndex_1__pO(var this : int64; var p_key : int64) : int64 {
+def ImageCache__m_getIndex_1__pO__xAny(var this : int64; var p_key : int64) : int64 {
     var l_key : int64 = p_key
         var l_gdResources : int64 = GDResources__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -555,12 +555,12 @@ return 0l
         var l_size : int64 = jr_alen(l_resourceStringArray)
         {
             var l_index : int64 = 0l
-            var jfirst_N99486 : bool = true
+            var jfirst_N99527 : bool = true
             while (true) {
-                if ((!jfirst_N99486)) {
+                if ((!jfirst_N99527)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N99486 = false
+                jfirst_N99527 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -572,7 +572,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("unable to find key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
+        jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("unable to find key: ")), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -582,7 +582,7 @@ return 0l
 }
     return 0l
 }
-def ImageCache__m_createImageFromInputStream_2__pOO(var this : int64; var p_key : int64; var p_inputStream : int64) : int64 {
+def ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(var this : int64; var p_key : int64; var p_inputStream : int64) : int64 {
     var l_key : int64 = p_key
     var l_inputStream : int64 = p_inputStream
         var l_gdLazyResources : int64 = GDLazyResources__s_getInstance_0()
@@ -593,17 +593,17 @@ return 0l
         var l_size : int64 = jr_alen(l_resourceStringArray)
         {
             var l_index : int64 = 0l
-            var jfirst_N99958 : bool = true
+            var jfirst_N99999 : bool = true
             while (true) {
-                if ((!jfirst_N99958)) {
+                if ((!jfirst_N99999)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N99958 = false
+                jfirst_N99999 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
             if (jt(jb((l_key == jr_aget(l_resourceStringArray, l_index))))) {
-                return jm_creatImage_1__hO(this, l_key)
+                return jm_creatImage_1__hO__xString(this, l_key)
             }
             }
         }
@@ -614,7 +614,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_index_d1 : int64 = jm_getIndex_1__hO(this, l_key)
+        var l_index_d1 : int64 = jm_getIndex_1__hO__xAny(this, l_key)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -626,12 +626,12 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_image : int64 = jm_createImageLater_3__hOII(this, l_key, l_width, l_height)
+        var l_image : int64 = jm_createImageLater_3__hOII__xString_int_int(this, l_key, l_width, l_height)
         if ((jexc != 0l)) {
 return 0l
 }
         {
-            jm_add_1__hO(ImageCache__uget_loadList(this), l_image)
+            jm_add_1__hO__xImage(ImageCache__uget_loadList(this), l_image)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -644,7 +644,7 @@ def ImageCache__m_createImageLater_3__pSII(var this : int64; var p_key : int64; 
     var l_height : int64 = p_height
         return Image__s_createImageLater_3__hSII(l_key, l_width, l_height)
 }
-def ImageCache__m_getAssociated_1__pO(var this : int64; var p_lazyImageRotationAnimation : int64) : int64 {
+def ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation(var this : int64; var p_lazyImageRotationAnimation : int64) : int64 {
     var l_lazyImageRotationAnimation : int64 = p_lazyImageRotationAnimation
         var l_list : int64 = BasicArrayListD__new_0()
         if ((jexc != 0l)) {
@@ -658,12 +658,12 @@ return 0l
 }
             {
                 var l_index : int64 = 0l
-                var jfirst_N100852 : bool = true
+                var jfirst_N100893 : bool = true
                 while (true) {
-                    if ((!jfirst_N100852)) {
+                    if ((!jfirst_N100893)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N100852 = false
+                    jfirst_N100893 = false
                     if ((!jt(jb((l_index < l_size))))) {
                         break
                     }
@@ -672,7 +672,7 @@ return 0l
 break
 }
                 if (jt(jb((jgetf_instanceId(l_lazyImageRotationAnimation2) == jgetf_instanceId(l_lazyImageRotationAnimation))))) {
-                    jm_add_1__hO(l_list, l_lazyImageRotationAnimation2)
+                    jm_add_1__hO__xLazyImageRotationAnimation(l_list, l_lazyImageRotationAnimation2)
                     if ((jexc != 0l)) {
 break
 }
@@ -688,12 +688,12 @@ return 0l
 }
             {
                 var l_index_d1 : int64 = 0l
-                var jfirst_N101110 : bool = true
+                var jfirst_N101151 : bool = true
                 while (true) {
-                    if ((!jfirst_N101110)) {
+                    if ((!jfirst_N101151)) {
                         l_index_d1 = ji((l_index_d1 + 1l))
                     }
-                    jfirst_N101110 = false
+                    jfirst_N101151 = false
                     if ((!jt(jb((l_index_d1 < l_size2))))) {
                         break
                     }
@@ -709,26 +709,26 @@ return 0l
         }
         return l_list
 }
-def ImageCache__m_add_1__pO(var this : int64; var p_lazyImageRotationAnimation : int64) : int64 {
+def ImageCache__m_add_1__pO__xLazyImageRotationAnimation(var this : int64; var p_lazyImageRotationAnimation : int64) : int64 {
     var l_lazyImageRotationAnimation : int64 = p_lazyImageRotationAnimation
         {
-            jm_add_1__hO(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation)
+            jm_add_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def ImageCache__m_insertFirst_1__pO(var this : int64; var p_lazyImageRotationAnimation : int64) : int64 {
+def ImageCache__m_insertFirst_1__pO__xLazyImageRotationAnimation(var this : int64; var p_lazyImageRotationAnimation : int64) : int64 {
     var l_lazyImageRotationAnimation : int64 = p_lazyImageRotationAnimation
-        if (jt(jm_contains_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation))) {
+        if (jt(jm_contains_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation))) {
         } else {
             {
-                jm_add_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation)
+                jm_add_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation)
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_remove_1__hO(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation)
+                jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation)
                 if ((jexc != 0l)) {
 return 0l
 }

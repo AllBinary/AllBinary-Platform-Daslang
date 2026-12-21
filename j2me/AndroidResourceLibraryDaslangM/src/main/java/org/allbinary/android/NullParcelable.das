@@ -46,7 +46,7 @@ return 0l
 }
     return 0l
 }
-def NullParcelable__m_writeToParcel_2__pOI(var this : int64; var p_dest : int64; var p_flags : int64) : int64 {
+def NullParcelable__m_writeToParcel_2__pOI__xParcel_int(var this : int64; var p_dest : int64; var p_flags : int64) : int64 {
     var l_dest : int64 = p_dest
     var l_flags : int64 = p_flags
     return 0l

@@ -37,9 +37,9 @@ def BasketReview__new_0() : int64 {
 def BasketReview__m_isValid_0(var this : int64) : int64 {
         return 1l
 }
-def BasketReview__m_addItem_1__pO(var this : int64; var p_item : int64) : int64 {
+def BasketReview__m_addItem_1__pO__xItem(var this : int64; var p_item : int64) : int64 {
     var l_item : int64 = p_item
-        jm_add_1__hO(BasketReview__uget_items(this), l_item)
+        jm_add_1__hO__xItem(BasketReview__uget_items(this), l_item)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -71,7 +71,7 @@ return 0l
 break
 }
             if (jt(jb((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0l)))) {
-                jm_remove_1__hO(BasketReview__uget_items(this), l_item)
+                jm_remove_1__hO__xItem(BasketReview__uget_items(this), l_item)
                 if ((jexc != 0l)) {
 break
 }
@@ -223,7 +223,7 @@ return 0l
 }
         return Integer__new_1(0l)
 }
-def BasketReview__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def BasketReview__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_node : int64 = jm_createElement_1__hS(l_document, BasketData__sget_BASKET())
         if ((jexc != 0l)) {
@@ -249,7 +249,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document))
             if ((jexc != 0l)) {
 break
 }

@@ -44,11 +44,11 @@ def LocalPlayerBuildingEventHandler__s_getInstance_0() : int64 {
     LocalPlayerBuildingEventHandler__clinit()
         return LocalPlayerBuildingEventHandler__sget_eventHandler()
 }
-def LocalPlayerBuildingEventHandler__m_process_2__pOO(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
+def LocalPlayerBuildingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(var this : int64; var p_eventObject : int64; var p_eventListenerInterface : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     var l_eventListenerInterface : int64 = p_eventListenerInterface
         var l_buildingEventListenerInterface : int64 = (l_eventListenerInterface)
-        jm_onBuildingEvent_1__hO(l_buildingEventListenerInterface, l_eventObject)
+        jm_onBuildingEvent_1__hO__xRTSLayerEvent(l_buildingEventListenerInterface, l_eventObject)
         if ((jexc != 0l)) {
 return 0l
 }

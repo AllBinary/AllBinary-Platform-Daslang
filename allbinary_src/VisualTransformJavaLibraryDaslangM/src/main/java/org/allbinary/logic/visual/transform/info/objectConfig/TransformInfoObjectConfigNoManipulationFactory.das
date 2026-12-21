@@ -49,7 +49,7 @@ def TransformInfoObjectConfigNoManipulationFactory__new_0() : int64 {
     }
     return this
 }
-def TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO(var this : int64; var p_transformInfoInterface : int64; var p_objectConfigFileAbPath : int64) : int64 {
+def TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath(var this : int64; var p_transformInfoInterface : int64; var p_objectConfigFileAbPath : int64) : int64 {
     var l_transformInfoInterface : int64 = p_transformInfoInterface
     var l_objectConfigFileAbPath : int64 = p_objectConfigFileAbPath
         while (true) {
@@ -57,7 +57,7 @@ def TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO(var thi
             if ((jexc != 0l)) {
 break
 }
-            var l_data : int64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData))), l_objectConfigFileAbPath)
+            var l_data : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData))), l_objectConfigFileAbPath)
             if ((jexc != 0l)) {
 break
 }

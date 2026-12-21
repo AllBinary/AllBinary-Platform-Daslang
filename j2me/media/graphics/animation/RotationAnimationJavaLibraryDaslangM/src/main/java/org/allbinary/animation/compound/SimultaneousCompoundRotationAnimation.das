@@ -143,14 +143,14 @@ return 0l
 }
     return 0l
 }
-def SimultaneousCompoundRotationAnimation__m_setSequence_1__pA(var this : int64; var p_sequence : int64) : int64 {
+def SimultaneousCompoundRotationAnimation__m_setSequence_1__pA__xintA(var this : int64; var p_sequence : int64) : int64 {
     var l_sequence : int64 = p_sequence
     return 0l
 }
 def SimultaneousCompoundRotationAnimation__m_getSequence_0(var this : int64) : int64 {
         return PrimitiveIntUtil__s_getArrayInstance_0()
 }
-def SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -162,7 +162,7 @@ def SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII(var this : int64; v
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
-            jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
             if ((jexc != 0l)) {
 break
 }
@@ -173,7 +173,7 @@ return 0l
 }
     return 0l
 }
-def SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -186,7 +186,7 @@ def SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(var this : 
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
-            jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
+            jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
             if ((jexc != 0l)) {
 break
 }
@@ -197,7 +197,7 @@ return 0l
 }
     return 0l
 }
-def SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(var this : int64; var p_direction : int64) : int64 {
+def SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection(var this : int64; var p_direction : int64) : int64 {
     var l_direction : int64 = p_direction
         {
             var l_index : int64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
@@ -207,7 +207,7 @@ def SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(var this 
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
-            jm_setFrameByDirection_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction)
+            jm_setFrameByDirection_1__hO__xDirection(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction)
             if ((jexc != 0l)) {
 break
 }
@@ -218,7 +218,7 @@ return 0l
 }
     return 0l
 }
-def SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO(var this : int64; var p_angle : int64) : int64 {
+def SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle(var this : int64; var p_angle : int64) : int64 {
     var l_angle : int64 = p_angle
         {
             var l_index : int64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
@@ -228,7 +228,7 @@ def SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO(var this : in
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
-            jm_setFrameToAngle_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle)
+            jm_setFrameToAngle_1__hO__xAngle(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle)
             if ((jexc != 0l)) {
 break
 }
@@ -239,7 +239,7 @@ return 0l
 }
     return 0l
 }
-def SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO(var this : int64; var p_newAngle : int64) : int64 {
+def SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(var this : int64; var p_newAngle : int64) : int64 {
     var l_newAngle : int64 = p_newAngle
         jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle))
         if ((jexc != 0l)) {
@@ -274,12 +274,12 @@ def SimultaneousCompoundRotationAnimation__m_getAngleInfoP_0(var this : int64) :
 def SimultaneousCompoundRotationAnimation__m_getAnimationInterfaceArray_0(var this : int64) : int64 {
         return SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)
 }
-def SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA(var this : int64; var p_animationInterfaceArray : int64) : int64 {
+def SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA(var this : int64; var p_animationInterfaceArray : int64) : int64 {
     var l_animationInterfaceArray : int64 = p_animationInterfaceArray
         SimultaneousCompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     return 0l
 }
-def SimultaneousCompoundRotationAnimation__m_set_1__pO(var this : int64; var p_gl : int64) : int64 {
+def SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
         {
             var l_index : int64 = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
@@ -289,7 +289,7 @@ def SimultaneousCompoundRotationAnimation__m_set_1__pO(var this : int64; var p_g
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
-            jm_set_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+            jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
             if ((jexc != 0l)) {
 break
 }

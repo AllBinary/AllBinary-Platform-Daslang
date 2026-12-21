@@ -50,7 +50,7 @@ def HighScoresPaintable__new_0() : int64 {
     }
     return this
 }
-def HighScoresPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -66,7 +66,7 @@ return 0l
 }
     return 0l
 }
-def HighScoresPaintable__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         var l_colorChangeEvent : int64 = l_eventObject
         HighScoresPaintable__uset_basicColor(this, jm_getBasicColorP_0(l_colorChangeEvent))
@@ -75,9 +75,9 @@ return 0l
 }
     return 0l
 }
-def HighScoresPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def HighScoresPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -173,7 +173,7 @@ return 0l
 }
     return 0l
 }
-def HighScoresPaintable__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
         HighScoresPaintable__uset_basicColor(this, l_basicColor)
     return 0l
@@ -181,7 +181,7 @@ def HighScoresPaintable__m_setBasicColorP_1__pO(var this : int64; var p_basicCol
 def HighScoresPaintable__m_getBasicColorP_0(var this : int64) : int64 {
         return HighScoresPaintable__uget_basicColor(this)
 }
-def HighScoresPaintable__m_setHighScores_1__pO(var this : int64; var p_highScores : int64) : int64 {
+def HighScoresPaintable__m_setHighScores_1__pO__xHighScores(var this : int64; var p_highScores : int64) : int64 {
     var l_highScores : int64 = p_highScores
         HighScoresPaintable__uset_highScores(this, l_highScores)
     return 0l

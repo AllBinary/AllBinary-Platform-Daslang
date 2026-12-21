@@ -28,7 +28,7 @@ def GeographicMapCellPositionBaseFactory__new_0() : int64 {
     }
     return this
 }
-def GeographicMapCellPositionBaseFactory__m_getInstance_1__pO(var this : int64; var p_geographicMapInterface : int64) : int64 {
+def GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap(var this : int64; var p_geographicMapInterface : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
         return BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface)
 }

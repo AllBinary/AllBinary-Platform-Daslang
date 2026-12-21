@@ -39,7 +39,7 @@ def BasketView__new_1(var p_transformInfoInterface : int64) : int64 {
     }
     return this
 }
-def BasketView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def BasketView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_inventoryEntity : int64 = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0())
@@ -92,7 +92,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    var l_node : int64 = jm_toXmlNode_1__hO(l_basicItemView, l_document)
+                    var l_node : int64 = jm_toXmlNode_1__hO__xDocument(l_basicItemView, l_document)
                     if ((jexc != 0l)) {
 break
 }
@@ -100,7 +100,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket))
+                    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket))
                     if ((jexc != 0l)) {
 break
 }
@@ -116,11 +116,11 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal)))
+                    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal)))
                     if ((jexc != 0l)) {
 break
 }
-                    jm_appendChild_1__hO(l_basketNode, l_node)
+                    jm_appendChild_1__hO__xNode(l_basketNode, l_node)
                     if ((jexc != 0l)) {
 break
 }
@@ -144,7 +144,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_totalNumberNode, l_totalNumberTextNode)
+            jm_appendChild_1__hO__xNode(l_totalNumberNode, l_totalNumberTextNode)
             if ((jexc != 0l)) {
 break
 }
@@ -156,7 +156,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_totalWeightNode, l_totalWeightTextNode)
+            jm_appendChild_1__hO__xNode(l_totalWeightNode, l_totalWeightTextNode)
             if ((jexc != 0l)) {
 break
 }
@@ -168,19 +168,19 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_subTotalNode, l_subTotalTextNode)
+            jm_appendChild_1__hO__xNode(l_subTotalNode, l_subTotalTextNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_basketNode, l_totalNumberNode)
+            jm_appendChild_1__hO__xNode(l_basketNode, l_totalNumberNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_basketNode, l_totalWeightNode)
+            jm_appendChild_1__hO__xNode(l_basketNode, l_totalWeightNode)
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_basketNode, l_subTotalNode)
+            jm_appendChild_1__hO__xNode(l_basketNode, l_subTotalNode)
             if ((jexc != 0l)) {
 break
 }
@@ -206,7 +206,7 @@ return 0l
     return 0l
 }
 def BasketView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

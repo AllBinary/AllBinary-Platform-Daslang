@@ -102,7 +102,7 @@ def MusicManager__new_2(var p_musicServiceClass : int64; var p_songList : int64)
     }
     return this
 }
-def MusicManager__m_nextSong_3__pOII(var this : int64; var p_nextSongSound : int64; var p_leftVolume : int64; var p_rightVolume : int64) : int64 {
+def MusicManager__m_nextSong_3__pOII__xSound_int_int(var this : int64; var p_nextSongSound : int64; var p_leftVolume : int64; var p_rightVolume : int64) : int64 {
     var l_nextSongSound : int64 = p_nextSongSound
     var l_leftVolume : int64 = p_leftVolume
     var l_rightVolume : int64 = p_rightVolume
@@ -266,7 +266,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_startService_1__hO(l_activity, l_musicPauseIntent)
+        jm_startService_1__hO__xIntent(l_activity, l_musicPauseIntent)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -289,7 +289,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_startService_1__hO(l_activity, l_musicResumeIntent)
+            jm_startService_1__hO__xIntent(l_activity, l_musicResumeIntent)
             if ((jexc != 0l)) {
 return 0l
 }

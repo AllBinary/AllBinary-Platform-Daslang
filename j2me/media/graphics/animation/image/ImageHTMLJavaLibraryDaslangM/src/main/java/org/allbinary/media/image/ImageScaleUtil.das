@@ -44,7 +44,7 @@ def ImageScaleUtil__new_0() : int64 {
     }
     return this
 }
-def ImageScaleUtil__m_createImage2_7__pOODDDDZ(var this : int64; var p_imageCache : int64; var p_originalImage : int64; var p_scaleNominatorX : int64; var p_scaleDenominatorX : int64; var p_scaleNominatorY : int64; var p_scaleDenominatorY : int64; var p_cached : int64) : int64 {
+def ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(var this : int64; var p_imageCache : int64; var p_originalImage : int64; var p_scaleNominatorX : int64; var p_scaleDenominatorX : int64; var p_scaleNominatorY : int64; var p_scaleDenominatorY : int64; var p_cached : int64) : int64 {
     var l_imageCache : int64 = p_imageCache
     var l_originalImage : int64 = p_originalImage
     var l_scaleNominatorX : int64 = p_scaleNominatorX
@@ -52,9 +52,9 @@ def ImageScaleUtil__m_createImage2_7__pOODDDDZ(var this : int64; var p_imageCach
     var l_scaleNominatorY : int64 = p_scaleNominatorY
     var l_scaleDenominatorY : int64 = p_scaleDenominatorY
     var l_cached : int64 = p_cached
-        return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1l)
+        return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1l)
 }
-def ImageScaleUtil__m_createImage3_8__pOODDDDZZ(var this : int64; var p_imageCache : int64; var p_originalImage : int64; var p_scaleNominatorX : int64; var p_scaleDenominatorX : int64; var p_scaleNominatorY : int64; var p_scaleDenominatorY : int64; var p_cached : int64; var p_mutable : int64) : int64 {
+def ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(var this : int64; var p_imageCache : int64; var p_originalImage : int64; var p_scaleNominatorX : int64; var p_scaleDenominatorX : int64; var p_scaleNominatorY : int64; var p_scaleDenominatorY : int64; var p_cached : int64; var p_mutable : int64) : int64 {
     var l_imageCache : int64 = p_imageCache
     var l_originalImage : int64 = p_originalImage
     var l_scaleNominatorX : int64 = p_scaleNominatorX
@@ -65,17 +65,17 @@ def ImageScaleUtil__m_createImage3_8__pOODDDDZZ(var this : int64; var p_imageCac
     var l_mutable : int64 = p_mutable
         var l_scaleX : int64 = jd2f(jd(jr_ddiv(jf(l_scaleNominatorX), jf(l_scaleDenominatorX))))
         var l_scaleY : int64 = jd2f(jd(jr_ddiv(jf(l_scaleNominatorY), jf(l_scaleDenominatorY))))
-        return jm_createImage_5__hOODDZ(this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached)
+        return jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean(this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached)
 }
-def ImageScaleUtil__m_createImage_5__pOODDZ(var this : int64; var p_imageCache : int64; var p_originalImage : int64; var p_scaleX : int64; var p_scaleY : int64; var p_cached : int64) : int64 {
+def ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean(var this : int64; var p_imageCache : int64; var p_originalImage : int64; var p_scaleX : int64; var p_scaleY : int64; var p_cached : int64) : int64 {
     var l_imageCache : int64 = p_imageCache
     var l_originalImage : int64 = p_originalImage
     var l_scaleX : int64 = p_scaleX
     var l_scaleY : int64 = p_scaleY
     var l_cached : int64 = p_cached
-        return jm_createImageInternal_3__hODD(this, l_originalImage, l_scaleX, l_scaleY)
+        return jm_createImageInternal_3__hODD__xImage_float_float(this, l_originalImage, l_scaleX, l_scaleY)
 }
-def ImageScaleUtil__m_createImageInternal_3__pODD(var this : int64; var p_originalImage : int64; var p_scaleX : int64; var p_scaleY : int64) : int64 {
+def ImageScaleUtil__m_createImageInternal_3__pODD__xImage_float_float(var this : int64; var p_originalImage : int64; var p_scaleX : int64; var p_scaleY : int64) : int64 {
     var l_originalImage : int64 = p_originalImage
     var l_scaleX : int64 = p_scaleX
     var l_scaleY : int64 = p_scaleY
@@ -103,7 +103,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_canvasSurface : int64 = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage)
+            var l_canvasSurface : int64 = jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage)
             if ((jexc != 0l)) {
 return 0l
 }

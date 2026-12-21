@@ -62,9 +62,9 @@ def TouchButton__new_6(var p_touchButtonInput : int64; var p_animationInterface 
     }
     return this
 }
-def TouchButton__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def TouchButton__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paintXY_3__hOII(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this))
+        jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this))
         if ((jexc != 0l)) {
 return 0l
 }

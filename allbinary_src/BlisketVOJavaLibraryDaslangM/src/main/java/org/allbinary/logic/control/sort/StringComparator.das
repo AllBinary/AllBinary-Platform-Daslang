@@ -29,7 +29,7 @@ def StringComparator__new_0() : int64 {
     }
     return this
 }
-def StringComparator__m_compare_2__pOO(var this : int64; var p_anyType : int64; var p_object2 : int64) : int64 {
+def StringComparator__m_compare_2__pOO__xAny_Any(var this : int64; var p_anyType : int64; var p_object2 : int64) : int64 {
     var l_anyType : int64 = p_anyType
     var l_object2 : int64 = p_object2
         var l_string : int64 = l_anyType

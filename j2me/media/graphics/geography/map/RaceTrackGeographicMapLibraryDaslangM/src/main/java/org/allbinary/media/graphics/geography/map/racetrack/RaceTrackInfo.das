@@ -49,7 +49,7 @@ def RaceTrackInfo__new_8(var p_id : int64; var p_name : int64; var p_raceTrackFr
 def RaceTrackInfo__m_getId_0(var this : int64) : int64 {
         return RaceTrackInfo__uget_id(this)
 }
-def RaceTrackInfo__m_setId_1__pO(var this : int64; var p_id : int64) : int64 {
+def RaceTrackInfo__m_setId_1__pO__xInteger(var this : int64; var p_id : int64) : int64 {
     var l_id : int64 = p_id
         RaceTrackInfo__uset_id(this, l_id)
     return 0l
@@ -89,7 +89,7 @@ def RaceTrackInfo__m_setTotalLaps_1__pI(var this : int64; var p_totalLaps : int6
 def RaceTrackInfo__m_getForegroundBasicColor_0(var this : int64) : int64 {
         return RaceTrackInfo__uget_foregroundBasicColor(this)
 }
-def RaceTrackInfo__m_setForegroundBasicColor_1__pO(var this : int64; var p_foregroundBasicColor : int64) : int64 {
+def RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor(var this : int64; var p_foregroundBasicColor : int64) : int64 {
     var l_foregroundBasicColor : int64 = p_foregroundBasicColor
         RaceTrackInfo__uset_foregroundBasicColor(this, l_foregroundBasicColor)
     return 0l
@@ -97,7 +97,7 @@ def RaceTrackInfo__m_setForegroundBasicColor_1__pO(var this : int64; var p_foreg
 def RaceTrackInfo__m_getBackgroundBasicColor_0(var this : int64) : int64 {
         return RaceTrackInfo__uget_backgroundBasicColor(this)
 }
-def RaceTrackInfo__m_setBackgroundBasicColor_1__pO(var this : int64; var p_backgroundBasicColor : int64) : int64 {
+def RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor(var this : int64; var p_backgroundBasicColor : int64) : int64 {
     var l_backgroundBasicColor : int64 = p_backgroundBasicColor
         RaceTrackInfo__uset_backgroundBasicColor(this, l_backgroundBasicColor)
     return 0l
@@ -105,7 +105,7 @@ def RaceTrackInfo__m_setBackgroundBasicColor_1__pO(var this : int64; var p_backg
 def RaceTrackInfo__m_getRaceTrackFrictionProperties_0(var this : int64) : int64 {
         return RaceTrackInfo__uget_raceTrackFrictionProperties(this)
 }
-def RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO(var this : int64; var p_raceTrackFrictionProperties : int64) : int64 {
+def RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties(var this : int64; var p_raceTrackFrictionProperties : int64) : int64 {
     var l_raceTrackFrictionProperties : int64 = p_raceTrackFrictionProperties
         RaceTrackInfo__uset_raceTrackFrictionProperties(this, l_raceTrackFrictionProperties)
     return 0l

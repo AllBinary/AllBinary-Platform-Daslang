@@ -70,7 +70,7 @@ def LogConfigTypeFactory__init_0(var this : int64) : int64 {
         return 0l
     }
     LogConfigTypeFactory__initFields(this)
-        jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this))
+        jm_add_1__hO__xLogConfigType(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this))
         if ((jexc != 0l)) {
 return 0l
 }

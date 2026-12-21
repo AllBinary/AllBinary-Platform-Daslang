@@ -50,9 +50,9 @@ def MultiSelectPaintable__new_0() : int64 {
     }
     return this
 }
-def MultiSelectPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+        SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -70,7 +70,7 @@ return 0l
 }
     return 0l
 }
-def MultiSelectPaintable__m_update_1__pO(var this : int64; var p_list : int64) : int64 {
+def MultiSelectPaintable__m_update_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         jm_clear_0(this)
         if ((jexc != 0l)) {
@@ -86,12 +86,12 @@ return 0l
 }
         {
             var l_index : int64 = ji((jm_size_0(l_list) - 1l))
-            var jfirst_N77819 : bool = true
+            var jfirst_N77825 : bool = true
             while (true) {
-                if ((!jfirst_N77819)) {
+                if ((!jfirst_N77825)) {
                     l_index = ji((l_index - 1l))
                 }
-                jfirst_N77819 = false
+                jfirst_N77825 = false
                 if ((!jt(jb((l_index >= 0l))))) {
                     break
                 }
@@ -120,12 +120,12 @@ return 0l
 }
         {
             var l_index_d1 : int64 = ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1l))
-            var jfirst_N78176 : bool = true
+            var jfirst_N78182 : bool = true
             while (true) {
-                if ((!jfirst_N78176)) {
+                if ((!jfirst_N78182)) {
                     l_index_d1 = ji((l_index_d1 - 1l))
                 }
-                jfirst_N78176 = false
+                jfirst_N78182 = false
                 if ((!jt(jb((l_index_d1 >= 0l))))) {
                     break
                 }
@@ -161,7 +161,7 @@ return 0l
 }
     return 0l
 }
-def MultiSelectPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def MultiSelectPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_setColor_1__hI(l_graphics, MultiSelectPaintable__uget_backgroundColor(this))
         if ((jexc != 0l)) {

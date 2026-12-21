@@ -29,7 +29,7 @@ def RectangleCollisionUtil__new_0() : int64 {
     }
     return this
 }
-def RectangleCollisionUtil__s_isCollision_2__pOO(var p_rectangle : int64; var p_point : int64) : int64 {
+def RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint(var p_rectangle : int64; var p_point : int64) : int64 {
     RectangleCollisionUtil__clinit()
     var l_rectangle : int64 = p_rectangle
     var l_point : int64 = p_point
@@ -40,7 +40,7 @@ def RectangleCollisionUtil__s_isCollision_2__pOO(var p_rectangle : int64; var p_
         }
     return 0l
 }
-def RectangleCollisionUtil__s_isCollision_2__pOO(var p_rectangle1 : int64; var p_rectangle2 : int64) : int64 {
+def RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle(var p_rectangle1 : int64; var p_rectangle2 : int64) : int64 {
     RectangleCollisionUtil__clinit()
     var l_rectangle1 : int64 = p_rectangle1
     var l_rectangle2 : int64 = p_rectangle2

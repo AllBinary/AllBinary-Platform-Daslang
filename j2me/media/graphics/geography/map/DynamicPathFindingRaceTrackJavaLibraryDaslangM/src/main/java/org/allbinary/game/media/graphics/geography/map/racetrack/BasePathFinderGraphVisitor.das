@@ -38,13 +38,13 @@ def BasePathFinderGraphVisitor__new_4(var p_geographicMapInterface : int64; var 
     }
     return this
 }
-def BasePathFinderGraphVisitor__m_visit_3__pOOO(var this : int64; var p_graph : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64) : int64 {
+def BasePathFinderGraphVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList(var this : int64; var p_graph : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64) : int64 {
     var l_graph : int64 = p_graph
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
     return 0l
 }
-def BasePathFinderGraphVisitor__m_fixPath_3__pOOO(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_pathList : int64) : int64 {
+def BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_pathList : int64) : int64 {
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
     var l_pathList : int64 = p_pathList
@@ -78,7 +78,7 @@ return 0l
 }
     return 0l
 }
-def BasePathFinderGraphVisitor__m_isValid_1__pO(var this : int64; var p_graphPath : int64) : int64 {
+def BasePathFinderGraphVisitor__m_isValid_1__pO__xGraphPath(var this : int64; var p_graphPath : int64) : int64 {
     var l_graphPath : int64 = p_graphPath
         if (jt(jb((jt(jb((jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) > BasePathFinderGraphVisitor__uget_edgeMinimum(this)))) && jt(jb((jm_getWeight_0(l_graphPath) < BasePathFinderGraphVisitor__uget_maxPathWeight(this))))))) && jt(jb((jm_getWeight_0(l_graphPath) > BasePathFinderGraphVisitor__uget_minPathWeight(this)))))))) {
             return 1l
@@ -87,7 +87,7 @@ def BasePathFinderGraphVisitor__m_isValid_1__pO(var this : int64; var p_graphPat
         }
     return 0l
 }
-def BasePathFinderGraphVisitor__m_getInvalidReason_1__pO(var this : int64; var p_graphPath : int64) : int64 {
+def BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xGraphPath(var this : int64; var p_graphPath : int64) : int64 {
     var l_graphPath : int64 = p_graphPath
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {

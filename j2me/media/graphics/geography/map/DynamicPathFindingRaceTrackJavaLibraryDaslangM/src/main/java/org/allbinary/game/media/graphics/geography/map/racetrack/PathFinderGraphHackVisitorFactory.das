@@ -36,7 +36,7 @@ def PathFinderGraphHackVisitorFactory__new_3(var p_edgeMinimum : int64; var p_mi
     }
     return this
 }
-def PathFinderGraphHackVisitorFactory__m_getInstance_1__pO(var this : int64; var p_geographicMapInterface : int64) : int64 {
+def PathFinderGraphHackVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap(var this : int64; var p_geographicMapInterface : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
         return PathFinderGraphHackVisitor__new_4(l_geographicMapInterface, PathFinderGraphHackVisitorFactory__uget_edgeMinimum(this), PathFinderGraphHackVisitorFactory__uget_minPathWeight(this), PathFinderGraphHackVisitorFactory__uget_maxPathWeight(this))
 }

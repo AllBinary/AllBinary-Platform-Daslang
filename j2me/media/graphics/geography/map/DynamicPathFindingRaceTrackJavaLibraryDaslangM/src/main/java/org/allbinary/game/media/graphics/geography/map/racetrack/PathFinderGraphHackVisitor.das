@@ -38,25 +38,25 @@ def PathFinderGraphHackVisitor__new_4(var p_geographicMapInterface : int64; var 
     }
     return this
 }
-def PathFinderGraphHackVisitor__m_visit_3__pOOO(var this : int64; var p_graph : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64) : int64 {
+def PathFinderGraphHackVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList(var this : int64; var p_graph : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64) : int64 {
     var l_graph : int64 = p_graph
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
-        jm_fixStart_2__hOO(this, l_graph, l_startPathFindingNodeList)
+        jm_fixStart_2__hOO__xSimpleWeightedGraph_BasicArrayList(this, l_graph, l_startPathFindingNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fixEnd_2__hOO(this, l_graph, l_endPathFindingNodeList)
+        jm_fixEnd_2__hOO__xSimpleWeightedGraph_BasicArrayList(this, l_graph, l_endPathFindingNodeList)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fixOverPassEdges_1__hO(this, l_graph)
+        jm_fixOverPassEdges_1__hO__xSimpleWeightedGraph(this, l_graph)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PathFinderGraphHackVisitor__m_fixStart_2__pOO(var this : int64; var p_graph : int64; var p_startPathFindingNodeList : int64) : int64 {
+def PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayList(var this : int64; var p_graph : int64; var p_startPathFindingNodeList : int64) : int64 {
     var l_graph : int64 = p_graph
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
         var l_geographicMapCellPositionFactory : int64 = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this))
@@ -97,7 +97,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_removeEdge_2__hOO(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor)
+                jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor)
                 if ((jexc != 0l)) {
 break
 }
@@ -109,7 +109,7 @@ return 0l
 }
     return 0l
 }
-def PathFinderGraphHackVisitor__m_fixEnd_2__pOO(var this : int64; var p_graph : int64; var p_endPathFindingNodeList : int64) : int64 {
+def PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList(var this : int64; var p_graph : int64; var p_endPathFindingNodeList : int64) : int64 {
     var l_graph : int64 = p_graph
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
         var l_geographicMapCellPositionFactory : int64 = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this))
@@ -136,7 +136,7 @@ return 0l
 break
 }
             var l_geographicMapCellPosition : int64 = jgetf_geographicMapCellPosition(l_endPathFindingNode)
-            jm_addVertex_1__hO(l_graph, l_geographicMapCellPosition)
+            jm_addVertex_1__hO__xGeographicMapCellPosition(l_graph, l_geographicMapCellPosition)
             if ((jexc != 0l)) {
 break
 }
@@ -154,7 +154,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_addEdge_2__hOO(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor)
+                jm_addEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor)
                 if ((jexc != 0l)) {
 break
 }
@@ -166,7 +166,7 @@ return 0l
 }
     return 0l
 }
-def PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(var this : int64; var p_graph : int64) : int64 {
+def PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xSimpleWeightedGraph(var this : int64; var p_graph : int64) : int64 {
     var l_graph : int64 = p_graph
         var l_geographicMapCellPositionFactory : int64 = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this))
         if ((jexc != 0l)) {
@@ -208,23 +208,23 @@ break
             if ((jexc != 0l)) {
 break
 }
-            jm_removeEdge_2__hOO(l_graph, l_underPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition)
+            jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_underPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition)
             if ((jexc != 0l)) {
 break
 }
-            jm_removeEdge_2__hOO(l_graph, l_underPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition)
+            jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_underPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition)
             if ((jexc != 0l)) {
 break
 }
-            jm_addVertex_1__hO(l_graph, l_overPassGeographicMapCellPosition)
+            jm_addVertex_1__hO__xCellPosition(l_graph, l_overPassGeographicMapCellPosition)
             if ((jexc != 0l)) {
 break
 }
-            jm_addEdge_2__hOO(l_graph, l_overPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition)
+            jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition(l_graph, l_overPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition)
             if ((jexc != 0l)) {
 break
 }
-            jm_addEdge_2__hOO(l_graph, l_overPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition)
+            jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition(l_graph, l_overPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition)
             if ((jexc != 0l)) {
 break
 }
@@ -235,7 +235,7 @@ return 0l
 }
     return 0l
 }
-def PathFinderGraphHackVisitor__m_fixPath_3__pOOO(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_pathList : int64) : int64 {
+def PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(var this : int64; var p_startPathFindingNodeList : int64; var p_endPathFindingNodeList : int64; var p_pathList : int64) : int64 {
     var l_startPathFindingNodeList : int64 = p_startPathFindingNodeList
     var l_endPathFindingNodeList : int64 = p_endPathFindingNodeList
     var l_pathList : int64 = p_pathList
@@ -275,13 +275,13 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_removeOverPassEdges_1__hO(this, l_pathList)
+        jm_removeOverPassEdges_1__hO__xBasicArrayList(this, l_pathList)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(var this : int64; var p_pathList : int64) : int64 {
+def PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList(var this : int64; var p_pathList : int64) : int64 {
     var l_pathList : int64 = p_pathList
         var l_geographicMapCellPositionFactory : int64 = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this))
         if ((jexc != 0l)) {
@@ -311,12 +311,12 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_indexOf : int64 = jm_indexOf_1__hO(l_pathList, l_overPassGeographicMapCellPosition)
+            var l_indexOf : int64 = jm_indexOf_1__hO__xCellPosition(l_pathList, l_overPassGeographicMapCellPosition)
             if ((jexc != 0l)) {
 break
 }
             if (jt(jb((l_indexOf != ((-1l)))))) {
-                jm_set_2__hIO(l_pathList, l_indexOf, l_underPassGeographicMapCellPosition)
+                jm_set_2__hIO__xint_GeographicMapCellPosition(l_pathList, l_indexOf, l_underPassGeographicMapCellPosition)
                 if ((jexc != 0l)) {
 break
 }
@@ -328,7 +328,7 @@ return 0l
 }
     return 0l
 }
-def PathFinderGraphHackVisitor__m_isValid_1__pO(var this : int64; var p_graphPath : int64) : int64 {
+def PathFinderGraphHackVisitor__m_isValid_1__pO__xGraphPath(var this : int64; var p_graphPath : int64) : int64 {
     var l_graphPath : int64 = p_graphPath
         if (jt(jb((jt(jb((jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) > PathFinderGraphHackVisitor__uget_edgeMinimum(this)))) && jt(jb((jm_getWeight_0(l_graphPath) < PathFinderGraphHackVisitor__uget_maxPathWeight(this))))))) && jt(jb((jm_getWeight_0(l_graphPath) > PathFinderGraphHackVisitor__uget_minPathWeight(this)))))))) {
             return 1l

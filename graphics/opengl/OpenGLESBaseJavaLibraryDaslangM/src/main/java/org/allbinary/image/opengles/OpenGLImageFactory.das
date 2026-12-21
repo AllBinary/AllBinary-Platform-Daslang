@@ -39,7 +39,7 @@ def OpenGLImageFactory__new_0() : int64 {
     }
     return this
 }
-def OpenGLImageFactory__m_getInstance_3__pOOO(var this : int64; var p_image : int64; var p_bitmapFactory : int64; var p_textureFactory : int64) : int64 {
+def OpenGLImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory(var this : int64; var p_image : int64; var p_bitmapFactory : int64; var p_textureFactory : int64) : int64 {
     var l_image : int64 = p_image
     var l_bitmapFactory : int64 = p_bitmapFactory
     var l_textureFactory : int64 = p_textureFactory

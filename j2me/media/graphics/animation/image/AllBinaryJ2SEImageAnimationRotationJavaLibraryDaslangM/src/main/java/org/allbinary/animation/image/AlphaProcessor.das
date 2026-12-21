@@ -43,13 +43,13 @@ def AlphaProcessor__s_getInstance_0() : int64 {
     AlphaProcessor__clinit()
         return AlphaProcessor__sget_instanceC()
 }
-def AlphaProcessor__m_updateAlpha_5__pOOOII(var this : int64; var p_imageModifierUtil : int64; var p_originalImage : int64; var p_imageToShow : int64; var p_index : int64; var p_alpha : int64) : int64 {
+def AlphaProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int(var this : int64; var p_imageModifierUtil : int64; var p_originalImage : int64; var p_imageToShow : int64; var p_index : int64; var p_alpha : int64) : int64 {
     var l_imageModifierUtil : int64 = p_imageModifierUtil
     var l_originalImage : int64 = p_originalImage
     var l_imageToShow : int64 = p_imageToShow
     var l_index : int64 = p_index
     var l_alpha : int64 = p_alpha
-        jm_setAlpha_4__hOOII(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_alpha)
+        jm_setAlpha_4__hOOII__xImage_Image_int_int(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_alpha)
         if ((jexc != 0l)) {
 return 0l
 }

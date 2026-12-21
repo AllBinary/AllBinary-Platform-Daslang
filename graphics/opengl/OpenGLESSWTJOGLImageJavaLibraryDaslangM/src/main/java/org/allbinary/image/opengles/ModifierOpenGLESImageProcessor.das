@@ -43,7 +43,7 @@ def ModifierOpenGLESImageProcessor__s_getInstance_0() : int64 {
     ModifierOpenGLESImageProcessor__clinit()
         return ModifierOpenGLESImageProcessor__sget_instanceC()
 }
-def ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD(var this : int64; var p_gl : int64; var p_red : int64; var p_green : int64; var p_blue : int64; var p_alpha : int64) : int64 {
+def ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(var this : int64; var p_gl : int64; var p_red : int64; var p_green : int64; var p_blue : int64; var p_alpha : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_red : int64 = p_red
     var l_green : int64 = p_green

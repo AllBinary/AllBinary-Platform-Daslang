@@ -54,7 +54,7 @@ def WaypointBase__new_1(var p_sound : int64) : int64 {
 def WaypointBase__m_getSound_0(var this : int64) : int64 {
         return WaypointBase__uget_sound(this)
 }
-def WaypointBase__m_setAllBinaryGameLayerManager_1__pO(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
+def WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
     var l_allBinaryGameLayerManager : int64 = p_allBinaryGameLayerManager
         WaypointBase__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
     return 0l
@@ -62,7 +62,7 @@ def WaypointBase__m_setAllBinaryGameLayerManager_1__pO(var this : int64; var p_a
 def WaypointBase__m_getConnectedWaypointList_0(var this : int64) : int64 {
         return WaypointBase__uget_connectedWaypointList(this)
 }
-def WaypointBase__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if ((jexc != 0l)) {
@@ -70,7 +70,7 @@ return 0l
 }
     return 0l
 }
-def WaypointBase__m_getPathFindingInfo_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -78,7 +78,7 @@ return 0l
 }
     return 0l
 }
-def WaypointBase__m_getPathsList_3__pOOO(var this : int64; var p_geographicMapCellPosition : int64; var p_pathFindingInfo : int64; var p_multipassState : int64) : int64 {
+def WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState(var this : int64; var p_geographicMapCellPosition : int64; var p_pathFindingInfo : int64; var p_multipassState : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
     var l_pathFindingInfo : int64 = p_pathFindingInfo
     var l_multipassState : int64 = p_multipassState
@@ -88,7 +88,7 @@ return 0l
 }
     return 0l
 }
-def WaypointBase__m_getPathsListRunnable_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -96,7 +96,7 @@ return 0l
 }
     return 0l
 }
-def WaypointBase__m_getPathsListFromCacheOnly_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {
@@ -104,7 +104,7 @@ return 0l
 }
     return 0l
 }
-def WaypointBase__m_visit_1__pO(var this : int64; var p_unitLayer : int64) : int64 {
+def WaypointBase__m_visit_1__pO__xPathFindingLayerInterface(var this : int64; var p_unitLayer : int64) : int64 {
     var l_unitLayer : int64 = p_unitLayer
     return 0l
 }

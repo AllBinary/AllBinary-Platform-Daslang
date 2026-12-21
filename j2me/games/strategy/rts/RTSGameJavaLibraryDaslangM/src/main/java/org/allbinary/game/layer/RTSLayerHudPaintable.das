@@ -53,9 +53,9 @@ def RTSLayerHudPaintable__new_0() : int64 {
     }
     return this
 }
-def RTSLayerHudPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+        SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -91,21 +91,21 @@ return 0l
         RTSLayerHudPaintable__uset_myFontProcessor(this, RTSLayerHudPaintable__uget_updateMyFontProcessor(this))
     return 0l
 }
-def RTSLayerHudPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def RTSLayerHudPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+        SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
         var l_size : int64 = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N77873 : bool = true
+            var jfirst_N77879 : bool = true
             while (true) {
-                if ((!jfirst_N77873)) {
+                if ((!jfirst_N77879)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N77873 = false
+                jfirst_N77879 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -120,7 +120,7 @@ return 0l
 }
     return 0l
 }
-def RTSLayerHudPaintable__m_setRtsLayer_1__pO(var this : int64; var p_rtsLayer : int64) : int64 {
+def RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(var this : int64; var p_rtsLayer : int64) : int64 {
     var l_rtsLayer : int64 = p_rtsLayer
         RTSLayerHudPaintable__uset_rtsLayer(this, l_rtsLayer)
     return 0l

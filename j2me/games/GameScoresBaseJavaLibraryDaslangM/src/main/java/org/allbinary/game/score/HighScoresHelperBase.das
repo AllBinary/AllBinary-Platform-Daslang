@@ -37,7 +37,7 @@ def HighScoresHelperBase__new_0() : int64 {
     }
     return this
 }
-def HighScoresHelperBase__m_setHighScoresArray_1__pA(var this : int64; var p_highScoresArrayP : int64) : int64 {
+def HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA(var this : int64; var p_highScoresArrayP : int64) : int64 {
     var l_highScoresArrayP : int64 = p_highScoresArrayP
         if (jt(jb((l_highScoresArrayP != 0l)))) {
             var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
@@ -71,7 +71,7 @@ return 0l
 }
     return 0l
 }
-def HighScoresHelperBase__m_setSelectedHighScores_1__pO(var this : int64; var p_selectedHighScores : int64) : int64 {
+def HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores(var this : int64; var p_selectedHighScores : int64) : int64 {
     var l_selectedHighScores : int64 = p_selectedHighScores
     return 0l
 }

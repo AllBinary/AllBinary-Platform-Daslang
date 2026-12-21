@@ -73,7 +73,7 @@ def BasicUserRole__m_getSessionTimeout_0(var this : int64) : int64 {
 def BasicUserRole__m_getSessionInactivityTimeout_0(var this : int64) : int64 {
         return BasicUserRole__uget_sessionInactivityTimeout(this)
 }
-def BasicUserRole__m_equals_1__pO(var this : int64; var p_basicUserRole : int64) : int64 {
+def BasicUserRole__m_equals_1__pO__xBasicUserRole(var this : int64; var p_basicUserRole : int64) : int64 {
     var l_basicUserRole : int64 = p_basicUserRole
         if (jt(jb((jm_getRoleId_0(this) == jm_getRoleId_0(l_basicUserRole))))) {
             return 1l

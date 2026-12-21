@@ -19,6 +19,8 @@ def BasicPaymentTypeUtil__clinit() : int64 {
     BasicPaymentTypeUtil__sinit = 1l
     Object__clinit()
     BasicPaymentTypeUtil__sv_instance = BasicPaymentTypeUtil__new_0()
+    {
+    }
     return 0l
 }
 def BasicPaymentTypeUtil__initFields(var this : int64) : int64 {
@@ -49,9 +51,9 @@ def BasicPaymentTypeUtil__new_0() : int64 {
     }
     return this
 }
-def BasicPaymentTypeUtil__m_add_1__pO(var this : int64; var p_paymentType : int64) : int64 {
+def BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType(var this : int64; var p_paymentType : int64) : int64 {
     var l_paymentType : int64 = p_paymentType
-        jm_add_1__hO(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)
+        jm_add_1__hO__xBasicPaymentType(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -92,11 +94,11 @@ return 0l
 }
     return 0l
 }
-def BasicPaymentTypeUtil__m_isContain_1__pO(var this : int64; var p_paymentType : int64) : int64 {
+def BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType(var this : int64; var p_paymentType : int64) : int64 {
     var l_paymentType : int64 = p_paymentType
-        return jm_contains_1__hO(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)
+        return jm_contains_1__hO__xBasicPaymentType(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)
 }
-def BasicPaymentTypeUtil__m_difference_1__pO(var this : int64; var p_a_PaymentTypeVector : int64) : int64 {
+def BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList(var this : int64; var p_a_PaymentTypeVector : int64) : int64 {
     var l_a_PaymentTypeVector : int64 = p_a_PaymentTypeVector
         var l_diff : int64 = BasicArrayListD__new_0()
         if ((jexc != 0l)) {
@@ -121,8 +123,8 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jnot(jm_contains_1__hO(l_a_PaymentTypeVector, l_paymentType)))) {
-                jm_add_1__hO(l_diff, l_paymentType)
+            if (jt(jnot(jm_contains_1__hO__xBasicPaymentType(l_a_PaymentTypeVector, l_paymentType)))) {
+                jm_add_1__hO__xBasicPaymentType(l_diff, l_paymentType)
             if ((jexc != 0l)) {
 break
 }

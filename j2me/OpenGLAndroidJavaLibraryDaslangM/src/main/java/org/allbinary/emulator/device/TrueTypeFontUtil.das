@@ -110,7 +110,7 @@ return 0l
 }
     return 0l
 }
-def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(var this : int64; var p_gl : int64; var p_filename : int64; var p_cellSize : int64; var p_basicColor : int64) : int64 {
+def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(var this : int64; var p_gl : int64; var p_filename : int64; var p_cellSize : int64; var p_basicColor : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_filename : int64 = p_filename
     var l_cellSize : int64 = p_cellSize
@@ -139,7 +139,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setTypeface_1__hO(l_paint, l_typeface)
+            jm_setTypeface_1__hO__xTypeface(l_paint, l_typeface)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -164,12 +164,12 @@ return 0l
             var l_y : int64 = 0l
             {
                 var l_index : int64 = 0l
-                var jfirst_N84697 : bool = true
+                var jfirst_N84738 : bool = true
                 while (true) {
-                    if ((!jfirst_N84697)) {
+                    if ((!jfirst_N84738)) {
                         l_index = ji((l_index + 1l))
                     }
-                    jfirst_N84697 = false
+                    jfirst_N84738 = false
                     if ((!jt(jb((l_index < TrueTypeFontUtil__uget_size(this)))))) {
                         break
                     }
@@ -231,11 +231,11 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_image : int64 = AndroidImmutableImage__s_create_1__hO(l_bitmap)
+            var l_image : int64 = AndroidImmutableImage__s_create_1__hO__xBitmap(l_bitmap)
             if ((jexc != 0l)) {
 return 0l
 }
-            TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+            TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -253,7 +253,7 @@ def TrueTypeFontUtil__m_getFontWidths_2__pSI(var this : int64; var p_filename : 
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTypeface_1__hO(l_paint, l_typeface)
+        jm_setTypeface_1__hO__xTypeface(l_paint, l_typeface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -271,12 +271,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N86325 : bool = true
+            var jfirst_N86366 : bool = true
             while (true) {
-                if ((!jfirst_N86325)) {
+                if ((!jfirst_N86366)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N86325 = false
+                jfirst_N86366 = false
                 if ((!jt(jb((l_index < TrueTypeFontUtil__uget_size(this)))))) {
                     break
                 }

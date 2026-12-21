@@ -28,7 +28,7 @@ def LoadTextures__new_0() : int64 {
     }
     return this
 }
-def LoadTextures__m_load_1__pO(var this : int64; var p_gl : int64) : int64 {
+def LoadTextures__m_load_1__pO__xGL10(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
     return 0l
 }

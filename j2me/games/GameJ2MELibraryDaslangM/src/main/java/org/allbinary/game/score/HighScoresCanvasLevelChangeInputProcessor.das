@@ -51,7 +51,7 @@ def HighScoresCanvasLevelChangeInputProcessor__new_1(var p_highScoresCanvas : in
     }
     return this
 }
-def HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -105,7 +105,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_key : int64 = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+            var l_key : int64 = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
             if ((jexc != 0l)) {
 break
 }
@@ -135,9 +135,9 @@ return 0l
 }
     return 0l
 }
-def HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

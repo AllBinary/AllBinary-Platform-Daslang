@@ -42,7 +42,7 @@ def GraphicItemFactory__init_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hSO(GraphicItemFactory__uget_graphicItems(this), LinesGraphicItem__s_getStaticName_0(), LinesGraphicItemFactory__new_0())
+        jm_put_2__hSO__xString_LinesGraphicItemFactory(GraphicItemFactory__uget_graphicItems(this), LinesGraphicItem__s_getStaticName_0(), LinesGraphicItemFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -68,7 +68,7 @@ return 0l
         }
         return l_graphicsItemInterfaceFactoryInterface
 }
-def GraphicItemFactory__m_getInstance_1__pO(var this : int64; var p_graphicItemNodeList : int64) : int64 {
+def GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList(var this : int64; var p_graphicItemNodeList : int64) : int64 {
     var l_graphicItemNodeList : int64 = p_graphicItemNodeList
         var l_numberOfItems : int64 = jm_size_0(l_graphicItemNodeList)
         if ((jexc != 0l)) {
@@ -91,7 +91,7 @@ return 0l
                 if ((!jt(jb((l_index < l_numberOfItems))))) {
                     break
                 }
-            var l_graphicItem : int64 = GraphicItemBuilder__s_getInstance_1__hO(jm_get_1__hI(l_graphicItemNodeList, l_index))
+            var l_graphicItem : int64 = GraphicItemBuilder__s_getInstance_1__hO__xNode(jm_get_1__hI(l_graphicItemNodeList, l_index))
             if ((jexc != 0l)) {
 break
 }

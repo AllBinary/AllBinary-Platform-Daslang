@@ -30,7 +30,7 @@ def OverScanColorFillPaintable__new_1(var p_basicColor : int64) : int64 {
     }
     return this
 }
-def OverScanColorFillPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def OverScanColorFillPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         jm_setColor_1__hU(l_graphics, OverScanColorFillPaintable__uget_colorP(this))
         if ((jexc != 0l)) {

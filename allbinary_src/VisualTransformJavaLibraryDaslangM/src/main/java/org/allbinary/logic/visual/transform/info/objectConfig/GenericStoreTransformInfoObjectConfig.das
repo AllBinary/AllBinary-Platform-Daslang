@@ -88,7 +88,7 @@ def GenericStoreTransformInfoObjectConfig__new_4(var p_abeClientInformation : in
     }
     return this
 }
-def GenericStoreTransformInfoObjectConfig__m_generate_1__pO(var this : int64; var p_objectConfigDocument : int64) : int64 {
+def GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument(var this : int64; var p_objectConfigDocument : int64) : int64 {
     var l_objectConfigDocument : int64 = p_objectConfigDocument
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
             var l_stringBuffer : int64 = StringMaker__new_0()
@@ -119,24 +119,24 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_objectConfigDocumentString : int64 = XmlDocumentHelper__s_toString_1__hO(l_objectConfigDocument)
+        var l_objectConfigDocumentString : int64 = XmlDocumentHelper__s_toString_1__hO__xDocument(l_objectConfigDocument)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_replaceHashMap : int64 = jm_createReplaceHashMap_2__hOS(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString)
+        var l_replaceHashMap : int64 = jm_createReplaceHashMap_2__hOS__xTransformInfoHttp_String(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString)
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_generate_2__hSO(this, l_objectConfigDocumentString, l_replaceHashMap)
+        return jm_generate_2__hSO__xString_HashMap(this, l_objectConfigDocumentString, l_replaceHashMap)
 }
-def GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS(var this : int64; var p_transformInfoHttpStoreInterface : int64; var p_objectConfigDocumentString : int64) : int64 {
+def GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String(var this : int64; var p_transformInfoHttpStoreInterface : int64; var p_objectConfigDocumentString : int64) : int64 {
     var l_transformInfoHttpStoreInterface : int64 = p_transformInfoHttpStoreInterface
     var l_objectConfigDocumentString : int64 = p_objectConfigDocumentString
         var l_storeName : int64 = jm_getStoreName_0(l_transformInfoHttpStoreInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_hashMap : int64 = jm_createHashMap_2__hOS(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString)
+        var l_hashMap : int64 = jm_createHashMap_2__hOS__xTransformInfoHttp_String(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -158,7 +158,7 @@ return 0l
 }
         return l_hashMap
 }
-def GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS(var this : int64; var p_transformInfoHttpStoreInterface : int64; var p_objectConfigDocumentString : int64) : int64 {
+def GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String(var this : int64; var p_transformInfoHttpStoreInterface : int64; var p_objectConfigDocumentString : int64) : int64 {
     var l_transformInfoHttpStoreInterface : int64 = p_transformInfoHttpStoreInterface
     var l_objectConfigDocumentString : int64 = p_objectConfigDocumentString
         var l_hashMap : int64 = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -173,7 +173,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_templateNameOverride : int64 = jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap, jgetf_PARTIAL(TransformInfoData__s_getInstance_0())))
+        var l_templateNameOverride : int64 = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap, jgetf_PARTIAL(TransformInfoData__s_getInstance_0())))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -223,7 +223,7 @@ return 0l
         }
         return l_hashMap
 }
-def GenericStoreTransformInfoObjectConfig__m_generate_2__pSO(var this : int64; var p_objectConfigDocumentString : int64; var p_hashMap : int64) : int64 {
+def GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap(var this : int64; var p_objectConfigDocumentString : int64; var p_hashMap : int64) : int64 {
     var l_objectConfigDocumentString : int64 = p_objectConfigDocumentString
     var l_hashMap : int64 = p_hashMap
         var l_replace : int64 = Replace__new_1(l_hashMap)
@@ -235,7 +235,7 @@ return 0l
 return 0l
 }
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
-            jm_putF_3__hSOS(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("Final ObjectConfig: "), XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument)), this, jr_str("generate()"))
+            jm_putF_3__hSOS(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("Final ObjectConfig: "), XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument)), this, jr_str("generate()"))
             if ((jexc != 0l)) {
 return 0l
 }

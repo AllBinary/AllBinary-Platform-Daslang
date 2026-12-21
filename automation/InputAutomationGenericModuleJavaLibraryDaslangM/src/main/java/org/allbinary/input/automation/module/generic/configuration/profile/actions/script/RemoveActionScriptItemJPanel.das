@@ -47,7 +47,7 @@ def RemoveActionScriptItemJPanel__m_initComponents_0(var this : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        RemoveActionScriptItemJPanel__u_setLayout_1__hO(this, GridLayout__new_0())
+        RemoveActionScriptItemJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -55,7 +55,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(RemoveActionScriptItemJPanel__uget_removeJButton(this), RemoveActionScriptItemJPanel_1__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(RemoveActionScriptItemJPanel__uget_removeJButton(this), RemoveActionScriptItemJPanel_1__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -65,7 +65,7 @@ return 0l
 }
     return 0l
 }
-def RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         var l_genericProfileAction : int64 = jm_getGenericProfileAction_0(RemoveActionScriptItemJPanel__uget_genericProfileActionJPanel(this))
         if ((jexc != 0l)) {
@@ -110,9 +110,9 @@ def RemoveActionScriptItemJPanel_1__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU(this, l_evt)
+                RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }

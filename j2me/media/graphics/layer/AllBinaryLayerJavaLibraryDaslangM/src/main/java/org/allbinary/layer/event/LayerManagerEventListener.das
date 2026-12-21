@@ -28,15 +28,15 @@ def LayerManagerEventListener__new_0() : int64 {
     }
     return this
 }
-def LayerManagerEventListener__m_onEvent_1__pO(var this : int64; var p_eventObject : int64) : int64 {
+def LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_eventObject : int64) : int64 {
     var l_eventObject : int64 = p_eventObject
     return 0l
 }
-def LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO(var this : int64; var p_layerManagerEvent : int64) : int64 {
+def LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(var this : int64; var p_layerManagerEvent : int64) : int64 {
     var l_layerManagerEvent : int64 = p_layerManagerEvent
     return 0l
 }
-def LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO(var this : int64; var p_layerManagerEvent : int64) : int64 {
+def LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(var this : int64; var p_layerManagerEvent : int64) : int64 {
     var l_layerManagerEvent : int64 = p_layerManagerEvent
     return 0l
 }

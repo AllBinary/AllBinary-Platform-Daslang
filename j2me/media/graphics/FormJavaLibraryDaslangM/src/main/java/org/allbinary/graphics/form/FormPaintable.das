@@ -32,9 +32,9 @@ def FormPaintable__new_1(var p_form : int64) : int64 {
     }
     return this
 }
-def FormPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def FormPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_paint_1__hO(FormPaintable__uget_form(this), l_graphics)
+        jm_paint_1__hO__xGraphics(FormPaintable__uget_form(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

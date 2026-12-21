@@ -33,7 +33,7 @@ def UserEmailConfiguration__init_0(var this : int64) : int64 {
 return 0l
 }
         }
-        jm_setUserEmailEventsConfigurationInterface_1__hO(this, UserEmailEventsConfiguration__new_0())
+        jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this, UserEmailEventsConfiguration__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -61,7 +61,7 @@ def UserEmailConfiguration__init_1(var this : int64; var p_hashMap : int64) : in
 return 0l
 }
         }
-        jm_setUserEmailEventsConfigurationInterface_1__hO(this, UserEmailEventsConfiguration__new_1(l_hashMap))
+        jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this, UserEmailEventsConfiguration__new_1(l_hashMap))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -79,7 +79,7 @@ def UserEmailConfiguration__new_1(var p_hashMap : int64) : int64 {
 def UserEmailConfiguration__m_getUserEmailEventsConfigurationInterface_0(var this : int64) : int64 {
         return UserEmailConfiguration__uget_userEmailEventsConfigurationInterface(this)
 }
-def UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO(var this : int64; var p_userEmailEventsConfigurationInterface : int64) : int64 {
+def UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface(var this : int64; var p_userEmailEventsConfigurationInterface : int64) : int64 {
     var l_userEmailEventsConfigurationInterface : int64 = p_userEmailEventsConfigurationInterface
         UserEmailConfiguration__uset_userEmailEventsConfigurationInterface(this, l_userEmailEventsConfigurationInterface)
     return 0l

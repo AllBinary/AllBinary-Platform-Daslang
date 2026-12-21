@@ -77,12 +77,12 @@ return 0l
 }
         {
             var l_i : int64 = 0l
-            var jfirst_N82586 : bool = true
+            var jfirst_N82597 : bool = true
             while (true) {
-                if ((!jfirst_N82586)) {
+                if ((!jfirst_N82597)) {
                     l_i = ji((l_i + 1l))
                 }
-                jfirst_N82586 = false
+                jfirst_N82597 = false
                 if ((!jt(jb((l_i < jr_alen(l_soundInterfaceArray)))))) {
                     break
                 }
@@ -163,12 +163,12 @@ return 0l
         var l_player : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N83543 : bool = true
+            var jfirst_N83554 : bool = true
             while (true) {
-                if ((!jfirst_N83543)) {
+                if ((!jfirst_N83554)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N83543 = false
+                jfirst_N83554 = false
                 if ((!jt(jb((l_index < jr_alen(l_soundInterfaceArray)))))) {
                     break
                 }
@@ -211,12 +211,12 @@ return 0l
         var l_player : int64 = 0l
         {
             var l_index : int64 = 0l
-            var jfirst_N84048 : bool = true
+            var jfirst_N84059 : bool = true
             while (true) {
-                if ((!jfirst_N84048)) {
+                if ((!jfirst_N84059)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N84048 = false
+                jfirst_N84059 = false
                 if ((!jt(jb((l_index < jr_alen(l_soundInterfaceArray)))))) {
                     break
                 }

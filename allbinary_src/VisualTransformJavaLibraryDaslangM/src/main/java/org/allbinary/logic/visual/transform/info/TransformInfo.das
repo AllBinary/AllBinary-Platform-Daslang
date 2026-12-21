@@ -114,7 +114,7 @@ def TransformInfo__new_5(var p_name : int64; var p_objectFileName : int64; var p
     }
     return this
 }
-def TransformInfo__m_override_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def TransformInfo__m_override_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         var l_transformInfoData : int64 = TransformInfoData__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -206,7 +206,7 @@ return 0l
 return 0l
 }
             }
-            var l_fileDataString : int64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aObject))
+            var l_fileDataString : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aObject))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -214,14 +214,14 @@ return 0l
                 TransformInfo__uset_anyType(this, l_fileDataString)
             }
         }
-        if (jt(jnot(jm_isEmpty_1__hO(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)))))) {
+        if (jt(jnot(jm_isEmpty_1__hO__xString(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)))))) {
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("TransformInfo override ObjectConfig for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"))
                 if ((jexc != 0l)) {
 return 0l
 }
             }
-            jm_setObjectConfig_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)))
+            jm_setObjectConfig_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -248,7 +248,7 @@ return 0l
 }
         if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_type)))) {
             if (jt(jb((jm_getObjectConfigInterface_0(this) == 0l)))) {
-                jm_setObjectConfigInterface_1__hO(this, TransformInfoObjectConfig__new_1(this))
+                jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfig(this, TransformInfoObjectConfig__new_1(this))
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -276,7 +276,7 @@ return 0l
 return 0l
 }
             }
-            var l_fileDataString_d1 : int64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aTemplate))
+            var l_fileDataString_d1 : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aTemplate))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -302,7 +302,7 @@ return 0l
 return 0l
 }
             }
-            var l_fileDataString_d2 : int64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aData))
+            var l_fileDataString_d2 : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aData))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -472,7 +472,7 @@ def TransformInfo__m_setStoreName_1__pS(var this : int64; var p_value : int64) :
 def TransformInfo__m_getStoreName_0(var this : int64) : int64 {
         return TransformInfo__uget_storeName(this)
 }
-def TransformInfo__m_setObject_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def TransformInfo__m_setObject_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         TransformInfo__uset_anyType(this, l_anyType)
     return 0l
@@ -826,7 +826,7 @@ def TransformInfo__m_isChild_0(var this : int64) : int64 {
 def TransformInfo__m_getObjectConfigInterface_0(var this : int64) : int64 {
         return TransformInfo__uget_objectConfigInterface(this)
 }
-def TransformInfo__m_setObjectConfigInterface_1__pO(var this : int64; var p_objectConfigInterface : int64) : int64 {
+def TransformInfo__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface(var this : int64; var p_objectConfigInterface : int64) : int64 {
     var l_objectConfigInterface : int64 = p_objectConfigInterface
         TransformInfo__uset_objectConfigInterface(this, l_objectConfigInterface)
     return 0l

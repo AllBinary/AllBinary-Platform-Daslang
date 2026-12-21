@@ -32,7 +32,7 @@ def Ethernet__new_1(var p_data : int64) : int64 {
     }
     return this
 }
-def Ethernet__m_compareTo_1__pO(var this : int64; var p_componentInterface : int64) : int64 {
+def Ethernet__m_compareTo_1__pO__xHardwareComponentInterface(var this : int64; var p_componentInterface : int64) : int64 {
     var l_componentInterface : int64 = p_componentInterface
         return 1l
 }

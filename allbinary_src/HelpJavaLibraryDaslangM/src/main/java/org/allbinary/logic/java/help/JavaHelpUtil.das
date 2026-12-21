@@ -76,7 +76,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            return jm_getHelpSet_1__hO(this, l_helpSetURL)
+            return jm_getHelpSet_1__hO__xURL(this, l_helpSetURL)
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc
@@ -92,7 +92,7 @@ return 0l
 }
     return 0l
 }
-def JavaHelpUtil__m_getHelpSet_1__pO(var this : int64; var p_url : int64) : int64 {
+def JavaHelpUtil__m_getHelpSet_1__pO__xURL(var this : int64; var p_url : int64) : int64 {
     var l_url : int64 = p_url
         while (true) {
             return HelpSet__new_2(0l, l_url)
@@ -111,7 +111,7 @@ return 0l
 }
     return 0l
 }
-def JavaHelpUtil__m_show_1__pO(var this : int64; var p_helpSet : int64) : int64 {
+def JavaHelpUtil__m_show_1__pO__xHelpSet(var this : int64; var p_helpSet : int64) : int64 {
     var l_helpSet : int64 = p_helpSet
         while (true) {
             var l_helpBroker : int64 = jm_createHelpBroker_0(l_helpSet)

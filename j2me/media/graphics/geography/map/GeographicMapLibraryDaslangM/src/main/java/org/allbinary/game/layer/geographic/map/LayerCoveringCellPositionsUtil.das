@@ -48,7 +48,7 @@ def LayerCoveringCellPositionsUtil__s_getInstance_0() : int64 {
     LayerCoveringCellPositionsUtil__clinit()
         return LayerCoveringCellPositionsUtil__sget_instance()
 }
-def LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(var this : int64; var p_geographicMapInterface : int64; var p_layerInterface : int64; var p_x : int64; var p_y : int64; var p_reusableList : int64) : int64 {
+def LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList(var this : int64; var p_geographicMapInterface : int64; var p_layerInterface : int64; var p_x : int64; var p_y : int64; var p_reusableList : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_layerInterface : int64 = p_layerInterface
     var l_x : int64 = p_x
@@ -58,9 +58,9 @@ def LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(var this : int64; var p
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_getAll_4__hOOOO(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
+        return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
 }
-def LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(var this : int64; var p_geographicMapInterface : int64; var p_topLeftGeographicMapCellPosition : int64; var p_layerInterface : int64; var p_reusableList : int64) : int64 {
+def LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(var this : int64; var p_geographicMapInterface : int64; var p_topLeftGeographicMapCellPosition : int64; var p_layerInterface : int64; var p_reusableList : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_topLeftGeographicMapCellPosition : int64 = p_topLeftGeographicMapCellPosition
     var l_layerInterface : int64 = p_layerInterface
@@ -83,6 +83,6 @@ return 0l
         if (jt(jb((l_rows == 0l)))) {
             l_rows = 1l
         }
-        return jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
+        return jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
 }
 

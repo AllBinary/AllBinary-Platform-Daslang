@@ -49,9 +49,9 @@ def LivesHudWidget__new_4(var p_animationInterface : int64; var p_lifeInterface 
     }
     return this
 }
-def LivesHudWidget__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+        BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -81,9 +81,9 @@ return 0l
 }
     return 0l
 }
-def LivesHudWidget__m_onDisplayChangeEvent_1__pO(var this : int64; var p_displayChangeEvent : int64) : int64 {
+def LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(var this : int64; var p_displayChangeEvent : int64) : int64 {
     var l_displayChangeEvent : int64 = p_displayChangeEvent
-        BasicHud__m_onDisplayChangeEvent_1__hO(this, l_displayChangeEvent)
+        BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -99,9 +99,9 @@ return 0l
         LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this))
     return 0l
 }
-def LivesHudWidget__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def LivesHudWidget__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -113,7 +113,7 @@ return 0l
                 if ((!jt(jb((jr_predec(l_index) >= 0l))))) {
                     break
                 }
-            jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
+            jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
             if ((jexc != 0l)) {
 break
 }
@@ -124,7 +124,7 @@ return 0l
 }
     return 0l
 }
-def LivesHudWidget__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def LivesHudWidget__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

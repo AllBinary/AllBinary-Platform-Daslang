@@ -45,14 +45,14 @@ def ComparisonImageInputOutput__new_0() : int64 {
     }
     return this
 }
-def ComparisonImageInputOutput__m_save_1__pO(var this : int64; var p_frame : int64) : int64 {
+def ComparisonImageInputOutput__m_save_1__pO__xLong(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
         if ((jexc != 0l)) {
 return 0l
 }
         if (jt(jb((l_frame > 0l)))) {
-            var l_imageComparisonResultFrameCacheable : int64 = jm_get_1__hO((ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame)
+            var l_imageComparisonResultFrameCacheable : int64 = jm_get_1__hO__xLong((ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -79,7 +79,7 @@ return 0l
         }
     return 0l
 }
-def ComparisonImageInputOutput__m_save_2__pOO(var this : int64; var p_imageComparisonResult : int64; var p_frame : int64) : int64 {
+def ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long(var this : int64; var p_imageComparisonResult : int64; var p_frame : int64) : int64 {
     var l_imageComparisonResult : int64 = p_imageComparisonResult
     var l_frame : int64 = p_frame
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
@@ -142,7 +142,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_bufferedImageCacheables : int64 = ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO(l_imageComparisonResult)
+        var l_bufferedImageCacheables : int64 = ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO__xImageComparisonResult(l_imageComparisonResult)
         if ((jexc != 0l)) {
 return 0l
 }

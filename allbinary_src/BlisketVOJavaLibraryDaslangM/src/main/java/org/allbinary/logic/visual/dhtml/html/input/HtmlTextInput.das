@@ -22,11 +22,11 @@ def HtmlTextInput__init_4(var this : int64; var p_before : int64; var p_name : i
 return 0l
 }
         HtmlTextInput__initFields(this)
-        HtmlTextInput__u_setSize_1__hO(this, Integer__new_1(19l))
+        HtmlTextInput__u_setSize_1__hO__xInteger(this, Integer__new_1(19l))
         if ((jexc != 0l)) {
 return 0l
 }
-        HtmlTextInput__u_setMaxLength_1__hO(this, Integer__new_1(60l))
+        HtmlTextInput__u_setMaxLength_1__hO__xInteger(this, Integer__new_1(60l))
         if ((jexc != 0l)) {
 return 0l
 }

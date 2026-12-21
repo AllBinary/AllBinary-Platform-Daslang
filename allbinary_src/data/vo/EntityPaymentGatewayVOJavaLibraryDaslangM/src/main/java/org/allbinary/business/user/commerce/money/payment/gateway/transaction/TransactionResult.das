@@ -34,7 +34,7 @@ def TransactionResult__init_1(var this : int64; var p_result : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            var l_tokens : int64 = jm_getTokensFromString_2__hSO(l_tokenizer, l_result, BasicArrayListD__new_0())
+            var l_tokens : int64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_result, BasicArrayListD__new_0())
             if ((jexc != 0l)) {
 break
 }
@@ -42,11 +42,11 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_hashtable : int64 = jm_getTokens_1__hO(l_tokenizer2, l_tokens)
+            var l_hashtable : int64 = jm_getTokens_1__hO__xBasicArrayList(l_tokenizer2, l_tokens)
             if ((jexc != 0l)) {
 break
 }
-            jm_putAll_1__hO(TransactionResult__uget_keyValuePairs(this), l_hashtable)
+            jm_putAll_1__hO__xABHashtable(TransactionResult__uget_keyValuePairs(this), l_hashtable)
             if ((jexc != 0l)) {
 break
 }

@@ -50,11 +50,11 @@ def CustomTextAnimation__new_3(var p_text : int64; var p_fontSize : int64; var p
     }
     return this
 }
-def CustomTextAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
-        jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -66,11 +66,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        TextAnimation__m_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y)
+        TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics)
+        jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -92,10 +92,10 @@ return 0l
 }
     return 0l
 }
-def CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(var this : int64; var p_text : int64; var p_textChangeListener : int64) : int64 {
+def CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(var this : int64; var p_text : int64; var p_textChangeListener : int64) : int64 {
     var l_text : int64 = p_text
     var l_textChangeListener : int64 = p_textChangeListener
-        TextAnimation__m_setTextWithOnMeasure_2__hSO(this, l_text, l_textChangeListener)
+        TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener)
         if ((jexc != 0l)) {
 return 0l
 }

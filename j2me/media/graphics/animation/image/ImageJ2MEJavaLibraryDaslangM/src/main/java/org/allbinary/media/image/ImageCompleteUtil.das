@@ -43,7 +43,7 @@ def ImageCompleteUtil__s_getInstance_0() : int64 {
     ImageCompleteUtil__clinit()
         return ImageCompleteUtil__sget_instance()
 }
-def ImageCompleteUtil__m_waitForImage_2__pOS(var this : int64; var p_image : int64; var p_name : int64) : int64 {
+def ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(var this : int64; var p_image : int64; var p_name : int64) : int64 {
     var l_image : int64 = p_image
     var l_name : int64 = p_name
     return 0l

@@ -63,7 +63,7 @@ def UserEmailEventHandlerSingletons__new_0() : int64 {
     }
     return this
 }
-def UserEmailEventHandlerSingletons__m_getInstance_3__pOOO(var this : int64; var p_abeClientInformation : int64; var p_userEmailEventNameData : int64; var p_userInterface : int64) : int64 {
+def UserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(var this : int64; var p_abeClientInformation : int64; var p_userEmailEventNameData : int64; var p_userInterface : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_userEmailEventNameData : int64 = p_userEmailEventNameData
     var l_userInterface : int64 = p_userInterface
@@ -73,7 +73,7 @@ def UserEmailEventHandlerSingletons__m_getInstance_3__pOOO(var this : int64; var
 return 0l
 }
         }
-        var l_userEmailEventHandler : int64 = jm_get_1__hO(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData)
+        var l_userEmailEventHandler : int64 = jm_get_1__hO__xUserEmailEventNameData(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -88,19 +88,19 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_vector : int64 = EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO(l_abeClientInformation, l_userEmailEventNameData, l_userInterface)
+            var l_vector : int64 = EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(l_abeClientInformation, l_userEmailEventNameData, l_userInterface)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_addListener_1__hO(l_newUserEmailEventHandler, l_vector)
+            jm_addListener_1__hO__xBasicArrayList(l_newUserEmailEventHandler, l_vector)
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_addListener_1__hO(l_newUserEmailEventHandler, LogUserEmailEventListenerModule__new_0())
+            jm_addListener_1__hO__xLogUserEmailEventListenerModule(l_newUserEmailEventHandler, LogUserEmailEventListenerModule__new_0())
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_put_2__hOO(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData, l_newUserEmailEventHandler)
+            jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData, l_newUserEmailEventHandler)
             if ((jexc != 0l)) {
 return 0l
 }

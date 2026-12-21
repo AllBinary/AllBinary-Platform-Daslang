@@ -43,12 +43,12 @@ def BaseMenuBehavior__s_getInstance_0() : int64 {
     BaseMenuBehavior__clinit()
         return BaseMenuBehavior__sget_instance()
 }
-def BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO(var this : int64; var p_allBinaryGameCanvas : int64; var p_displayChangeEvent : int64) : int64 {
+def BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent(var this : int64; var p_allBinaryGameCanvas : int64; var p_displayChangeEvent : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
     var l_displayChangeEvent : int64 = p_displayChangeEvent
     return 0l
 }
-def BaseMenuBehavior__m_initSpecialPaint_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
         jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
         if ((jexc != 0l)) {
@@ -56,19 +56,19 @@ return 0l
 }
     return 0l
 }
-def BaseMenuBehavior__m_initMenu_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
     return 0l
 }
-def BaseMenuBehavior__m_updateMenu_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
     return 0l
 }
-def BaseMenuBehavior__m_popupMenu_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
     return 0l
 }
-def BaseMenuBehavior__m_closeMenu_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
     return 0l
 }

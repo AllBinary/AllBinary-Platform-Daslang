@@ -49,7 +49,7 @@ def ExceptionUtil__new_0() : int64 {
     }
     return this
 }
-def ExceptionUtil__m_getStackTrace_1__pO(var this : int64; var p_e : int64) : int64 {
+def ExceptionUtil__m_getStackTrace_1__pO__xThrowable(var this : int64; var p_e : int64) : int64 {
     var l_e : int64 = p_e
         jthrow(RuntimeException__new_0())
         if ((jexc != 0l)) {

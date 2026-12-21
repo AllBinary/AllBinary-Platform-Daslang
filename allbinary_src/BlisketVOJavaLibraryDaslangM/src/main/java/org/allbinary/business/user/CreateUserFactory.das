@@ -42,7 +42,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                return jm_getInstance_1__hO(jm_getUserFactory_0(l_role), l_hashMap)
+                return jm_getInstance_1__hO__xHashMap(jm_getUserFactory_0(l_role), l_hashMap)
             } else {
                 jthrow(Exception__new_1(jr_str("No Role Specified")))
                 if ((jexc != 0l)) {

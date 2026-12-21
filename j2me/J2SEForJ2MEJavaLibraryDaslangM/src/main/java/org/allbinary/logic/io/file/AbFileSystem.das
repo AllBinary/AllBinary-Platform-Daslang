@@ -83,9 +83,9 @@ def AbFileSystem__m_readAsString_1__pS(var this : int64; var p_fileName : int64)
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_readAsString_2__hSA(this, l_fileName, l_bytes)
+        return jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes)
 }
-def AbFileSystem__m_readAsString_2__pSA(var this : int64; var p_fileName : int64; var p_bytes : int64) : int64 {
+def AbFileSystem__m_readAsString_2__pSA__xString_byteA(var this : int64; var p_fileName : int64; var p_bytes : int64) : int64 {
     var l_fileName : int64 = p_fileName
     var l_bytes : int64 = p_bytes
         var l_closeable : int64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
@@ -98,7 +98,7 @@ return 0l
 break
 }
             l_closeable = l_idFile
-            var l_size : int64 = jm_read_1__hA(l_idFile, l_bytes)
+            var l_size : int64 = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
             if ((jexc != 0l)) {
 break
 }
@@ -118,7 +118,7 @@ return 0l
         {
             var jsave_N70581 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(this, l_closeable)
+            jm_close_1__hO__xAny(this, l_closeable)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -131,7 +131,7 @@ return 0l
 }
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
 }
-def AbFileSystem__m_close_1__pO(var this : int64; var p_closeable : int64) : int64 {
+def AbFileSystem__m_close_1__pO__xAny(var this : int64; var p_closeable : int64) : int64 {
     var l_closeable : int64 = p_closeable
         while (true) {
             if (jt(jb((l_closeable != 0l)))) {

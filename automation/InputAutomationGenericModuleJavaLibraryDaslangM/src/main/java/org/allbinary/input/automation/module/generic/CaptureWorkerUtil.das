@@ -69,8 +69,8 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(jm_shouldProcess_1__hO(l_profileActionConditionInterface, l_frame))) {
-                jm_process_1__hO(l_profileActionConditionInterface, l_frame)
+            if (jt(jm_shouldProcess_1__hO__xLong(l_profileActionConditionInterface, l_frame))) {
+                jm_process_1__hO__xLong(l_profileActionConditionInterface, l_frame)
                 if ((jexc != 0l)) {
 break
 }

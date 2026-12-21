@@ -104,31 +104,31 @@ return 0l
 def MyCanvas__m_getCommandStack_0(var this : int64) : int64 {
         return MyCanvas__uget_commandStack(this)
 }
-def MyCanvas__m_isCommand_1__pO(var this : int64; var p_command : int64) : int64 {
+def MyCanvas__m_isCommand_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
-        return jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command)
+        return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
 }
-def MyCanvas__m_addCommand_1__pO(var this : int64; var p_command : int64) : int64 {
+def MyCanvas__m_addCommand_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
-        if (jt(jnot(jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command)))) {
-            jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command)
+        if (jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)))) {
+            jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
             if ((jexc != 0l)) {
 return 0l
 }
-            Canvas__m_addCommand_1__hO(this, l_command)
+            Canvas__m_addCommand_1__hO__xCommand(this, l_command)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def MyCanvas__m_removeCommand_1__pO(var this : int64; var p_command : int64) : int64 {
+def MyCanvas__m_removeCommand_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
-        jm_removeElement_1__hO(MyCanvas__uget_commandStack(this), l_command)
+        jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
         if ((jexc != 0l)) {
 return 0l
 }
-        Canvas__m_removeCommand_1__hO(this, l_command)
+        Canvas__m_removeCommand_1__hO__xCommand(this, l_command)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -150,7 +150,7 @@ return 0l
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
-            Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
+            Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
             if ((jexc != 0l)) {
 break
 }
@@ -161,9 +161,9 @@ return 0l
 }
     return 0l
 }
-def MyCanvas__m_setCommandListener_1__pO(var this : int64; var p_l : int64) : int64 {
+def MyCanvas__m_setCommandListener_1__pO__xCommandListener(var this : int64; var p_l : int64) : int64 {
     var l_l : int64 = p_l
-        Canvas__m_setCommandListener_1__hO(this, l_l)
+        Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -228,15 +228,15 @@ return 0l
 }
     return 0l
 }
-def MyCanvas__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def MyCanvas__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
-def MyCanvas__m_draw_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def MyCanvas__m_draw_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
-def MyCanvas__m_hasChild_1__pO(var this : int64; var p_displayable : int64) : int64 {
+def MyCanvas__m_hasChild_1__pO__xMyCanvas(var this : int64; var p_displayable : int64) : int64 {
     var l_displayable : int64 = p_displayable
         return jm_contains_1__hS(MyCanvas__uget_childNameList(this), jgetf_name(l_displayable))
 }
@@ -294,7 +294,7 @@ return 0l
 }
     return 0l
 }
-def MyCanvas__m_nextSong_3__pOII(var this : int64; var p_nextSongSound : int64; var p_leftVolume : int64; var p_rightVolume : int64) : int64 {
+def MyCanvas__m_nextSong_3__pOII__xSound_int_int(var this : int64; var p_nextSongSound : int64; var p_leftVolume : int64; var p_rightVolume : int64) : int64 {
     var l_nextSongSound : int64 = p_nextSongSound
     var l_leftVolume : int64 = p_leftVolume
     var l_rightVolume : int64 = p_rightVolume

@@ -60,7 +60,7 @@ def Feature__s_add_2__pSO(var p_name : int64; var p_gameFeature : int64) : int64
     Feature__clinit()
     var l_name : int64 = p_name
     var l_gameFeature : int64 = p_gameFeature
-        jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature)
+        jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature)
         if ((jexc != 0l)) {
 return 0l
 }

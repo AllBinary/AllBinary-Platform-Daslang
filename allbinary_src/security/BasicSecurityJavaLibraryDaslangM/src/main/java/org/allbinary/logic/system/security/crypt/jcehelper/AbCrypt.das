@@ -48,7 +48,7 @@ return 0l
 }
         while (true) {
             while (true) {
-                Security__s_addProvider_1__hO(BouncyCastleProvider__new_0())
+                Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0())
                 if ((jexc != 0l)) {
 break
 }
@@ -69,7 +69,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_keySpec : int64 = jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key)
+            var l_keySpec : int64 = jm_getInstance_2__hSA__xString_byteA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key)
             if ((jexc != 0l)) {
 break
 }
@@ -77,7 +77,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_secretKey : int64 = jm_generateSecret_1__hO(l_keyFactory, l_keySpec)
+            var l_secretKey : int64 = jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec)
             if ((jexc != 0l)) {
 break
 }
@@ -104,10 +104,10 @@ return 0l
 }
     return 0l
 }
-def AbCrypt__m_encrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def AbCrypt__m_encrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         while (true) {
-            return jm_encrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array)
+            return jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc
@@ -123,10 +123,10 @@ return 0l
 }
     return 0l
 }
-def AbCrypt__m_decrypt_1__pA(var this : int64; var p_array : int64) : int64 {
+def AbCrypt__m_decrypt_1__pA__xbyteA(var this : int64; var p_array : int64) : int64 {
     var l_array : int64 = p_array
         while (true) {
-            return jm_decrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array)
+            return jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
         }
         if (((jexc != 0l) && (jr_catch(jcid_Exception)))) {
             var l_e : int64 = jexc

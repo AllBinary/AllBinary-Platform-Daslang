@@ -205,13 +205,13 @@ return 0l
 }
     return 0l
 }
-def FeaturedResourceFactory__m_add_1__pO(var this : int64; var p_featureInterface : int64) : int64 {
+def FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface(var this : int64; var p_featureInterface : int64) : int64 {
     var l_featureInterface : int64 = p_featureInterface
-        jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this)))
+        jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xGameFeatureControlledInterface(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this)))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(FeaturedResourceFactory__uget_list(this), l_featureInterface)
+        jm_add_1__hO__xGameFeatureControlledInterface(FeaturedResourceFactory__uget_list(this), l_featureInterface)
         if ((jexc != 0l)) {
 return 0l
 }

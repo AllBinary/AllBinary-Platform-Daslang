@@ -81,35 +81,35 @@ return 0l
 return 0l
 }
             }
-            var l_objectFileNameNode : int64 = DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTFILENAME(l_transformInfoData), l_nodeList)
+            var l_objectFileNameNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_OBJECTFILENAME(l_transformInfoData), l_nodeList)
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_objectFileName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_objectFileNameNode)
+            var l_objectFileName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_objectFileNameNode)
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_objectConfigFileNameNode : int64 = DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData), l_nodeList)
+            var l_objectConfigFileNameNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData), l_nodeList)
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_objectConfigFileName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_objectConfigFileNameNode)
+            var l_objectConfigFileName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_objectConfigFileNameNode)
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_templateFileNameNode : int64 = DomSearchHelper__s_getNode_2__hSO(jgetf_TEMPLATEFILENAME(l_transformInfoData), l_nodeList)
+            var l_templateFileNameNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_TEMPLATEFILENAME(l_transformInfoData), l_nodeList)
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_templateFileName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_templateFileNameNode)
+            var l_templateFileName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_templateFileNameNode)
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_dataFileNameNode : int64 = DomSearchHelper__s_getNode_2__hSO(jgetf_DATAFILENAME(l_transformInfoData), l_nodeList)
+            var l_dataFileNameNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_DATAFILENAME(l_transformInfoData), l_nodeList)
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_dataFileName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_dataFileNameNode)
+            var l_dataFileName : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_dataFileNameNode)
             if ((jexc != 0l)) {
 return 0l
 }

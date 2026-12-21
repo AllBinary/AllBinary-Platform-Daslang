@@ -97,7 +97,7 @@ return 0l
 def CreateIconImagesJPanel__m_getImageProcessorInput_0(var this : int64) : int64 {
         return CreateIconImagesJPanel__uget_imageProcessorInput(this)
 }
-def CreateIconImagesJPanel__m_setImageProcessorInput_1__pO(var this : int64; var p_imageProcessorInput : int64) : int64 {
+def CreateIconImagesJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(var this : int64; var p_imageProcessorInput : int64) : int64 {
     var l_imageProcessorInput : int64 = p_imageProcessorInput
         CreateIconImagesJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
     return 0l
@@ -111,7 +111,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addActionListener_1__hO(CreateIconImagesJPanel__uget_aboveJButton(this), CreateIconImagesJPanel_2__new_1(this))
+        jm_addActionListener_1__hO__xActionListener(CreateIconImagesJPanel__uget_aboveJButton(this), CreateIconImagesJPanel_2__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -119,21 +119,21 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setLayout_1__hO(this, l_layout)
+        jm_setLayout_1__hO__xGroupLayout(this, l_layout)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), CreateIconImagesJPanel__uget_aboveJButton(this)), 0l, 335l, Short__sget_MAX_VALUE())))
+        jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_1__hO__xJButton(jm_createSequentialGroup_0(l_layout), CreateIconImagesJPanel__uget_aboveJButton(this)), 0l, 335l, Short__sget_MAX_VALUE())))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), CreateIconImagesJPanel__uget_aboveJButton(this)), 286l, Short__sget_MAX_VALUE())))
+        jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO__xJButton(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), CreateIconImagesJPanel__uget_aboveJButton(this)), 286l, Short__sget_MAX_VALUE())))
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
         jm_process_0(this)
         if ((jexc != 0l)) {
@@ -342,9 +342,9 @@ def CreateIconImagesJPanel_2__new_1(var p_jouter : int64) : int64 {
     }
     return this
 }
-def CreateIconImagesJPanel_2__m_actionPerformed_1__pO(var this : int64; var p_evt : int64) : int64 {
+def CreateIconImagesJPanel_2__m_actionPerformed_1__pO__xActionEvent(var this : int64; var p_evt : int64) : int64 {
     var l_evt : int64 = p_evt
-                CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU(this, l_evt)
+                CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if ((jexc != 0l)) {
 return 0l
 }

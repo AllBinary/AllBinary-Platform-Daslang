@@ -32,11 +32,11 @@ def PointsLayer__new_1(var p_points : int64) : int64 {
     }
     return this
 }
-def PointsLayer__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def PointsLayer__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
-def PointsLayer__m_visit_1__pO(var this : int64; var p_scoreableInterface : int64) : int64 {
+def PointsLayer__m_visit_1__pO__xScoreableInterface(var this : int64; var p_scoreableInterface : int64) : int64 {
     var l_scoreableInterface : int64 = p_scoreableInterface
         jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this))
         if ((jexc != 0l)) {

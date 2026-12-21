@@ -60,7 +60,7 @@ def BasicGeographicMapExtractedPathCacheFactory__m_init_2__pII(var this : int64;
                     if ((!jt(jb((l_index >= BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths(this)))))) {
                         break
                     }
-                jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths))
+                jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths))
                 if ((jexc != 0l)) {
 break
 }
@@ -82,13 +82,13 @@ def BasicGeographicMapExtractedPathCacheFactory__m_getPath_0(var this : int64) :
         }
     return 0l
 }
-def BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO(var this : int64; var p_list : int64) : int64 {
+def BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList(var this : int64; var p_list : int64) : int64 {
     var l_list : int64 = p_list
         jm_clear_0(l_list)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), l_list)
+        jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), l_list)
         if ((jexc != 0l)) {
 return 0l
 }

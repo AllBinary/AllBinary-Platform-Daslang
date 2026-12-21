@@ -36,7 +36,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        UsersValidationView__uset_userVector(this, jm_getUsersWithRole_1__hO(UserEntityFactory__s_getInstance_0(), l_userRole))
+        UsersValidationView__uset_userVector(this, jm_getUsersWithRole_1__hO__xUserRole(UserEntityFactory__s_getInstance_0(), l_userRole))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -99,7 +99,7 @@ return 0l
 def UsersValidationView__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def UsersValidationView__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def UsersValidationView__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

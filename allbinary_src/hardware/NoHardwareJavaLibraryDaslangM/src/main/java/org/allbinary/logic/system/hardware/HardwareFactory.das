@@ -49,7 +49,7 @@ def HardwareFactory__new_0() : int64 {
     }
     return this
 }
-def HardwareFactory__m_getInstance_1__pO(var this : int64; var p_os : int64) : int64 {
+def HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface(var this : int64; var p_os : int64) : int64 {
     var l_os : int64 = p_os
         while (true) {
             return HardwareFactory__uget_SINGLETON(this)

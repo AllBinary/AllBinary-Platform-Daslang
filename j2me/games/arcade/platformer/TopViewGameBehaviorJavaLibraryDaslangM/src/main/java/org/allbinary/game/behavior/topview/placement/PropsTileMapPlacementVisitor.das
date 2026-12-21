@@ -37,7 +37,7 @@ def PropsTileMapPlacementVisitor__new_0() : int64 {
     }
     return this
 }
-def PropsTileMapPlacementVisitor__m_visit_2__pOA(var this : int64; var p_lastMap : int64; var p_mapData : int64) : int64 {
+def PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(var this : int64; var p_lastMap : int64; var p_mapData : int64) : int64 {
     var l_lastMap : int64 = p_lastMap
     var l_mapData : int64 = p_mapData
         var l_layerIndex : int64 = 0l
@@ -78,7 +78,7 @@ return 0l
                     }
                 if (jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 14l)))) {
                 } else {
-                    jm_visit2_4__hAAII(this, l_mapArray, l_mapData, l_index, l_index2)
+                    jm_visit2_4__hAAII__xintAA_intAA_int_int(this, l_mapArray, l_mapData, l_index, l_index2)
                     if ((jexc != 0l)) {
 break
 }
@@ -169,7 +169,7 @@ return 0l
 }
     return 0l
 }
-def PropsTileMapPlacementVisitor__m_visit2_4__pAAII(var this : int64; var p_mapArray : int64; var p_mapData : int64; var p_index : int64; var p_index2 : int64) : int64 {
+def PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int(var this : int64; var p_mapArray : int64; var p_mapData : int64; var p_index : int64; var p_index2 : int64) : int64 {
     var l_mapArray : int64 = p_mapArray
     var l_mapData : int64 = p_mapData
     var l_index : int64 = p_index

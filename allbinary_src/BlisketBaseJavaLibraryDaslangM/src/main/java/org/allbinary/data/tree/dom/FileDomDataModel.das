@@ -32,7 +32,7 @@ def FileDomDataModel__new_1(var p_file : int64) : int64 {
     }
     return this
 }
-def FileDomDataModel__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def FileDomDataModel__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_tableMappingInterface : int64 = FileTableMapping__new_1(FileDomDataModel__uget_file(this))
         if ((jexc != 0l)) {
@@ -42,6 +42,6 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jr_str("file"), l_hashMap)
+        return ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jr_str("file"), l_hashMap)
 }
 

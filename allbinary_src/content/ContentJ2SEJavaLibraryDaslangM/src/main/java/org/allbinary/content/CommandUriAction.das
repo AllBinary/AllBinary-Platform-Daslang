@@ -56,16 +56,16 @@ def CommandUriAction__s_getInstance_0() : int64 {
     CommandUriAction__clinit()
         return CommandUriAction__sget_instance()
 }
-def CommandUriAction__m_add_2__pOS(var this : int64; var p_command : int64; var p_url : int64) : int64 {
+def CommandUriAction__m_add_2__pOS__xCommand_String(var this : int64; var p_command : int64; var p_url : int64) : int64 {
     var l_command : int64 = p_command
     var l_url : int64 = p_url
-        jm_put_2__hOS(CommandUriAction__uget_hashtable(this), l_command, l_url)
+        jm_put_2__hOS__xCommand_String(CommandUriAction__uget_hashtable(this), l_command, l_url)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def CommandUriAction__m_process_1__pO(var this : int64; var p_command : int64) : int64 {
+def CommandUriAction__m_process_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
         while (true) {
             break
@@ -83,9 +83,9 @@ return 0l
 }
     return 0l
 }
-def CommandUriAction__m_getIntent_1__pO(var this : int64; var p_command : int64) : int64 {
+def CommandUriAction__m_getIntent_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
-        var l_url : int64 = jm_get_1__hO(CommandUriAction__uget_hashtable(this), l_command)
+        var l_url : int64 = jm_get_1__hO__xCommand(CommandUriAction__uget_hashtable(this), l_command)
         if ((jexc != 0l)) {
 return 0l
 }

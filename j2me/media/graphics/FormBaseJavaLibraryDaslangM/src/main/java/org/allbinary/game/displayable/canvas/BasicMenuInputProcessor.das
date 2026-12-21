@@ -42,19 +42,19 @@ def BasicMenuInputProcessor__new_3(var p_gameKeyEventList : int64; var p_playerI
     }
     return this
 }
-def BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(var this : int64; var p_motionGestureEvent : int64) : int64 {
+def BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_motionGestureEvent : int64) : int64 {
     var l_motionGestureEvent : int64 = p_motionGestureEvent
-        jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
+        jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO(var this : int64; var p_motionGestureEvent : int64) : int64 {
+def BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(var this : int64; var p_motionGestureEvent : int64) : int64 {
     var l_motionGestureEvent : int64 = p_motionGestureEvent
     return 0l
 }
-def BasicMenuInputProcessor__m_setCanvas_1__pO(var this : int64; var p_canvas : int64) : int64 {
+def BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas(var this : int64; var p_canvas : int64) : int64 {
     var l_canvas : int64 = p_canvas
         BasicMenuInputProcessor__uset_canvas(this, l_canvas)
     return 0l

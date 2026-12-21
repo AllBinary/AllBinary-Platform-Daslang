@@ -51,17 +51,17 @@ def CustomLoaderHelperFactory__new_0() : int64 {
     }
     return this
 }
-def CustomLoaderHelperFactory__m_getInstance_2__pOO(var this : int64; var p_hashMap : int64; var p_pageContext : int64) : int64 {
+def CustomLoaderHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(var this : int64; var p_hashMap : int64; var p_pageContext : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
     var l_pageContext : int64 = p_pageContext
         var l_abeClientInformation : int64 = ServiceClientInformationInterfaceFactory__s_getInstance_0()
         if ((jexc != 0l)) {
 return 0l
 }
-        return HelperFactory__s_getInstance_5__hOSSOO(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+        return HelperFactory__s_getInstance_5__hOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
 }
-def CustomLoaderHelperFactory__m_getInstance_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def CustomLoaderHelperFactory__m_getInstance_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
-        return HelperFactory__s_getInstance_3__hOSS(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__sget_CLASSNAME())
+        return HelperFactory__s_getInstance_3__hOSS__xAbeClientInformationInterface_String_String(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__sget_CLASSNAME())
 }
 

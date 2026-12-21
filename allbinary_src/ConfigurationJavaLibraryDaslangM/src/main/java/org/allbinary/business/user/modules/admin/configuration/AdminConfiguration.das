@@ -83,7 +83,7 @@ def AdminConfiguration__init_b_1(var this : int64; var p_storeHashMap : int64) :
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_getFormData_1__hO(this, l_storeHashMap)
+        jm_getFormData_1__hO__xHashMap(this, l_storeHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -98,13 +98,13 @@ def AdminConfiguration__new_b_1(var p_storeHashMap : int64) : int64 {
     }
     return this
 }
-def AdminConfiguration__m_getFormData_1__pO(var this : int64; var p_storeHashMap : int64) : int64 {
+def AdminConfiguration__m_getFormData_1__pO__xHashMap(var this : int64; var p_storeHashMap : int64) : int64 {
     var l_storeHashMap : int64 = p_storeHashMap
         jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jr_str("getFormData"))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setContextConfigurationInterface_1__hO(this, ContextConfiguration__new_1(l_storeHashMap))
+        jm_setContextConfigurationInterface_1__hO__xContextConfigurationInterface(this, ContextConfiguration__new_1(l_storeHashMap))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -128,7 +128,7 @@ return 0l
 def AdminConfiguration__m_getContextConfigurationInterface_0(var this : int64) : int64 {
         return AdminConfiguration__uget_contextConfigurationInterface(this)
 }
-def AdminConfiguration__m_setContextConfigurationInterface_1__pO(var this : int64; var p_contextConfigurationInterface : int64) : int64 {
+def AdminConfiguration__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface(var this : int64; var p_contextConfigurationInterface : int64) : int64 {
     var l_contextConfigurationInterface : int64 = p_contextConfigurationInterface
         AdminConfiguration__uset_contextConfigurationInterface(this, l_contextConfigurationInterface)
     return 0l

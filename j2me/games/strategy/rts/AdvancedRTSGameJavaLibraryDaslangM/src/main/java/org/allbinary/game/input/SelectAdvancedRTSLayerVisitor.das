@@ -32,7 +32,7 @@ def SelectAdvancedRTSLayerVisitor__new_1(var p_selectedRTSLayersPlayerGameInput 
     }
     return this
 }
-def SelectAdvancedRTSLayerVisitor__m_visit_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
         var l_selectedLayer : int64 = l_anyType
         if (jt(jb((jt(jb((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && jt(jb((jm_getType_0(l_selectedLayer) == BuildingLayer__s_getStaticType_0()))))))) {
@@ -49,12 +49,12 @@ return 0l
             var l_unitLayer : int64 = 0l
             {
                 var l_index : int64 = ji((jm_size_0(l_list) - 1l))
-                var jfirst_N78937 : bool = true
+                var jfirst_N78943 : bool = true
                 while (true) {
-                    if ((!jfirst_N78937)) {
+                    if ((!jfirst_N78943)) {
                         l_index = ji((l_index - 1l))
                     }
-                    jfirst_N78937 = false
+                    jfirst_N78943 = false
                     if ((!jt(jb((l_index >= 0l))))) {
                         break
                     }
@@ -64,11 +64,11 @@ break
 }
                 if (jt(jb((jm_getType_0(l_currentRTSLayer) == UnitLayer__s_getStaticType_0())))) {
                     l_unitLayer = l_currentRTSLayer
-                    jm_setParentLayer_1__hO(l_unitLayer, l_rtsGameLayer)
+                    jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(l_unitLayer, l_rtsGameLayer)
                     if ((jexc != 0l)) {
 break
 }
-                    jm_set_2__hOO(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
+                    jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
                     if ((jexc != 0l)) {
 break
 }

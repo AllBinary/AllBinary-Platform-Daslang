@@ -48,11 +48,11 @@ def BuildingPropertiesFactory__s_getInstance_0() : int64 {
     BuildingPropertiesFactory__clinit()
         return BuildingPropertiesFactory__sget_instance()
 }
-def BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO(var this : int64; var p_buildingLayer : int64) : int64 {
+def BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer(var this : int64; var p_buildingLayer : int64) : int64 {
     var l_buildingLayer : int64 = p_buildingLayer
         return ji((jidiv(10000l, jm_getMaxLevel_0(l_buildingLayer)) + jirem(10000l, jm_getMaxLevel_0(l_buildingLayer))))
 }
-def BuildingPropertiesFactory__m_getDamageFloaters_1__pO(var this : int64; var p_buildingLayer : int64) : int64 {
+def BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer(var this : int64; var p_buildingLayer : int64) : int64 {
     var l_buildingLayer : int64 = p_buildingLayer
         var l_damageFloaters : int64 = DamageFloaters__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -72,7 +72,7 @@ return 0l
         }
         return l_damageFloaters
 }
-def BuildingPropertiesFactory__m_getHealthBar_1__pO(var this : int64; var p_buildingLayer : int64) : int64 {
+def BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer(var this : int64; var p_buildingLayer : int64) : int64 {
     var l_buildingLayer : int64 = p_buildingLayer
         var l_healthBar : int64 = NullPaintable__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -89,7 +89,7 @@ return 0l
 def BuildingPropertiesFactory__m_getHashtable_0(var this : int64) : int64 {
         return jm_createHashtable_0(StdUtil__s_getInstance_0())
 }
-def BuildingPropertiesFactory__m_getTrackingEvent_1__pO(var this : int64; var p_buildingLayer : int64) : int64 {
+def BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer(var this : int64; var p_buildingLayer : int64) : int64 {
     var l_buildingLayer : int64 = p_buildingLayer
         return TrackingEvent__new_1(l_buildingLayer)
 }

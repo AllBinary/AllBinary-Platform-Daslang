@@ -101,12 +101,12 @@ def DownloadableInventoryItemView__m_addDomNodeInterfaces_0(var this : int64) : 
 return 0l
 }
         if (jt(jb((DownloadableInventoryItemView__uget_downloadableItem(this) != 0l)))) {
-            jm_add_1__hO(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this)))
+            jm_add_1__hO__xDownloadableItemView(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this)))
             if ((jexc != 0l)) {
 return 0l
 }
         }
-        jm_addDomNodeInterface_1__hO(this, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this), l_vector))
+        jm_addDomNodeInterface_1__hO__xBasicItemView(this, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this), l_vector))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -139,7 +139,7 @@ return 0l
 }
     return 0l
 }
-def DownloadableInventoryItemView__m_processFile_1__pO(var this : int64; var p_fileItem : int64) : int64 {
+def DownloadableInventoryItemView__m_processFile_1__pO__xFileItem(var this : int64; var p_fileItem : int64) : int64 {
     var l_fileItem : int64 = p_fileItem
         var l_fileName : int64 = jm_getName_0(l_fileItem)
         if ((jexc != 0l)) {
@@ -189,13 +189,13 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file)
+        jm_write_2__hOO__xByteArrayInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def DownloadableInventoryItemView__m_unzip_1__pO(var this : int64; var p_fileItem : int64) : int64 {
+def DownloadableInventoryItemView__m_unzip_1__pO__xFileItem(var this : int64; var p_fileItem : int64) : int64 {
     var l_fileItem : int64 = p_fileItem
         var l_fileName : int64 = jm_getName_0(l_fileItem)
         if ((jexc != 0l)) {
@@ -229,7 +229,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_unzip_3__hSOS(ZipFileUtil__s_getInstance_0(), l_fullPath, l_file, l_fileName)
+        jm_unzip_3__hSOS__xString_AbFile_String(ZipFileUtil__s_getInstance_0(), l_fullPath, l_file, l_fileName)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -282,7 +282,7 @@ return 0l
 }
         return jm_toString_0(l_stringBuffer)
 }
-def DownloadableInventoryItemView__m_setRequestHashMap_1__pO(var this : int64; var p_requestHashMap : int64) : int64 {
+def DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap(var this : int64; var p_requestHashMap : int64) : int64 {
     var l_requestHashMap : int64 = p_requestHashMap
         DownloadableInventoryItemView__uset_requestHashMap(this, l_requestHashMap)
     return 0l

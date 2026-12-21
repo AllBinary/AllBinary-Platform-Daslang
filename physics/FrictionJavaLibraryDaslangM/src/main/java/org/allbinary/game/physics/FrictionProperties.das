@@ -29,10 +29,10 @@ def FrictionProperties__new_0() : int64 {
     }
     return this
 }
-def FrictionProperties__m_friction_2__pOI(var this : int64; var p_velocityProperties : int64; var p_nominator : int64) : int64 {
+def FrictionProperties__m_friction_2__pOI__xVelocityProperties_int(var this : int64; var p_velocityProperties : int64; var p_nominator : int64) : int64 {
     var l_velocityProperties : int64 = p_velocityProperties
     var l_nominator : int64 = p_nominator
-        jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
+        jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
         if ((jexc != 0l)) {
 return 0l
 }

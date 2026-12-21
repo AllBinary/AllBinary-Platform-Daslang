@@ -43,7 +43,7 @@ def BlisketServletUtil__s_getInstance_0() : int64 {
     BlisketServletUtil__clinit()
         return BlisketServletUtil__sget_instance()
 }
-def BlisketServletUtil__m_init_1__pO(var this : int64; var p_request : int64) : int64 {
+def BlisketServletUtil__m_init_1__pO__xHttpServletRequest(var this : int64; var p_request : int64) : int64 {
     var l_request : int64 = p_request
         var l_urlGlobals : int64 = AppUrlGlobals__new_0()
         if ((jexc != 0l)) {
@@ -53,7 +53,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        URLGLOBALS__s_init_1__hO(l_urlGlobals)
+        URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals)
         if ((jexc != 0l)) {
 return 0l
 }

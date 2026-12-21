@@ -114,7 +114,7 @@ def Money__m_isValid_0(var this : int64) : int64 {
         }
     return 0l
 }
-def Money__m_add_1__pO(var this : int64; var p_moreMoney : int64) : int64 {
+def Money__m_add_1__pO__xMoney(var this : int64; var p_moreMoney : int64) : int64 {
     var l_moreMoney : int64 = p_moreMoney
         jm_add_1__hS(this, jm_toString_0(l_moreMoney))
         if ((jexc != 0l)) {
@@ -138,7 +138,7 @@ return 0l
 }
     return 0l
 }
-def Money__m_multiply_1__pO(var this : int64; var p_multiplier : int64) : int64 {
+def Money__m_multiply_1__pO__xFloat(var this : int64; var p_multiplier : int64) : int64 {
     var l_multiplier : int64 = p_multiplier
         Money__uset_units(this, Long__new_1(jm_longValue_0(Float__new_1(jd2f(jd((jf(jd2f(jl2d(jm_longValue_0(Money__uget_units(this))))) * jf(jm_floatValue_0(l_multiplier)))))))))
         if ((jexc != 0l)) {

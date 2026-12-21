@@ -132,7 +132,7 @@ def ViewHelper__m_getTransformInfoInterface_0(var this : int64) : int64 {
 def ViewHelper__m_getTransformDocumentInterface_0(var this : int64) : int64 {
         return 0l
 }
-def ViewHelper__m_setTransformDocumentInterface_1__pO(var this : int64; var p_viewDocumentInterface : int64) : int64 {
+def ViewHelper__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(var this : int64; var p_viewDocumentInterface : int64) : int64 {
     var l_viewDocumentInterface : int64 = p_viewDocumentInterface
         return 0l
 }

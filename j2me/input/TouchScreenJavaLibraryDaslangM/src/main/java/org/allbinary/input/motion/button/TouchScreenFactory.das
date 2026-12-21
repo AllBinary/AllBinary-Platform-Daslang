@@ -103,7 +103,7 @@ def TouchScreenFactory__m_setMultiTouchDistinct_1__pZ(var this : int64; var p_mu
 def TouchScreenFactory__m_isMultiTouchDistinct_0(var this : int64) : int64 {
         return TouchScreenFactory__uget_multiTouchDistinct(this)
 }
-def TouchScreenFactory__m_setTouchScreenType_1__pO(var this : int64; var p_touchScreenType : int64) : int64 {
+def TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType(var this : int64; var p_touchScreenType : int64) : int64 {
     var l_touchScreenType : int64 = p_touchScreenType
         TouchScreenFactory__uset_touchScreenType(this, l_touchScreenType)
     return 0l

@@ -52,7 +52,7 @@ def MakeCountedPartsSingletonArrayFactory__s_getInstance_0() : int64 {
     MakeCountedPartsSingletonArrayFactory__clinit()
         return MakeCountedPartsSingletonArrayFactory__sget_instance()
 }
-def MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(var this : int64; var p_partInterfaceArray : int64) : int64 {
+def MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(var this : int64; var p_partInterfaceArray : int64) : int64 {
     var l_partInterfaceArray : int64 = p_partInterfaceArray
         MakeCountedPartsSingletonArrayFactory__uset_list(this, BasicArrayListD__new_0())
         if ((jexc != 0l)) {
@@ -60,12 +60,12 @@ return 0l
 }
         {
             var l_index : int64 = 0l
-            var jfirst_N69594 : bool = true
+            var jfirst_N69600 : bool = true
             while (true) {
-                if ((!jfirst_N69594)) {
+                if ((!jfirst_N69600)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N69594 = false
+                jfirst_N69600 = false
                 if ((!jt(jb((l_index < jr_alen(l_partInterfaceArray)))))) {
                     break
                 }
@@ -89,12 +89,12 @@ return 0l
 }
         {
             var l_index_d1 : int64 = 0l
-            var jfirst_N69846 : bool = true
+            var jfirst_N69852 : bool = true
             while (true) {
-                if ((!jfirst_N69846)) {
+                if ((!jfirst_N69852)) {
                     l_index_d1 = ji((l_index_d1 + 1l))
                 }
-                jfirst_N69846 = false
+                jfirst_N69852 = false
                 if ((!jt(jb((l_index_d1 < l_size))))) {
                     break
                 }
@@ -102,7 +102,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0l, l_layerInterfaceFactoryInterface))
+            jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0l, l_layerInterfaceFactoryInterface))
             if ((jexc != 0l)) {
 break
 }
@@ -146,12 +146,12 @@ return 0l
         var l_newSize : int64 = jr_alen(l_newPartInterfaceArray)
         {
             var l_index_d2 : int64 = 0l
-            var jfirst_N70449 : bool = true
+            var jfirst_N70455 : bool = true
             while (true) {
-                if ((!jfirst_N70449)) {
+                if ((!jfirst_N70455)) {
                     l_index_d2 = ji((l_index_d2 + 1l))
                 }
-                jfirst_N70449 = false
+                jfirst_N70455 = false
                 if ((!jt(jb((l_index_d2 < l_newSize))))) {
                     break
                 }

@@ -42,14 +42,14 @@ def ImageBaseRotationAnimation__new_4(var p_image : int64; var p_angleInfo : int
 def ImageBaseRotationAnimation__m_getAnimationSize_0(var this : int64) : int64 {
         return jm_getSize_0(this)
 }
-def ImageBaseRotationAnimation__m_setSequence_1__pA(var this : int64; var p_sequence : int64) : int64 {
+def ImageBaseRotationAnimation__m_setSequence_1__pA__xintA(var this : int64; var p_sequence : int64) : int64 {
     var l_sequence : int64 = p_sequence
     return 0l
 }
 def ImageBaseRotationAnimation__m_getSequence_0(var this : int64) : int64 {
         return PrimitiveIntUtil__s_getArrayInstance_0()
 }
-def ImageBaseRotationAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y

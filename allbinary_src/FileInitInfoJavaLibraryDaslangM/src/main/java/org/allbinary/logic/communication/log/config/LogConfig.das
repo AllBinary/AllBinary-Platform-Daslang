@@ -50,7 +50,7 @@ def LogConfig__init_1(var this : int64; var p_node : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_isEnabledString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_enabledValueNode)
+        var l_isEnabledString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_enabledValueNode)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -66,7 +66,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        LogConfig__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode))
+        LogConfig__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -74,7 +74,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        LogConfig__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode))
+        LogConfig__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -82,7 +82,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        LogConfig__uset_fileName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_fileValueNode))
+        LogConfig__uset_fileName(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_fileValueNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -158,7 +158,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_document : int64 = DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(l_file))
+        var l_document : int64 = DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(l_file))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -204,11 +204,11 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_logType : int64 = LogConfigTypes__s_getInstance_1__hO(l_node)
+            var l_logType : int64 = LogConfigTypes__s_getInstance_1__hO__xNode(l_node)
             if ((jexc != 0l)) {
 break
 }
-            jm_add_1__hO(l_logKeyVector, l_logType)
+            jm_add_1__hO__xLogConfigType(l_logKeyVector, l_logType)
             if ((jexc != 0l)) {
 break
 }

@@ -48,7 +48,7 @@ def PlatformRecordIdUtil__s_getInstance_0() : int64 {
     PlatformRecordIdUtil__clinit()
         return PlatformRecordIdUtil__sget_instance()
 }
-def PlatformRecordIdUtil__m_getRecordId_2__pOS(var this : int64; var p_abeClientInformation : int64; var p_baseRecordId : int64) : int64 {
+def PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String(var this : int64; var p_abeClientInformation : int64; var p_baseRecordId : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_baseRecordId : int64 = p_baseRecordId
         return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this)), l_baseRecordId))

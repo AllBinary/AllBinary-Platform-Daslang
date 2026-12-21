@@ -20,11 +20,11 @@ def TransformInfoCustomUriTransformer__init_2(var this : int64; var p_abeClientI
 return 0l
 }
         TransformInfoCustomUriTransformer__initFields(this)
-        var l_transformInfoObjectConfigInterface : int64 = jm_getInstance_2__hOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+        var l_transformInfoObjectConfigInterface : int64 = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setURIResolver_1__hO(this, CustomUriResolver__new_2(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface), jm_getURIResolver_0(this)))
+        jm_setURIResolver_1__hO__xURIResolver(this, CustomUriResolver__new_2(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface), jm_getURIResolver_0(this)))
         if ((jexc != 0l)) {
 return 0l
 }

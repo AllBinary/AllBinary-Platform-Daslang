@@ -61,16 +61,16 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_getOrCreate_1__hA(this, l_animationInterfaceArray)
+        return jm_getOrCreate_1__hA__xIndexedAnimationA(this, l_animationInterfaceArray)
 }
-def SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA(var this : int64; var p_animationInterfaceArray : int64) : int64 {
+def SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA(var this : int64; var p_animationInterfaceArray : int64) : int64 {
     var l_animationInterfaceArray : int64 = p_animationInterfaceArray
         return SimultaneousCompoundIndexAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
 }
 def SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0(var this : int64) : int64 {
         return SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this)
 }
-def SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
     return 0l
 }

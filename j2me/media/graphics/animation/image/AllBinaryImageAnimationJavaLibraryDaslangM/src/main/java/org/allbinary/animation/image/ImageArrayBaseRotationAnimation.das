@@ -35,7 +35,7 @@ return 0l
 }
         ImageArrayBaseRotationAnimation__initFields(this)
         ImageArrayBaseRotationAnimation__uset_originalImageArray(this, l_originalImageArray)
-        jm_setImageArray_1__hU(this, jm_getImageArray_1__hA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray))
+        jm_setImageArray_1__hU(this, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -137,14 +137,14 @@ return 0l
 }
     return 0l
 }
-def ImageArrayBaseRotationAnimation__m_setSequence_1__pA(var this : int64; var p_sequence : int64) : int64 {
+def ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA(var this : int64; var p_sequence : int64) : int64 {
     var l_sequence : int64 = p_sequence
     return 0l
 }
 def ImageArrayBaseRotationAnimation__m_getSequence_0(var this : int64) : int64 {
         return PrimitiveIntUtil__s_getArrayInstance_0()
 }
-def ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(var this : int64; var p_imageArray : int64) : int64 {
+def ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA(var this : int64; var p_imageArray : int64) : int64 {
     var l_imageArray : int64 = p_imageArray
         ImageArrayBaseRotationAnimation__uset_imageArray(this, l_imageArray)
         ImageArrayBaseRotationAnimation__uset_totalFrames(this, jr_alen(l_imageArray))
@@ -154,7 +154,7 @@ return 0l
 }
     return 0l
 }
-def ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
+def ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(var this : int64; var p_graphics : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_x : int64 = p_x
     var l_y : int64 = p_y
@@ -172,12 +172,12 @@ return 0l
         var l_size2 : int64 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N75182 : bool = true
+            var jfirst_N75223 : bool = true
             while (true) {
-                if ((!jfirst_N75182)) {
+                if ((!jfirst_N75223)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N75182 = false
+                jfirst_N75223 = false
                 if ((!jt(jb((l_index < l_size2))))) {
                     break
                 }
@@ -193,12 +193,12 @@ return 0l
         var l_size : int64 = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         {
             var l_index_d1 : int64 = 0l
-            var jfirst_N75351 : bool = true
+            var jfirst_N75392 : bool = true
             while (true) {
-                if ((!jfirst_N75351)) {
+                if ((!jfirst_N75392)) {
                     l_index_d1 = ji((l_index_d1 + 1l))
                 }
-                jfirst_N75351 = false
+                jfirst_N75392 = false
                 if ((!jt(jb((l_index_d1 < l_size))))) {
                     break
                 }
@@ -225,12 +225,12 @@ return 0l
         var l_size2 : int64 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N75640 : bool = true
+            var jfirst_N75681 : bool = true
             while (true) {
-                if ((!jfirst_N75640)) {
+                if ((!jfirst_N75681)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N75640 = false
+                jfirst_N75681 = false
                 if ((!jt(jb((l_index < l_size2))))) {
                     break
                 }
@@ -246,12 +246,12 @@ return 0l
         var l_size : int64 = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         {
             var l_index_d1 : int64 = 0l
-            var jfirst_N75809 : bool = true
+            var jfirst_N75850 : bool = true
             while (true) {
-                if ((!jfirst_N75809)) {
+                if ((!jfirst_N75850)) {
                     l_index_d1 = ji((l_index_d1 + 1l))
                 }
-                jfirst_N75809 = false
+                jfirst_N75850 = false
                 if ((!jt(jb((l_index_d1 < l_size))))) {
                     break
                 }

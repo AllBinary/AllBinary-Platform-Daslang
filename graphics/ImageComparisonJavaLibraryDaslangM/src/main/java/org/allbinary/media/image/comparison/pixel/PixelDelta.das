@@ -21,11 +21,11 @@ def PixelDelta__init_2(var this : int64; var p_point : int64; var p_colorDelta :
         return 0l
     }
     PixelDelta__initFields(this)
-        jm_setPoint_1__hO(this, l_point)
+        jm_setPoint_1__hO__xGPoint(this, l_point)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setColorDelta_1__hO(this, l_colorDelta)
+        jm_setColorDelta_1__hO__xColorDelta(this, l_colorDelta)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -51,12 +51,12 @@ def PixelDelta__s_getKey_2__pOO(var p_point : int64; var p_colorDelta : int64) :
     PixelDelta__clinit()
     var l_point : int64 = p_point
     var l_colorDelta : int64 = p_colorDelta
-        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_point)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_toString_0(jm_getKey_0(l_colorDelta))))
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), jm_hashCode_1__hO__xGPoint(TsUtil__s_getInstance_0(), l_point)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_toString_0(jm_getKey_0(l_colorDelta))))
 }
 def PixelDelta__m_getPoint_0(var this : int64) : int64 {
         return PixelDelta__uget_point(this)
 }
-def PixelDelta__m_setPoint_1__pO(var this : int64; var p_point : int64) : int64 {
+def PixelDelta__m_setPoint_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         PixelDelta__uset_point(this, l_point)
     return 0l
@@ -64,7 +64,7 @@ def PixelDelta__m_setPoint_1__pO(var this : int64; var p_point : int64) : int64 
 def PixelDelta__m_getColorDelta_0(var this : int64) : int64 {
         return PixelDelta__uget_colorDelta(this)
 }
-def PixelDelta__m_setColorDelta_1__pO(var this : int64; var p_colorDelta : int64) : int64 {
+def PixelDelta__m_setColorDelta_1__pO__xColorDelta(var this : int64; var p_colorDelta : int64) : int64 {
     var l_colorDelta : int64 = p_colorDelta
         PixelDelta__uset_colorDelta(this, l_colorDelta)
     return 0l

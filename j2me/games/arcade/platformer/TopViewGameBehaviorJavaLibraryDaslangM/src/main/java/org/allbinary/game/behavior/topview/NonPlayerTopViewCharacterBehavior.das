@@ -37,7 +37,7 @@ def NonPlayerTopViewCharacterBehavior__new_0() : int64 {
     }
     return this
 }
-def NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(var this : int64; var p_layer : int64; var p_direction : int64; var p_x : int64; var p_y : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_geographicMapCellPosition : int64) : int64 {
+def NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(var this : int64; var p_layer : int64; var p_direction : int64; var p_x : int64; var p_y : int64; var p_geographicMapInterfaceArray : int64; var p_geographicMapCellTypeArray : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_layer : int64 = p_layer
     var l_direction : int64 = p_direction
     var l_x : int64 = p_x
@@ -66,11 +66,11 @@ return 0l
 return 0l
 }
             }
-            jm_getCellTypeAt_3__hAAO(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition)
+            jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition)
             if ((jexc != 0l)) {
 return 0l
 }
-            var l_hasSolidBlock : int64 = jm_hasSolidBlock_2__hAA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
+            var l_hasSolidBlock : int64 = jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -79,7 +79,7 @@ return 0l
                 if ((jexc != 0l)) {
 return 0l
 }
-                jm_fireEvent_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_layer), l_terrainEvent)
+                jm_fireEvent_1__hO__xTerrainEvent(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_layer), l_terrainEvent)
                 if ((jexc != 0l)) {
 return 0l
 }
@@ -87,7 +87,7 @@ return 0l
         }
     return 0l
 }
-def NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII(var this : int64; var p_layer : int64; var p_geographicMapInterfaceArray : int64; var p_x : int64; var p_y : int64) : int64 {
+def NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int(var this : int64; var p_layer : int64; var p_geographicMapInterfaceArray : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_layer : int64 = p_layer
     var l_geographicMapInterfaceArray : int64 = p_geographicMapInterfaceArray
     var l_x : int64 = p_x

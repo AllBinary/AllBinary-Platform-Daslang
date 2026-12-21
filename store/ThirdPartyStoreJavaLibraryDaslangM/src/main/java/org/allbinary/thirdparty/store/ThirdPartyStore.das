@@ -32,7 +32,7 @@ def ThirdPartyStore__new_1(var p_name : int64) : int64 {
     }
     return this
 }
-def ThirdPartyStore__m_authorize_1__pO(var this : int64; var p_clientInformationInterface : int64) : int64 {
+def ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(var this : int64; var p_clientInformationInterface : int64) : int64 {
     var l_clientInformationInterface : int64 = p_clientInformationInterface
     return 0l
 }

@@ -54,7 +54,7 @@ return 0l
 }
     return 0l
 }
-def BaseGameBehavior__m_pause_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
         var l_features : int64 = Features__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -72,7 +72,7 @@ return 0l
         }
     return 0l
 }
-def BaseGameBehavior__m_unPause_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
         if (jt(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_AS_GAME_THREAD(OpenGLFeatureFactory__s_getInstance_0())))) {
             var l_currentDisplayableFactory : int64 = CurrentDisplayableFactory__s_getInstance_0()
@@ -83,14 +83,14 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setDisplayable_1__hO(l_currentDisplayableFactory, l_allBinaryGameCanvas)
+            jm_setDisplayable_1__hO__xAllBinaryGameCanvas(l_currentDisplayableFactory, l_allBinaryGameCanvas)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def BaseGameBehavior__m_updateTouch_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
         jm_updateTouch2_0(l_allBinaryGameCanvas)
         if ((jexc != 0l)) {
@@ -98,7 +98,7 @@ return 0l
 }
     return 0l
 }
-def BaseGameBehavior__m_updateScreenButtonPaintable_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
         jm_updateScreenButtonPaintable2_0(l_allBinaryGameCanvas)
         if ((jexc != 0l)) {
@@ -106,7 +106,7 @@ return 0l
 }
     return 0l
 }
-def BaseGameBehavior__m_setGameState_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
         jm_updateGameState_0(l_allBinaryGameCanvas)
         if ((jexc != 0l)) {
@@ -114,7 +114,7 @@ return 0l
 }
     return 0l
 }
-def BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
         jm_removeAllGameKeyInputListeners2_0(l_allBinaryGameCanvas)
         if ((jexc != 0l)) {
@@ -122,7 +122,7 @@ return 0l
 }
     return 0l
 }
-def BaseGameBehavior__m_updateEndGameProcessor_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
         jm_updateEndGameProcessor2_0(l_allBinaryGameCanvas)
         if ((jexc != 0l)) {
@@ -130,7 +130,7 @@ return 0l
 }
     return 0l
 }
-def BaseGameBehavior__m_buildGame_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
         jm_buildGame2_0(l_allBinaryGameCanvas)
         if ((jexc != 0l)) {
@@ -138,7 +138,7 @@ return 0l
 }
     return 0l
 }
-def BaseGameBehavior__m_run_1__pO(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
+def BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas(var this : int64; var p_allBinaryGameCanvas : int64) : int64 {
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
         jm_run2_0(l_allBinaryGameCanvas)
         if ((jexc != 0l)) {
@@ -146,14 +146,14 @@ return 0l
 }
     return 0l
 }
-def BaseGameBehavior__m_setHighScore_6__pOOSLZZ(var this : int64; var p_abeClientInformation : int64; var p_allBinaryGameCanvas : int64; var p_name : int64; var p_score : int64; var p_autoSubmit : int64; var p_isLast : int64) : int64 {
+def BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean(var this : int64; var p_abeClientInformation : int64; var p_allBinaryGameCanvas : int64; var p_name : int64; var p_score : int64; var p_autoSubmit : int64; var p_isLast : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
     var l_allBinaryGameCanvas : int64 = p_allBinaryGameCanvas
     var l_name : int64 = p_name
     var l_score : int64 = p_score
     var l_autoSubmit : int64 = p_autoSubmit
     var l_isLast : int64 = p_isLast
-        jm_setHighScore2_5__hOSLZZ(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
+        jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
         if ((jexc != 0l)) {
 return 0l
 }

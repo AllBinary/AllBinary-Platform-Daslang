@@ -30,7 +30,7 @@ def SourceCollisionHelper__new_1(var p_layerInterface : int64) : int64 {
     }
     return this
 }
-def SourceCollisionHelper__m_isCollidable_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         if (jt(jb((SourceCollisionHelper__uget_sourceLayerInterface(this) != l_layerInterface)))) {
             return 1l

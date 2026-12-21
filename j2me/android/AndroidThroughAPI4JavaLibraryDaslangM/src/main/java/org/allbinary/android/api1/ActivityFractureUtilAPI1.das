@@ -43,11 +43,11 @@ def ActivityFractureUtilAPI1__s_getInstance_0() : int64 {
     ActivityFractureUtilAPI1__clinit()
         return ActivityFractureUtilAPI1__sget_instance()
 }
-def ActivityFractureUtilAPI1__m_process_1__pO(var this : int64; var p_activity : int64) : int64 {
+def ActivityFractureUtilAPI1__m_process_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
     return 0l
 }
-def ActivityFractureUtilAPI1__m_setFullScreen_1__pO(var this : int64; var p_activity : int64) : int64 {
+def ActivityFractureUtilAPI1__m_setFullScreen_1__pO__xActivity(var this : int64; var p_activity : int64) : int64 {
     var l_activity : int64 = p_activity
         jm_setFlags_2__hUU(jm_getWindow_0(l_activity), jgetf_FLAG_FULLSCREEN(WindowManager__sget_LayoutParams()), jgetf_FLAG_FULLSCREEN(WindowManager__sget_LayoutParams()))
         if ((jexc != 0l)) {

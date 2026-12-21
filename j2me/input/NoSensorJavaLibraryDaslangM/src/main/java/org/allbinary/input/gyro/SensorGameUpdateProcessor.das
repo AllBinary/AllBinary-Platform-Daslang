@@ -33,7 +33,7 @@ def SensorGameUpdateProcessor__new_0() : int64 {
     }
     return this
 }
-def SensorGameUpdateProcessor__m_setInputSensor_1__pO(var this : int64; var p_inputSensor : int64) : int64 {
+def SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor(var this : int64; var p_inputSensor : int64) : int64 {
     var l_inputSensor : int64 = p_inputSensor
         SensorGameUpdateProcessor__uset_inputSensor(this, l_inputSensor)
     return 0l
@@ -41,11 +41,11 @@ def SensorGameUpdateProcessor__m_setInputSensor_1__pO(var this : int64; var p_in
 def SensorGameUpdateProcessor__m_getInputSensor_0(var this : int64) : int64 {
         return SensorGameUpdateProcessor__uget_inputSensor(this)
 }
-def SensorGameUpdateProcessor__m_process_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def SensorGameUpdateProcessor__m_process_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
     return 0l
 }
-def SensorGameUpdateProcessor__m_sendNotifications_1__pO(var this : int64; var p_anyType : int64) : int64 {
+def SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(var this : int64; var p_anyType : int64) : int64 {
     var l_anyType : int64 = p_anyType
     return 0l
 }

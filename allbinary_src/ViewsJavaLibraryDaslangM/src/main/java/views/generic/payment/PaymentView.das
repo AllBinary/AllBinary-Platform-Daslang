@@ -35,14 +35,14 @@ def PaymentView__new_1(var p_transformInfoInterface : int64) : int64 {
     }
     return this
 }
-def PaymentView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def PaymentView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_paymentNode : int64 = jm_createElement_1__hU(l_document, PaymentData__sget_PAYMENT())
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_document, l_paymentNode)
+            jm_appendChild_1__hO__xNode(l_document, l_paymentNode)
             if ((jexc != 0l)) {
 break
 }
@@ -69,7 +69,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_appendChild_1__hU(l_paymentNode, jm_toXmlNode_1__hO(l_payment, l_document))
+                jm_appendChild_1__hU(l_paymentNode, jm_toXmlNode_1__hO__xDocument(l_payment, l_document))
                 if ((jexc != 0l)) {
 break
 }
@@ -100,7 +100,7 @@ return 0l
     return 0l
 }
 def PaymentView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }

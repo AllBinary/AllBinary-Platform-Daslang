@@ -58,6 +58,6 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(this), l_date)
+        return jm_format_1__hO__xDate(TimeStampUtil__uget_simpleDataFormat(this), l_date)
 }
 

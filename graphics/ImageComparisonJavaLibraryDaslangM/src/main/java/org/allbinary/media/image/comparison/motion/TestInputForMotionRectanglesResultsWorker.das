@@ -45,7 +45,7 @@ def TestInputForMotionRectanglesResultsWorker__new_0() : int64 {
 def TestInputForMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0(var this : int64) : int64 {
         return TestInputForMotionRectanglesResultsWorker__uget_motionRectanglesVector(this)
 }
-def TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO(var this : int64; var p_motionRectanglesImageComparisonResultsEvent : int64) : int64 {
+def TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent(var this : int64; var p_motionRectanglesImageComparisonResultsEvent : int64) : int64 {
     var l_motionRectanglesImageComparisonResultsEvent : int64 = p_motionRectanglesImageComparisonResultsEvent
         jm_add_1__hU(jm_getMotionRectanglesVector_0(this), jm_getMotionRectangles_0(l_motionRectanglesImageComparisonResultsEvent))
         if ((jexc != 0l)) {
@@ -57,9 +57,9 @@ return 0l
 }
     return 0l
 }
-def TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO(var this : int64; var p_allBinaryEventObject : int64) : int64 {
+def TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject(var this : int64; var p_allBinaryEventObject : int64) : int64 {
     var l_allBinaryEventObject : int64 = p_allBinaryEventObject
-        jm_onMotionRectanglesImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject)
+        jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent(this, l_allBinaryEventObject)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -132,7 +132,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_mouseMoveToTarget_1__hO(l_inputRobotInterface, l_rectangle)
+                    jm_mouseMoveToTarget_1__hO__xRectangle(l_inputRobotInterface, l_rectangle)
                     if ((jexc != 0l)) {
 break
 }
@@ -241,7 +241,7 @@ break
 }
             }
             TestInputForMotionRectanglesResultsWorker__uset_index(this, jladd(TestInputForMotionRectanglesResultsWorker__uget_index(this), 1l))
-            jm_remove_1__hO(jm_getMotionRectanglesVector_0(this), l_motionRectangles)
+            jm_remove_1__hO__xMotionRectangles(jm_getMotionRectanglesVector_0(this), l_motionRectangles)
             if ((jexc != 0l)) {
 break
 }

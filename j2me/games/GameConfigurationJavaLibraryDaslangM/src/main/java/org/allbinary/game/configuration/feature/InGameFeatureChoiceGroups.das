@@ -67,10 +67,10 @@ def InGameFeatureChoiceGroups__s_getMultipleInstance_0() : int64 {
 def InGameFeatureChoiceGroups__m_get_0(var this : int64) : int64 {
         return InGameFeatureChoiceGroups__uget_hashtable(this)
 }
-def InGameFeatureChoiceGroups__m_add_2__pSO(var this : int64; var p_name : int64; var p_list : int64) : int64 {
+def InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(var this : int64; var p_name : int64; var p_list : int64) : int64 {
     var l_name : int64 = p_name
     var l_list : int64 = p_list
-        jm_put_2__hSO(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
+        jm_put_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
         if ((jexc != 0l)) {
 return 0l
 }

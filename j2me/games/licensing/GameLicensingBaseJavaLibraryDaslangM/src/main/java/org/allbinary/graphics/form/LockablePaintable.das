@@ -36,13 +36,13 @@ def LockablePaintable__new_1(var p_lockedIndex : int64) : int64 {
     }
     return this
 }
-def LockablePaintable__m_paint_4__pOIII(var this : int64; var p_graphics : int64; var p_currentIndex : int64; var p_x : int64; var p_y : int64) : int64 {
+def LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int(var this : int64; var p_graphics : int64; var p_currentIndex : int64; var p_x : int64; var p_y : int64) : int64 {
     var l_graphics : int64 = p_graphics
     var l_currentIndex : int64 = p_currentIndex
     var l_x : int64 = p_x
     var l_y : int64 = p_y
         if (jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb((l_currentIndex >= jm_getLockedIndex_0(this)))))))) {
-            jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y)
+            jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, l_x, l_y)
             if ((jexc != 0l)) {
 return 0l
 }

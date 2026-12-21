@@ -32,7 +32,7 @@ def CustomerStoreAdminUserFactory__new_0() : int64 {
 def CustomerStoreAdminUserFactory__m_getInstance_0(var this : int64) : int64 {
         return CustomerStoreAdminUser__new_0()
 }
-def CustomerStoreAdminUserFactory__m_getInstance_1__pO(var this : int64; var p_hashMap : int64) : int64 {
+def CustomerStoreAdminUserFactory__m_getInstance_1__pO__xHashMap(var this : int64; var p_hashMap : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
         return CustomerStoreAdminUser__new_1(l_hashMap)
 }

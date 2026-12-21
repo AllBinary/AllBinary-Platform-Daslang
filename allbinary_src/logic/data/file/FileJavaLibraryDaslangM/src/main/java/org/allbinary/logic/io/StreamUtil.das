@@ -49,13 +49,13 @@ def StreamUtil__new_0() : int64 {
     }
     return this
 }
-def StreamUtil__m_get_3__pOOA(var this : int64; var p_inputStream : int64; var p_outputStream : int64; var p_buffer : int64) : int64 {
+def StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA(var this : int64; var p_inputStream : int64; var p_outputStream : int64; var p_buffer : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
     var l_outputStream : int64 = p_outputStream
     var l_buffer : int64 = p_buffer
         var l_len : int64 = 0l
         while (jt(1l)) {
-            l_len = jm_read_3__hAII(l_inputStream, l_buffer, 0l, jr_alen(l_buffer))
+            l_len = jm_read_3__hAII__xbyteA_int_int(l_inputStream, l_buffer, 0l, jr_alen(l_buffer))
             if ((jexc != 0l)) {
 break
 }
@@ -63,7 +63,7 @@ break
             } else {
                 break
             }
-            jm_write_3__hAII(l_outputStream, l_buffer, 0l, l_len)
+            jm_write_3__hAII__xbyteA_int_int(l_outputStream, l_buffer, 0l, l_len)
             if ((jexc != 0l)) {
 break
 }
@@ -73,13 +73,13 @@ return 0l
 }
         return l_outputStream
 }
-def StreamUtil__m_getByteArray_3__pOOA(var this : int64; var p_inputStream : int64; var p_outputStream2 : int64; var p_byteArray : int64) : int64 {
+def StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA(var this : int64; var p_inputStream : int64; var p_outputStream2 : int64; var p_byteArray : int64) : int64 {
     var l_inputStream : int64 = p_inputStream
     var l_outputStream2 : int64 = p_outputStream2
     var l_byteArray : int64 = p_byteArray
         var l_outputStream : int64 = l_outputStream2
         while (true) {
-            jm_get_3__hOOA(this, l_inputStream, l_outputStream, l_byteArray)
+            jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(this, l_inputStream, l_outputStream, l_byteArray)
             if ((jexc != 0l)) {
 break
 }
@@ -96,7 +96,7 @@ return 0l
         {
             var jsave_N69233 : int64 = jexc
             jexc = 0l
-            jm_close_1__hO(this, l_outputStream)
+            jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -109,7 +109,7 @@ return 0l
 }
     return 0l
 }
-def StreamUtil__m_close_1__pO(var this : int64; var p_closeable : int64) : int64 {
+def StreamUtil__m_close_1__pO__xCloseable(var this : int64; var p_closeable : int64) : int64 {
     var l_closeable : int64 = p_closeable
         while (true) {
             if (jt(jb((l_closeable != 0l)))) {

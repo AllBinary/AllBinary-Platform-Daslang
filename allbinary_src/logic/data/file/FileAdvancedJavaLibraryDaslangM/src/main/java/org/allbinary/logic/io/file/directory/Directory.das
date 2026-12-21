@@ -44,11 +44,11 @@ def Directory__new_0() : int64 {
     }
     return this
 }
-def Directory__m_create_1__pO(var this : int64; var p_directoryAbPath : int64) : int64 {
+def Directory__m_create_1__pO__xAbPath(var this : int64; var p_directoryAbPath : int64) : int64 {
     var l_directoryAbPath : int64 = p_directoryAbPath
         return jm_create_1__hS(this, jm_toFileSystemString_0(l_directoryAbPath))
 }
-def Directory__m_remove_1__pO(var this : int64; var p_existingDirectoryAbPath : int64) : int64 {
+def Directory__m_remove_1__pO__xAbPath(var this : int64; var p_existingDirectoryAbPath : int64) : int64 {
     var l_existingDirectoryAbPath : int64 = p_existingDirectoryAbPath
         jm_remove_1__hS(this, jm_toFileSystemString_0(l_existingDirectoryAbPath))
         if ((jexc != 0l)) {
@@ -114,12 +114,12 @@ return 0l
         }
     return 0l
 }
-def Directory__m_search_2__pOO(var this : int64; var p_fileFilter : int64; var p_file : int64) : int64 {
+def Directory__m_search_2__pOO__xFileFilter_AbFile(var this : int64; var p_fileFilter : int64; var p_file : int64) : int64 {
     var l_fileFilter : int64 = p_fileFilter
     var l_file : int64 = p_file
-        return jm_search_3__hOOZ(this, l_fileFilter, l_file, 0l)
+        return jm_search_3__hOOZ__xFileFilter_AbFile_boolean(this, l_fileFilter, l_file, 0l)
 }
-def Directory__m_search_3__pOOZ(var this : int64; var p_fileFilter : int64; var p_file : int64; var p_isRecursiveSearch : int64) : int64 {
+def Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean(var this : int64; var p_fileFilter : int64; var p_file : int64; var p_isRecursiveSearch : int64) : int64 {
     var l_fileFilter : int64 = p_fileFilter
     var l_file : int64 = p_file
     var l_isRecursiveSearch : int64 = p_isRecursiveSearch
@@ -129,14 +129,14 @@ return 0l
 }
         var l_recursiveFileList : int64 = 0l
         if (jt(jm_isDirectory_0(l_file))) {
-            var l_fileArray : int64 = jm_listFilesFileFilter_1__hO(l_file, l_fileFilter)
+            var l_fileArray : int64 = jm_listFilesFileFilter_1__hO__xFileFilter(l_file, l_fileFilter)
             if ((jexc != 0l)) {
 return 0l
 }
             if (jt(jb((l_fileArray == 0l)))) {
                 return l_fileList
             }
-            var l_files : int64 = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+            var l_files : int64 = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -164,7 +164,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_addAllList_1__hO(l_fileList, l_recursiveFileList)
+                    jm_addAllList_1__hO__xBasicArrayList(l_fileList, l_recursiveFileList)
                     if ((jexc != 0l)) {
 break
 }
@@ -177,11 +177,11 @@ return 0l
         }
         return l_fileList
 }
-def Directory__m_search_1__pO(var this : int64; var p_file : int64) : int64 {
+def Directory__m_search_1__pO__xAbFile(var this : int64; var p_file : int64) : int64 {
     var l_file : int64 = p_file
-        return jm_search_2__hOZ(this, l_file, 0l)
+        return jm_search_2__hOZ__xAbFile_boolean(this, l_file, 0l)
 }
-def Directory__m_search_2__pOZ(var this : int64; var p_file : int64; var p_isRecursiveSearch : int64) : int64 {
+def Directory__m_search_2__pOZ__xAbFile_boolean(var this : int64; var p_file : int64; var p_isRecursiveSearch : int64) : int64 {
     var l_file : int64 = p_file
     var l_isRecursiveSearch : int64 = p_isRecursiveSearch
         var l_fileList : int64 = BasicArrayListD__new_0()
@@ -197,7 +197,7 @@ return 0l
             if (jt(jb((l_fileArray == 0l)))) {
                 return l_fileList
             }
-            var l_files : int64 = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+            var l_files : int64 = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -224,7 +224,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_addAllList_1__hO(l_fileList, l_recursiveFileList)
+                    jm_addAllList_1__hO__xBasicArrayList(l_fileList, l_recursiveFileList)
                     if ((jexc != 0l)) {
 break
 }
@@ -237,12 +237,12 @@ return 0l
         }
         return l_fileList
 }
-def Directory__m_search_2__pSO(var this : int64; var p_searchValue : int64; var p_file : int64) : int64 {
+def Directory__m_search_2__pSO__xString_AbFile(var this : int64; var p_searchValue : int64; var p_file : int64) : int64 {
     var l_searchValue : int64 = p_searchValue
     var l_file : int64 = p_file
-        return jm_search_3__hSOZ(this, l_searchValue, l_file, 0l)
+        return jm_search_3__hSOZ__xString_AbFile_boolean(this, l_searchValue, l_file, 0l)
 }
-def Directory__m_search_3__pSOZ(var this : int64; var p_searchValue : int64; var p_file : int64; var p_isRecursiveSearch : int64) : int64 {
+def Directory__m_search_3__pSOZ__xString_AbFile_boolean(var this : int64; var p_searchValue : int64; var p_file : int64; var p_isRecursiveSearch : int64) : int64 {
     var l_searchValue : int64 = p_searchValue
     var l_file : int64 = p_file
     var l_isRecursiveSearch : int64 = p_isRecursiveSearch
@@ -259,7 +259,7 @@ return 0l
             if (jt(jb((l_fileArray == 0l)))) {
                 return l_fileList
             }
-            var l_files : int64 = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+            var l_files : int64 = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -288,7 +288,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_addAllList_1__hO(l_fileList, l_recursiveFileList)
+                    jm_addAllList_1__hO__xBasicArrayList(l_fileList, l_recursiveFileList)
                     if ((jexc != 0l)) {
 break
 }
@@ -301,12 +301,12 @@ return 0l
         }
         return l_fileList
 }
-def Directory__m_search_2__pIO(var this : int64; var p_level : int64; var p_file : int64) : int64 {
+def Directory__m_search_2__pIO__xint_AbFile(var this : int64; var p_level : int64; var p_file : int64) : int64 {
     var l_level : int64 = p_level
     var l_file : int64 = p_file
-        return jm_search_3__hIOZ(this, l_level, l_file, 0l)
+        return jm_search_3__hIOZ__xint_AbFile_boolean(this, l_level, l_file, 0l)
 }
-def Directory__m_search_3__pIOZ(var this : int64; var p_level : int64; var p_file : int64; var p_isRecursiveSearch : int64) : int64 {
+def Directory__m_search_3__pIOZ__xint_AbFile_boolean(var this : int64; var p_level : int64; var p_file : int64; var p_isRecursiveSearch : int64) : int64 {
     var l_level : int64 = p_level
     var l_file : int64 = p_file
     var l_isRecursiveSearch : int64 = p_isRecursiveSearch
@@ -323,7 +323,7 @@ return 0l
             if (jt(jb((l_fileArray == 0l)))) {
                 return l_fileList
             }
-            var l_files : int64 = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+            var l_files : int64 = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -352,7 +352,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_addAllList_1__hO(l_fileList, l_recursiveFileList)
+                jm_addAllList_1__hO__xBasicArrayList(l_fileList, l_recursiveFileList)
                 if ((jexc != 0l)) {
 break
 }

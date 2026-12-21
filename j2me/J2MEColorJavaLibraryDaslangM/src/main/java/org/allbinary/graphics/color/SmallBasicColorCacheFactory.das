@@ -61,7 +61,7 @@ def SmallBasicColorCacheFactory__new_0() : int64 {
     }
     return this
 }
-def SmallBasicColorCacheFactory__m_add_1__pO(var this : int64; var p_basicDefaultColor : int64) : int64 {
+def SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor(var this : int64; var p_basicDefaultColor : int64) : int64 {
     var l_basicDefaultColor : int64 = p_basicDefaultColor
         jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), SmallBasicColorCacheFactory__uget_colorIndex(this), l_basicDefaultColor)
         if ((jexc != 0l)) {
@@ -101,7 +101,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_add_1__hO(this, l_basicColor)
+        jm_add_1__hO__xBasicColor(this, l_basicColor)
         if ((jexc != 0l)) {
 return 0l
 }

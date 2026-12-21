@@ -20,7 +20,7 @@ def ContextTransformer__init_2(var this : int64; var p_abeClientInformation : in
 return 0l
 }
         ContextTransformer__initFields(this)
-        jm_setURIResolver_1__hO(this, ContextUriResolver__new_1(jm_getURIResolver_0(this)))
+        jm_setURIResolver_1__hO__xURIResolver(this, ContextUriResolver__new_1(jm_getURIResolver_0(this)))
         if ((jexc != 0l)) {
 return 0l
 }

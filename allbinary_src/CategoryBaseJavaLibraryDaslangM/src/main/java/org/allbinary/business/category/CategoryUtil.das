@@ -57,7 +57,7 @@ return 0l
 return 0l
 }
             if (jt(jb((l_labelNode != 0l)))) {
-                return DomNodeHelper__s_getTextNodeValue_1__hO(l_labelNode)
+                return DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_labelNode)
             }
         }
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())

@@ -45,7 +45,7 @@ def OpenGLESGL11ExtImage__new_3(var p_image : int64; var p_bitmapFactory : int64
     }
     return this
 }
-def OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(var this : int64; var p_displayChangeEvent : int64) : int64 {
+def OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(var this : int64; var p_displayChangeEvent : int64) : int64 {
     var l_displayChangeEvent : int64 = p_displayChangeEvent
         while (true) {
             jm_putF_3__hSOS(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_START(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str("onResize"))
@@ -71,14 +71,14 @@ return 0l
 }
     return 0l
 }
-def OpenGLESGL11ExtImage__m_set_1__pO(var this : int64; var p_gl : int64) : int64 {
+def OpenGLESGL11ExtImage__m_set_1__pO__xGL(var this : int64; var p_gl : int64) : int64 {
     var l_gl : int64 = p_gl
         jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
         if ((jexc != 0l)) {
 return 0l
 }
         var l_gl11 : int64 = l_gl
-        if (jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl11))) {
+        if (jt(OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11))) {
             jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0l, this, 0l, 1l)
             if ((jexc != 0l)) {
 return 0l
@@ -98,7 +98,7 @@ return 0l
         }
     return 0l
 }
-def OpenGLESGL11ExtImage__m_draw_4__pOIII(var this : int64; var p_gl : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
+def OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int(var this : int64; var p_gl : int64; var p_x : int64; var p_y : int64; var p_z : int64) : int64 {
     var l_gl : int64 = p_gl
     var l_x : int64 = p_x
     var l_y : int64 = p_y

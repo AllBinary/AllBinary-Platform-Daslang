@@ -74,7 +74,7 @@ return 0l
 }
         return 0l
 }
-def FileListFetcher__m_getFiles_2__pSA(var this : int64; var p_path : int64; var p_includeExtensions : int64) : int64 {
+def FileListFetcher__m_getFiles_2__pSA__xString_StringA(var this : int64; var p_path : int64; var p_includeExtensions : int64) : int64 {
     var l_path : int64 = p_path
     var l_includeExtensions : int64 = p_includeExtensions
         while (true) {
@@ -209,7 +209,7 @@ return 0l
 }
         return 0l
 }
-def FileListFetcher__m_getTrackedFiles_2__pSA(var this : int64; var p_path : int64; var p_includeExtensions : int64) : int64 {
+def FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA(var this : int64; var p_path : int64; var p_includeExtensions : int64) : int64 {
     var l_path : int64 = p_path
     var l_includeExtensions : int64 = p_includeExtensions
         while (true) {

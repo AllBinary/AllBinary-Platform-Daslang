@@ -37,11 +37,11 @@ def ContextConfigurationDomDocumentMapping__m_toXmlDoc_0(var this : int64) : int
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_node : int64 = jm_toXmlNode_1__hO(ContextConfigurationView__new_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this)), l_document)
+        var l_node : int64 = jm_toXmlNode_1__hO__xDocument(ContextConfigurationView__new_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this)), l_document)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hO(l_document, l_node)
+        jm_appendChild_1__hO__xNode(l_document, l_node)
         if ((jexc != 0l)) {
 return 0l
 }

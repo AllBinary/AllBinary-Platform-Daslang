@@ -50,17 +50,17 @@ def PlayerComposite__new_2(var p_player : int64; var p_repeatTime : int64) : int
     }
     return this
 }
-def PlayerComposite__m_addPlayerListener_1__pO(var this : int64; var p_playerListener : int64) : int64 {
+def PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener(var this : int64; var p_playerListener : int64) : int64 {
     var l_playerListener : int64 = p_playerListener
-        jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener)
+        jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def PlayerComposite__m_removePlayerListener_1__pO(var this : int64; var p_playerListener : int64) : int64 {
+def PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener(var this : int64; var p_playerListener : int64) : int64 {
     var l_playerListener : int64 = p_playerListener
-        jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener)
+        jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -92,9 +92,9 @@ def PlayerComposite__m_getMediaTime_0(var this : int64) : int64 {
 def PlayerComposite__m_getTimeBase_0(var this : int64) : int64 {
         return jm_getTimeBase_0((PlayerComposite__uget_player(this)))
 }
-def PlayerComposite__m_setTimeBase_1__pO(var this : int64; var p_timeBase : int64) : int64 {
+def PlayerComposite__m_setTimeBase_1__pO__xTimeBase(var this : int64; var p_timeBase : int64) : int64 {
     var l_timeBase : int64 = p_timeBase
-        jm_setTimeBase_1__hO((PlayerComposite__uget_player(this)), l_timeBase)
+        jm_setTimeBase_1__hO__xTimeBase((PlayerComposite__uget_player(this)), l_timeBase)
         if ((jexc != 0l)) {
 return 0l
 }

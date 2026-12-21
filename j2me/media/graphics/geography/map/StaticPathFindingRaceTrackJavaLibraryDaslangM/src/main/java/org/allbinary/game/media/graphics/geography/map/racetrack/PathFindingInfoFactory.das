@@ -44,7 +44,7 @@ def PathFindingInfoFactory__new_0() : int64 {
     }
     return this
 }
-def PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(var this : int64; var p_geographicMapInterface : int64; var p_graphArray : int64) : int64 {
+def PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(var this : int64; var p_geographicMapInterface : int64; var p_graphArray : int64) : int64 {
     var l_geographicMapInterface : int64 = p_geographicMapInterface
     var l_graphArray : int64 = p_graphArray
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
@@ -63,7 +63,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray)
+        jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray)
         if ((jexc != 0l)) {
 return 0l
 }

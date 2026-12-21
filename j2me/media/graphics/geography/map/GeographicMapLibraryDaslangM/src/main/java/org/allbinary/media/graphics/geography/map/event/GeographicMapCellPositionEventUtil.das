@@ -39,7 +39,7 @@ def GeographicMapCellPositionEventUtil__new_1(var p_anyType : int64) : int64 {
     }
     return this
 }
-def GeographicMapCellPositionEventUtil__m_update_1__pO(var this : int64; var p_geographicMapCellPositionTracking : int64) : int64 {
+def GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking(var this : int64; var p_geographicMapCellPositionTracking : int64) : int64 {
     var l_geographicMapCellPositionTracking : int64 = p_geographicMapCellPositionTracking
         jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
         if ((jexc != 0l)) {
@@ -51,7 +51,7 @@ return 0l
 }
     return 0l
 }
-def GeographicMapCellPositionEventUtil__m_remove_1__pO(var this : int64; var p_geographicMapCellPositionTracking : int64) : int64 {
+def GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking(var this : int64; var p_geographicMapCellPositionTracking : int64) : int64 {
     var l_geographicMapCellPositionTracking : int64 = p_geographicMapCellPositionTracking
         jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
         if ((jexc != 0l)) {

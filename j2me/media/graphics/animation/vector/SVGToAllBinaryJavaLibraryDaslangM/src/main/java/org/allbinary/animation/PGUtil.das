@@ -43,7 +43,7 @@ def PGUtil__s_getInstance_0() : int64 {
     PGUtil__clinit()
         return PGUtil__sget_instance()
 }
-def PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI(var this : int64; var p_x0 : int64; var p_y0 : int64; var p_x1 : int64; var p_y1 : int64; var p_x2 : int64; var p_y2 : int64; var p_x3 : int64; var p_y3 : int64; var p_outX : int64; var p_outY : int64; var p_count : int64; var p_maxPoints : int64) : int64 {
+def PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int(var this : int64; var p_x0 : int64; var p_y0 : int64; var p_x1 : int64; var p_y1 : int64; var p_x2 : int64; var p_y2 : int64; var p_x3 : int64; var p_y3 : int64; var p_outX : int64; var p_outY : int64; var p_count : int64; var p_maxPoints : int64) : int64 {
     var l_x0 : int64 = p_x0
     var l_y0 : int64 = p_y0
     var l_x1 : int64 = p_x1

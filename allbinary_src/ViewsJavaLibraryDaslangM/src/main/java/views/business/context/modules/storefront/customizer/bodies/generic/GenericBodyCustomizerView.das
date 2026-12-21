@@ -47,17 +47,17 @@ def GenericBodyCustomizerView__new_1(var p_transformInfoInterface : int64) : int
     return this
 }
 def GenericBodyCustomizerView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, GenericBodyCustomizerView__uget_body(this))
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, GenericBodyCustomizerView__uget_body(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def GenericBodyCustomizerView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def GenericBodyCustomizerView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_pageName : int64 = jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), jm_getName_0(jm_getTransformInfoInterface_0(this)), jm_getStoreName_0(jm_getWeblisketSession_0(this)))
         if ((jexc != 0l)) {
@@ -66,7 +66,7 @@ return 0l
         if (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_pageName))) {
             l_pageName = GenericBodyCustomizerView__sget_NAME()
         }
-        return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName)
+        return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName)
 }
 def GenericBodyCustomizerView__m_view_0(var this : int64) : int64 {
         while (true) {

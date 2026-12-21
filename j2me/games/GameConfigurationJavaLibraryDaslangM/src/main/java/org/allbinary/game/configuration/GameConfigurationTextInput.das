@@ -92,7 +92,7 @@ def GameConfigurationTextInput__s_update_1__pO(var p_textField : int64) : int64 
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_gameConfigurationTextInput : int64 = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType)
+        var l_gameConfigurationTextInput : int64 = jm_get_1__hO__xAny(GameConfigurationTextInput__sget_hashtable(), l_anyType)
         if ((jexc != 0l)) {
 return 0l
 }

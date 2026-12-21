@@ -49,7 +49,7 @@ def StreetAddress__init_1(var this : int64; var p_node : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        StreetAddress__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_nameNode))
+        StreetAddress__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -57,7 +57,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        StreetAddress__uset_street(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_streetNode))
+        StreetAddress__uset_street(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_streetNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -65,7 +65,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        StreetAddress__uset_city(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_cityNode))
+        StreetAddress__uset_city(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_cityNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -73,7 +73,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        StreetAddress__uset_state(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_stateNode))
+        StreetAddress__uset_state(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_stateNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -81,7 +81,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        StreetAddress__uset_code(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_codeNode))
+        StreetAddress__uset_code(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_codeNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -89,7 +89,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        StreetAddress__uset_country(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_countryNode))
+        StreetAddress__uset_country(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_countryNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -470,14 +470,14 @@ return 0l
 def StreetAddress__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def StreetAddress__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def StreetAddress__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             var l_node : int64 = jm_createElement_1__hS(l_document, StreetAddressData__sget_FORM())
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(this, l_document))
+            jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO__xDocument(this, l_document))
             if ((jexc != 0l)) {
 break
 }
@@ -538,7 +538,7 @@ return 0l
 }
         return l_hashMap
 }
-def StreetAddress__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def StreetAddress__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_stringUtil : int64 = StringUtil__s_getInstance_0()
         if ((jexc != 0l)) {
@@ -576,11 +576,11 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            var l_value : int64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, l_name))
+            var l_value : int64 = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, l_name))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if ((jexc != 0l)) {
 break
 }

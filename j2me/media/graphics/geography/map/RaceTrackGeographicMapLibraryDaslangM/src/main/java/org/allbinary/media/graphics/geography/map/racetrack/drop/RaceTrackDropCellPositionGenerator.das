@@ -61,9 +61,9 @@ return 0l
 }
     return 0l
 }
-def RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
-        var l_raceTrackGeographicMapCellType : int64 = jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition)
+        var l_raceTrackGeographicMapCellType : int64 = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -73,7 +73,7 @@ return 0l
         }
         return 0l
 }
-def RaceTrackDropCellPositionGenerator__m_update_2__pOO(var this : int64; var p_allBinaryGameLayerManager : int64; var p_geographicMapInterface : int64) : int64 {
+def RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(var this : int64; var p_allBinaryGameLayerManager : int64; var p_geographicMapInterface : int64) : int64 {
     var l_allBinaryGameLayerManager : int64 = p_allBinaryGameLayerManager
     var l_geographicMapInterface : int64 = p_geographicMapInterface
         jm_init_0(this)
@@ -118,10 +118,10 @@ break
 }
             l_total = 0l
             l_ahead = l_index
-            while (jt(jm_isDropAllowedAt_1__hO(this, jm_get_1__hI(l_trackedList, l_ahead)))) {
+            while (jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, jm_get_1__hI(l_trackedList, l_ahead)))) {
                 l_total = ji((l_total + 1l))
                 if (jt(jb((l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this))))) {
-                    jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
+                    jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
                     if ((jexc != 0l)) {
 break
 }
@@ -155,7 +155,7 @@ return 0l
                 if ((!jt(jb((l_index_d1 >= 0l))))) {
                     break
                 }
-            jm_drop_2__hOI(this, l_allBinaryGameLayerManager, l_index_d1)
+            jm_drop_2__hOI__xAllBinaryGameLayerManager_int(this, l_allBinaryGameLayerManager, l_index_d1)
             if ((jexc != 0l)) {
 break
 }
@@ -166,21 +166,21 @@ return 0l
 }
     return 0l
 }
-def RaceTrackDropCellPositionGenerator__m_processTick_1__pO(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
+def RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(var this : int64; var p_allBinaryLayerManager : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
         if (jt(jm_isTime_1__hL(RaceTrackDropCellPositionGenerator__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) {
             var l_index : int64 = jm_getRandomIndex_1__hO(RaceTrackDropCellPositionGenerator__uget_basicArrayListUtil(this), RaceTrackDropCellPositionGenerator__uget_list(this))
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_drop_2__hOI(this, l_allBinaryLayerManager, l_index)
+            jm_drop_2__hOI__xAllBinaryLayerManager_int(this, l_allBinaryLayerManager, l_index)
             if ((jexc != 0l)) {
 return 0l
 }
         }
     return 0l
 }
-def RaceTrackDropCellPositionGenerator__m_drop_2__pOI(var this : int64; var p_allBinaryLayerManager : int64; var p_index : int64) : int64 {
+def RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(var this : int64; var p_allBinaryLayerManager : int64; var p_index : int64) : int64 {
     var l_allBinaryLayerManager : int64 = p_allBinaryLayerManager
     var l_index : int64 = p_index
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))

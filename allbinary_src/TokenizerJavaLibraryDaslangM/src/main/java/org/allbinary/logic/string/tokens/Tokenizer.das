@@ -93,7 +93,7 @@ return 0l
 }
         return l_tokenList
 }
-def Tokenizer__m_getTokensFromString_2__pSO(var this : int64; var p_string : int64; var p_tokenVector : int64) : int64 {
+def Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList(var this : int64; var p_string : int64; var p_tokenVector : int64) : int64 {
     var l_string : int64 = p_string
     var l_tokenVector : int64 = p_tokenVector
         var l_index : int64 = 0l
@@ -125,7 +125,7 @@ return 0l
 }
         return l_tokenVector
 }
-def Tokenizer__m_getTokens_1__pO(var this : int64; var p_stringVector : int64) : int64 {
+def Tokenizer__m_getTokens_1__pO__xBasicArrayList(var this : int64; var p_stringVector : int64) : int64 {
     var l_stringVector : int64 = p_stringVector
         var l_tokenHashtable : int64 = jm_createHashtable_0(StdUtil__s_getInstance_0())
         if ((jexc != 0l)) {

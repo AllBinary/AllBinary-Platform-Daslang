@@ -28,7 +28,7 @@ def SelectionToolFactory__new_0() : int64 {
     }
     return this
 }
-def SelectionToolFactory__m_getInstance_1__pO(var this : int64; var p_canvasJPanel : int64) : int64 {
+def SelectionToolFactory__m_getInstance_1__pO__xCanvasJPanel(var this : int64; var p_canvasJPanel : int64) : int64 {
     var l_canvasJPanel : int64 = p_canvasJPanel
         return SelectionTool__new_1(l_canvasJPanel)
 }

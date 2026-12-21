@@ -65,7 +65,7 @@ return 0l
         if (jt(jb((l_actualClassName != 0l)))) {
             l_className = l_actualClassName
         }
-        var l_message : int64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+        var l_message : int64 = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -92,7 +92,7 @@ def PreLogUtil__s_putSE_4__pSSSO(var p_specialMessage : int64; var p_className :
     var l_className : int64 = p_className
     var l_functionName : int64 = p_functionName
     var l_exception : int64 = p_exception
-        var l_message : int64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+        var l_message : int64 = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
         if ((jexc != 0l)) {
 return 0l
 }

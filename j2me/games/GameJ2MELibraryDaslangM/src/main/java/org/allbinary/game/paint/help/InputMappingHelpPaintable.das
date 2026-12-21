@@ -120,7 +120,7 @@ def InputMappingHelpPaintable__new_3(var p_gameInputMappingArray : int64; var p_
     }
     return this
 }
-def InputMappingHelpPaintable__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -184,7 +184,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            l_keyMappings = jm_get_1__hO(this, l_list)
+            l_keyMappings = jm_get_1__hO__xBasicArrayList(this, l_list)
             if ((jexc != 0l)) {
 break
 }
@@ -288,20 +288,20 @@ break
 return 0l
 }
         InputMappingHelpPaintable__uset_updateMyFontProperties(this, l_updateMyFontProperties)
-        HelpPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+        HelpPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def InputMappingHelpPaintable__m_update_2__pOO(var this : int64; var p_selectedGameKey : int64; var p_selectedInput : int64) : int64 {
+def InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(var this : int64; var p_selectedGameKey : int64; var p_selectedInput : int64) : int64 {
     var l_selectedGameKey : int64 = p_selectedGameKey
     var l_selectedInput : int64 = p_selectedInput
         var l_stringMaker : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(" Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+        jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("selected GameKey: ")), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(" Input: ")), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -348,7 +348,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+            l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
             if ((jexc != 0l)) {
 break
 }
@@ -385,7 +385,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected GameKey: ")), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
                 if ((jexc != 0l)) {
 break
 }
@@ -393,7 +393,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_indexOfSelectedInput : int64 = jm_indexOf_1__hO(l_list, l_selectedInput)
+                var l_indexOfSelectedInput : int64 = jm_indexOf_1__hO__xInput(l_list, l_selectedInput)
                 if ((jexc != 0l)) {
 break
 }
@@ -402,7 +402,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
+                    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Found: selected Input: ")), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)))
                     if ((jexc != 0l)) {
 break
 }
@@ -433,14 +433,14 @@ return 0l
         InputMappingHelpPaintable__uset_keyMappingArray(this, l_keyMappingArray)
         InputMappingHelpPaintable__uset_actionBasicColor(this, l_actionBasicColor)
         InputMappingHelpPaintable__uset_inputBasicColorArray(this, l_inputBasicColorArray)
-        HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+        HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo)
         if ((jexc != 0l)) {
 return 0l
 }
         InputMappingHelpPaintable__uset_myFontProcessor(this, InputMappingHelpPaintable__uget_updateMyFontProcessor(this))
     return 0l
 }
-def InputMappingHelpPaintable__m_get_1__pO(var this : int64; var p_keyList : int64) : int64 {
+def InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(var this : int64; var p_keyList : int64) : int64 {
     var l_keyList : int64 = p_keyList
         var l_stringBuffer : int64 = StringMaker__new_0()
         if ((jexc != 0l)) {
@@ -497,9 +497,9 @@ return 0l
 }
         return jm_toString_0(l_stringBuffer)
 }
-def InputMappingHelpPaintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def InputMappingHelpPaintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
-        jm_process_1__hO(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

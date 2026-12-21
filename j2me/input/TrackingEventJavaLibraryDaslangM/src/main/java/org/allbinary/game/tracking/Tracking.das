@@ -29,7 +29,7 @@ def Tracking__new_0() : int64 {
     }
     return this
 }
-def Tracking__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def Tracking__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

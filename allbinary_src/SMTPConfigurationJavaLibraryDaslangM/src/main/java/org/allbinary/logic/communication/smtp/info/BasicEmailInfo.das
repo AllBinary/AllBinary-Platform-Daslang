@@ -57,7 +57,7 @@ def BasicEmailInfo__m_getTextBody_0(var this : int64) : int64 {
 def BasicEmailInfo__m_getEmailServerConfigurationInterface_0(var this : int64) : int64 {
         return BasicEmailInfo__uget_emailServerConfigurationInterface(this)
 }
-def BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO(var this : int64; var p_emailServerConfigurationInterface : int64) : int64 {
+def BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface(var this : int64; var p_emailServerConfigurationInterface : int64) : int64 {
     var l_emailServerConfigurationInterface : int64 = p_emailServerConfigurationInterface
         BasicEmailInfo__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface)
     return 0l

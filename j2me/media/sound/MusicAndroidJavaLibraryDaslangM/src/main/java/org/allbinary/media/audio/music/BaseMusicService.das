@@ -65,7 +65,7 @@ def BaseMusicService__new_0() : int64 {
     }
     return this
 }
-def BaseMusicService__m_onBind_1__pO(var this : int64; var p_intent : int64) : int64 {
+def BaseMusicService__m_onBind_1__pO__xIntent(var this : int64; var p_intent : int64) : int64 {
     var l_intent : int64 = p_intent
         jm_putF_3__hSOS(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_BIND(BaseMusicService__uget_commonStateStrings(this)))
         if ((jexc != 0l)) {
@@ -150,10 +150,10 @@ return 0l
 }
     return 0l
 }
-def BaseMusicService__m_onStart_2__pOI(var this : int64; var p_intent : int64; var p_startid : int64) : int64 {
+def BaseMusicService__m_onStart_2__pOI__xIntent_int(var this : int64; var p_intent : int64; var p_startid : int64) : int64 {
     var l_intent : int64 = p_intent
     var l_startid : int64 = p_startid
-        jm_onStartCommandIntent_1__hO(this, l_intent)
+        jm_onStartCommandIntent_1__hO__xIntent(this, l_intent)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -163,17 +163,17 @@ return 0l
 }
     return 0l
 }
-def BaseMusicService__m_onStartCommand_3__pOII(var this : int64; var p_intent : int64; var p_flags : int64; var p_startId : int64) : int64 {
+def BaseMusicService__m_onStartCommand_3__pOII__xIntent_int_int(var this : int64; var p_intent : int64; var p_flags : int64; var p_startId : int64) : int64 {
     var l_intent : int64 = p_intent
     var l_flags : int64 = p_flags
     var l_startId : int64 = p_startId
-        jm_onStartCommandIntent_1__hO(this, l_intent)
+        jm_onStartCommandIntent_1__hO__xIntent(this, l_intent)
         if ((jexc != 0l)) {
 return 0l
 }
         return Service__sget_START_STICKY()
 }
-def BaseMusicService__m_onStartCommandIntent_1__pO(var this : int64; var p_intent : int64) : int64 {
+def BaseMusicService__m_onStartCommandIntent_1__pO__xIntent(var this : int64; var p_intent : int64) : int64 {
     var l_intent : int64 = p_intent
         jm_putF_3__hSOS(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this)))
         if ((jexc != 0l)) {

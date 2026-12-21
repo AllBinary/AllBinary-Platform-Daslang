@@ -91,7 +91,7 @@ def BasicPlatormGeographicMapCellType__new_1(var p_types : int64) : int64 {
     }
     return this
 }
-def BasicPlatormGeographicMapCellType__m_isType_1__pO(var this : int64; var p_type : int64) : int64 {
+def BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(var this : int64; var p_type : int64) : int64 {
     var l_type : int64 = p_type
         return jm_hasType_1__hI(this, jm_getType_0(l_type))
 }

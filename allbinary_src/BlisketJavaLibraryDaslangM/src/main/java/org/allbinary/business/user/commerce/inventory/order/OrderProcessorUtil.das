@@ -48,7 +48,7 @@ def OrderProcessorUtil__s_getInstance_0() : int64 {
     OrderProcessorUtil__clinit()
         return OrderProcessorUtil__sget_instance()
 }
-def OrderProcessorUtil__m_process_2__pSO(var this : int64; var p_userName : int64; var p_order : int64) : int64 {
+def OrderProcessorUtil__m_process_2__pSO__xString_Order(var this : int64; var p_userName : int64; var p_order : int64) : int64 {
     var l_userName : int64 = p_userName
     var l_order : int64 = p_order
         var l_orderItems : int64 = OrderItemsEntity__new_0()

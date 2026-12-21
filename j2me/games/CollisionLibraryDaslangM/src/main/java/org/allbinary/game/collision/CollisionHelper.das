@@ -32,14 +32,14 @@ def CollisionHelper__new_1(var p_sourceLayerInterface : int64) : int64 {
     }
     return this
 }
-def CollisionHelper__m_isCollidable_1__pO(var this : int64; var p_layerInterface : int64) : int64 {
+def CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(var this : int64; var p_layerInterface : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
         return 1l
 }
 def CollisionHelper__m_getOwnerLayerInterface_0(var this : int64) : int64 {
         return CollisionHelper__uget_sourceLayerInterface(this)
 }
-def CollisionHelper__m_setOwnerLayerInterface_1__pO(var this : int64; var p_sourceLayerInterface : int64) : int64 {
+def CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(var this : int64; var p_sourceLayerInterface : int64) : int64 {
     var l_sourceLayerInterface : int64 = p_sourceLayerInterface
         CollisionHelper__uset_sourceLayerInterface(this, l_sourceLayerInterface)
     return 0l

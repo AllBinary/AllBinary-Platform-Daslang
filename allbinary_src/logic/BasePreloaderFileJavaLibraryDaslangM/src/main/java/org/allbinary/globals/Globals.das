@@ -49,7 +49,7 @@ def Globals__new_0() : int64 {
     }
     return this
 }
-def Globals__m_init_2__pOS(var this : int64; var p_classLoader : int64; var p_pathString : int64) : int64 {
+def Globals__m_init_2__pOS__xClassLoader_String(var this : int64; var p_classLoader : int64; var p_pathString : int64) : int64 {
     var l_classLoader : int64 = p_classLoader
     var l_pathString : int64 = p_pathString
         var l_commonStrings : int64 = CommonStrings__s_getInstance_0()
@@ -64,11 +64,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        URLGLOBALS__s_init_1__hO(l_appUrlGlobals)
+        URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
         if ((jexc != 0l)) {
 return 0l
 }
-        WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader)
+        WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader)
         if ((jexc != 0l)) {
 return 0l
 }

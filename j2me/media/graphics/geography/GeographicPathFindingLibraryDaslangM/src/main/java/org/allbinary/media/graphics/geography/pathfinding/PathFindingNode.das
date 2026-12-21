@@ -30,7 +30,7 @@ def PathFindingNode__init_2(var this : int64; var p_parent : int64; var p_geogra
     }
     PathFindingNode__initFields(this)
         PathFindingNode__uset_parent(this, l_parent)
-        jm_setGeographicMapCellPositionP_1__hO(this, l_geographicMapCellPosition)
+        jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -54,7 +54,7 @@ def PathFindingNode__new_2(var p_parent : int64; var p_geographicMapCellPosition
 def PathFindingNode__m_getParentP_0(var this : int64) : int64 {
         return PathFindingNode__uget_parent(this)
 }
-def PathFindingNode__m_setGeographicMapCellPositionP_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         PathFindingNode__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)
     return 0l

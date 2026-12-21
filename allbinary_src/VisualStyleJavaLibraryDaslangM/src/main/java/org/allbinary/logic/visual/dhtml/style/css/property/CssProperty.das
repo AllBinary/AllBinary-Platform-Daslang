@@ -51,7 +51,7 @@ def CssProperty__init_b_1(var this : int64; var p_node : int64) : int64 {
         if ((jexc != 0l)) {
 return 0l
 }
-        CssProperty__uset_propertyName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_propertyNode))
+        CssProperty__uset_propertyName(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_propertyNode))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -94,7 +94,7 @@ return 0l
 }
         return l_hashMap
 }
-def CssProperty__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def CssProperty__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         var l_hashMap : int64 = jm_toHashMap_0(this)
         if ((jexc != 0l)) {
@@ -106,11 +106,11 @@ return 0l
 return 0l
 }
         }
-        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(CssPropertyData__s_getInstance_0()), CssProperty__uget_propertyName(this))
+        var l_node : int64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(CssPropertyData__s_getInstance_0()), CssProperty__uget_propertyName(this))
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(CssProperty__uget_cssPropertyValues(this), l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(CssProperty__uget_cssPropertyValues(this), l_document))
         if ((jexc != 0l)) {
 return 0l
 }

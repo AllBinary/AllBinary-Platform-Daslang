@@ -135,7 +135,7 @@ return 0l
     return 0l
 }
 def DateRangeOrderHistoryView__m_addDomNodeInterfaces_0(var this : int64) : int64 {
-        jm_addDomNodeInterface_1__hO(this, this)
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -168,7 +168,7 @@ return 0l
 }
     return 0l
 }
-def DateRangeOrderHistoryView__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         while (true) {
             if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
@@ -235,7 +235,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document))
+                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document))
                     if ((jexc != 0l)) {
 break
 }
@@ -275,7 +275,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory_d1, l_document))
+                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory_d1, l_document))
                     if ((jexc != 0l)) {
 break
 }
@@ -315,7 +315,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory_d2, l_document))
+                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory_d2, l_document))
                     if ((jexc != 0l)) {
 break
 }
@@ -355,7 +355,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory_d3, l_document))
+                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory_d3, l_document))
                     if ((jexc != 0l)) {
 break
 }
@@ -395,7 +395,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory_d4, l_document))
+                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory_d4, l_document))
                     if ((jexc != 0l)) {
 break
 }
@@ -405,23 +405,23 @@ break
 break
 }
             }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
             if ((jexc != 0l)) {
 break
 }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
             if ((jexc != 0l)) {
 break
 }
@@ -515,7 +515,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_setCalendar_5__hOSSSS(TimeUtil__s_getInstance_0(), l_calendar_d1, DateRangeOrderHistoryView__uget_fromYear(this), DateRangeOrderHistoryView__uget_fromMonth(this), DateRangeOrderHistoryView__uget_fromDay(this), DateRangeOrderHistoryView__uget_fromHour(this))
+                    jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String(TimeUtil__s_getInstance_0(), l_calendar_d1, DateRangeOrderHistoryView__uget_fromYear(this), DateRangeOrderHistoryView__uget_fromMonth(this), DateRangeOrderHistoryView__uget_fromDay(this), DateRangeOrderHistoryView__uget_fromHour(this))
                     if ((jexc != 0l)) {
 break
 }
@@ -523,7 +523,7 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_setCalendar_5__hOSSSS(TimeUtil__s_getInstance_0(), l_calendar_d1, DateRangeOrderHistoryView__uget_toYear(this), DateRangeOrderHistoryView__uget_toMonth(this), DateRangeOrderHistoryView__uget_toDay(this), DateRangeOrderHistoryView__uget_toHour(this))
+                    jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String(TimeUtil__s_getInstance_0(), l_calendar_d1, DateRangeOrderHistoryView__uget_toYear(this), DateRangeOrderHistoryView__uget_toMonth(this), DateRangeOrderHistoryView__uget_toDay(this), DateRangeOrderHistoryView__uget_toHour(this))
                     if ((jexc != 0l)) {
 break
 }
@@ -590,7 +590,7 @@ return 0l
 def DateRangeOrderHistoryView__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

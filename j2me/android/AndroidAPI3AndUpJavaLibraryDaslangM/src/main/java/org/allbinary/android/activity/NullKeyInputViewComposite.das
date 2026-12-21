@@ -39,7 +39,7 @@ def NullKeyInputViewComposite__new_0() : int64 {
     }
     return this
 }
-def NullKeyInputViewComposite__m_setKeyInputView_1__pO(var this : int64; var p_keyInputView : int64) : int64 {
+def NullKeyInputViewComposite__m_setKeyInputView_1__pO__xView(var this : int64; var p_keyInputView : int64) : int64 {
     var l_keyInputView : int64 = p_keyInputView
     return 0l
 }
@@ -57,7 +57,7 @@ return 0l
 }
     return 0l
 }
-def NullKeyInputViewComposite__m_runOnUiThread_1__pO(var this : int64; var p_action : int64) : int64 {
+def NullKeyInputViewComposite__m_runOnUiThread_1__pO__xRunnable(var this : int64; var p_action : int64) : int64 {
     var l_action : int64 = p_action
     return 0l
 }

@@ -55,9 +55,9 @@ def BasicEmail__m_log_0(var this : int64) : int64 {
 def BasicEmail__m_toHashMap_0(var this : int64) : int64 {
         return jm_toHashMap_0(BasicEmail__uget_email(this))
 }
-def BasicEmail__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def BasicEmail__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        return jm_toXmlNode_1__hO(BasicEmail__uget_email(this), l_document)
+        return jm_toXmlNode_1__hO__xDocument(BasicEmail__uget_email(this), l_document)
 }
 def BasicEmail__m_toXmlDoc_0(var this : int64) : int64 {
         return jm_toXmlDoc_0(BasicEmail__uget_email(this))

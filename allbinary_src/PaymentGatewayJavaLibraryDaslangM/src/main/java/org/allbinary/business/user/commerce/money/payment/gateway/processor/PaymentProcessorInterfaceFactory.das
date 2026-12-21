@@ -49,10 +49,10 @@ def PaymentProcessorInterfaceFactory__new_0() : int64 {
     }
     return this
 }
-def PaymentProcessorInterfaceFactory__m_getInstance_1__pO(var this : int64; var p_transformInfoInterface : int64) : int64 {
+def PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface(var this : int64; var p_transformInfoInterface : int64) : int64 {
     var l_transformInfoInterface : int64 = p_transformInfoInterface
         while (true) {
-            var l_paymentTransactionInterface : int64 = jm_getInstance_1__hO(PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface)
+            var l_paymentTransactionInterface : int64 = jm_getInstance_1__hO__xTransformInfoInterface(PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface)
             if ((jexc != 0l)) {
 break
 }
@@ -69,7 +69,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                return jm_getInstance_2__hOO(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface)
+                return jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface)
             }
             jthrow(Exception__new_1(jr_str("Error Getting PaymentProcessorInterface")))
             if ((jexc != 0l)) {

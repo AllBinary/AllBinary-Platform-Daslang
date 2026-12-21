@@ -28,7 +28,7 @@ def HealthBarFactory__new_0() : int64 {
     }
     return this
 }
-def HealthBarFactory__m_getInstance_4__pOOII(var this : int64; var p_layerInterface : int64; var p_healthInterface : int64; var p_location : int64; var p_direction : int64) : int64 {
+def HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int(var this : int64; var p_layerInterface : int64; var p_healthInterface : int64; var p_location : int64; var p_direction : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
     var l_healthInterface : int64 = p_healthInterface
     var l_location : int64 = p_location
@@ -42,7 +42,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            return HealthBar__new_4(l_layerInterface, l_healthInterface, jm_getInstanceByLocation_2__hOI(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction)
+            return HealthBar__new_4(l_layerInterface, l_healthInterface, jm_getInstanceByLocation_2__hOI__xAllBinaryLayer_int(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction)
         } else {
             return HealthBar__new_4(l_layerInterface, l_healthInterface, HealthBarTwodAnimation__new_2(l_layerInterface, l_location), l_direction)
         }

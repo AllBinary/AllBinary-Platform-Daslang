@@ -41,7 +41,7 @@ def CompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(var this : in
     var l_size : int64 = p_size
         return jr_newArray(l_size)
 }
-def CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(var this : int64; var p_animationInterfaceArray : int64) : int64 {
+def CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(var this : int64; var p_animationInterfaceArray : int64) : int64 {
     var l_animationInterfaceArray : int64 = p_animationInterfaceArray
         return CompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(CompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
 }

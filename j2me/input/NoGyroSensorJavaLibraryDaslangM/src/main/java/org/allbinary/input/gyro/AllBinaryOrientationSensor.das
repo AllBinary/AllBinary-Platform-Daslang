@@ -28,7 +28,7 @@ def AllBinaryOrientationSensor__initFields(var this : int64) : int64 {
     }
     return 0l
 }
-def AllBinaryOrientationSensor__m_setListener_1__pO(var this : int64; var p_completeMotionGestureInputEventListenerInterface : int64) : int64 {
+def AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface(var this : int64; var p_completeMotionGestureInputEventListenerInterface : int64) : int64 {
     var l_completeMotionGestureInputEventListenerInterface : int64 = p_completeMotionGestureInputEventListenerInterface
         AllBinaryOrientationSensor__uset_listener(this, l_completeMotionGestureInputEventListenerInterface)
     return 0l

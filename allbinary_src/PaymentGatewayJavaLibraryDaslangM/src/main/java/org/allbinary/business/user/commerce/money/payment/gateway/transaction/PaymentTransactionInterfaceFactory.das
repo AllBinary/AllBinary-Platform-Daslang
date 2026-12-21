@@ -49,7 +49,7 @@ def PaymentTransactionInterfaceFactory__new_0() : int64 {
     }
     return this
 }
-def PaymentTransactionInterfaceFactory__m_getInstance_1__pO(var this : int64; var p_orderReview : int64) : int64 {
+def PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory(var this : int64; var p_orderReview : int64) : int64 {
     var l_orderReview : int64 = p_orderReview
         while (true) {
             var l_gatewayName : int64 = jm_getPaymentMethod_0(l_orderReview)
@@ -65,7 +65,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_paymentTransactionInterface : int64 = jm_getInstance_1__hO(l_paymentTransactionInterfaceFactoryInterface, l_orderReview)
+                var l_paymentTransactionInterface : int64 = jm_getInstance_1__hO__xOrderHistory(l_paymentTransactionInterfaceFactoryInterface, l_orderReview)
                 if ((jexc != 0l)) {
 break
 }

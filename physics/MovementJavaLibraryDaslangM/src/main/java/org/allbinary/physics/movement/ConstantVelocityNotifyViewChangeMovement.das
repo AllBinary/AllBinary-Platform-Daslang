@@ -39,7 +39,7 @@ def ConstantVelocityNotifyViewChangeMovement__new_0() : int64 {
     }
     return this
 }
-def ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(var this : int64; var p_speedBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
+def ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int(var this : int64; var p_speedBasicDecimal : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
     var l_speedBasicDecimal : int64 = p_speedBasicDecimal
     var l_angle : int64 = p_angle
     var l_otherAngle : int64 = p_otherAngle
@@ -54,7 +54,7 @@ return 0l
 }
     return 0l
 }
-def ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(var this : int64; var p_layer : int64; var p_radius : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
+def ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(var this : int64; var p_layer : int64; var p_radius : int64; var p_angle : int64; var p_otherAngle : int64) : int64 {
     var l_layer : int64 = p_layer
     var l_radius : int64 = p_radius
     var l_angle : int64 = p_angle
@@ -81,7 +81,7 @@ return 0l
 }
     return 0l
 }
-def ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(var this : int64; var p_layer : int64) : int64 {
+def ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer(var this : int64; var p_layer : int64) : int64 {
     var l_layer : int64 = p_layer
         var l_x : int64 = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this)))
         if ((jexc != 0l)) {

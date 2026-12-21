@@ -44,7 +44,7 @@ def SWTRunnableProcessor__new_0() : int64 {
     }
     return this
 }
-def SWTRunnableProcessor__m_process_1__pO(var this : int64; var p_display : int64) : int64 {
+def SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(var this : int64; var p_display : int64) : int64 {
     var l_display : int64 = p_display
         jm_run_0(SWTRunnableProcessor__uget_runnable(this))
         if ((jexc != 0l)) {

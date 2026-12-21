@@ -36,7 +36,7 @@ def HighScoreCommandsBaseFactory__new_1(var p_HIGH_SCORE_COMMANDS : int64) : int
     }
     return this
 }
-def HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(var this : int64; var p_command : int64) : int64 {
+def HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
         {
             var l_index : int64 = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1l))
@@ -59,7 +59,7 @@ return 0l
 }
         return 0l
 }
-def HighScoreCommandsBaseFactory__m_getIndex_1__pO(var this : int64; var p_command : int64) : int64 {
+def HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand(var this : int64; var p_command : int64) : int64 {
     var l_command : int64 = p_command
         {
             var l_index : int64 = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1l))

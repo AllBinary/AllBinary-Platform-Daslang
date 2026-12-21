@@ -56,13 +56,13 @@ return 0l
 }
     return 0l
 }
-def CombatGameCanvas__m_initApp_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
         jm_CombatGameCanvas_init_0(this)
         if ((jexc != 0l)) {
 return 0l
 }
-        AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation)
+        AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if ((jexc != 0l)) {
 return 0l
 }

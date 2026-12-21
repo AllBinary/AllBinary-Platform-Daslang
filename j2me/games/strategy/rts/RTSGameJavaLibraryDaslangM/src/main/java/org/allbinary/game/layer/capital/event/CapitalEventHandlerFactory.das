@@ -18,6 +18,7 @@ def CapitalEventHandlerFactory__clinit() : int64 {
     CapitalEventHandlerFactory__sinit = 1l
     Object__clinit()
     CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10l)
+    {
         {
             var l_index : int64 = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1l))
             var jfirst_N68855 : bool = true
@@ -38,6 +39,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
+    }
     return 0l
 }
 def CapitalEventHandlerFactory__initFields(var this : int64) : int64 {

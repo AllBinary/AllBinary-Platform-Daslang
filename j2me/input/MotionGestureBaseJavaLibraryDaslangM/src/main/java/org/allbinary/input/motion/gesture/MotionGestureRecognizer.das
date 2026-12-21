@@ -98,7 +98,7 @@ def MotionGestureRecognizer__new_1(var p_id : int64) : int64 {
     }
     return this
 }
-def MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(var this : int64; var p_current : int64; var p_deviceId : int64; var p_button : int64) : int64 {
+def MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int(var this : int64; var p_current : int64; var p_deviceId : int64; var p_button : int64) : int64 {
     var l_current : int64 = p_current
     var l_deviceId : int64 = p_deviceId
     var l_button : int64 = p_button
@@ -112,17 +112,17 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCurrentPoint_1__hO(l_event, l_current)
+        jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event)
+        jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event)
         if ((jexc != 0l)) {
 return 0l
 }
         return 1l
 }
-def MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(var this : int64; var p_current : int64; var p_deviceId : int64; var p_button : int64) : int64 {
+def MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int(var this : int64; var p_current : int64; var p_deviceId : int64; var p_button : int64) : int64 {
     var l_current : int64 = p_current
     var l_deviceId : int64 = p_deviceId
     var l_button : int64 = p_button
@@ -134,17 +134,17 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCurrentPoint_1__hO(l_event, l_current)
+        jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event)
+        jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event)
         if ((jexc != 0l)) {
 return 0l
 }
         return 1l
 }
-def MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(var this : int64; var p_current : int64; var p_deviceId : int64; var p_buttonMask : int64) : int64 {
+def MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int(var this : int64; var p_current : int64; var p_deviceId : int64; var p_buttonMask : int64) : int64 {
     var l_current : int64 = p_current
     var l_deviceId : int64 = p_deviceId
     var l_buttonMask : int64 = p_buttonMask
@@ -157,7 +157,7 @@ def MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(var this : int6
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setP2_1__hO(MotionGestureRecognizer__uget_line(this), l_current)
+        jm_setP2_1__hO__xGPoint(MotionGestureRecognizer__uget_line(this), l_current)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -229,7 +229,7 @@ return 0l
         }
         MotionGestureRecognizer__uset_previous(this, l_current)
         MotionGestureRecognizer__uset_intermediate(this, l_current)
-        var l_event : int64 = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture)
+        var l_event : int64 = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -237,17 +237,17 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCurrentPoint_1__hO(l_event, l_current)
+        jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event)
+        jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event)
         if ((jexc != 0l)) {
 return 0l
 }
         return 0l
 }
-def MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(var this : int64; var p_current : int64; var p_deviceId : int64; var p_button : int64) : int64 {
+def MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int(var this : int64; var p_current : int64; var p_deviceId : int64; var p_button : int64) : int64 {
     var l_current : int64 = p_current
     var l_deviceId : int64 = p_deviceId
     var l_button : int64 = p_button
@@ -259,17 +259,17 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCurrentPoint_1__hO(l_event, l_current)
+        jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fireEvent_1__hO(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this), l_event)
+        jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this), l_event)
         if ((jexc != 0l)) {
 return 0l
 }
         return 1l
 }
-def MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(var this : int64; var p_current : int64; var p_deviceId : int64; var p_button : int64) : int64 {
+def MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int(var this : int64; var p_current : int64; var p_deviceId : int64; var p_button : int64) : int64 {
     var l_current : int64 = p_current
     var l_deviceId : int64 = p_deviceId
     var l_button : int64 = p_button
@@ -283,7 +283,7 @@ return 0l
         } elif (jt(jb((l_button < 0l)))) {
             l_newMotionGesture = jgetf_SCROLL_DOWN(l_touchMotionGestureFactory)
         }
-        var l_event : int64 = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture)
+        var l_event : int64 = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -291,11 +291,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setCurrentPoint_1__hO(l_event, l_current)
+        jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_fireEvent_1__hO(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this), l_event)
+        jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this), l_event)
         if ((jexc != 0l)) {
 return 0l
 }

@@ -33,7 +33,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_downloadableInventoryItemView : int64 = jm_getDownloadableInventoryItemView_1__hO(l_inventoryItemViewParentTagHelper, l_inventoryTag)
+        var l_downloadableInventoryItemView : int64 = jm_getDownloadableInventoryItemView_1__hO__xHelperTag(l_inventoryItemViewParentTagHelper, l_inventoryTag)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -58,7 +58,7 @@ def DownloadItemsRequestHelper__m_insert_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            jm_insert_1__hO(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector)
+            jm_insert_1__hO__xBasicArrayList(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector)
             if ((jexc != 0l)) {
 break
 }
@@ -133,7 +133,7 @@ def DownloadItemsRequestHelper__m_update_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            jm_update_1__hO(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_values)
+            jm_update_1__hO__xHashMap(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_values)
             if ((jexc != 0l)) {
 break
 }

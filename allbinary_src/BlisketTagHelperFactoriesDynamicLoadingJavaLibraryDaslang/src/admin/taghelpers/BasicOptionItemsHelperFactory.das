@@ -51,9 +51,9 @@ def BasicOptionItemsHelperFactory__new_0() : int64 {
     }
     return this
 }
-def BasicOptionItemsHelperFactory__m_getInstance_2__pOO(var this : int64; var p_hashMap : int64; var p_pageContext : int64) : int64 {
+def BasicOptionItemsHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(var this : int64; var p_hashMap : int64; var p_pageContext : int64) : int64 {
     var l_hashMap : int64 = p_hashMap
     var l_pageContext : int64 = p_pageContext
-        return HelperFactory__s_getInstance_4__hSSOO(BasicOptionItemsHelperFactory__uget_FACTORYNAME(this), BasicOptionItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+        return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(BasicOptionItemsHelperFactory__uget_FACTORYNAME(this), BasicOptionItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
 }
 

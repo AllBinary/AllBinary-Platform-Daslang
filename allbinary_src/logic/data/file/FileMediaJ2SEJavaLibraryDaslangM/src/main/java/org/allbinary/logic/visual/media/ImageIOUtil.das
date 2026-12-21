@@ -31,13 +31,13 @@ def ImageIOUtil__new_0() : int64 {
 def ImageIOUtil__s_read_1__pO(var p_file : int64) : int64 {
     ImageIOUtil__clinit()
     var l_file : int64 = p_file
-        return ImageIO__s_read_1__hU(AbFileNativeUtil__s_get_1__hO(l_file))
+        return ImageIO__s_read_1__hU(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))
 }
 def ImageIOUtil__s_write_3__pOSO(var p_renderedImage : int64; var p_name : int64; var p_file : int64) : int64 {
     ImageIOUtil__clinit()
     var l_renderedImage : int64 = p_renderedImage
     var l_name : int64 = p_name
     var l_file : int64 = p_file
-        return ImageIO__s_write_3__hOSU(l_renderedImage, l_name, AbFileNativeUtil__s_get_1__hO(l_file))
+        return ImageIO__s_write_3__hOSU(l_renderedImage, l_name, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))
 }
 

@@ -72,7 +72,7 @@ return 0l
 break
 }
                 if (jt(jm_startsWith_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_KEY()))) {
-                    var l_keyString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_keyString : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -81,7 +81,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()) == 0l)))) {
-                    var l_time : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_time : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -90,7 +90,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_PRESS()) == 0l)))) {
-                    var l_value : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_value : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -99,7 +99,7 @@ break
 break
 }
                 } elif (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_RELEASE()) == 0l)))) {
-                    var l_value_d1 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    var l_value_d1 : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -118,7 +118,7 @@ break
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_setKeyArray_1__hA(this, jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector))))
+            jm_setKeyArray_1__hA(this, jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector))))
             if ((jexc != 0l)) {
 return 0l
 }
@@ -229,7 +229,7 @@ return 0l
 def KeyboardActionScriptInput__m_getKeyArray_0(var this : int64) : int64 {
         return KeyboardActionScriptInput__uget_keyArray(this)
 }
-def KeyboardActionScriptInput__m_setKeyArray_1__pA(var this : int64; var p_keyArray : int64) : int64 {
+def KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA(var this : int64; var p_keyArray : int64) : int64 {
     var l_keyArray : int64 = p_keyArray
         if (jt(jb((l_keyArray != 0l)))) {
             jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOfLong(jr_alen(l_keyArray))), this, jr_str("setKeyArray"))
@@ -260,7 +260,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setKeyArray_1__hA(this, l_integerArray)
+        jm_setKeyArray_1__hA__xIntegerA(this, l_integerArray)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -279,8 +279,8 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            if (jt(KeyUtil__s_isNormallyDisplayed_1__hO(l_nextInteger))) {
-                jm_append_1__hU(l_stringBuffer, AwtKeyEvent__s_getKeyText_1__hO(l_nextInteger))
+            if (jt(KeyUtil__s_isNormallyDisplayed_1__hO__xInteger(l_nextInteger))) {
+                jm_append_1__hU(l_stringBuffer, AwtKeyEvent__s_getKeyText_1__hO__xInteger(l_nextInteger))
                 if ((jexc != 0l)) {
 break
 }
@@ -349,7 +349,7 @@ break
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_integerArray : int64 = jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector)))
+        var l_integerArray : int64 = jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector)))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -398,9 +398,9 @@ return 0l
 }
         return l_hashMap
 }
-def KeyboardActionScriptInput__m_toXmlNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
-        var l_node : int64 = BasicProfileActionScriptInput__m_toXmlNode_1__hO(this, l_document)
+        var l_node : int64 = BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this, l_document)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -410,7 +410,7 @@ return 0l
 }
         return l_node
 }
-def KeyboardActionScriptInput__m_process_1__pO(var this : int64; var p_frame : int64) : int64 {
+def KeyboardActionScriptInput__m_process_1__pO__xLong(var this : int64; var p_frame : int64) : int64 {
     var l_frame : int64 = p_frame
         KeyboardInputAutomationProcessor__s_process_1__hO(this)
         if ((jexc != 0l)) {

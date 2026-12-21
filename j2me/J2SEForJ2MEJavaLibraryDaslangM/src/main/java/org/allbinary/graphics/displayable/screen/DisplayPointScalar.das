@@ -52,7 +52,7 @@ def DisplayPointScalar__m_processY_1__pI(var this : int64; var p_value : int64) 
     var l_value : int64 = p_value
         return l_value
 }
-def DisplayPointScalar__m_process_1__pO(var this : int64; var p_point : int64) : int64 {
+def DisplayPointScalar__m_process_1__pO__xGPoint(var this : int64; var p_point : int64) : int64 {
     var l_point : int64 = p_point
         return l_point
 }

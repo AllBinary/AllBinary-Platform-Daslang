@@ -28,15 +28,15 @@ def Paintable__new_0() : int64 {
     }
     return this
 }
-def Paintable__m_setBasicColorP_1__pO(var this : int64; var p_basicColor : int64) : int64 {
+def Paintable__m_setBasicColorP_1__pO__xBasicColor(var this : int64; var p_basicColor : int64) : int64 {
     var l_basicColor : int64 = p_basicColor
     return 0l
 }
-def Paintable__m_paint_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def Paintable__m_paint_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }
-def Paintable__m_paintThreed_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def Paintable__m_paintThreed_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
     return 0l
 }

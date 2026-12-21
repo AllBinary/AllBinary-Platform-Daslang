@@ -28,7 +28,7 @@ def DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0() : int64 {
     }
     return this
 }
-def DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO(var this : int64; var p_diveBombAI : int64) : int64 {
+def DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI(var this : int64; var p_diveBombAI : int64) : int64 {
     var l_diveBombAI : int64 = p_diveBombAI
         return Visitor__s_getInstance_0()
 }

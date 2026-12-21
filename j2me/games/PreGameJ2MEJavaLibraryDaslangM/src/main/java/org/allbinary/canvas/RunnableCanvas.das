@@ -111,7 +111,7 @@ return 0l
 return 0l
 }
         if (jt(jb((l_commandListener != 0l)))) {
-            jm_initCommands_1__hO(this, l_commandListener)
+            jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -132,7 +132,7 @@ def RunnableCanvas__new_3(var p_commandListener : int64; var p_childNameList : i
     }
     return this
 }
-def RunnableCanvas__m_initCommands_1__pO(var this : int64; var p_cmdListener : int64) : int64 {
+def RunnableCanvas__m_initCommands_1__pO__xCommandListener(var this : int64; var p_cmdListener : int64) : int64 {
     var l_cmdListener : int64 = p_cmdListener
         jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(RunnableCanvas__uget_commonStrings(this)), this, jr_str("initCommands"))
         if ((jexc != 0l)) {
@@ -148,7 +148,7 @@ def RunnableCanvas__m_isMainCanvas_0(var this : int64) : int64 {
         }
     return 0l
 }
-def RunnableCanvas__m_setThread_1__pO(var this : int64; var p_thread : int64) : int64 {
+def RunnableCanvas__m_setThread_1__pO__xThread(var this : int64; var p_thread : int64) : int64 {
     var l_thread : int64 = p_thread
         RunnableCanvas__uset_thread(this, l_thread)
     return 0l

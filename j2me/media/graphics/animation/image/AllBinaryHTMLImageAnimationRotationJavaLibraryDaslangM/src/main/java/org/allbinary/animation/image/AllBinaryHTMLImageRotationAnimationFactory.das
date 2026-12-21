@@ -70,7 +70,7 @@ def AllBinaryHTMLImageRotationAnimationFactory__m_getInstance_1__pI(var this : i
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_copyOfScaledImage : int64 = jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), l_scaledImage)
+        var l_copyOfScaledImage : int64 = jm_createImage_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_scaledImage)
         if ((jexc != 0l)) {
 return 0l
 }

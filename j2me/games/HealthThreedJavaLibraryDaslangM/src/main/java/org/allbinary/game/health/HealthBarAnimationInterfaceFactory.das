@@ -29,7 +29,7 @@ def HealthBarAnimationInterfaceFactory__new_0() : int64 {
     }
     return this
 }
-def HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI(var this : int64; var p_layerInterface : int64; var p_location : int64) : int64 {
+def HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int(var this : int64; var p_layerInterface : int64; var p_location : int64) : int64 {
     var l_layerInterface : int64 = p_layerInterface
     var l_location : int64 = p_location
         return HealthBarThreedAnimation__new_2(l_layerInterface, l_location)
@@ -38,11 +38,11 @@ def HealthBarAnimationInterfaceFactory__m_getInstance_1__pI(var this : int64; va
     var l_instanceId : int64 = p_instanceId
         return 0l
 }
-def HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(var this : int64; var p_animationInterface : int64) : int64 {
+def HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation(var this : int64; var p_animationInterface : int64) : int64 {
     var l_animationInterface : int64 = p_animationInterface
         return 0l
 }
-def HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO(var this : int64; var p_scaleProperties : int64) : int64 {
+def HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(var this : int64; var p_scaleProperties : int64) : int64 {
     var l_scaleProperties : int64 = p_scaleProperties
     return 0l
 }

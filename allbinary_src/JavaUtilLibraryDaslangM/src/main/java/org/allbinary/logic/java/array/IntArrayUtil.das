@@ -29,7 +29,7 @@ def IntArrayUtil__new_0() : int64 {
     }
     return this
 }
-def IntArrayUtil__s_toString_1__pA(var p_array : int64) : int64 {
+def IntArrayUtil__s_toString_1__pA__xintA(var p_array : int64) : int64 {
     IntArrayUtil__clinit()
     var l_array : int64 = p_array
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -64,7 +64,7 @@ return 0l
 }
         return jm_toString_0(l_stringBuffer)
 }
-def IntArrayUtil__s_toString_1__pA(var p_array : int64) : int64 {
+def IntArrayUtil__s_toString_1__pA__xintAA(var p_array : int64) : int64 {
     IntArrayUtil__clinit()
     var l_array : int64 = p_array
         var l_stringBuffer : int64 = StringMaker__new_0()
@@ -129,7 +129,7 @@ return 0l
 }
         return jm_toString_0(l_stringBuffer)
 }
-def IntArrayUtil__s_toString_1__pA(var p_array : int64) : int64 {
+def IntArrayUtil__s_toString_1__pA__xintAAA(var p_array : int64) : int64 {
     IntArrayUtil__clinit()
     var l_array : int64 = p_array
         var l_stringBuffer : int64 = StringMaker__new_0()

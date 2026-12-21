@@ -50,7 +50,7 @@ def SimpleStateTaxModule__new_0() : int64 {
     }
     return this
 }
-def SimpleStateTaxModule__m_getTaxRate_2__pOO(var this : int64; var p_streetAddress : int64; var p_storeFrontInterface : int64) : int64 {
+def SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface(var this : int64; var p_streetAddress : int64; var p_storeFrontInterface : int64) : int64 {
     var l_streetAddress : int64 = p_streetAddress
     var l_storeFrontInterface : int64 = p_storeFrontInterface
         SimpleStateTaxModule__uset_streetAddress(this, l_streetAddress)
@@ -59,7 +59,7 @@ def SimpleStateTaxModule__m_getTaxRate_2__pOO(var this : int64; var p_streetAddr
         if ((jexc != 0l)) {
 return 0l
 }
-        var l_data : int64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath)
+        var l_data : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -108,7 +108,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_streetAddressNode : int64 = DomSearchHelper__s_getNode_2__hSO(StreetAddressData__sget_NAME(), l_taxNodeChildren)
+            var l_streetAddressNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_NAME(), l_taxNodeChildren)
             if ((jexc != 0l)) {
 break
 }
@@ -122,11 +122,11 @@ break
 }
             if (jt(jb((jt(jb((jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_country))) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress))))))) && jt(jb((jm_compareTo_1__hS(l_country, jm_getCountry_0(l_taxableStreetAddress)) == 0l))))))) {
                 if (jt(jb((jt(jb((jt(jb((l_state != 0l))) && jt(jb((jm_getState_0(l_taxableStreetAddress) != 0l)))))) && jt(jb((jm_compareTo_1__hS(l_state, jm_getState_0(l_taxableStreetAddress)) == 0l))))))) {
-                    var l_rateNode : int64 = DomSearchHelper__s_getNode_2__hSO(TaxData__sget_RATE(), l_taxNodeChildren)
+                    var l_rateNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(TaxData__sget_RATE(), l_taxNodeChildren)
                     if ((jexc != 0l)) {
 break
 }
-                    var l_taxRate : int64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_rateNode)
+                    var l_taxRate : int64 = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_rateNode)
                     if ((jexc != 0l)) {
 break
 }
@@ -144,7 +144,7 @@ return 0l
 }
         return Float__new_1(0l)
 }
-def SimpleStateTaxModule__m_isValid_2__pOO(var this : int64; var p_streetAddress : int64; var p_storeFrontInterface : int64) : int64 {
+def SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface(var this : int64; var p_streetAddress : int64; var p_storeFrontInterface : int64) : int64 {
     var l_streetAddress : int64 = p_streetAddress
     var l_storeFrontInterface : int64 = p_storeFrontInterface
         while (true) {
@@ -154,7 +154,7 @@ def SimpleStateTaxModule__m_isValid_2__pOO(var this : int64; var p_streetAddress
             if ((jexc != 0l)) {
 break
 }
-            var l_data : int64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath)
+            var l_data : int64 = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath)
             if ((jexc != 0l)) {
 break
 }
@@ -199,7 +199,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                var l_streetAddressNode : int64 = DomSearchHelper__s_getNode_2__hSO(StreetAddressData__sget_NAME(), l_taxNodeChildren)
+                var l_streetAddressNode : int64 = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_NAME(), l_taxNodeChildren)
                 if ((jexc != 0l)) {
 break
 }

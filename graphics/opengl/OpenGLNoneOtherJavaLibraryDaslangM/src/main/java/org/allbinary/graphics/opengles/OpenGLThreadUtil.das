@@ -43,7 +43,7 @@ def OpenGLThreadUtil__s_getInstance_0() : int64 {
     OpenGLThreadUtil__clinit()
         return OpenGLThreadUtil__sget_instance()
 }
-def OpenGLThreadUtil__m_set_1__pO(var this : int64; var p_glSurfaceView : int64) : int64 {
+def OpenGLThreadUtil__m_set_1__pO__xAny(var this : int64; var p_glSurfaceView : int64) : int64 {
     var l_glSurfaceView : int64 = p_glSurfaceView
     return 0l
 }

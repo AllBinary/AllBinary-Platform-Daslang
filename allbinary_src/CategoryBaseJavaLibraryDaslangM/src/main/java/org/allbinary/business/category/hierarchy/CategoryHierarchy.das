@@ -22,11 +22,11 @@ def CategoryHierarchy__init_2(var this : int64; var p_rootCategoryInterface : in
     }
     CategoryHierarchy__initFields(this)
         CategoryHierarchy__uset_level(this, 0l)
-        jm_setRoot_1__hO(this, l_rootCategoryInterface)
+        jm_setRoot_1__hO__xCategoryInterface(this, l_rootCategoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setParent_1__hO(this, l_parentCategoryInterface)
+        jm_setParent_1__hO__xCategoryInterface(this, l_parentCategoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -51,11 +51,11 @@ def CategoryHierarchy__init_3(var this : int64; var p_rootCategoryInterface : in
     }
     CategoryHierarchy__initFields(this)
         CategoryHierarchy__uset_level(this, l_level)
-        jm_setRoot_1__hO(this, l_rootCategoryInterface)
+        jm_setRoot_1__hO__xCategoryInterface(this, l_rootCategoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setParent_1__hO(this, l_parentCategoryInterface)
+        jm_setParent_1__hO__xCategoryInterface(this, l_parentCategoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -79,7 +79,7 @@ def CategoryHierarchy__init_b_3(var this : int64; var p_rootCategoryInterface : 
         return 0l
     }
     CategoryHierarchy__initFields(this)
-        var l_levelString : int64 = jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0())))
+        var l_levelString : int64 = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0())))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -87,11 +87,11 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setRoot_1__hO(this, l_rootCategoryInterface)
+        jm_setRoot_1__hO__xCategoryInterface(this, l_rootCategoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setParent_1__hO(this, l_parentCategoryInterface)
+        jm_setParent_1__hO__xCategoryInterface(this, l_parentCategoryInterface)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -117,12 +117,12 @@ def CategoryHierarchy__m_setLevel_1__pI(var this : int64; var p_level : int64) :
         CategoryHierarchy__uset_level(this, l_level)
     return 0l
 }
-def CategoryHierarchy__m_setParent_1__pO(var this : int64; var p_categoryInterface : int64) : int64 {
+def CategoryHierarchy__m_setParent_1__pO__xCategoryInterface(var this : int64; var p_categoryInterface : int64) : int64 {
     var l_categoryInterface : int64 = p_categoryInterface
         CategoryHierarchy__uset_parentCategoryInterface(this, l_categoryInterface)
     return 0l
 }
-def CategoryHierarchy__m_setRoot_1__pO(var this : int64; var p_categoryInterface : int64) : int64 {
+def CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface(var this : int64; var p_categoryInterface : int64) : int64 {
     var l_categoryInterface : int64 = p_categoryInterface
         CategoryHierarchy__uset_rootCategoryInterface(this, l_categoryInterface)
     return 0l

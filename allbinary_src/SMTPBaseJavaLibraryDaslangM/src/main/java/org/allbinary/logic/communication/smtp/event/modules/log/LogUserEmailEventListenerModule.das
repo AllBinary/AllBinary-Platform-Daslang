@@ -34,7 +34,7 @@ def LogUserEmailEventListenerModule__new_0() : int64 {
     }
     return this
 }
-def LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO(var this : int64; var p_userEmailInfoEvent : int64) : int64 {
+def LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent(var this : int64; var p_userEmailInfoEvent : int64) : int64 {
     var l_userEmailInfoEvent : int64 = p_userEmailInfoEvent
         if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())))) {
             var l_message : int64 = jr_concat(jr_str("Logging EmailEvent - Temporary Listener for debugging.\n\n"), jm_toString_0(l_userEmailInfoEvent))

@@ -86,7 +86,7 @@ def RecordStoreHighScores__s_getInstance_6__pOOSSSO(var p_abeClientInformation :
     var l_heading : int64 = p_heading
     var l_columnTwoHeading : int64 = p_columnTwoHeading
     var l_recordComparatorInterface : int64 = p_recordComparatorInterface
-        var l_highScoresCanBeNull : int64 = jm_get_1__hO(RecordStoreHighScores__sget_hashTable(), l_highScoreName)
+        var l_highScoresCanBeNull : int64 = jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -95,7 +95,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            jm_put_2__hSO(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
+            jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
             if ((jexc != 0l)) {
 return 0l
 }
@@ -103,11 +103,11 @@ return 0l
         }
         return l_highScoresCanBeNull
 }
-def RecordStoreHighScores__m_getRecordId_1__pO(var this : int64; var p_abeClientInformation : int64) : int64 {
+def RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface(var this : int64; var p_abeClientInformation : int64) : int64 {
     var l_abeClientInformation : int64 = p_abeClientInformation
-        return jm_getRecordId_2__hOS(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))))
+        return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))))
 }
-def RecordStoreHighScores__m_addHighScore_1__pO(var this : int64; var p_newHighScore : int64) : int64 {
+def RecordStoreHighScores__m_addHighScore_1__pO__xHighScore(var this : int64; var p_newHighScore : int64) : int64 {
     var l_newHighScore : int64 = p_newHighScore
         var l_recordStore : int64 = NullRecordStore__sget_NULL_RECORD_STORE()
         while (true) {
@@ -133,7 +133,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            var l_recordId : int64 = jm_addRecord_3__hAII(l_recordStore, l_highScoreBytes, 0l, jr_alen(l_highScoreBytes))
+            var l_recordId : int64 = jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_highScoreBytes, 0l, jr_alen(l_highScoreBytes))
             if ((jexc != 0l)) {
 break
 }
@@ -225,7 +225,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
+                l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
                 if ((jexc != 0l)) {
 break
 }
@@ -328,7 +328,7 @@ def RecordStoreHighScores__m_load_0(var this : int64) : int64 {
             if ((jexc != 0l)) {
 break
 }
-            jm_setList_1__hO(this, BasicArrayListD__new_0())
+            jm_setList_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0())
             if ((jexc != 0l)) {
 break
 }
@@ -344,7 +344,7 @@ break
                 if ((jexc != 0l)) {
 break
 }
-                l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
+                l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id)
                 if ((jexc != 0l)) {
 break
 }
@@ -403,7 +403,7 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        jm_addAt_2__hIO(l_list, l_lastIndex, l_newHighScore)
+                        jm_addAt_2__hIO__xint_HighScore(l_list, l_lastIndex, l_newHighScore)
                         if ((jexc != 0l)) {
 break
 }
@@ -508,7 +508,7 @@ return 0l
         }
     return 0l
 }
-def RecordStoreHighScores__m_isBestScore_1__pO(var this : int64; var p_newHighScore : int64) : int64 {
+def RecordStoreHighScores__m_isBestScore_1__pO__xHighScore(var this : int64; var p_newHighScore : int64) : int64 {
     var l_newHighScore : int64 = p_newHighScore
         while (true) {
             if (jt(jnot(jm_isTooManyHighScores_0(this)))) {

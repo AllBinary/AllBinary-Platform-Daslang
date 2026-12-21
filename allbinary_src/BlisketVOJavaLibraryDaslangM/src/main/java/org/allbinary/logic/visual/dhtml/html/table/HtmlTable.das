@@ -130,7 +130,7 @@ def HtmlTable__new_4(var p_before : int64; var p_cellpadding : int64; var p_cell
     }
     return this
 }
-def HtmlTable__m_addRow_1__pO(var this : int64; var p_htmlRow : int64) : int64 {
+def HtmlTable__m_addRow_1__pO__xHtmlRow(var this : int64; var p_htmlRow : int64) : int64 {
     var l_htmlRow : int64 = p_htmlRow
         if (jt(jb((HtmlTable__uget_numberOfColumns(this) < jm_getNumberOfColumns_0(l_htmlRow))))) {
             HtmlTable__uset_numberOfColumns(this, jm_getNumberOfColumns_0(l_htmlRow))
@@ -138,7 +138,7 @@ def HtmlTable__m_addRow_1__pO(var this : int64; var p_htmlRow : int64) : int64 {
 return 0l
 }
         }
-        jm_add_1__hO(HtmlTable__uget_htmlRowsVector(this), l_htmlRow)
+        jm_add_1__hO__xHtmlRow(HtmlTable__uget_htmlRowsVector(this), l_htmlRow)
         if ((jexc != 0l)) {
 return 0l
 }

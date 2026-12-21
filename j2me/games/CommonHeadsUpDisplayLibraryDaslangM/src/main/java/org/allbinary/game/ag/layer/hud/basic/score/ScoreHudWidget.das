@@ -42,7 +42,7 @@ def ScoreHudWidget__new_5(var p_maxscore : int64; var p_location : int64; var p_
     }
     return this
 }
-def ScoreHudWidget__m_updateMeasurement_1__pO(var this : int64; var p_graphics : int64) : int64 {
+def ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics(var this : int64; var p_graphics : int64) : int64 {
     var l_graphics : int64 = p_graphics
         var l_font : int64 = jm_getFont_0(l_graphics)
         if ((jexc != 0l)) {
@@ -52,7 +52,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+        NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0l)) {
 return 0l
 }

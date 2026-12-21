@@ -60,9 +60,9 @@ def GameConfigurationSingleton__m_getInstanceByName_1__pS(var this : int64; var 
 def GameConfigurationSingleton__m_getOptionsBasicArrayList_0(var this : int64) : int64 {
         return GameConfigurationSingleton__uget_list(this)
 }
-def GameConfigurationSingleton__m_add_1__pO(var this : int64; var p_gameConfiguration : int64) : int64 {
+def GameConfigurationSingleton__m_add_1__pO__xGameConfiguration(var this : int64; var p_gameConfiguration : int64) : int64 {
     var l_gameConfiguration : int64 = p_gameConfiguration
-        jm_add_1__hO(GameConfigurationSingleton__uget_list(this), l_gameConfiguration)
+        jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this), l_gameConfiguration)
         if ((jexc != 0l)) {
 return 0l
 }

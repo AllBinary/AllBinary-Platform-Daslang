@@ -174,11 +174,11 @@ break
                     if ((jexc != 0l)) {
 break
 }
-                    jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(l_pageValidation, l_document))
+                    jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(l_pageValidation, l_document))
                     if ((jexc != 0l)) {
 break
 }
-                    var l_documentString : int64 = XmlDocumentHelper__s_toString_1__hO(l_document)
+                    var l_documentString : int64 = XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)
                     if ((jexc != 0l)) {
 break
 }
@@ -212,7 +212,7 @@ break
 break
 }
                     }
-                    jm_write_2__hOS(CustomizerUtil__s_getInstance_0(), l_specifiedTransformInfoInterface, l_documentString)
+                    jm_write_2__hOS__xTransformInfoInterface_String(CustomizerUtil__s_getInstance_0(), l_specifiedTransformInfoInterface, l_documentString)
                     if ((jexc != 0l)) {
 break
 }
@@ -352,7 +352,7 @@ return 0l
 def PageValidationView__m_toValidationInfoDoc_0(var this : int64) : int64 {
         return 0l
 }
-def PageValidationView__m_toValidationInfoNode_1__pO(var this : int64; var p_document : int64) : int64 {
+def PageValidationView__m_toValidationInfoNode_1__pO__xDocument(var this : int64; var p_document : int64) : int64 {
     var l_document : int64 = p_document
         return 0l
 }

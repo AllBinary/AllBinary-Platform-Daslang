@@ -35,9 +35,9 @@ def IIOImageCacheable__new_1(var p_key : int64) : int64 {
 def IIOImageCacheable__m_getKey_0(var this : int64) : int64 {
         return IIOImageCacheable__uget_key(this)
 }
-def IIOImageCacheable__m_setBufferedImage_1__pO(var this : int64; var p_bufferedImage : int64) : int64 {
+def IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage(var this : int64; var p_bufferedImage : int64) : int64 {
     var l_bufferedImage : int64 = p_bufferedImage
-        jm_setIioImage_1__hO(this, IIOImage__new_3(l_bufferedImage, 0l, 0l))
+        jm_setIioImage_1__hO__xIIOImage(this, IIOImage__new_3(l_bufferedImage, 0l, 0l))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -46,7 +46,7 @@ return 0l
 def IIOImageCacheable__m_getIioImage_0(var this : int64) : int64 {
         return IIOImageCacheable__uget_iioImage(this)
 }
-def IIOImageCacheable__m_setIioImage_1__pO(var this : int64; var p_iioImage : int64) : int64 {
+def IIOImageCacheable__m_setIioImage_1__pO__xIIOImage(var this : int64; var p_iioImage : int64) : int64 {
     var l_iioImage : int64 = p_iioImage
         IIOImageCacheable__uset_iioImage(this, l_iioImage)
     return 0l

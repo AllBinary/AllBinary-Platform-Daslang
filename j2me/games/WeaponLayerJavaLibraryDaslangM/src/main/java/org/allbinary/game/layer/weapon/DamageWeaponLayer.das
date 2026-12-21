@@ -29,7 +29,7 @@ def DamageWeaponLayer__init_11(var this : int64; var p_name : int64; var p_remot
 return 0l
 }
         DamageWeaponLayer__initFields(this)
-        jm_setCollidableInferface_1__hO(this, CollidableDamageWeaponBehavior__new_1(1l))
+        jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(this, CollidableDamageWeaponBehavior__new_1(1l))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -53,7 +53,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return CreateUserFactory__s_getInstance_1__hO(l_hashMap)
+        return CreateUserFactory__s_getInstance_1__hO__xHashMap(l_hashMap)
 }
 def NewUserFactory__s_getInstance_2__pOO(var p_httpServletRequest : int64; var p_propertiesHashMap : int64) : int64 {
     NewUserFactory__clinit()
@@ -72,7 +72,7 @@ return 0l
             if ((jexc != 0l)) {
 return 0l
 }
-            return CreateUserFactory__s_getInstance_1__hO(l_requestHashMap)
+            return CreateUserFactory__s_getInstance_1__hO__xHashMap(l_requestHashMap)
         } else {
             jthrow(Exception__new_1(jr_str("Null HashMap")))
             if ((jexc != 0l)) {

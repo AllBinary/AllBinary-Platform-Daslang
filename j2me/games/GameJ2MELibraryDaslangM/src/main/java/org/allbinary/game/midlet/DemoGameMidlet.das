@@ -52,7 +52,7 @@ return 0l
 }
         return NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()
 }
-def DemoGameMidlet__m_createGameCanvasRunnable_1__pO(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
+def DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
     var l_allBinaryGameLayerManager : int64 = p_allBinaryGameLayerManager
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(this))))
         if ((jexc != 0l)) {
@@ -82,7 +82,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this))
+        jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -110,7 +110,7 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable))
+        jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable))
         if ((jexc != 0l)) {
 return 0l
 }

@@ -60,7 +60,7 @@ def BasicGeographicMap__new_9(var p_id : int64; var p_name : int64; var p_cellTy
     }
     return this
 }
-def BasicGeographicMap__m_getCellPosition_2__pIO(var this : int64; var p_direction : int64; var p_oldGeographicMapCellPosition : int64) : int64 {
+def BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition(var this : int64; var p_direction : int64; var p_oldGeographicMapCellPosition : int64) : int64 {
     var l_direction : int64 = p_direction
     var l_oldGeographicMapCellPosition : int64 = p_oldGeographicMapCellPosition
         var jcont_N69613 : bool = false
@@ -87,7 +87,7 @@ return 0l
 }
     return 0l
 }
-def BasicGeographicMap__m_getCellPositionNoThrow_2__pIO(var this : int64; var p_direction : int64; var p_oldGeographicMapCellPosition : int64) : int64 {
+def BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition(var this : int64; var p_direction : int64; var p_oldGeographicMapCellPosition : int64) : int64 {
     var l_direction : int64 = p_direction
     var l_oldGeographicMapCellPosition : int64 = p_oldGeographicMapCellPosition
         var jcont_N70084 : bool = false
@@ -127,7 +127,7 @@ return 0l
 }
     return 0l
 }
-def BasicGeographicMap__m_isOfFourDirections_2__pOO(var this : int64; var p_oldGeographicMapCellPosition : int64; var p_newGeographicMapCellPosition : int64) : int64 {
+def BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(var this : int64; var p_oldGeographicMapCellPosition : int64; var p_newGeographicMapCellPosition : int64) : int64 {
     var l_oldGeographicMapCellPosition : int64 = p_oldGeographicMapCellPosition
     var l_newGeographicMapCellPosition : int64 = p_newGeographicMapCellPosition
         {
@@ -141,7 +141,7 @@ def BasicGeographicMap__m_isOfFourDirections_2__pOO(var this : int64; var p_oldG
                 if ((!jt(jb((l_index < 4l))))) {
                     break
                 }
-            if (jt(jb((l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO(this, l_index, l_oldGeographicMapCellPosition))))) {
+            if (jt(jb((l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition))))) {
                 return 1l
             }
             }
@@ -200,7 +200,7 @@ return 0l
         }
     return 0l
 }
-def BasicGeographicMap__m_isOnMap_1__pO(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
+def BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition(var this : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
         var l_allBinaryTiledLayer : int64 = jm_getAllBinaryTiledLayer_0(this)
         if ((jexc != 0l)) {
@@ -221,7 +221,7 @@ return 0l
         }
     return 0l
 }
-def BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO(var this : int64; var p_x : int64; var p_y : int64; var p_x2 : int64; var p_y2 : int64; var p_geographicMapCellPositionList : int64) : int64 {
+def BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList(var this : int64; var p_x : int64; var p_y : int64; var p_x2 : int64; var p_y2 : int64; var p_geographicMapCellPositionList : int64) : int64 {
     var l_x : int64 = p_x
     var l_y : int64 = p_y
     var l_x2 : int64 = p_x2
@@ -291,7 +291,7 @@ return 0l
 }
         return l_geographicMapCellPositionList
 }
-def BasicGeographicMap__m_getCellPositionsAt_3__pOAA(var this : int64; var p_layer : int64; var p_currentCellPositionArray : int64; var p_cellPositionArray : int64) : int64 {
+def BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA(var this : int64; var p_layer : int64; var p_currentCellPositionArray : int64; var p_cellPositionArray : int64) : int64 {
     var l_layer : int64 = p_layer
     var l_currentCellPositionArray : int64 = p_currentCellPositionArray
     var l_cellPositionArray : int64 = p_cellPositionArray
@@ -359,7 +359,7 @@ def BasicGeographicMap__m_getCellTypeAtXY_2__pII(var this : int64; var p_x : int
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_getCellTypeAt_1__hO(this, l_cellPosition)
+        return jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
 }
 def BasicGeographicMap__m_getGeographicMapCellPositionFactory_0(var this : int64) : int64 {
         return BasicGeographicMap__uget_geographicMapCellPositionFactory(this)
@@ -390,9 +390,9 @@ def BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(var this : int64; 
     var l_cellTypeId : int64 = p_cellTypeId
         return SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this, l_cellTypeId)
 }
-def BasicGeographicMap__m_getCellTypeAt_1__pO(var this : int64; var p_cellPosition : int64) : int64 {
+def BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(var this : int64; var p_cellPosition : int64) : int64 {
     var l_cellPosition : int64 = p_cellPosition
-        return SimpleGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+        return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
 }
 def BasicGeographicMap__m_getForegroundBasicColor_0(var this : int64) : int64 {
         return SimpleGeographicMap__m_getForegroundBasicColor_0(this)

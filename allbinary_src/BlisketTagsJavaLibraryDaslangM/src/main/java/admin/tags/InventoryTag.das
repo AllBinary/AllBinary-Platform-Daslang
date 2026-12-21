@@ -19,11 +19,11 @@ def InventoryTag__init_0(var this : int64) : int64 {
 return 0l
 }
         InventoryTag__initFields(this)
-        jm_setTagHelperFactory_1__hO(this, InventoryHelperFactory__new_0())
+        jm_setTagHelperFactory_1__hO__xInventoryHelperFactory(this, InventoryHelperFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_setTagRequestHelperFactory_1__hO(this, InventoryRequestHelperFactory__new_0())
+        jm_setTagRequestHelperFactory_1__hO__xInventoryRequestHelperFactory(this, InventoryRequestHelperFactory__new_0())
         if ((jexc != 0l)) {
 return 0l
 }
@@ -56,7 +56,7 @@ break
                         if ((jexc != 0l)) {
 break
 }
-                        jm_put_2__hSO(jm_getPropertiesHashMap_0(this), AbTagData__sget_PARENT(), l_parentTag)
+                        jm_put_2__hSO__xString_Tag(jm_getPropertiesHashMap_0(this), AbTagData__sget_PARENT(), l_parentTag)
                         if ((jexc != 0l)) {
 break
 }

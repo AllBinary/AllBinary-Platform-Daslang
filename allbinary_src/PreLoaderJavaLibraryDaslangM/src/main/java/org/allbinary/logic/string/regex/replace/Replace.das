@@ -45,7 +45,7 @@ def Replace__init_2(var this : int64; var p_key : int64; var p_value : int64) : 
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(Replace__uget_hashMap(this), jr_arrayOf([l_key]), jr_arrayOf([l_value]))
+        jm_put_2__hAA__xStringA_StringA(Replace__uget_hashMap(this), jr_arrayOf([l_key]), jr_arrayOf([l_value]))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -72,7 +72,7 @@ def Replace__init_b_2(var this : int64; var p_keys : int64; var p_values : int64
         if ((jexc != 0l)) {
 return 0l
 }
-        jm_put_2__hAA(Replace__uget_hashMap(this), l_keys, l_values)
+        jm_put_2__hAA__xStringA_StringA(Replace__uget_hashMap(this), l_keys, l_values)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -140,7 +140,7 @@ return 0l
             if ((jexc != 0l)) {
 break
 }
-            l_values = jm_get_1__hA(Replace__uget_hashMap(this), l_keys)
+            l_values = jm_get_1__hA__xStringA(Replace__uget_hashMap(this), l_keys)
             if ((jexc != 0l)) {
 break
 }
@@ -368,7 +368,7 @@ break
             if ((jexc != 0l)) {
 break
 }
-            URLGLOBALS__s_init_1__hO(l_appUrlGlobals)
+            URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
             if ((jexc != 0l)) {
 break
 }

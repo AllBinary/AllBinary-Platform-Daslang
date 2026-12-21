@@ -20,7 +20,7 @@ def Item__init_1(var this : int64; var p_itemHashMap : int64) : int64 {
 return 0l
 }
         Item__initFields(this)
-        jm_setData_1__hO(this, l_itemHashMap)
+        jm_setData_1__hO__xHashMap(this, l_itemHashMap)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -64,7 +64,7 @@ def Item__new_0() : int64 {
     }
     return this
 }
-def Item__m_setData_1__pO(var this : int64; var p_itemHashMap : int64) : int64 {
+def Item__m_setData_1__pO__xHashMap(var this : int64; var p_itemHashMap : int64) : int64 {
     var l_itemHashMap : int64 = p_itemHashMap
         Item__uset_group(this, jm_get_1__hS(l_itemHashMap, ShippingMethodData__sget_GROUP()))
         if ((jexc != 0l)) {
@@ -136,7 +136,7 @@ def Item__m_setShippingCost_1__pS(var this : int64; var p_value : int64) : int64
         Item__uset_shippingCost(this, l_value)
     return 0l
 }
-def Item__m_setShippingAddress_1__pO(var this : int64; var p_value : int64) : int64 {
+def Item__m_setShippingAddress_1__pO__xStreetAddress(var this : int64; var p_value : int64) : int64 {
     var l_value : int64 = p_value
         Item__uset_shippingAddress(this, l_value)
     return 0l

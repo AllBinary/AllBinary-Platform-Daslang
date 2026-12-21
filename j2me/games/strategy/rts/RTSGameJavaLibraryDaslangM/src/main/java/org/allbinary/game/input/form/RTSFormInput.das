@@ -47,12 +47,12 @@ def RTSFormInput__init_1(var this : int64; var p_groupInterfaceArray : int64) : 
         var l_size : int64 = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this))
         {
             var l_index : int64 = 0l
-            var jfirst_N84405 : bool = true
+            var jfirst_N84411 : bool = true
             while (true) {
-                if ((!jfirst_N84405)) {
+                if ((!jfirst_N84411)) {
                     l_index = ji((l_index + 1l))
                 }
-                jfirst_N84405 = false
+                jfirst_N84411 = false
                 if ((!jt(jb((l_index < l_size))))) {
                     break
                 }
@@ -87,16 +87,16 @@ def RTSFormInput__new_1(var p_groupInterfaceArray : int64) : int64 {
     }
     return this
 }
-def RTSFormInput__m_setAllBinaryGameLayerManager_1__pO(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
+def RTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(var this : int64; var p_allBinaryGameLayerManager : int64) : int64 {
     var l_allBinaryGameLayerManager : int64 = p_allBinaryGameLayerManager
     return 0l
 }
-def RTSFormInput__m_processAtPoint_4__pOOOO(var this : int64; var p_associatedRtsLayer : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_point : int64) : int64 {
+def RTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(var this : int64; var p_associatedRtsLayer : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_point : int64) : int64 {
     var l_associatedRtsLayer : int64 = p_associatedRtsLayer
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
     var l_layerManager : int64 = p_layerManager
     var l_point : int64 = p_point
-        var l_index : int64 = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point)
+        var l_index : int64 = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -114,21 +114,21 @@ return 0l
         if (jt(jb((l_item == 0l)))) {
             return 0l
         }
-        jm_processGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+        jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def RTSFormInput__m_process_1__pO(var this : int64; var p_layerManager : int64) : int64 {
+def RTSFormInput__m_process_1__pO__xAllBinaryLayerManager(var this : int64; var p_layerManager : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
-        jm_setAllBinaryGameLayerManager_1__hO(this, l_layerManager)
+        jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_layerManager)
         if ((jexc != 0l)) {
 return 0l
 }
     return 0l
 }
-def RTSFormInput__m_processGameSpecific_5__pOOOOI(var this : int64; var p_associatedRtsLayer : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_item : int64; var p_index : int64) : int64 {
+def RTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(var this : int64; var p_associatedRtsLayer : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_item : int64; var p_index : int64) : int64 {
     var l_associatedRtsLayer : int64 = p_associatedRtsLayer
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
     var l_layerManager : int64 = p_layerManager
@@ -136,12 +136,12 @@ def RTSFormInput__m_processGameSpecific_5__pOOOOI(var this : int64; var p_associ
     var l_index : int64 = p_index
     return 0l
 }
-def RTSFormInput__m_processSticky_4__pOOOO(var this : int64; var p_associatedRtsLayer : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_point : int64) : int64 {
+def RTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(var this : int64; var p_associatedRtsLayer : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_point : int64) : int64 {
     var l_associatedRtsLayer : int64 = p_associatedRtsLayer
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
     var l_layerManager : int64 = p_layerManager
     var l_point : int64 = p_point
-        var l_index : int64 = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point)
+        var l_index : int64 = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point)
         if ((jexc != 0l)) {
 return 0l
 }
@@ -159,13 +159,13 @@ return 0l
         if (jt(jb((l_item == 0l)))) {
             return 0l
         }
-        jm_processStickyGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+        jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
         if ((jexc != 0l)) {
 return 0l
 }
         return 1l
 }
-def RTSFormInput__m_processStickyGameSpecific_5__pOOOOI(var this : int64; var p_associatedRtsLayer : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_item : int64; var p_index : int64) : int64 {
+def RTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(var this : int64; var p_associatedRtsLayer : int64; var p_rtsPlayerLayerInterface : int64; var p_layerManager : int64; var p_item : int64; var p_index : int64) : int64 {
     var l_associatedRtsLayer : int64 = p_associatedRtsLayer
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
     var l_layerManager : int64 = p_layerManager
@@ -173,10 +173,10 @@ def RTSFormInput__m_processStickyGameSpecific_5__pOOOOI(var this : int64; var p_
     var l_index : int64 = p_index
     return 0l
 }
-def RTSFormInput__m_getItemAt_2__pOO(var this : int64; var p_rtsPlayerLayerInterface : int64; var p_point : int64) : int64 {
+def RTSFormInput__m_getItemAt_2__pOO__xRTSPlayerLayerInterface_GPoint(var this : int64; var p_rtsPlayerLayerInterface : int64; var p_point : int64) : int64 {
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
     var l_point : int64 = p_point
-        jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"))
+        jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -184,12 +184,12 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_getSelectedItem_1__hO(l_scrollSelectionForm, l_point)
+        return jm_getSelectedItem_1__hO__xGPoint(l_scrollSelectionForm, l_point)
 }
-def RTSFormInput__m_getIndexAt_2__pOO(var this : int64; var p_rtsPlayerLayerInterface : int64; var p_point : int64) : int64 {
+def RTSFormInput__m_getIndexAt_2__pOO__xRTSPlayerLayerInterface_GPoint(var this : int64; var p_rtsPlayerLayerInterface : int64; var p_point : int64) : int64 {
     var l_rtsPlayerLayerInterface : int64 = p_rtsPlayerLayerInterface
     var l_point : int64 = p_point
-        jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"))
+        jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"))
         if ((jexc != 0l)) {
 return 0l
 }
@@ -197,9 +197,9 @@ return 0l
         if ((jexc != 0l)) {
 return 0l
 }
-        return jm_getSelectedIndexForPoint_1__hO(l_scrollSelectionForm, l_point)
+        return jm_getSelectedIndexForPoint_1__hO__xGPoint(l_scrollSelectionForm, l_point)
 }
-def RTSFormInput__m_getInstance_3__pOOO(var this : int64; var p_layerManager : int64; var p_aItem : int64; var p_geographicMapCellPosition : int64) : int64 {
+def RTSFormInput__m_getInstance_3__pOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(var this : int64; var p_layerManager : int64; var p_aItem : int64; var p_geographicMapCellPosition : int64) : int64 {
     var l_layerManager : int64 = p_layerManager
     var l_aItem : int64 = p_aItem
     var l_geographicMapCellPosition : int64 = p_geographicMapCellPosition
@@ -224,7 +224,7 @@ return 0l
 def RTSFormInput__m_getSelectedGeographicCellPosition_0(var this : int64) : int64 {
         return RTSFormInput__uget_selectedGeographicCellPosition(this)
 }
-def RTSFormInput__m_setSelectedGeographicCellPosition_1__pO(var this : int64; var p_selectedGeographicCellPosition : int64) : int64 {
+def RTSFormInput__m_setSelectedGeographicCellPosition_1__pO__xGeographicMapCellPosition(var this : int64; var p_selectedGeographicCellPosition : int64) : int64 {
     var l_selectedGeographicCellPosition : int64 = p_selectedGeographicCellPosition
         jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Selected GeographicMapCellPosition: ")), jm_toString_0(l_selectedGeographicCellPosition))), this, jr_str("setSelectedGeographicCellPosition"))
         if ((jexc != 0l)) {
@@ -244,7 +244,7 @@ def RTSFormInput__m_setStickyItemSelected_1__pZ(var this : int64; var p_stickyIt
 def RTSFormInput__m_getSelectedStickyItem_0(var this : int64) : int64 {
         return RTSFormInput__uget_selectedStickyItem(this)
 }
-def RTSFormInput__m_setSelectedStickyItem_1__pO(var this : int64; var p_selectedStickyItem : int64) : int64 {
+def RTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem(var this : int64; var p_selectedStickyItem : int64) : int64 {
     var l_selectedStickyItem : int64 = p_selectedStickyItem
         RTSFormInput__uset_selectedStickyItem(this, l_selectedStickyItem)
     return 0l
